@@ -120,3 +120,5 @@ Build started: Journey 72 episodes + Place 450 scenarios (45 places × 10), sepa
 > This is a good enough prototype. I'll use it few times, maybe for a few days. Then I'll share my further suggestions about it. For now you can push this to GitHub.
 
 Local git repo initialised, initial commit db8345d, 77 files, clean tree. GitHub repo german-rider does not exist; token cannot create repos (403 verified). Awaiting Kuldeep's choice: create private repo + token scope, or push into existing public Game repo.
+
+Pushed 27 Dec 2026 at Kuldeep's direction as sub-repo german-rider/ inside public kuldeep-bhardwaj-build/Game (commit bed5e39, 77 files, read-back verified, Snake files untouched). Keep local and remote in sync.

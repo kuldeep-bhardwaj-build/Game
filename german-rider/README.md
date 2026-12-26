@@ -108,3 +108,6 @@ Status: selected 25 Dec 2026 in the Game dev projects side chat. Notes-only mode
 - Separate content verified: 0 shared topics, shared player sentences 26 = 5.92% of Journey pool / 0.92% of Place pool (≤10% rule); separate stars/badges/phrasebooks per mode.
 - Both sides mix short/long in every conversation (checked); choice/tiles alternate; English help costs a star; TTS; standalone single file.
 - Sources: overhaul/content/batch-*.json (522 conversations), manifest.json, assemble2.py, template2.html. Archives: german-rider-40-levels.html, german-rider-levels1-10.html.
+
+## V3.1 — Mobile size + laptop layout (27 Dec 2026)
+index.html packed from 5.47 MB to 464 KB (compact core+filler data, gzip+base64, steps generated in browser; content identical, verified). Responsive ≥900px/≥1280px layouts for laptop; mobile unchanged. Build: overhaul/assemble3.py + template3.html.

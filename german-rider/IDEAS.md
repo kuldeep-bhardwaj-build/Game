@@ -122,3 +122,9 @@ Build started: Journey 72 episodes + Place 450 scenarios (45 places × 10), sepa
 Local git repo initialised, initial commit db8345d, 77 files, clean tree. GitHub repo german-rider does not exist; token cannot create repos (403 verified). Awaiting Kuldeep's choice: create private repo + token scope, or push into existing public Game repo.
 
 Pushed 27 Dec 2026 at Kuldeep's direction as sub-repo german-rider/ inside public kuldeep-bhardwaj-build/Game (commit bed5e39, 77 files, read-back verified, Snake files untouched). Keep local and remote in sync.
+
+### Note 17 — Mobile size + laptop layout fix (27 Dec 2026, 00:35 CET, Kuldeep's words)
+
+> A problem I noticed with it is, due to its larger size, it's not opening in the mobile. See if something can be done to help that. It ran pretty well in the laptop. But there's an issue with that, the game was not designed for laptop's screen size in mind. See if there's something that can help with that too.
+
+Fix V3.1: data packed compactly (core exchanges + shared filler pools, steps generated in browser, gzip+base64) — index.html 5.47 MB → 464 KB, content identical (verified: 72/450, 7,949 exchanges, overlap 5.92%/0.92%). Responsive layout: ≥900px two-column home/episode/place grids, conversation column capped 780px; ≥1280px three-column places. Mobile layout unchanged.

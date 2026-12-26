@@ -1,0 +1,1082 @@
+[
+ {
+  "id": "P-bank-w1",
+  "npc": "Bank advisor",
+  "avatar": "🧑‍💼",
+  "thing": "eine neue Karte",
+  "time": "um neun Uhr",
+  "price": "zwanzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, Sie klingen besorgt. Erzählen Sie mir bitte genau, was im Ausland passiert ist.",
+    "npcEn": "Hello, you sound worried. Please tell me exactly what happened abroad.",
+    "playerDe": "Ein Geldautomat in Prag hat meine Karte eingezogen, und jetzt habe ich kein Bargeld mehr.",
+    "playerEn": "An ATM in Prague swallowed my card, and now I have no cash left.",
+    "task": "Explain that an ATM abroad swallowed your card and you have no cash."
+   },
+   {
+    "npcDe": "Ist die Karte jetzt gesperrt?",
+    "npcEn": "Is the card blocked now?",
+    "playerDe": "Nein, noch nicht, bitte sperren Sie sie.",
+    "playerEn": "No, not yet, please block it.",
+    "task": "Say no, and ask them to block it."
+   },
+   {
+    "npcDe": "Ich sperre die Karte sofort, damit niemand sie benutzen kann, und prüfe gleichzeitig Ihr Konto.",
+    "npcEn": "I'll block the card immediately so nobody can use it, and check your account at the same time.",
+    "playerDe": "Vielen Dank. Können Sie auch sehen, ob jemand Geld von meinem Konto genommen hat?",
+    "playerEn": "Thank you. Can you also see whether anyone took money from my account?",
+    "task": "Ask whether anyone took money from your account."
+   },
+   {
+    "npcDe": "Keine fremden Buchungen, zum Glück.",
+    "npcEn": "No foreign bookings, fortunately.",
+    "playerDe": "Das beruhigt mich, aber ich brauche dringend eine neue Karte für meine Rückreise morgen.",
+    "playerEn": "That reassures me, but I urgently need a new card for my return trip tomorrow.",
+    "task": "Say you're relieved but urgently need a new card for tomorrow."
+   },
+   {
+    "npcDe": "Die neue Karte kommt in drei Tagen per Post, und für heute können Sie in der Filiale Bargeld abheben.",
+    "npcEn": "The new card arrives by post in three days, and for today you can withdraw cash at the branch.",
+    "playerDe": "Gut, dann hebe ich heute Bargeld ab.",
+    "playerEn": "Good, then I'll withdraw cash today.",
+    "task": "Say you'll withdraw cash today."
+   },
+   {
+    "npcDe": "Bringen Sie bitte Ihren Ausweis mit.",
+    "npcEn": "Please bring your ID with you.",
+    "playerDe": "Mache ich, vielen Dank für die schnelle Hilfe!",
+    "playerEn": "I will, thank you for the quick help!",
+    "task": "Confirm and thank them for the quick help."
+   }
+  ]
+ },
+ {
+  "id": "P-bank-w2",
+  "npc": "Bank advisor",
+  "avatar": "🧑‍💼",
+  "thing": "die Überweisung",
+  "time": "um zehn Uhr",
+  "price": "fünfhundert Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Morgen, Sie haben angerufen, weil eine Überweisung an die falsche Person gegangen ist, richtig?",
+    "npcEn": "Good morning, you called because a transfer went to the wrong person, right?",
+    "playerDe": "Ja, ich habe fünfhundert Euro an einen falschen Namen geschickt, weil ich eine Zahl vertauscht habe.",
+    "playerEn": "Yes, I sent five hundred euros to a wrong name because I mixed up a digit.",
+    "task": "Explain you sent 500 euros to the wrong person due to a mixed-up digit."
+   },
+   {
+    "npcDe": "Wann war die Überweisung?",
+    "npcEn": "When was the transfer?",
+    "playerDe": "Gestern Abend, gegen acht Uhr.",
+    "playerEn": "Yesterday evening, around eight o'clock.",
+    "task": "Say yesterday evening around eight."
+   },
+   {
+    "npcDe": "Wir können einen Rückruf der Überweisung versuchen, aber die andere Bank muss dafür zustimmen.",
+    "npcEn": "We can try to recall the transfer, but the other bank has to agree to it.",
+    "playerDe": "Bitte versuchen Sie es sofort, weil das Geld für meine Miete in Potsdam bestimmt war.",
+    "playerEn": "Please try it immediately, because the money was meant for my rent in Potsdam.",
+    "task": "Ask them to try immediately; the money was for your rent."
+   },
+   {
+    "npcDe": "Kennen Sie den Empfänger persönlich?",
+    "npcEn": "Do you know the recipient personally?",
+    "playerDe": "Nein, ich kenne ihn nicht, deshalb brauche ich Ihre Hilfe, um ihn zu kontaktieren.",
+    "playerEn": "No, I don't know him, so I need your help to contact him.",
+    "task": "Say you don't know him and need help contacting him."
+   },
+   {
+    "npcDe": "Wir schreiben die andere Bank heute an, und Sie bekommen von uns eine Nachricht, sobald es Neuigkeiten gibt.",
+    "npcEn": "We'll write to the other bank today, and you'll get a message from us as soon as there is news.",
+    "playerDe": "Verstanden, ich warte auf Ihre Nachricht.",
+    "playerEn": "Understood, I'll wait for your message.",
+    "task": "Confirm you'll wait for their message."
+   },
+   {
+    "npcDe": "Haben Sie noch Fragen dazu?",
+    "npcEn": "Do you have any more questions?",
+    "playerDe": "Nein, danke. Ich hoffe, das Geld kommt zurück.",
+    "playerEn": "No, thanks. I hope the money comes back.",
+    "task": "Say no, and that you hope the money returns."
+   }
+  ]
+ },
+ {
+  "id": "P-landlord-wg-c1",
+  "npc": "Landlord",
+  "avatar": "🧑",
+  "thing": "das Zimmer",
+  "time": "um sechzehn Uhr",
+  "price": "vierhundert Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, schön, dass Sie da sind. Das Zimmer ist im zweiten Stock und hat ein großes Fenster.",
+    "npcEn": "Hello, nice that you're here. The room is on the second floor and has a large window.",
+    "playerDe": "Guten Tag, ich bin Kuldeep und suche ein Zimmer, weil ich an der Universität Potsdam studiere.",
+    "playerEn": "Hello, I'm Kuldeep and I'm looking for a room because I study at the University of Potsdam.",
+    "task": "Introduce yourself and say why you need a room."
+   },
+   {
+    "npcDe": "Möchten Sie zuerst die Küche sehen?",
+    "npcEn": "Would you like to see the kitchen first?",
+    "playerDe": "Ja, gern, und auch das Bad, bitte.",
+    "playerEn": "Yes, gladly, and also the bathroom, please.",
+    "task": "Say yes, and the bathroom too."
+   },
+   {
+    "npcDe": "Die Küche teilen Sie mit zwei Mitbewohnern, und im Bad gibt es eine Dusche und eine Waschmaschine.",
+    "npcEn": "You share the kitchen with two flatmates, and in the bathroom there is a shower and a washing machine.",
+    "playerDe": "Das klingt gut. Ist das Zimmer möbliert, oder muss ich ein Bett und einen Schreibtisch kaufen?",
+    "playerEn": "That sounds good. Is the room furnished, or do I have to buy a bed and a desk?",
+    "task": "Ask whether the room is furnished."
+   },
+   {
+    "npcDe": "Bett und Schrank bleiben hier.",
+    "npcEn": "The bed and wardrobe stay here.",
+    "playerDe": "Perfekt, dann brauche ich nur einen Schreibtisch, weil ich jeden Tag für mein Studium lerne.",
+    "playerEn": "Perfect, then I only need a desk, because I study every day for my degree.",
+    "task": "Say you then only need a desk for studying."
+   },
+   {
+    "npcDe": "Die Miete kostet vierhundert Euro warm, inklusive Internet, Strom und Heizung, und ist ab Oktober frei.",
+    "npcEn": "The rent costs four hundred euros warm, including internet, electricity and heating, and is free from October.",
+    "playerDe": "Vierhundert Euro warm, das passt mir.",
+    "playerEn": "Four hundred euros warm, that suits me.",
+    "task": "Confirm the rent suits you."
+   },
+   {
+    "npcDe": "Haben Sie noch Fragen zum Zimmer?",
+    "npcEn": "Do you have more questions about the room?",
+    "playerDe": "Nein, ich habe großes Interesse an dem Zimmer.",
+    "playerEn": "No, I'm very interested in the room.",
+    "task": "Say you're very interested in the room."
+   }
+  ]
+ },
+ {
+  "id": "P-landlord-wg-c2",
+  "npc": "Landlord",
+  "avatar": "🧑",
+  "thing": "den Mietvertrag",
+  "time": "um elf Uhr",
+  "price": "achthundert Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Hier ist der Mietvertrag. Lesen Sie ihn in Ruhe und fragen Sie mich, wenn etwas unklar ist.",
+    "npcEn": "Here is the rental contract. Read it in peace and ask me if anything is unclear.",
+    "playerDe": "Vielen Dank. Ich möchte den Vertrag genau verstehen, bevor ich ihn unterschreibe.",
+    "playerEn": "Thank you. I want to understand the contract exactly before I sign it.",
+    "task": "Say you want to understand the contract before signing."
+   },
+   {
+    "npcDe": "Ist die Miete jeden Monat gleich?",
+    "npcEn": "Is the rent the same every month?",
+    "playerDe": "Ja, vierhundert Euro, immer am Monatsanfang.",
+    "playerEn": "Yes, four hundred euros, always at the start of the month.",
+    "task": "Confirm the amount and timing."
+   },
+   {
+    "npcDe": "Die Kaution beträgt achthundert Euro und Sie bekommen sie zurück, wenn Sie ausziehen und alles in Ordnung ist.",
+    "npcEn": "The deposit is eight hundred euros and you get it back when you move out and everything is in order.",
+    "playerDe": "Kann ich die Kaution in zwei Teilen zahlen, weil ich als Student nicht so viel Geld auf einmal habe?",
+    "playerEn": "Can I pay the deposit in two parts, because as a student I don't have that much money at once?",
+    "task": "Ask to pay the deposit in two instalments."
+   },
+   {
+    "npcDe": "Zwei Raten sind in Ordnung.",
+    "npcEn": "Two instalments are fine.",
+    "playerDe": "Das hilft mir sehr. Die erste Rate zahle ich heute, die zweite nächsten Monat mit der Miete.",
+    "playerEn": "That helps me a lot. I'll pay the first instalment today, the second next month with the rent.",
+    "task": "Say when you'll pay each instalment."
+   },
+   {
+    "npcDe": "Die Kündigungsfrist beträgt drei Monate, und Haustiere sind in der Wohnung leider nicht erlaubt.",
+    "npcEn": "The notice period is three months, and pets are unfortunately not allowed in the flat.",
+    "playerDe": "Verstanden, ich habe auch kein Haustier.",
+    "playerEn": "Understood, I don't have a pet either.",
+    "task": "Confirm and say you have no pet."
+   },
+   {
+    "npcDe": "Dann unterschreiben wir jetzt beide?",
+    "npcEn": "Then shall we both sign now?",
+    "playerDe": "Ja, gern. Ich freue mich auf das Zimmer!",
+    "playerEn": "Yes, gladly. I'm looking forward to the room!",
+    "task": "Agree and say you look forward to the room."
+   }
+  ]
+ },
+ {
+  "id": "P-landlord-wg-c3",
+  "npc": "Landlord",
+  "avatar": "🧑",
+  "thing": "die Heizung",
+  "time": "um achtzehn Uhr",
+  "price": "fünfzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Abend, Sie haben geschrieben, dass es in Ihrem Zimmer sehr kalt ist, stimmt das?",
+    "npcEn": "Good evening, you wrote that it's very cold in your room, is that right?",
+    "playerDe": "Ja, die Heizung ist seit gestern kaputt, und in meinem Zimmer sind nur fünfzehn Grad.",
+    "playerEn": "Yes, the heating has been broken since yesterday, and in my room it's only fifteen degrees.",
+    "task": "Explain the heating is broken and it's 15 degrees."
+   },
+   {
+    "npcDe": "Haben Sie die Heizung entlüftet?",
+    "npcEn": "Have you bled the radiator?",
+    "playerDe": "Nein, das kann ich leider nicht.",
+    "playerEn": "No, unfortunately I can't do that.",
+    "task": "Say no, you can't do that."
+   },
+   {
+    "npcDe": "Ich schicke morgen einen Handwerker, der sich die Heizung ansieht und das Problem hoffentlich schnell repariert.",
+    "npcEn": "I'll send a tradesman tomorrow who will look at the heating and hopefully repair the problem quickly.",
+    "playerDe": "Vielen Dank. Kann er am Nachmittag kommen, weil ich vormittags Vorlesungen an der Universität habe?",
+    "playerEn": "Thank you. Can he come in the afternoon, because I have lectures at university in the morning?",
+    "task": "Ask for an afternoon visit due to morning lectures."
+   },
+   {
+    "npcDe": "Nachmittags um vier, passt das?",
+    "npcEn": "In the afternoon at four, does that suit?",
+    "playerDe": "Ja, um vier bin ich zu Hause und kann dem Handwerker die Tür öffnen.",
+    "playerEn": "Yes, at four I'll be home and can open the door for the tradesman.",
+    "task": "Confirm you'll be home at four."
+   },
+   {
+    "npcDe": "Bis morgen bekommen Sie von mir einen kleinen Heizlüfter, damit Sie in der Nacht nicht frieren müssen.",
+    "npcEn": "Until tomorrow you'll get a small fan heater from me so you don't have to freeze at night.",
+    "playerDe": "Das ist sehr nett, vielen Dank!",
+    "playerEn": "That's very kind, thank you!",
+    "task": "Thank them warmly."
+   },
+   {
+    "npcDe": "Melden Sie sich, wenn es Probleme gibt.",
+    "npcEn": "Let me know if there are problems.",
+    "playerDe": "Mache ich. Hoffentlich wird es bald wieder warm.",
+    "playerEn": "I will. Hopefully it will be warm again soon.",
+    "task": "Say you hope it gets warm soon."
+   }
+  ]
+ },
+ {
+  "id": "P-landlord-wg-c4",
+  "npc": "Flatmate",
+  "avatar": "🧑‍🤝‍🧑",
+  "thing": "den Putzplan",
+  "time": "um zwanzig Uhr",
+  "price": "zehn Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Hey Kuldeep, wir sollten über den Putzplan sprechen, damit die Küche und das Bad immer sauber bleiben.",
+    "npcEn": "Hey Kuldeep, we should talk about the cleaning rota so the kitchen and bathroom always stay clean.",
+    "playerDe": "Gute Idee. Ich kann am Wochenende putzen, weil ich unter der Woche oft lange an der Uni bin.",
+    "playerEn": "Good idea. I can clean at the weekend because during the week I'm often at uni for long.",
+    "task": "Offer weekend cleaning due to uni during the week."
+   },
+   {
+    "npcDe": "Passt dir Samstag für die Küche?",
+    "npcEn": "Does Saturday suit you for the kitchen?",
+    "playerDe": "Ja, Samstag passt mir sehr gut.",
+    "playerEn": "Yes, Saturday suits me very well.",
+    "task": "Confirm Saturday suits you."
+   },
+   {
+    "npcDe": "Und das Bad machen wir abwechselnd, jede Woche eine andere Person, damit es für alle fair ist.",
+    "npcEn": "And we do the bathroom in turns, a different person each week, so it's fair for everyone.",
+    "playerDe": "Einverstanden. Ich schreibe den Plan an die Kühlschranktür, damit ihn jeder sehen kann.",
+    "playerEn": "Agreed. I'll write the plan on the fridge door so everyone can see it.",
+    "task": "Agree and say you'll put the plan on the fridge."
+   },
+   {
+    "npcDe": "Und die Ruhezeit ab zehn Uhr abends?",
+    "npcEn": "And quiet hours from ten in the evening?",
+    "playerDe": "Kein Problem, ich lerne abends leise und höre Musik nur mit Kopfhörern.",
+    "playerEn": "No problem, I study quietly in the evening and listen to music only with headphones.",
+    "task": "Say you study quietly and use headphones."
+   },
+   {
+    "npcDe": "Wenn Freunde zu Besuch kommen, sagen wir vorher Bescheid, damit niemand überrascht wird.",
+    "npcEn": "When friends visit, we let each other know beforehand so nobody is surprised.",
+    "playerDe": "Alles klar, so machen wir es.",
+    "playerEn": "All clear, that's how we'll do it.",
+    "task": "Confirm the arrangement."
+   },
+   {
+    "npcDe": "Dann ist alles besprochen, oder?",
+    "npcEn": "Then everything is sorted, right?",
+    "playerDe": "Ja, danke für das gute Gespräch!",
+    "playerEn": "Yes, thanks for the good talk!",
+    "task": "Thank them for the good talk."
+   }
+  ]
+ },
+ {
+  "id": "P-landlord-wg-c5",
+  "npc": "Landlord",
+  "avatar": "🧑",
+  "thing": "die Kaution",
+  "time": "um zwölf Uhr",
+  "price": "achthundert Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, heute machen wir die Wohnungsübergabe und prüfen gemeinsam, ob alles in Ordnung ist.",
+    "npcEn": "Hello, today we do the flat handover and check together whether everything is in order.",
+    "playerDe": "Guten Tag, ich habe das Zimmer geputzt und alle Schlüssel liegen hier auf dem Tisch.",
+    "playerEn": "Hello, I cleaned the room and all the keys are here on the table.",
+    "task": "Say you cleaned and the keys are on the table."
+   },
+   {
+    "npcDe": "Sind die Wände frisch gestrichen?",
+    "npcEn": "Are the walls freshly painted?",
+    "playerDe": "Ja, ich habe sie letzte Woche gestrichen.",
+    "playerEn": "Yes, I painted them last week.",
+    "task": "Confirm you painted last week."
+   },
+   {
+    "npcDe": "Im Bad gibt es einen kleinen Kratzer im Waschbecken, aber der war schon bei Ihrem Einzug da.",
+    "npcEn": "In the bathroom there is a small scratch in the sink, but it was already there when you moved in.",
+    "playerDe": "Genau, das steht auch im alten Protokoll, deshalb sollte es kein Problem geben.",
+    "playerEn": "Exactly, that's also in the old protocol, so there should be no problem.",
+    "task": "Point out it's in the old protocol."
+   },
+   {
+    "npcDe": "Die Zählerstände notiere ich jetzt.",
+    "npcEn": "I'll note the meter readings now.",
+    "playerDe": "Gern, ich mache auch ein Foto von den Zählern, damit wir beide die gleichen Zahlen haben.",
+    "playerEn": "Gladly, I'll also take a photo of the meters so we both have the same numbers.",
+    "task": "Say you'll photograph the meters too."
+   },
+   {
+    "npcDe": "Die Kaution überweise ich Ihnen in zwei Wochen, sobald die letzte Nebenkostenabrechnung fertig ist.",
+    "npcEn": "I'll transfer the deposit to you in two weeks, as soon as the final utilities bill is ready.",
+    "playerDe": "Zwei Wochen sind okay für mich.",
+    "playerEn": "All right, two weeks are okay for me.",
+    "task": "Accept the two-week wait."
+   },
+   {
+    "npcDe": "Alles Gute für Ihre neue Wohnung!",
+    "npcEn": "All the best for your new flat!",
+    "playerDe": "Vielen Dank, es war eine gute Zeit hier.",
+    "playerEn": "Thank you, it was a good time here.",
+    "task": "Thank them and say it was a good time."
+   }
+  ]
+ },
+ {
+  "id": "P-landlord-wg-n1",
+  "npc": "Flatmate",
+  "avatar": "🧑‍🤝‍🧑",
+  "thing": "das Zimmer",
+  "time": "um neunzehn Uhr",
+  "price": "vierhundert Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Hallo, du bist also Kuldeep. Erzähl uns ein bisschen über dich und warum du in Potsdam bist.",
+    "npcEn": "Hello, so you're Kuldeep. Tell us a bit about yourself and why you're in Potsdam.",
+    "playerDe": "Ich komme aus Indien, mache meinen MBA in Potsdam und arbeite nebenbei als Rider.",
+    "playerEn": "I come from India, I'm doing my MBA in Potsdam and work part-time as a rider.",
+    "task": "Introduce yourself: India, MBA, rider job."
+   },
+   {
+    "npcDe": "Kochst du gern zu Hause?",
+    "npcEn": "Do you like cooking at home?",
+    "playerDe": "Ja, oft indisch, aber nicht zu scharf.",
+    "playerEn": "Yes, often Indian, but not too spicy.",
+    "task": "Say you cook Indian, not too spicy."
+   },
+   {
+    "npcDe": "Wir sind eine ruhige WG, aber am Wochenende essen wir gern zusammen und laden manchmal Freunde ein.",
+    "npcEn": "We're a quiet flatshare, but at the weekend we like eating together and sometimes invite friends.",
+    "playerDe": "Das klingt perfekt für mich, weil ich gern mit anderen esse und neue Leute kennenlerne.",
+    "playerEn": "That sounds perfect for me, because I like eating with others and meeting new people.",
+    "task": "Say it sounds perfect and why."
+   },
+   {
+    "npcDe": "Bist du eher ordentlich oder chaotisch?",
+    "npcEn": "Are you more tidy or chaotic?",
+    "playerDe": "Eher ordentlich. Ich putze die Küche immer direkt nach dem Kochen, versprochen.",
+    "playerEn": "Rather tidy. I always clean the kitchen right after cooking, promise.",
+    "task": "Say you're tidy and clean after cooking."
+   },
+   {
+    "npcDe": "Das Zimmer ist ab nächsten Monat frei, und wir entscheiden bis Freitag, wer einziehen darf.",
+    "npcEn": "The room is free from next month, and we decide by Friday who may move in.",
+    "playerDe": "Ich würde mich sehr freuen, einzuziehen.",
+    "playerEn": "I would be very happy if I may move in.",
+    "task": "Say you'd be happy to move in."
+   },
+   {
+    "npcDe": "Wir melden uns bis Freitag bei dir.",
+    "npcEn": "We'll get back to you by Friday.",
+    "playerDe": "Super, ich warte auf eure Nachricht!",
+    "playerEn": "Great, I'll wait for your message!",
+    "task": "Say you'll wait for their message."
+   }
+  ]
+ },
+ {
+  "id": "P-landlord-wg-n2",
+  "npc": "Neighbour",
+  "avatar": "🧍",
+  "thing": "die Musik",
+  "time": "um zweiundzwanzig Uhr",
+  "price": "zehn Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Abend, entschuldigen Sie die Störung, aber Ihre Musik ist seit einer Stunde sehr laut.",
+    "npcEn": "Good evening, excuse the disturbance, but your music has been very loud for an hour.",
+    "playerDe": "Oh, das tut mir leid. Ich habe nicht bemerkt, dass es schon so spät ist.",
+    "playerEn": "Oh, I'm sorry. I didn't notice that it's already so late.",
+    "task": "Apologise; you didn't notice the time."
+   },
+   {
+    "npcDe": "Wissen Sie von der Ruhezeit ab zehn?",
+    "npcEn": "Do you know about quiet hours from ten?",
+    "playerDe": "Ja, ab zehn muss es leise sein.",
+    "playerEn": "Yes, from ten o'clock it must be quiet.",
+    "task": "Confirm quiet hours from ten."
+   },
+   {
+    "npcDe": "Meine Kinder schlafen schon, und morgen müssen sie früh in die Schule gehen.",
+    "npcEn": "My children are already asleep, and tomorrow they have to go to school early.",
+    "playerDe": "Verstehe ich gut. Ich mache die Musik jetzt aus und höre nur noch mit Kopfhörern.",
+    "playerEn": "I understand well. I'll turn the music off now and listen only with headphones.",
+    "task": "Say you'll turn it off and use headphones."
+   },
+   {
+    "npcDe": "Das ist nett von Ihnen, danke.",
+    "npcEn": "That's kind of you, thanks.",
+    "playerDe": "Keine Ursache. In Zukunft achte ich besser auf die Uhrzeit, damit es keine Probleme gibt.",
+    "playerEn": "No problem. In future I'll watch the time better so there are no problems.",
+    "task": "Promise to watch the time in future."
+   },
+   {
+    "npcDe": "Wenn Sie einmal eine Party planen, sagen Sie uns einfach vorher Bescheid, dann ist alles gut.",
+    "npcEn": "If you ever plan a party, just let us know beforehand, then everything is fine.",
+    "playerDe": "Mache ich, versprochen. Gute Nacht!",
+    "playerEn": "I will, promise. Good night!",
+    "task": "Promise and wish good night."
+   },
+   {
+    "npcDe": "Gute Nacht, und danke fürs Verständnis.",
+    "npcEn": "Good night, and thanks for understanding.",
+    "playerDe": "Gern geschehen. Schlafen Sie gut!",
+    "playerEn": "You're welcome. Sleep well!",
+    "task": "Wish them good sleep."
+   }
+  ]
+ },
+ {
+  "id": "P-landlord-wg-n3",
+  "npc": "Landlord",
+  "avatar": "🧑",
+  "thing": "mein Zimmer",
+  "time": "um vierzehn Uhr",
+  "price": "vierhundert Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, Sie möchten Ihr Zimmer im Sommer für drei Monate untervermieten, habe ich das richtig verstanden?",
+    "npcEn": "Hello, you'd like to sublet your room in summer for three months, did I understand that right?",
+    "playerDe": "Ja, ich fahre im Sommer nach Indien und möchte mein Zimmer in dieser Zeit vermieten.",
+    "playerEn": "Yes, I'm travelling to India in summer and would like to rent out my room during that time.",
+    "task": "Explain the India trip and subletting wish."
+   },
+   {
+    "npcDe": "Für welchen Zeitraum genau?",
+    "npcEn": "For exactly what period?",
+    "playerDe": "Von Juni bis Ende August.",
+    "playerEn": "From June to the end of August.",
+    "task": "Give the period June to end of August."
+   },
+   {
+    "npcDe": "Das ist möglich, aber ich brauche den Namen und eine Kopie vom Ausweis der Person.",
+    "npcEn": "That's possible, but I need the name and a copy of the person's ID.",
+    "playerDe": "Kein Problem. Ein Student aus meiner Uni möchte das Zimmer nehmen und kann Ihnen alles schicken.",
+    "playerEn": "No problem. A student from my university wants the room and can send you everything.",
+    "task": "Say a fellow student wants it and can send documents."
+   },
+   {
+    "npcDe": "Und die Miete läuft über Sie?",
+    "npcEn": "And the rent goes through you?",
+    "playerDe": "Ja, ich überweise die Miete weiter wie immer, damit es für Sie keine Änderung gibt.",
+    "playerEn": "Yes, I'll keep transferring the rent as always, so there's no change for you.",
+    "task": "Confirm rent continues through you."
+   },
+   {
+    "npcDe": "Dann schicken Sie mir die Unterlagen bitte bis nächste Woche, und ich gebe Ihnen schriftlich Bescheid.",
+    "npcEn": "Then please send me the documents by next week, and I'll let you know in writing.",
+    "playerDe": "Mache ich, vielen Dank für Ihre Erlaubnis.",
+    "playerEn": "I will, thank you for your permission.",
+    "task": "Thank them for the permission."
+   },
+   {
+    "npcDe": "Gute Reise schon einmal!",
+    "npcEn": "Have a good trip in advance!",
+    "playerDe": "Danke schön, ich freue mich auf Indien.",
+    "playerEn": "Thank you, I'm looking forward to India.",
+    "task": "Say you look forward to India."
+   }
+  ]
+ },
+ {
+  "id": "P-landlord-wg-w1",
+  "npc": "Landlord",
+  "avatar": "🧑",
+  "thing": "die Wohnung",
+  "time": "um zehn Uhr",
+  "price": "vierhundert Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, ich muss Ihnen etwas Wichtiges sagen: Ich verkaufe die Wohnung im nächsten Jahr.",
+    "npcEn": "Hello, I have to tell you something important: I'm selling the flat next year.",
+    "playerDe": "Oh, das ist eine Überraschung. Muss ich dann ausziehen, oder darf ich als Mieter bleiben?",
+    "playerEn": "Oh, that's a surprise. Do I have to move out then, or may I stay as a tenant?",
+    "task": "Ask whether you must move out or may stay."
+   },
+   {
+    "npcDe": "Ihr Mietvertrag bleibt gültig.",
+    "npcEn": "Your rental contract stays valid.",
+    "playerDe": "Das beruhigt mich sehr, danke.",
+    "playerEn": "That reassures me a lot, thanks.",
+    "task": "Say that reassures you."
+   },
+   {
+    "npcDe": "Der neue Eigentümer übernimmt den Vertrag, aber er möchte die Wohnung vorher einmal besichtigen.",
+    "npcEn": "The new owner takes over the contract, but he would like to view the flat once beforehand.",
+    "playerDe": "Kein Problem. Ein Termin am Nachmittag passt mir am besten, weil ich vormittags an der Uni bin.",
+    "playerEn": "No problem. An afternoon appointment suits me best because I'm at uni in the morning.",
+    "task": "Agree to a viewing, afternoon preferred."
+   },
+   {
+    "npcDe": "Passt Ihnen Freitag um vier?",
+    "npcEn": "Does Friday at four suit you?",
+    "playerDe": "Ja, Freitag um vier bin ich zu Hause und zeige ihm gern die Wohnung.",
+    "playerEn": "Yes, Friday at four I'll be home and gladly show him the flat.",
+    "task": "Confirm Friday at four."
+   },
+   {
+    "npcDe": "Sie bekommen alles schriftlich von mir, damit Sie genau wissen, was sich ändert und was nicht.",
+    "npcEn": "You'll get everything in writing from me so you know exactly what changes and what doesn't.",
+    "playerDe": "Schriftlich ist gut, danke sehr.",
+    "playerEn": "In writing is good, then I can read everything in peace.",
+    "task": "Say written form lets you read in peace."
+   },
+   {
+    "npcDe": "Haben Sie noch Sorgen oder Fragen?",
+    "npcEn": "Do you have any worries or questions?",
+    "playerDe": "Nein, jetzt bin ich beruhigt. Vielen Dank!",
+    "playerEn": "No, now I'm reassured. Thank you!",
+    "task": "Say you're reassured now."
+   }
+  ]
+ },
+ {
+  "id": "P-landlord-wg-w2",
+  "npc": "Landlord",
+  "avatar": "🧑",
+  "thing": "den Wasserschaden",
+  "time": "um acht Uhr",
+  "price": "zweihundert Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Morgen, Ihr Nachbar hat angerufen: Bei ihm tropft Wasser von der Decke im Bad.",
+    "npcEn": "Good morning, your neighbour called: water is dripping from his bathroom ceiling.",
+    "playerDe": "Oh nein, das tut mir leid. In meinem Bad steht Wasser auf dem Boden, wahrscheinlich ist ein Rohr kaputt.",
+    "playerEn": "Oh no, I'm sorry. In my bathroom there's water on the floor, probably a pipe is broken.",
+    "task": "Explain water on your bathroom floor, likely a broken pipe."
+   },
+   {
+    "npcDe": "Haben Sie das Wasser abgestellt?",
+    "npcEn": "Have you turned off the water?",
+    "playerDe": "Ja, ich habe den Haupthahn zugedreht.",
+    "playerEn": "Yes, I turned off the main tap.",
+    "task": "Confirm you turned off the main tap."
+   },
+   {
+    "npcDe": "Gut gemacht. Ich schicke sofort einen Notdienst, der das Rohr repariert und den Schaden prüft.",
+    "npcEn": "Well done. I'll immediately send an emergency service that repairs the pipe and checks the damage.",
+    "playerDe": "Bitte schnell, weil das Wasser schon in die Wand und zum Nachbarn läuft.",
+    "playerEn": "Please hurry, because the water is already running into the wall and to the neighbour.",
+    "task": "Ask for speed; water is spreading."
+   },
+   {
+    "npcDe": "Können Sie zu Hause bleiben?",
+    "npcEn": "Can you stay at home?",
+    "playerDe": "Ja, ich bleibe zu Hause und öffne dem Handwerker die Tür, sobald er da ist.",
+    "playerEn": "Yes, I'll stay home and open the door for the tradesman as soon as he arrives.",
+    "task": "Confirm you'll stay home."
+   },
+   {
+    "npcDe": "Die Versicherung zahlt den Schaden in der Regel, Sie müssen sich keine Sorgen um die Kosten machen.",
+    "npcEn": "Insurance usually pays for the damage, you don't need to worry about the costs.",
+    "playerDe": "Das ist gut zu wissen, danke.",
+    "playerEn": "That's good to know, thanks.",
+    "task": "Say that's good to know."
+   },
+   {
+    "npcDe": "Ich rufe in einer Stunde wieder an.",
+    "npcEn": "I'll call you again in an hour.",
+    "playerDe": "In Ordnung, ich warte hier in der Wohnung.",
+    "playerEn": "All right, I'll wait here in the flat.",
+    "task": "Confirm you'll wait in the flat."
+   }
+  ]
+ },
+ {
+  "id": "P-krankenkasse-c1",
+  "npc": "Insurance advisor",
+  "avatar": "🧑‍💼",
+  "thing": "die Krankenversicherung",
+  "time": "um neun Uhr",
+  "price": "hundert Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, Sie möchten sich als Student bei uns versichern und brauchen eine Bescheinigung für die Universität.",
+    "npcEn": "Hello, you'd like to insure yourself with us as a student and need a certificate for the university.",
+    "playerDe": "Genau, ich studiere in Potsdam und brauche eine Krankenversicherung für meine Einschreibung.",
+    "playerEn": "Exactly, I study in Potsdam and need health insurance for my enrolment.",
+    "task": "Confirm you need insurance for enrolment."
+   },
+   {
+    "npcDe": "Wie alt sind Sie, bitte?",
+    "npcEn": "How old are you, please?",
+    "playerDe": "Ich bin sechsundzwanzig Jahre alt.",
+    "playerEn": "I'm twenty-six years old.",
+    "task": "Give your age."
+   },
+   {
+    "npcDe": "Als Student zahlen Sie einen günstigen Tarif von etwa hundert Euro im Monat, inklusive Pflegeversicherung.",
+    "npcEn": "As a student you pay a favourable tariff of about one hundred euros a month, including care insurance.",
+    "playerDe": "Das klingt fair. Wird der Beitrag automatisch von meinem Bankkonto abgebucht?",
+    "playerEn": "That sounds fair. Is the contribution debited automatically from my bank account?",
+    "task": "Ask if it's debited automatically."
+   },
+   {
+    "npcDe": "Ja, immer am Monatsanfang.",
+    "npcEn": "Yes, always at the start of the month.",
+    "playerDe": "Gut, dann muss ich an nichts denken und kann mich auf mein Studium konzentrieren.",
+    "playerEn": "Good, then I don't have to think about anything and can concentrate on my studies.",
+    "task": "Say you can concentrate on studies."
+   },
+   {
+    "npcDe": "Ihre Versicherungskarte kommt in einer Woche per Post, und die Bescheinigung schicken wir direkt an die Universität.",
+    "npcEn": "Your insurance card arrives by post in a week, and we send the certificate directly to the university.",
+    "playerDe": "Perfekt, dann ist die Einschreibung kein Problem.",
+    "playerEn": "Perfect, then enrolment is no problem.",
+    "task": "Say enrolment is then no problem."
+   },
+   {
+    "npcDe": "Willkommen bei uns, und alles Gute!",
+    "npcEn": "Welcome to us, and all the best!",
+    "playerDe": "Vielen Dank für Ihre Hilfe heute!",
+    "playerEn": "Thank you for your help today!",
+    "task": "Thank them for today's help."
+   }
+  ]
+ },
+ {
+  "id": "P-krankenkasse-c2",
+  "npc": "Insurance advisor",
+  "avatar": "🧑‍💼",
+  "thing": "eine neue Karte",
+  "time": "um elf Uhr",
+  "price": "zehn Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, Sie haben Ihre Versicherungskarte verloren und brauchen schnell eine neue, richtig?",
+    "npcEn": "Hello, you lost your insurance card and need a new one quickly, right?",
+    "playerDe": "Ja, ich habe sie gestern im Bus verloren und habe morgen einen Termin beim Arzt.",
+    "playerEn": "Yes, I lost it yesterday on the bus and have a doctor's appointment tomorrow.",
+    "task": "Explain you lost it on the bus, doctor tomorrow."
+   },
+   {
+    "npcDe": "Haben Sie die alte Karte sperren lassen?",
+    "npcEn": "Have you had the old card blocked?",
+    "playerDe": "Nein, noch nicht. Können Sie das machen?",
+    "playerEn": "No, not yet. Can you do that?",
+    "task": "Say no and ask them to block it."
+   },
+   {
+    "npcDe": "Ich sperre die alte Karte jetzt und bestelle eine neue, die in wenigen Tagen bei Ihnen ist.",
+    "npcEn": "I'll block the old card now and order a new one that will be with you in a few days.",
+    "playerDe": "Und was mache ich morgen beim Arzt, wenn die neue Karte noch nicht da ist?",
+    "playerEn": "And what do I do tomorrow at the doctor if the new card isn't there yet?",
+    "task": "Ask what to do at the doctor tomorrow."
+   },
+   {
+    "npcDe": "Ich gebe Ihnen eine Ersatzbescheinigung.",
+    "npcEn": "I'll give you a replacement certificate.",
+    "playerDe": "Sehr gut, damit kann der Arzt meine Daten sehen und mich behandeln.",
+    "playerEn": "Very good, with that the doctor can see my data and treat me.",
+    "task": "Say the doctor can then treat you."
+   },
+   {
+    "npcDe": "Die Ersatzbescheinigung gilt dreißig Tage, und die neue Karte schicken wir an Ihre Adresse in Potsdam.",
+    "npcEn": "The replacement certificate is valid for thirty days, and we send the new card to your address in Potsdam.",
+    "playerDe": "Dreißig Tage reichen mir auf jeden Fall.",
+    "playerEn": "Thirty days are definitely enough for me.",
+    "task": "Confirm thirty days is enough."
+   },
+   {
+    "npcDe": "Passen Sie gut auf die Karte auf.",
+    "npcEn": "Take good care of the new card.",
+    "playerDe": "Versprochen, diesmal bleibt sie im Portemonnaie.",
+    "playerEn": "Promise, this time it stays in my wallet.",
+    "task": "Promise it stays in your wallet."
+   }
+  ]
+ },
+ {
+  "id": "P-krankenkasse-c3",
+  "npc": "Insurance advisor",
+  "avatar": "🧑‍💼",
+  "thing": "die Erstattung",
+  "time": "um vierzehn Uhr",
+  "price": "achtzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, Sie haben eine Rechnung eingereicht und möchten wissen, wann Sie das Geld zurückbekommen.",
+    "npcEn": "Hello, you submitted an invoice and would like to know when you'll get the money back.",
+    "playerDe": "Genau, ich habe achtzig Euro für eine Behandlung bezahlt und warte seit drei Wochen.",
+    "playerEn": "Exactly, I paid eighty euros for a treatment and have been waiting for three weeks.",
+    "task": "Explain you paid 80 euros and waited three weeks."
+   },
+   {
+    "npcDe": "Haben Sie die Originalrechnung geschickt?",
+    "npcEn": "Did you send the original invoice?",
+    "playerDe": "Ja, per App, mit einem Foto.",
+    "playerEn": "Yes, via the app, with a photo.",
+    "task": "Confirm you sent it via app photo."
+   },
+   {
+    "npcDe": "Ich sehe die Rechnung im System, aber uns fehlt noch die Diagnose vom Arzt auf dem Formular.",
+    "npcEn": "I see the invoice in the system, but we're still missing the doctor's diagnosis on the form.",
+    "playerDe": "Oh, das wusste ich nicht. Ich rufe heute beim Arzt an und lasse mir die Diagnose schicken.",
+    "playerEn": "Oh, I didn't know that. I'll call the doctor today and have the diagnosis sent to me.",
+    "task": "Say you'll call the doctor for the diagnosis."
+   },
+   {
+    "npcDe": "Schicken Sie sie einfach per App nach.",
+    "npcEn": "Just send it afterwards via the app.",
+    "playerDe": "Mache ich sofort, damit die Erstattung schnell auf mein Konto kommt.",
+    "playerEn": "I'll do it immediately so the reimbursement comes to my account quickly.",
+    "task": "Say you'll send it immediately."
+   },
+   {
+    "npcDe": "Nach der Prüfung überweisen wir das Geld innerhalb von zehn Tagen auf Ihr Bankkonto.",
+    "npcEn": "After the check we transfer the money to your bank account within ten days.",
+    "playerDe": "Zehn Tage sind in Ordnung für mich.",
+    "playerEn": "Ten days are fine for me.",
+    "task": "Accept ten days."
+   },
+   {
+    "npcDe": "Melden Sie sich, wenn etwas fehlt.",
+    "npcEn": "Let us know if anything is missing.",
+    "playerDe": "Mache ich, vielen Dank für die Auskunft.",
+    "playerEn": "I will, thank you for the information.",
+    "task": "Thank them for the information."
+   }
+  ]
+ },
+ {
+  "id": "P-krankenkasse-c4",
+  "npc": "Insurance advisor",
+  "avatar": "🧑‍💼",
+  "thing": "den Versicherungsschutz",
+  "time": "um zehn Uhr",
+  "price": "dreißig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, Sie reisen bald nach Indien und möchten wissen, ob Ihre Versicherung dort auch gilt.",
+    "npcEn": "Hello, you're travelling to India soon and want to know whether your insurance is valid there too.",
+    "playerDe": "Genau, ich besuche meine Familie für einen Monat und möchte im Notfall gut versichert sein.",
+    "playerEn": "Exactly, I'm visiting my family for a month and want to be well insured in an emergency.",
+    "task": "Explain the month-long family visit."
+   },
+   {
+    "npcDe": "Für wie lange genau reisen Sie?",
+    "npcEn": "For exactly how long are you travelling?",
+    "playerDe": "Vier Wochen, von Juli bis August.",
+    "playerEn": "Four weeks, from July to August.",
+    "task": "Give the travel period."
+   },
+   {
+    "npcDe": "In Indien gilt Ihre deutsche Versicherung nur begrenzt, deshalb empfehle ich eine Zusatzversicherung für die Reise.",
+    "npcEn": "In India your German insurance is only valid to a limited extent, so I recommend additional insurance for the trip.",
+    "playerDe": "Was kostet die Zusatzversicherung, und deckt sie auch einen Rücktransport nach Deutschland ab?",
+    "playerEn": "What does the additional insurance cost, and does it also cover transport back to Germany?",
+    "task": "Ask the cost and return-transport coverage."
+   },
+   {
+    "npcDe": "Dreißig Euro, inklusive Rücktransport.",
+    "npcEn": "Thirty euros, including return transport.",
+    "playerDe": "Das ist günstig. Ich nehme die Zusatzversicherung, damit ich ohne Sorgen reisen kann.",
+    "playerEn": "That's cheap. I'll take the additional insurance so I can travel without worries.",
+    "task": "Accept the additional insurance."
+   },
+   {
+    "npcDe": "Sie bekommen die Unterlagen per E-Mail und eine Notfallnummer, die Tag und Nacht erreichbar ist.",
+    "npcEn": "You'll get the documents by email and an emergency number reachable day and night.",
+    "playerDe": "Die Notfallnummer speichere ich im Handy.",
+    "playerEn": "I'll save the emergency number in my phone.",
+    "task": "Say you'll save the emergency number."
+   },
+   {
+    "npcDe": "Dann wünsche ich eine gute Reise!",
+    "npcEn": "Then I wish you a good trip!",
+    "playerDe": "Vielen Dank, ich freue mich auf meine Familie.",
+    "playerEn": "Thank you, I'm looking forward to my family.",
+    "task": "Say you look forward to your family."
+   }
+  ]
+ },
+ {
+  "id": "P-krankenkasse-c5",
+  "npc": "Insurance advisor",
+  "avatar": "🧑‍💼",
+  "thing": "die Bescheinigung",
+  "time": "um neun Uhr",
+  "price": "zehn Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Morgen, die Universität braucht eine Bescheinigung über Ihre Versicherung, habe ich das richtig gehört?",
+    "npcEn": "Good morning, the university needs a certificate about your insurance, did I hear that right?",
+    "playerDe": "Ja, für die Rückmeldung im neuen Semester brauche ich eine aktuelle Bescheinigung.",
+    "playerEn": "Yes, for re-registration in the new semester I need a current certificate.",
+    "task": "Explain you need it for re-registration."
+   },
+   {
+    "npcDe": "Bis wann brauchen Sie sie?",
+    "npcEn": "By when do you need it?",
+    "playerDe": "Bis Freitag, bitte, es ist dringend.",
+    "playerEn": "By Friday, please, it's urgent.",
+    "task": "Say by Friday, it's urgent."
+   },
+   {
+    "npcDe": "Kein Problem, wir schicken die Bescheinigung heute noch elektronisch direkt an die Universität Potsdam.",
+    "npcEn": "No problem, we'll send the certificate electronically directly to the University of Potsdam today.",
+    "playerDe": "Wunderbar. Bekomme ich auch eine Kopie für meine Unterlagen zu Hause?",
+    "playerEn": "Wonderful. Will I also get a copy for my records at home?",
+    "task": "Ask for a copy for your records."
+   },
+   {
+    "npcDe": "Die Kopie kommt per E-Mail an Sie.",
+    "npcEn": "The copy comes to you by email.",
+    "playerDe": "Perfekt, dann habe ich alles zusammen und kann mich rechtzeitig zurückmelden.",
+    "playerEn": "Perfect, then I have everything together and can re-register on time.",
+    "task": "Say you can then re-register on time."
+   },
+   {
+    "npcDe": "Prüfen Sie bitte noch, ob Ihre Adresse bei uns aktuell ist, damit keine Post verloren geht.",
+    "npcEn": "Please also check whether your address with us is current so no post gets lost.",
+    "playerDe": "Meine Adresse in Potsdam ist noch dieselbe.",
+    "playerEn": "My address in Potsdam is still the same.",
+    "task": "Confirm your address is unchanged."
+   },
+   {
+    "npcDe": "Dann ist alles erledigt für heute.",
+    "npcEn": "Then everything is done for today.",
+    "playerDe": "Vielen Dank, das ging wirklich schnell!",
+    "playerEn": "Thank you, that was really quick!",
+    "task": "Thank them for the speed."
+   }
+  ]
+ },
+ {
+  "id": "P-krankenkasse-n1",
+  "npc": "Insurance advisor",
+  "avatar": "🧑‍💼",
+  "thing": "die Bonuspunkte",
+  "time": "um fünfzehn Uhr",
+  "price": "fünfzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, Sie interessieren sich für unser Bonusprogramm und möchten wissen, wie die Punkte funktionieren.",
+    "npcEn": "Hello, you're interested in our bonus programme and want to know how the points work.",
+    "playerDe": "Ja, ich mache viel Sport und gehe regelmäßig zum Zahnarzt, deshalb klingt das Programm gut.",
+    "playerEn": "Yes, I do a lot of sport and go to the dentist regularly, so the programme sounds good.",
+    "task": "Say you do sport and see the dentist regularly."
+   },
+   {
+    "npcDe": "Sind Sie Mitglied in einem Sportverein?",
+    "npcEn": "Are you a member of a sports club?",
+    "playerDe": "Ja, im Fitnessstudio seit einem Jahr.",
+    "playerEn": "Yes, at the gym for a year.",
+    "task": "Confirm gym membership for a year."
+   },
+   {
+    "npcDe": "Für Sport, Vorsorge und Impfungen bekommen Sie Punkte, die Sie später in Geld oder Prämien tauschen können.",
+    "npcEn": "For sport, check-ups and vaccinations you get points that you can later exchange for money or rewards.",
+    "playerDe": "Wie viele Punkte brauche ich, um zum Beispiel fünfzig Euro zurückzubekommen?",
+    "playerEn": "How many points do I need to get, for example, fifty euros back?",
+    "task": "Ask how many points for 50 euros back."
+   },
+   {
+    "npcDe": "Ungefähr tausend Punkte im Jahr.",
+    "npcEn": "About a thousand points a year.",
+    "playerDe": "Das schaffe ich bestimmt, weil ich dreimal pro Woche trainiere und alle Vorsorgen mache.",
+    "playerEn": "I'll definitely manage that because I train three times a week and do all the check-ups.",
+    "task": "Say you'll manage it with training and check-ups."
+   },
+   {
+    "npcDe": "Sammeln Sie die Nachweise in der App, und am Jahresende reichen Sie alles mit einem Klick ein.",
+    "npcEn": "Collect the proof in the app, and at the end of the year submit everything with one click.",
+    "playerDe": "Per App ist praktisch, das mache ich.",
+    "playerEn": "Via app is practical, I'll do that.",
+    "task": "Say the app way is practical."
+   },
+   {
+    "npcDe": "Dann viel Erfolg beim Punktesammeln!",
+    "npcEn": "Then good luck collecting points!",
+    "playerDe": "Danke, ich fange heute gleich damit an.",
+    "playerEn": "Thanks, I'll start with it today.",
+    "task": "Say you'll start today."
+   }
+  ]
+ },
+ {
+  "id": "P-krankenkasse-n2",
+  "npc": "Insurance advisor",
+  "avatar": "🧑‍💼",
+  "thing": "die Zahnkosten",
+  "time": "um zwölf Uhr",
+  "price": "dreihundert Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, Ihr Zahnarzt empfiehlt eine Krone, und Sie möchten wissen, was die Versicherung davon zahlt.",
+    "npcEn": "Hello, your dentist recommends a crown, and you want to know what the insurance pays towards it.",
+    "playerDe": "Genau, die Krone kostet dreihundert Euro, und als Student ist das viel Geld für mich.",
+    "playerEn": "Exactly, the crown costs three hundred euros, and as a student that's a lot of money for me.",
+    "task": "Explain the crown costs 300 euros, a lot for a student."
+   },
+   {
+    "npcDe": "Haben Sie einen Heil- und Kostenplan?",
+    "npcEn": "Do you have a treatment and cost plan?",
+    "playerDe": "Ja, der Zahnarzt hat ihn mir gegeben.",
+    "playerEn": "Yes, the dentist gave it to me.",
+    "task": "Confirm you have the cost plan."
+   },
+   {
+    "npcDe": "Wir zahlen einen festen Zuschuss, und mit regelmäßigem Bonusheft wird der Zuschuss sogar noch höher.",
+    "npcEn": "We pay a fixed subsidy, and with a regular bonus booklet the subsidy becomes even higher.",
+    "playerDe": "Ich habe mein Bonusheft aus Indien nicht hier. Zählen meine Besuche in Deutschland trotzdem?",
+    "playerEn": "I don't have my bonus booklet from India here. Do my visits in Germany still count?",
+    "task": "Ask whether German visits count without the booklet."
+   },
+   {
+    "npcDe": "Ja, ab Ihrem ersten Besuch hier.",
+    "npcEn": "Yes, from your first visit here.",
+    "playerDe": "Gut. Dann reiche ich den Kostenplan heute ein, damit ich bald eine Antwort bekomme.",
+    "playerEn": "Good. Then I'll submit the cost plan today so I get an answer soon.",
+    "task": "Say you'll submit the plan today."
+   },
+   {
+    "npcDe": "Die Antwort kommt in zwei Wochen per Post, und erst danach sollte die Behandlung beginnen.",
+    "npcEn": "The answer comes by post in two weeks, and only after that should the treatment begin.",
+    "playerDe": "Verstanden, ich warte auf den Brief.",
+    "playerEn": "Understood, I'll wait for the letter.",
+    "task": "Confirm you'll wait for the letter."
+   },
+   {
+    "npcDe": "Gute Besserung für Ihren Zahn!",
+    "npcEn": "Get well soon for your tooth!",
+    "playerDe": "Danke, hoffentlich tut er bald nicht mehr weh.",
+    "playerEn": "Thanks, hopefully it won't hurt soon.",
+    "task": "Say you hope it stops hurting soon."
+   }
+  ]
+ },
+ {
+  "id": "P-krankenkasse-n3",
+  "npc": "Insurance advisor",
+  "avatar": "🧑‍💼",
+  "thing": "einen Therapieplatz",
+  "time": "um sechzehn Uhr",
+  "price": "hundert Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, Sie suchen einen Therapieplatz und möchten wissen, wie die Versicherung Ihnen dabei helfen kann.",
+    "npcEn": "Hello, you're looking for a therapy place and want to know how the insurance can help you with that.",
+    "playerDe": "Ja, ich fühle mich seit Wochen gestresst und schlafe schlecht, deshalb suche ich Hilfe.",
+    "playerEn": "Yes, I've felt stressed for weeks and sleep badly, so I'm looking for help.",
+    "task": "Explain stress and bad sleep; you're seeking help."
+   },
+   {
+    "npcDe": "Haben Sie schon Praxen angerufen?",
+    "npcEn": "Have you already called practices?",
+    "playerDe": "Ja, drei Praxen, alle mit Warteliste.",
+    "playerEn": "Yes, three practices, all with waiting lists.",
+    "task": "Say three practices, all waitlisted."
+   },
+   {
+    "npcDe": "Wir haben einen Terminservice, der für Sie einen freien Platz sucht, auch in der Nähe von Potsdam.",
+    "npcEn": "We have an appointment service that searches for a free place for you, also near Potsdam.",
+    "playerDe": "Das wäre eine große Hilfe, weil das Telefonieren auf Deutsch für mich noch schwierig ist.",
+    "playerEn": "That would be a great help, because phoning in German is still difficult for me.",
+    "task": "Say phoning in German is still hard."
+   },
+   {
+    "npcDe": "Brauchen Sie eine Therapie auf Englisch?",
+    "npcEn": "Do you need therapy in English?",
+    "playerDe": "Englisch wäre leichter, aber Deutsch mit langsamer Sprache geht auch.",
+    "playerEn": "English would be easier, but German spoken slowly also works.",
+    "task": "Say English is easier, slow German works too."
+   },
+   {
+    "npcDe": "Ich notiere beides und melde mich innerhalb von zwei Wochen mit einem Terminvorschlag bei Ihnen.",
+    "npcEn": "I'll note both and get back to you within two weeks with an appointment suggestion.",
+    "playerDe": "Vielen Dank, das gibt mir Hoffnung.",
+    "playerEn": "Thank you, that gives me hope.",
+    "task": "Thank them; it gives you hope."
+   },
+   {
+    "npcDe": "Passen Sie gut auf sich auf.",
+    "npcEn": "Take good care of yourself.",
+    "playerDe": "Danke, ich versuche es jeden Tag.",
+    "playerEn": "Thanks, I try every day.",
+    "task": "Say you try every day."
+   }
+  ]
+ }
+]

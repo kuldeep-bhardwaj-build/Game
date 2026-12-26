@@ -1,0 +1,202 @@
+[
+ {
+  "id": "P-restaurant-w1",
+  "mode": "place",
+  "place": "Restaurant",
+  "icon": "🍽️",
+  "placeIdx": 6,
+  "kind": "wild",
+  "idx": 0,
+  "topic": "allergic reaction at table"
+ },
+ {
+  "id": "P-restaurant-w2",
+  "mode": "place",
+  "place": "Restaurant",
+  "icon": "🍽️",
+  "placeIdx": 6,
+  "kind": "wild",
+  "idx": 1,
+  "topic": "forgot wallet after eating"
+ },
+ {
+  "id": "P-buergeramt-c1",
+  "mode": "place",
+  "place": "Bürgeramt",
+  "icon": "🏛️",
+  "placeIdx": 7,
+  "kind": "core",
+  "idx": 0,
+  "topic": "Anmeldung (first registration)"
+ },
+ {
+  "id": "P-buergeramt-c2",
+  "mode": "place",
+  "place": "Bürgeramt",
+  "icon": "🏛️",
+  "placeIdx": 7,
+  "kind": "core",
+  "idx": 1,
+  "topic": "booking an appointment"
+ },
+ {
+  "id": "P-buergeramt-c3",
+  "mode": "place",
+  "place": "Bürgeramt",
+  "icon": "🏛️",
+  "placeIdx": 7,
+  "kind": "core",
+  "idx": 2,
+  "topic": "missing document"
+ },
+ {
+  "id": "P-buergeramt-c4",
+  "mode": "place",
+  "place": "Bürgeramt",
+  "icon": "🏛️",
+  "placeIdx": 7,
+  "kind": "core",
+  "idx": 3,
+  "topic": "change of address"
+ },
+ {
+  "id": "P-buergeramt-c5",
+  "mode": "place",
+  "place": "Bürgeramt",
+  "icon": "🏛️",
+  "placeIdx": 7,
+  "kind": "core",
+  "idx": 4,
+  "topic": "registration certificate copy"
+ },
+ {
+  "id": "P-buergeramt-n1",
+  "mode": "place",
+  "place": "Bürgeramt",
+  "icon": "🏛️",
+  "placeIdx": 7,
+  "kind": "niche",
+  "idx": 0,
+  "topic": "name spelling correction"
+ },
+ {
+  "id": "P-buergeramt-n2",
+  "mode": "place",
+  "place": "Bürgeramt",
+  "icon": "🏛️",
+  "placeIdx": 7,
+  "kind": "niche",
+  "idx": 1,
+  "topic": "certificate for marriage"
+ },
+ {
+  "id": "P-buergeramt-n3",
+  "mode": "place",
+  "place": "Bürgeramt",
+  "icon": "🏛️",
+  "placeIdx": 7,
+  "kind": "niche",
+  "idx": 2,
+  "topic": "lost Anmeldung paper"
+ },
+ {
+  "id": "P-buergeramt-w1",
+  "mode": "place",
+  "place": "Bürgeramt",
+  "icon": "🏛️",
+  "placeIdx": 7,
+  "kind": "wild",
+  "idx": 0,
+  "topic": "appointment system crash"
+ },
+ {
+  "id": "P-buergeramt-w2",
+  "mode": "place",
+  "place": "Bürgeramt",
+  "icon": "🏛️",
+  "placeIdx": 7,
+  "kind": "wild",
+  "idx": 1,
+  "topic": "wrong address registered"
+ },
+ {
+  "id": "P-auslaenderbehoerde-c1",
+  "mode": "place",
+  "place": "Ausländerbehörde",
+  "icon": "🛂",
+  "placeIdx": 8,
+  "kind": "core",
+  "idx": 0,
+  "topic": "residence permit application"
+ },
+ {
+  "id": "P-auslaenderbehoerde-c2",
+  "mode": "place",
+  "place": "Ausländerbehörde",
+  "icon": "🛂",
+  "placeIdx": 8,
+  "kind": "core",
+  "idx": 1,
+  "topic": "blocked account proof"
+ },
+ {
+  "id": "P-auslaenderbehoerde-c3",
+  "mode": "place",
+  "place": "Ausländerbehörde",
+  "icon": "🛂",
+  "placeIdx": 8,
+  "kind": "core",
+  "idx": 2,
+  "topic": "permit extension"
+ },
+ {
+  "id": "P-auslaenderbehoerde-c4",
+  "mode": "place",
+  "place": "Ausländerbehörde",
+  "icon": "🛂",
+  "placeIdx": 8,
+  "kind": "core",
+  "idx": 3,
+  "topic": "work permission (20h/week)"
+ },
+ {
+  "id": "P-auslaenderbehoerde-c5",
+  "mode": "place",
+  "place": "Ausländerbehörde",
+  "icon": "🛂",
+  "placeIdx": 8,
+  "kind": "core",
+  "idx": 4,
+  "topic": "travelling & absence rules"
+ },
+ {
+  "id": "P-auslaenderbehoerde-n1",
+  "mode": "place",
+  "place": "Ausländerbehörde",
+  "icon": "🛂",
+  "placeIdx": 8,
+  "kind": "niche",
+  "idx": 0,
+  "topic": "changing university/programme"
+ },
+ {
+  "id": "P-auslaenderbehoerde-n2",
+  "mode": "place",
+  "place": "Ausländerbehörde",
+  "icon": "🛂",
+  "placeIdx": 8,
+  "kind": "niche",
+  "idx": 1,
+  "topic": "internship permission"
+ },
+ {
+  "id": "P-auslaenderbehoerde-n3",
+  "mode": "place",
+  "place": "Ausländerbehörde",
+  "icon": "🛂",
+  "placeIdx": 8,
+  "kind": "niche",
+  "idx": 2,
+  "topic": "family visit invitation letter"
+ }
+]

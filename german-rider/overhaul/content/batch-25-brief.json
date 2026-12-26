@@ -1,0 +1,202 @@
+[
+ {
+  "id": "P-hotel-w1",
+  "mode": "place",
+  "place": "Hotel",
+  "icon": "🏨",
+  "placeIdx": 40,
+  "kind": "wild",
+  "idx": 0,
+  "topic": "overbooked, no room"
+ },
+ {
+  "id": "P-hotel-w2",
+  "mode": "place",
+  "place": "Hotel",
+  "icon": "🏨",
+  "placeIdx": 40,
+  "kind": "wild",
+  "idx": 1,
+  "topic": "fire alarm at 3 a.m."
+ },
+ {
+  "id": "P-museum-c1",
+  "mode": "place",
+  "place": "Museum",
+  "icon": "🏛️",
+  "placeIdx": 41,
+  "kind": "core",
+  "idx": 0,
+  "topic": "tickets & student discount"
+ },
+ {
+  "id": "P-museum-c2",
+  "mode": "place",
+  "place": "Museum",
+  "icon": "🏛️",
+  "placeIdx": 41,
+  "kind": "core",
+  "idx": 1,
+  "topic": "guided tour times"
+ },
+ {
+  "id": "P-museum-c3",
+  "mode": "place",
+  "place": "Museum",
+  "icon": "🏛️",
+  "placeIdx": 41,
+  "kind": "core",
+  "idx": 2,
+  "topic": "audio guide language"
+ },
+ {
+  "id": "P-museum-c4",
+  "mode": "place",
+  "place": "Museum",
+  "icon": "🏛️",
+  "placeIdx": 41,
+  "kind": "core",
+  "idx": 3,
+  "topic": "cloakroom & bags"
+ },
+ {
+  "id": "P-museum-c5",
+  "mode": "place",
+  "place": "Museum",
+  "icon": "🏛️",
+  "placeIdx": 41,
+  "kind": "core",
+  "idx": 4,
+  "topic": "special exhibition"
+ },
+ {
+  "id": "P-museum-n1",
+  "mode": "place",
+  "place": "Museum",
+  "icon": "🏛️",
+  "placeIdx": 41,
+  "kind": "niche",
+  "idx": 0,
+  "topic": "museum pass"
+ },
+ {
+  "id": "P-museum-n2",
+  "mode": "place",
+  "place": "Museum",
+  "icon": "🏛️",
+  "placeIdx": 41,
+  "kind": "niche",
+  "idx": 1,
+  "topic": "photography rules"
+ },
+ {
+  "id": "P-museum-n3",
+  "mode": "place",
+  "place": "Museum",
+  "icon": "🏛️",
+  "placeIdx": 41,
+  "kind": "niche",
+  "idx": 2,
+  "topic": "workshop for students"
+ },
+ {
+  "id": "P-museum-w1",
+  "mode": "place",
+  "place": "Museum",
+  "icon": "🏛️",
+  "placeIdx": 41,
+  "kind": "wild",
+  "idx": 0,
+  "topic": "lost your group inside"
+ },
+ {
+  "id": "P-museum-w2",
+  "mode": "place",
+  "place": "Museum",
+  "icon": "🏛️",
+  "placeIdx": 41,
+  "kind": "wild",
+  "idx": 1,
+  "topic": "alarm goes off, you touched something"
+ },
+ {
+  "id": "P-swimming-pool-c1",
+  "mode": "place",
+  "place": "Swimming Pool",
+  "icon": "🏊",
+  "placeIdx": 42,
+  "kind": "core",
+  "idx": 0,
+  "topic": "entry & locker"
+ },
+ {
+  "id": "P-swimming-pool-c2",
+  "mode": "place",
+  "place": "Swimming Pool",
+  "icon": "🏊",
+  "placeIdx": 42,
+  "kind": "core",
+  "idx": 1,
+  "topic": "swimming lanes etiquette"
+ },
+ {
+  "id": "P-swimming-pool-c3",
+  "mode": "place",
+  "place": "Swimming Pool",
+  "icon": "🏊",
+  "placeIdx": 42,
+  "kind": "core",
+  "idx": 2,
+  "topic": "sauna rules"
+ },
+ {
+  "id": "P-swimming-pool-c4",
+  "mode": "place",
+  "place": "Swimming Pool",
+  "icon": "🏊",
+  "placeIdx": 42,
+  "kind": "core",
+  "idx": 3,
+  "topic": "course booking"
+ },
+ {
+  "id": "P-swimming-pool-c5",
+  "mode": "place",
+  "place": "Swimming Pool",
+  "icon": "🏊",
+  "placeIdx": 42,
+  "kind": "core",
+  "idx": 4,
+  "topic": "lost goggles"
+ },
+ {
+  "id": "P-swimming-pool-n1",
+  "mode": "place",
+  "place": "Swimming Pool",
+  "icon": "🏊",
+  "placeIdx": 42,
+  "kind": "niche",
+  "idx": 0,
+  "topic": "season ticket"
+ },
+ {
+  "id": "P-swimming-pool-n2",
+  "mode": "place",
+  "place": "Swimming Pool",
+  "icon": "🏊",
+  "placeIdx": 42,
+  "kind": "niche",
+  "idx": 1,
+  "topic": "aqua fitness class"
+ },
+ {
+  "id": "P-swimming-pool-n3",
+  "mode": "place",
+  "place": "Swimming Pool",
+  "icon": "🏊",
+  "placeIdx": 42,
+  "kind": "niche",
+  "idx": 2,
+  "topic": "diving board rules"
+ }
+]

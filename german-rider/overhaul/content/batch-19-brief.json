@@ -1,0 +1,202 @@
+[
+ {
+  "id": "P-electronics-repair-w1",
+  "mode": "place",
+  "place": "Electronics Repair",
+  "icon": "🔌",
+  "placeIdx": 28,
+  "kind": "wild",
+  "idx": 0,
+  "topic": "phone dropped in the Havel"
+ },
+ {
+  "id": "P-electronics-repair-w2",
+  "mode": "place",
+  "place": "Electronics Repair",
+  "icon": "🔌",
+  "placeIdx": 28,
+  "kind": "wild",
+  "idx": 1,
+  "topic": "repair costs more than the device"
+ },
+ {
+  "id": "P-garage-car-workshop-c1",
+  "mode": "place",
+  "place": "Garage (Car Workshop)",
+  "icon": "🚗",
+  "placeIdx": 29,
+  "kind": "core",
+  "idx": 0,
+  "topic": "booking a service"
+ },
+ {
+  "id": "P-garage-car-workshop-c2",
+  "mode": "place",
+  "place": "Garage (Car Workshop)",
+  "icon": "🚗",
+  "placeIdx": 29,
+  "kind": "core",
+  "idx": 1,
+  "topic": "strange noise diagnosis"
+ },
+ {
+  "id": "P-garage-car-workshop-c3",
+  "mode": "place",
+  "place": "Garage (Car Workshop)",
+  "icon": "🚗",
+  "placeIdx": 29,
+  "kind": "core",
+  "idx": 2,
+  "topic": "tyre change (winter/summer)"
+ },
+ {
+  "id": "P-garage-car-workshop-c4",
+  "mode": "place",
+  "place": "Garage (Car Workshop)",
+  "icon": "🚗",
+  "placeIdx": 29,
+  "kind": "core",
+  "idx": 3,
+  "topic": "TÜV inspection"
+ },
+ {
+  "id": "P-garage-car-workshop-c5",
+  "mode": "place",
+  "place": "Garage (Car Workshop)",
+  "icon": "🚗",
+  "placeIdx": 29,
+  "kind": "core",
+  "idx": 4,
+  "topic": "price estimate"
+ },
+ {
+  "id": "P-garage-car-workshop-n1",
+  "mode": "place",
+  "place": "Garage (Car Workshop)",
+  "icon": "🚗",
+  "placeIdx": 29,
+  "kind": "niche",
+  "idx": 0,
+  "topic": "warning light explanation"
+ },
+ {
+  "id": "P-garage-car-workshop-n2",
+  "mode": "place",
+  "place": "Garage (Car Workshop)",
+  "icon": "🚗",
+  "placeIdx": 29,
+  "kind": "niche",
+  "idx": 1,
+  "topic": "rental car during repair"
+ },
+ {
+  "id": "P-garage-car-workshop-n3",
+  "mode": "place",
+  "place": "Garage (Car Workshop)",
+  "icon": "🚗",
+  "placeIdx": 29,
+  "kind": "niche",
+  "idx": 2,
+  "topic": "selling the car"
+ },
+ {
+  "id": "P-garage-car-workshop-w1",
+  "mode": "place",
+  "place": "Garage (Car Workshop)",
+  "icon": "🚗",
+  "placeIdx": 29,
+  "kind": "wild",
+  "idx": 0,
+  "topic": "car won't start before a trip"
+ },
+ {
+  "id": "P-garage-car-workshop-w2",
+  "mode": "place",
+  "place": "Garage (Car Workshop)",
+  "icon": "🚗",
+  "placeIdx": 29,
+  "kind": "wild",
+  "idx": 1,
+  "topic": "accident damage & insurance"
+ },
+ {
+  "id": "P-dentist-c1",
+  "mode": "place",
+  "place": "Dentist",
+  "icon": "🦷",
+  "placeIdx": 30,
+  "kind": "core",
+  "idx": 0,
+  "topic": "check-up appointment"
+ },
+ {
+  "id": "P-dentist-c2",
+  "mode": "place",
+  "place": "Dentist",
+  "icon": "🦷",
+  "placeIdx": 30,
+  "kind": "core",
+  "idx": 1,
+  "topic": "tooth pain description"
+ },
+ {
+  "id": "P-dentist-c3",
+  "mode": "place",
+  "place": "Dentist",
+  "icon": "🦷",
+  "placeIdx": 30,
+  "kind": "core",
+  "idx": 2,
+  "topic": "filling options & cost"
+ },
+ {
+  "id": "P-dentist-c4",
+  "mode": "place",
+  "place": "Dentist",
+  "icon": "🦷",
+  "placeIdx": 30,
+  "kind": "core",
+  "idx": 3,
+  "topic": "cleaning (Prophylaxe)"
+ },
+ {
+  "id": "P-dentist-c5",
+  "mode": "place",
+  "place": "Dentist",
+  "icon": "🦷",
+  "placeIdx": 30,
+  "kind": "core",
+  "idx": 4,
+  "topic": "insurance coverage"
+ },
+ {
+  "id": "P-dentist-n1",
+  "mode": "place",
+  "place": "Dentist",
+  "icon": "🦷",
+  "placeIdx": 30,
+  "kind": "niche",
+  "idx": 0,
+  "topic": "wisdom tooth removal"
+ },
+ {
+  "id": "P-dentist-n2",
+  "mode": "place",
+  "place": "Dentist",
+  "icon": "🦷",
+  "placeIdx": 30,
+  "kind": "niche",
+  "idx": 1,
+  "topic": "mouth guard for grinding"
+ },
+ {
+  "id": "P-dentist-n3",
+  "mode": "place",
+  "place": "Dentist",
+  "icon": "🦷",
+  "placeIdx": 30,
+  "kind": "niche",
+  "idx": 2,
+  "topic": "second opinion"
+ }
+]

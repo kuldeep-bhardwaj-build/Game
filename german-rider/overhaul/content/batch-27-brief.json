@@ -1,0 +1,22 @@
+[
+ {
+  "id": "P-internet-utilities-provider-w1",
+  "mode": "place",
+  "place": "Internet / Utilities Provider",
+  "icon": "🌐",
+  "placeIdx": 44,
+  "kind": "wild",
+  "idx": 0,
+  "topic": "internet dead before online exam"
+ },
+ {
+  "id": "P-internet-utilities-provider-w2",
+  "mode": "place",
+  "place": "Internet / Utilities Provider",
+  "icon": "🌐",
+  "placeIdx": 44,
+  "kind": "wild",
+  "idx": 1,
+  "topic": "double billing dispute"
+ }
+]

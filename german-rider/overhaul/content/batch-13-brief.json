@@ -1,0 +1,202 @@
+[
+ {
+  "id": "P-post-paketshop-w1",
+  "mode": "place",
+  "place": "Post / Paketshop",
+  "icon": "📦",
+  "placeIdx": 16,
+  "kind": "wild",
+  "idx": 0,
+  "topic": "parcel delivered to wrong house"
+ },
+ {
+  "id": "P-post-paketshop-w2",
+  "mode": "place",
+  "place": "Post / Paketshop",
+  "icon": "📦",
+  "placeIdx": 16,
+  "kind": "wild",
+  "idx": 1,
+  "topic": "customs form filled wrong"
+ },
+ {
+  "id": "P-hairdresser-c1",
+  "mode": "place",
+  "place": "Hairdresser",
+  "icon": "💇",
+  "placeIdx": 17,
+  "kind": "core",
+  "idx": 0,
+  "topic": "booking an appointment"
+ },
+ {
+  "id": "P-hairdresser-c2",
+  "mode": "place",
+  "place": "Hairdresser",
+  "icon": "💇",
+  "placeIdx": 17,
+  "kind": "core",
+  "idx": 1,
+  "topic": "describing the cut"
+ },
+ {
+  "id": "P-hairdresser-c3",
+  "mode": "place",
+  "place": "Hairdresser",
+  "icon": "💇",
+  "placeIdx": 17,
+  "kind": "core",
+  "idx": 2,
+  "topic": "wash & styling"
+ },
+ {
+  "id": "P-hairdresser-c4",
+  "mode": "place",
+  "place": "Hairdresser",
+  "icon": "💇",
+  "placeIdx": 17,
+  "kind": "core",
+  "idx": 3,
+  "topic": "price & tip"
+ },
+ {
+  "id": "P-hairdresser-c5",
+  "mode": "place",
+  "place": "Hairdresser",
+  "icon": "💇",
+  "placeIdx": 17,
+  "kind": "core",
+  "idx": 4,
+  "topic": "too short — complaint"
+ },
+ {
+  "id": "P-hairdresser-n1",
+  "mode": "place",
+  "place": "Hairdresser",
+  "icon": "💇",
+  "placeIdx": 17,
+  "kind": "niche",
+  "idx": 0,
+  "topic": "colour consultation"
+ },
+ {
+  "id": "P-hairdresser-n2",
+  "mode": "place",
+  "place": "Hairdresser",
+  "icon": "💇",
+  "placeIdx": 17,
+  "kind": "niche",
+  "idx": 1,
+  "topic": "beard trim"
+ },
+ {
+  "id": "P-hairdresser-n3",
+  "mode": "place",
+  "place": "Hairdresser",
+  "icon": "💇",
+  "placeIdx": 17,
+  "kind": "niche",
+  "idx": 2,
+  "topic": "wedding hairstyle trial"
+ },
+ {
+  "id": "P-hairdresser-w1",
+  "mode": "place",
+  "place": "Hairdresser",
+  "icon": "💇",
+  "placeIdx": 17,
+  "kind": "wild",
+  "idx": 0,
+  "topic": "allergic to hair dye"
+ },
+ {
+  "id": "P-hairdresser-w2",
+  "mode": "place",
+  "place": "Hairdresser",
+  "icon": "💇",
+  "placeIdx": 17,
+  "kind": "wild",
+  "idx": 1,
+  "topic": "haircut disaster before photos"
+ },
+ {
+  "id": "P-bike-repair-c1",
+  "mode": "place",
+  "place": "Bike Repair",
+  "icon": "🚲",
+  "placeIdx": 18,
+  "kind": "core",
+  "idx": 0,
+  "topic": "flat tyre"
+ },
+ {
+  "id": "P-bike-repair-c2",
+  "mode": "place",
+  "place": "Bike Repair",
+  "icon": "🚲",
+  "placeIdx": 18,
+  "kind": "core",
+  "idx": 1,
+  "topic": "brakes not working"
+ },
+ {
+  "id": "P-bike-repair-c3",
+  "mode": "place",
+  "place": "Bike Repair",
+  "icon": "🚲",
+  "placeIdx": 18,
+  "kind": "core",
+  "idx": 2,
+  "topic": "price estimate & time"
+ },
+ {
+  "id": "P-bike-repair-c4",
+  "mode": "place",
+  "place": "Bike Repair",
+  "icon": "🚲",
+  "placeIdx": 18,
+  "kind": "core",
+  "idx": 3,
+  "topic": "lock & helmet"
+ },
+ {
+  "id": "P-bike-repair-c5",
+  "mode": "place",
+  "place": "Bike Repair",
+  "icon": "🚲",
+  "placeIdx": 18,
+  "kind": "core",
+  "idx": 4,
+  "topic": "annual check-up"
+ },
+ {
+  "id": "P-bike-repair-n1",
+  "mode": "place",
+  "place": "Bike Repair",
+  "icon": "🚲",
+  "placeIdx": 18,
+  "kind": "niche",
+  "idx": 0,
+  "topic": "e-bike battery check"
+ },
+ {
+  "id": "P-bike-repair-n2",
+  "mode": "place",
+  "place": "Bike Repair",
+  "icon": "🚲",
+  "placeIdx": 18,
+  "kind": "niche",
+  "idx": 1,
+  "topic": "winter tyres for bike"
+ },
+ {
+  "id": "P-bike-repair-n3",
+  "mode": "place",
+  "place": "Bike Repair",
+  "icon": "🚲",
+  "placeIdx": 18,
+  "kind": "niche",
+  "idx": 2,
+  "topic": "stolen bike, insurance paper"
+ }
+]

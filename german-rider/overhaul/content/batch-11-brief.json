@@ -1,0 +1,202 @@
+[
+ {
+  "id": "P-krankenkasse-w1",
+  "mode": "place",
+  "place": "Krankenkasse",
+  "icon": "🪪",
+  "placeIdx": 12,
+  "kind": "wild",
+  "idx": 0,
+  "topic": "bill received, insurer refuses"
+ },
+ {
+  "id": "P-krankenkasse-w2",
+  "mode": "place",
+  "place": "Krankenkasse",
+  "icon": "🪪",
+  "placeIdx": 12,
+  "kind": "wild",
+  "idx": 1,
+  "topic": "treatment abroad emergency claim"
+ },
+ {
+  "id": "P-bakery-c1",
+  "mode": "place",
+  "place": "Bakery",
+  "icon": "🥖",
+  "placeIdx": 13,
+  "kind": "core",
+  "idx": 0,
+  "topic": "morning rolls"
+ },
+ {
+  "id": "P-bakery-c2",
+  "mode": "place",
+  "place": "Bakery",
+  "icon": "🥖",
+  "placeIdx": 13,
+  "kind": "core",
+  "idx": 1,
+  "topic": "sliced bread & pretzels"
+ },
+ {
+  "id": "P-bakery-c3",
+  "mode": "place",
+  "place": "Bakery",
+  "icon": "🥖",
+  "placeIdx": 13,
+  "kind": "core",
+  "idx": 2,
+  "topic": "birthday cake order"
+ },
+ {
+  "id": "P-bakery-c4",
+  "mode": "place",
+  "place": "Bakery",
+  "icon": "🥖",
+  "placeIdx": 13,
+  "kind": "core",
+  "idx": 3,
+  "topic": "ingredients & allergy"
+ },
+ {
+  "id": "P-bakery-c5",
+  "mode": "place",
+  "place": "Bakery",
+  "icon": "🥖",
+  "placeIdx": 13,
+  "kind": "core",
+  "idx": 4,
+  "topic": "Sunday pre-order"
+ },
+ {
+  "id": "P-bakery-n1",
+  "mode": "place",
+  "place": "Bakery",
+  "icon": "🥖",
+  "placeIdx": 13,
+  "kind": "niche",
+  "idx": 0,
+  "topic": "gluten-free options"
+ },
+ {
+  "id": "P-bakery-n2",
+  "mode": "place",
+  "place": "Bakery",
+  "icon": "🥖",
+  "placeIdx": 13,
+  "kind": "niche",
+  "idx": 1,
+  "topic": "ordering for office party"
+ },
+ {
+  "id": "P-bakery-n3",
+  "mode": "place",
+  "place": "Bakery",
+  "icon": "🥖",
+  "placeIdx": 13,
+  "kind": "niche",
+  "idx": 2,
+  "topic": "yesterday's bread discount"
+ },
+ {
+  "id": "P-bakery-w1",
+  "mode": "place",
+  "place": "Bakery",
+  "icon": "🥖",
+  "placeIdx": 13,
+  "kind": "wild",
+  "idx": 0,
+  "topic": "wasp in the shop panic"
+ },
+ {
+  "id": "P-bakery-w2",
+  "mode": "place",
+  "place": "Bakery",
+  "icon": "🥖",
+  "placeIdx": 13,
+  "kind": "wild",
+  "idx": 1,
+  "topic": "paid with 100€ note, no change"
+ },
+ {
+  "id": "P-caf-c1",
+  "mode": "place",
+  "place": "Café",
+  "icon": "☕",
+  "placeIdx": 14,
+  "kind": "core",
+  "idx": 0,
+  "topic": "ordering coffee"
+ },
+ {
+  "id": "P-caf-c2",
+  "mode": "place",
+  "place": "Café",
+  "icon": "☕",
+  "placeIdx": 14,
+  "kind": "core",
+  "idx": 1,
+  "topic": "wifi & laptop working"
+ },
+ {
+  "id": "P-caf-c3",
+  "mode": "place",
+  "place": "Café",
+  "icon": "☕",
+  "placeIdx": 14,
+  "kind": "core",
+  "idx": 2,
+  "topic": "paying separately"
+ },
+ {
+  "id": "P-caf-c4",
+  "mode": "place",
+  "place": "Café",
+  "icon": "☕",
+  "placeIdx": 14,
+  "kind": "core",
+  "idx": 3,
+  "topic": "regular's small talk"
+ },
+ {
+  "id": "P-caf-c5",
+  "mode": "place",
+  "place": "Café",
+  "icon": "☕",
+  "placeIdx": 14,
+  "kind": "core",
+  "idx": 4,
+  "topic": "cake recommendation"
+ },
+ {
+  "id": "P-caf-n1",
+  "mode": "place",
+  "place": "Café",
+  "icon": "☕",
+  "placeIdx": 14,
+  "kind": "niche",
+  "idx": 0,
+  "topic": "reserving for book club"
+ },
+ {
+  "id": "P-caf-n2",
+  "mode": "place",
+  "place": "Café",
+  "icon": "☕",
+  "placeIdx": 14,
+  "kind": "niche",
+  "idx": 1,
+  "topic": "laptop charger borrowing"
+ },
+ {
+  "id": "P-caf-n3",
+  "mode": "place",
+  "place": "Café",
+  "icon": "☕",
+  "placeIdx": 14,
+  "kind": "niche",
+  "idx": 2,
+  "topic": "decaf & oat milk debate"
+ }
+]

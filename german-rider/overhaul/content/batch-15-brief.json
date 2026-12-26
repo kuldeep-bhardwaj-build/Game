@@ -1,0 +1,202 @@
+[
+ {
+  "id": "P-library-w1",
+  "mode": "place",
+  "place": "Library",
+  "icon": "📚",
+  "placeIdx": 20,
+  "kind": "wild",
+  "idx": 0,
+  "topic": "fire alarm during exam prep"
+ },
+ {
+  "id": "P-library-w2",
+  "mode": "place",
+  "place": "Library",
+  "icon": "📚",
+  "placeIdx": 20,
+  "kind": "wild",
+  "idx": 1,
+  "topic": "accused of damaging a book"
+ },
+ {
+  "id": "P-gym-c1",
+  "mode": "place",
+  "place": "Gym",
+  "icon": "🏋️",
+  "placeIdx": 21,
+  "kind": "core",
+  "idx": 0,
+  "topic": "trial training"
+ },
+ {
+  "id": "P-gym-c2",
+  "mode": "place",
+  "place": "Gym",
+  "icon": "🏋️",
+  "placeIdx": 21,
+  "kind": "core",
+  "idx": 1,
+  "topic": "membership contract"
+ },
+ {
+  "id": "P-gym-c3",
+  "mode": "place",
+  "place": "Gym",
+  "icon": "🏋️",
+  "placeIdx": 21,
+  "kind": "core",
+  "idx": 2,
+  "topic": "class schedule"
+ },
+ {
+  "id": "P-gym-c4",
+  "mode": "place",
+  "place": "Gym",
+  "icon": "🏋️",
+  "placeIdx": 21,
+  "kind": "core",
+  "idx": 3,
+  "topic": "pausing contract for travel"
+ },
+ {
+  "id": "P-gym-c5",
+  "mode": "place",
+  "place": "Gym",
+  "icon": "🏋️",
+  "placeIdx": 21,
+  "kind": "core",
+  "idx": 4,
+  "topic": "training partner"
+ },
+ {
+  "id": "P-gym-n1",
+  "mode": "place",
+  "place": "Gym",
+  "icon": "🏋️",
+  "placeIdx": 21,
+  "kind": "niche",
+  "idx": 0,
+  "topic": "personal training trial"
+ },
+ {
+  "id": "P-gym-n2",
+  "mode": "place",
+  "place": "Gym",
+  "icon": "🏋️",
+  "placeIdx": 21,
+  "kind": "niche",
+  "idx": 1,
+  "topic": "sauna etiquette"
+ },
+ {
+  "id": "P-gym-n3",
+  "mode": "place",
+  "place": "Gym",
+  "icon": "🏋️",
+  "placeIdx": 21,
+  "kind": "niche",
+  "idx": 2,
+  "topic": "bringing a guest"
+ },
+ {
+  "id": "P-gym-w1",
+  "mode": "place",
+  "place": "Gym",
+  "icon": "🏋️",
+  "placeIdx": 21,
+  "kind": "wild",
+  "idx": 0,
+  "topic": "injury during training"
+ },
+ {
+  "id": "P-gym-w2",
+  "mode": "place",
+  "place": "Gym",
+  "icon": "🏋️",
+  "placeIdx": 21,
+  "kind": "wild",
+  "idx": 1,
+  "topic": "locker broken into"
+ },
+ {
+  "id": "P-workplace-c1",
+  "mode": "place",
+  "place": "Workplace",
+  "icon": "💼",
+  "placeIdx": 22,
+  "kind": "core",
+  "idx": 0,
+  "topic": "first shift introduction"
+ },
+ {
+  "id": "P-workplace-c2",
+  "mode": "place",
+  "place": "Workplace",
+  "icon": "💼",
+  "placeIdx": 22,
+  "kind": "core",
+  "idx": 1,
+  "topic": "swapping a shift"
+ },
+ {
+  "id": "P-workplace-c3",
+  "mode": "place",
+  "place": "Workplace",
+  "icon": "💼",
+  "placeIdx": 22,
+  "kind": "core",
+  "idx": 2,
+  "topic": "calling in sick"
+ },
+ {
+  "id": "P-workplace-c4",
+  "mode": "place",
+  "place": "Workplace",
+  "icon": "💼",
+  "placeIdx": 22,
+  "kind": "core",
+  "idx": 3,
+  "topic": "payslip question"
+ },
+ {
+  "id": "P-workplace-c5",
+  "mode": "place",
+  "place": "Workplace",
+  "icon": "💼",
+  "placeIdx": 22,
+  "kind": "core",
+  "idx": 4,
+  "topic": "customer complaint"
+ },
+ {
+  "id": "P-workplace-n1",
+  "mode": "place",
+  "place": "Workplace",
+  "icon": "💼",
+  "placeIdx": 22,
+  "kind": "niche",
+  "idx": 0,
+  "topic": "asking for raise"
+ },
+ {
+  "id": "P-workplace-n2",
+  "mode": "place",
+  "place": "Workplace",
+  "icon": "💼",
+  "placeIdx": 22,
+  "kind": "niche",
+  "idx": 1,
+  "topic": "conflict with colleague"
+ },
+ {
+  "id": "P-workplace-n3",
+  "mode": "place",
+  "place": "Workplace",
+  "icon": "💼",
+  "placeIdx": 22,
+  "kind": "niche",
+  "idx": 2,
+  "topic": "training a new rider"
+ }
+]

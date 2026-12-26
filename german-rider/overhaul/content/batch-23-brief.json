@@ -1,0 +1,202 @@
+[
+ {
+  "id": "P-customs-zoll-w1",
+  "mode": "place",
+  "place": "Customs (Zoll)",
+  "icon": "🛃",
+  "placeIdx": 36,
+  "kind": "wild",
+  "idx": 0,
+  "topic": "parcel of homemade sweets seized"
+ },
+ {
+  "id": "P-customs-zoll-w2",
+  "mode": "place",
+  "place": "Customs (Zoll)",
+  "icon": "🛃",
+  "placeIdx": 36,
+  "kind": "wild",
+  "idx": 1,
+  "topic": "wrong value declared by sender"
+ },
+ {
+  "id": "P-tax-office-finanzamt-c1",
+  "mode": "place",
+  "place": "Tax Office (Finanzamt)",
+  "icon": "🧾",
+  "placeIdx": 37,
+  "kind": "core",
+  "idx": 0,
+  "topic": "tax ID (Steuer-ID) question"
+ },
+ {
+  "id": "P-tax-office-finanzamt-c2",
+  "mode": "place",
+  "place": "Tax Office (Finanzamt)",
+  "icon": "🧾",
+  "placeIdx": 37,
+  "kind": "core",
+  "idx": 1,
+  "topic": "student job & taxes"
+ },
+ {
+  "id": "P-tax-office-finanzamt-c3",
+  "mode": "place",
+  "place": "Tax Office (Finanzamt)",
+  "icon": "🧾",
+  "placeIdx": 37,
+  "kind": "core",
+  "idx": 2,
+  "topic": "tax return basics"
+ },
+ {
+  "id": "P-tax-office-finanzamt-c4",
+  "mode": "place",
+  "place": "Tax Office (Finanzamt)",
+  "icon": "🧾",
+  "placeIdx": 37,
+  "kind": "core",
+  "idx": 3,
+  "topic": "deadline extension"
+ },
+ {
+  "id": "P-tax-office-finanzamt-c5",
+  "mode": "place",
+  "place": "Tax Office (Finanzamt)",
+  "icon": "🧾",
+  "placeIdx": 37,
+  "kind": "core",
+  "idx": 4,
+  "topic": "correcting a letter"
+ },
+ {
+  "id": "P-tax-office-finanzamt-n1",
+  "mode": "place",
+  "place": "Tax Office (Finanzamt)",
+  "icon": "🧾",
+  "placeIdx": 37,
+  "kind": "niche",
+  "idx": 0,
+  "topic": "working student limits"
+ },
+ {
+  "id": "P-tax-office-finanzamt-n2",
+  "mode": "place",
+  "place": "Tax Office (Finanzamt)",
+  "icon": "🧾",
+  "placeIdx": 37,
+  "kind": "niche",
+  "idx": 1,
+  "topic": "refund status"
+ },
+ {
+  "id": "P-tax-office-finanzamt-n3",
+  "mode": "place",
+  "place": "Tax Office (Finanzamt)",
+  "icon": "🧾",
+  "placeIdx": 37,
+  "kind": "niche",
+  "idx": 2,
+  "topic": "church tax question"
+ },
+ {
+  "id": "P-tax-office-finanzamt-w1",
+  "mode": "place",
+  "place": "Tax Office (Finanzamt)",
+  "icon": "🧾",
+  "placeIdx": 37,
+  "kind": "wild",
+  "idx": 0,
+  "topic": "scary official letter you can't read"
+ },
+ {
+  "id": "P-tax-office-finanzamt-w2",
+  "mode": "place",
+  "place": "Tax Office (Finanzamt)",
+  "icon": "🧾",
+  "placeIdx": 37,
+  "kind": "wild",
+  "idx": 1,
+  "topic": "tax back-payment demand"
+ },
+ {
+  "id": "P-indian-embassy-consulate-c1",
+  "mode": "place",
+  "place": "Indian Embassy / Consulate",
+  "icon": "🇮🇳",
+  "placeIdx": 38,
+  "kind": "core",
+  "idx": 0,
+  "topic": "passport renewal"
+ },
+ {
+  "id": "P-indian-embassy-consulate-c2",
+  "mode": "place",
+  "place": "Indian Embassy / Consulate",
+  "icon": "🇮🇳",
+  "placeIdx": 38,
+  "kind": "core",
+  "idx": 1,
+  "topic": "OCI card question"
+ },
+ {
+  "id": "P-indian-embassy-consulate-c3",
+  "mode": "place",
+  "place": "Indian Embassy / Consulate",
+  "icon": "🇮🇳",
+  "placeIdx": 38,
+  "kind": "core",
+  "idx": 2,
+  "topic": "document attestation"
+ },
+ {
+  "id": "P-indian-embassy-consulate-c4",
+  "mode": "place",
+  "place": "Indian Embassy / Consulate",
+  "icon": "🇮🇳",
+  "placeIdx": 38,
+  "kind": "core",
+  "idx": 3,
+  "topic": "appointment booking"
+ },
+ {
+  "id": "P-indian-embassy-consulate-c5",
+  "mode": "place",
+  "place": "Indian Embassy / Consulate",
+  "icon": "🇮🇳",
+  "placeIdx": 38,
+  "kind": "core",
+  "idx": 4,
+  "topic": "emergency certificate"
+ },
+ {
+  "id": "P-indian-embassy-consulate-n1",
+  "mode": "place",
+  "place": "Indian Embassy / Consulate",
+  "icon": "🇮🇳",
+  "placeIdx": 38,
+  "kind": "niche",
+  "idx": 0,
+  "topic": "birth certificate copy"
+ },
+ {
+  "id": "P-indian-embassy-consulate-n2",
+  "mode": "place",
+  "place": "Indian Embassy / Consulate",
+  "icon": "🇮🇳",
+  "placeIdx": 38,
+  "kind": "niche",
+  "idx": 1,
+  "topic": "power of attorney"
+ },
+ {
+  "id": "P-indian-embassy-consulate-n3",
+  "mode": "place",
+  "place": "Indian Embassy / Consulate",
+  "icon": "🇮🇳",
+  "placeIdx": 38,
+  "kind": "niche",
+  "idx": 2,
+  "topic": "visa for a German friend"
+ }
+]

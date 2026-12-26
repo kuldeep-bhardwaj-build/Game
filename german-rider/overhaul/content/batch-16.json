@@ -1,0 +1,1082 @@
+[
+ {
+  "avatar": "🦺",
+  "core": [
+   {
+    "npcDe": "Kuldeep, ich habe gehört, dass du heute Morgen bei einer Lieferung einen Unfall hattest.",
+    "npcEn": "Kuldeep, I heard that you had an accident during a delivery this morning.",
+    "playerDe": "Ja, ein Auto ist schnell gefahren, und ich bin mit dem Fahrrad gefallen.",
+    "playerEn": "Yes, a car was driving fast, and I fell off my bicycle.",
+    "task": "Confirm it and say a fast car made you fall off your bike."
+   },
+   {
+    "npcDe": "Bist du verletzt? Brauchst du einen Arzt?",
+    "npcEn": "Are you injured? Do you need a doctor?",
+    "playerDe": "Mein Knie tut weh, aber nicht schlimm.",
+    "playerEn": "My knee hurts, but not badly.",
+    "task": "Say your knee hurts but not badly."
+   },
+   {
+    "npcDe": "Gut, aber du musst den Unfall melden, weil die Versicherung alle Informationen braucht.",
+    "npcEn": "Good, but you must report the accident because the insurance needs all the information.",
+    "playerDe": "Ich schreibe alles auf, weil ich mich noch gut erinnere.",
+    "playerEn": "I'll write everything down because I still remember it well.",
+    "task": "Say you'll write everything down because you remember it well."
+   },
+   {
+    "npcDe": "Wo genau ist es passiert?",
+    "npcEn": "Where exactly did it happen?",
+    "playerDe": "Vor dem Supermarkt, weil die Straße dort sehr nass und glatt war.",
+    "playerEn": "In front of the supermarket, because the street there was very wet and slippery.",
+    "task": "Say it happened in front of the supermarket where the street was wet and slippery."
+   },
+   {
+    "npcDe": "Bitte fülle dieses Formular aus und bringe es morgen früh ins Büro zurück.",
+    "npcEn": "Please fill out this form and bring it back to the office tomorrow morning.",
+    "playerDe": "Alles klar, ich mache das heute Abend.",
+    "playerEn": "All right, I'll do that this evening.",
+    "task": "Agree and say you'll do it this evening."
+   },
+   {
+    "npcDe": "Und ruh dich heute bitte aus!",
+    "npcEn": "And please rest today!",
+    "playerDe": "Danke, ich fahre heute nicht mehr und gehe direkt nach Hause.",
+    "playerEn": "Thanks, I won't ride anymore today and I'm going straight home.",
+    "task": "Thank them and say you're going straight home."
+   }
+  ],
+  "id": "P-workplace-w1",
+  "intro": "",
+  "npc": "Shift manager",
+  "outro": "",
+  "price": "zwanzig Euro",
+  "thing": "einen Unfallbericht",
+  "time": "um zehn Uhr"
+ },
+ {
+  "avatar": "📞",
+  "core": [
+   {
+    "npcDe": "Kuldeep, der Kunde hat angerufen und gesagt, dass er sehr wütend auf dich ist.",
+    "npcEn": "Kuldeep, the customer called and said that he is very angry with you.",
+    "playerDe": "Er hat die Tür geöffnet und sofort laut mit mir geschrien.",
+    "playerEn": "He opened the door and immediately shouted loudly at me.",
+    "task": "Say he opened the door and immediately shouted at you."
+   },
+   {
+    "npcDe": "Hat er dich angefasst oder bedroht?",
+    "npcEn": "Did he touch or threaten you?",
+    "playerDe": "Nein, aber er war sehr aggressiv.",
+    "playerEn": "No, but he was very aggressive.",
+    "task": "Say no, but he was very aggressive."
+   },
+   {
+    "npcDe": "Du darfst das Essen behalten, weil wir dich in dieser Situation immer schützen.",
+    "npcEn": "You may keep the food because we always protect you in this situation.",
+    "playerDe": "Ich wollte nur helfen, aber er hat das Essen nicht genommen.",
+    "playerEn": "I only wanted to help, but he didn't take the food.",
+    "task": "Say you only wanted to help but he refused the food."
+   },
+   {
+    "npcDe": "Was genau hat er gesagt?",
+    "npcEn": "What exactly did he say?",
+    "playerDe": "Er sagte, dass die Lieferung zu spät und das Essen kalt ist.",
+    "playerEn": "He said that the delivery was too late and the food was cold.",
+    "task": "Report that he said the delivery was late and the food cold."
+   },
+   {
+    "npcDe": "Fahre bitte nicht noch einmal dorthin, weil deine Sicherheit für uns am wichtigsten ist.",
+    "npcEn": "Please don't go there again because your safety is most important to us.",
+    "playerDe": "Verstanden, ich fahre jetzt zum nächsten Kunden.",
+    "playerEn": "Understood, I'm riding to the next customer now.",
+    "task": "Say you understand and are going to the next customer."
+   },
+   {
+    "npcDe": "Melde dich, wenn du Hilfe brauchst.",
+    "npcEn": "Get in touch if you need help.",
+    "playerDe": "Danke, ich melde mich sofort, wenn wieder etwas passiert.",
+    "playerEn": "Thanks, I'll get in touch immediately if something happens again.",
+    "task": "Thank them and promise to call if anything happens again."
+   }
+  ],
+  "id": "P-workplace-w2",
+  "intro": "",
+  "npc": "Dispatcher on the phone",
+  "outro": "",
+  "price": "fünfzehn Euro",
+  "thing": "einen neuen Auftrag",
+  "time": "um acht Uhr"
+ },
+ {
+  "avatar": "🏥",
+  "core": [
+   {
+    "npcDe": "Guten Abend, ich sehe, dass Sie starke Schmerzen haben und Hilfe brauchen.",
+    "npcEn": "Good evening, I can see that you are in severe pain and need help.",
+    "playerDe": "Ja, mein Bauch tut seit zwei Stunden sehr stark weh.",
+    "playerEn": "Yes, my stomach has been hurting very badly for two hours.",
+    "task": "Say your stomach has hurt badly for two hours."
+   },
+   {
+    "npcDe": "Wo genau tut es weh?",
+    "npcEn": "Where exactly does it hurt?",
+    "playerDe": "Hier rechts, und mir ist übel.",
+    "playerEn": "Here on the right, and I feel sick.",
+    "task": "Point to the right side and say you feel sick."
+   },
+   {
+    "npcDe": "Haben Sie heute etwas gegessen, das vielleicht Nüsse oder andere Allergene enthalten hat?",
+    "npcEn": "Did you eat anything today that might have contained nuts or other allergens?",
+    "playerDe": "Ich habe eine Nussallergie, aber ich habe heute keine Nüsse gegessen.",
+    "playerEn": "I have a nut allergy, but I didn't eat any nuts today.",
+    "task": "Say you have a nut allergy but ate no nuts today."
+   },
+   {
+    "npcDe": "Können Sie noch gut atmen?",
+    "npcEn": "Can you still breathe well?",
+    "playerDe": "Ja, ich kann atmen, aber der Schmerz wird immer stärker.",
+    "playerEn": "Yes, I can breathe, but the pain keeps getting stronger.",
+    "task": "Say you can breathe but the pain is getting stronger."
+   },
+   {
+    "npcDe": "Der Arzt kommt gleich und untersucht Sie, weil wir die Ursache schnell finden müssen.",
+    "npcEn": "The doctor is coming right away to examine you because we must find the cause quickly.",
+    "playerDe": "Bitte helfen Sie mir schnell, danke.",
+    "playerEn": "Please help me quickly, thank you.",
+    "task": "Ask for help quickly."
+   },
+   {
+    "npcDe": "Bleiben Sie bitte hier liegen.",
+    "npcEn": "Please stay lying here.",
+    "playerDe": "Ich bleibe hier und warte auf den Arzt.",
+    "playerEn": "I'll stay here and wait for the doctor.",
+    "task": "Say you'll stay and wait for the doctor."
+   }
+  ],
+  "id": "P-hospital-c1",
+  "intro": "",
+  "npc": "Emergency nurse",
+  "outro": "",
+  "price": "zehn Euro",
+  "thing": "einen Arzt",
+  "time": "um zwei Uhr"
+ },
+ {
+  "avatar": "🪪",
+  "core": [
+   {
+    "npcDe": "Willkommen im Krankenhaus, ich brauche Ihre Karte, damit wir Sie schnell aufnehmen können.",
+    "npcEn": "Welcome to the hospital, I need your card so that we can admit you quickly.",
+    "playerDe": "Hier ist meine Versicherungskarte, aber ich bin Student in Potsdam.",
+    "playerEn": "Here is my insurance card, but I am a student in Potsdam.",
+    "task": "Hand over your insurance card and say you're a student in Potsdam."
+   },
+   {
+    "npcDe": "Haben Sie auch Ihren Ausweis dabei?",
+    "npcEn": "Do you also have your ID with you?",
+    "playerDe": "Ja, hier ist mein Reisepass.",
+    "playerEn": "Yes, here is my passport.",
+    "task": "Say yes and hand over your passport."
+   },
+   {
+    "npcDe": "Sie müssen dieses Formular unterschreiben, weil der Arzt Sie heute noch untersuchen möchte.",
+    "npcEn": "You must sign this form because the doctor wants to examine you today.",
+    "playerDe": "Ich unterschreibe es, aber ich verstehe nicht alle deutschen Wörter.",
+    "playerEn": "I'll sign it, but I don't understand all the German words.",
+    "task": "Say you'll sign but don't understand all the German words."
+   },
+   {
+    "npcDe": "Soll ich es langsam erklären?",
+    "npcEn": "Shall I explain it slowly?",
+    "playerDe": "Ja bitte, weil mein Deutsch noch nicht sehr gut ist.",
+    "playerEn": "Yes please, because my German is not very good yet.",
+    "task": "Accept and explain your German isn't very good yet."
+   },
+   {
+    "npcDe": "Ihre Versicherung bezahlt die Behandlung, aber Sie müssen später vielleicht eine kleine Rechnung bezahlen.",
+    "npcEn": "Your insurance pays for the treatment, but you may have to pay a small bill later.",
+    "playerDe": "Wie viel muss ich bezahlen?",
+    "playerEn": "How much do I have to pay?",
+    "task": "Ask how much you have to pay."
+   },
+   {
+    "npcDe": "Das wissen wir noch nicht genau.",
+    "npcEn": "We don't know that exactly yet.",
+    "playerDe": "Okay, bitte geben Sie mir später eine Rechnung dafür.",
+    "playerEn": "Okay, please give me an invoice for it later.",
+    "task": "Ask for an invoice later."
+   }
+  ],
+  "id": "P-hospital-c2",
+  "intro": "",
+  "npc": "Admissions clerk",
+  "outro": "",
+  "price": "zehn Euro",
+  "thing": "eine Krankenversicherungskarte",
+  "time": "um drei Uhr"
+ },
+ {
+  "avatar": "💐",
+  "core": [
+   {
+    "npcDe": "Guten Tag, Sie möchten Ihren Freund besuchen, aber die Besuchszeit endet bald.",
+    "npcEn": "Hello, you want to visit your friend, but visiting time ends soon.",
+    "playerDe": "Ich bin schnell gekommen, weil mein Freund gestern einen Unfall hatte.",
+    "playerEn": "I came quickly because my friend had an accident yesterday.",
+    "task": "Say you came quickly because your friend had an accident yesterday."
+   },
+   {
+    "npcDe": "In welchem Zimmer liegt er?",
+    "npcEn": "Which room is he in?",
+    "playerDe": "Er liegt in Zimmer zwölf, glaube ich.",
+    "playerEn": "He's in room twelve, I think.",
+    "task": "Say you think he's in room twelve."
+   },
+   {
+    "npcDe": "Sie dürfen Blumen mitnehmen, aber im Zimmer dürfen Sie leider nicht essen.",
+    "npcEn": "You may take flowers in, but unfortunately you may not eat in the room.",
+    "playerDe": "Ich habe nur Blumen und ein Buch für ihn mitgebracht.",
+    "playerEn": "I only brought flowers and a book for him.",
+    "task": "Say you only brought flowers and a book."
+   },
+   {
+    "npcDe": "Wie lange bleiben Sie hier?",
+    "npcEn": "How long will you stay here?",
+    "playerDe": "Nur dreißig Minuten, weil ich danach zur Arbeit fahren muss.",
+    "playerEn": "Only thirty minutes, because I have to go to work afterwards.",
+    "task": "Say only thirty minutes because you must go to work after."
+   },
+   {
+    "npcDe": "Bitte waschen Sie Ihre Hände, bevor Sie das Zimmer von Ihrem Freund betreten.",
+    "npcEn": "Please wash your hands before you enter your friend's room.",
+    "playerDe": "Natürlich, wo ist das Waschbecken bitte?",
+    "playerEn": "Of course, where is the sink please?",
+    "task": "Agree and ask where the sink is."
+   },
+   {
+    "npcDe": "Dort links, gleich neben der Tür.",
+    "npcEn": "Over there on the left, right next to the door.",
+    "playerDe": "Vielen Dank, ich gehe jetzt leise zu meinem Freund.",
+    "playerEn": "Thank you very much, I'll go quietly to my friend now.",
+    "task": "Thank them and say you're going quietly to your friend."
+   }
+  ],
+  "id": "P-hospital-c3",
+  "intro": "",
+  "npc": "Ward nurse",
+  "outro": "",
+  "price": "zwölf Euro",
+  "thing": "einen Blumenstrauß",
+  "time": "um vier Uhr"
+ },
+ {
+  "avatar": "👩‍⚕️",
+  "core": [
+   {
+    "npcDe": "Guten Morgen, Herr Bhardwaj, Sie dürfen heute nach Hause gehen, aber Sie müssen Ihre Tabletten noch eine Woche lang nehmen.",
+    "npcEn": "Good morning, Mr Bhardwaj, you may go home today, but you must still take your tablets for a week.",
+    "playerDe": "Vielen Dank, das freut mich sehr, weil ich mich heute schon viel besser fühle.",
+    "playerEn": "Thank you very much, I am very pleased because I already feel much better today.",
+    "task": "Thank her and say you feel much better today."
+   },
+   {
+    "npcDe": "Nehmen Sie morgens eine Tablette.",
+    "npcEn": "Take one tablet in the morning.",
+    "playerDe": "Gut, morgens eine Tablette, verstanden.",
+    "playerEn": "Good, one tablet in the morning, understood.",
+    "task": "Confirm: one tablet in the morning."
+   },
+   {
+    "npcDe": "Wenn Sie Fieber bekommen oder starke Schmerzen haben, müssen Sie sofort wieder zu uns ins Krankenhaus kommen.",
+    "npcEn": "If you get a fever or have severe pain, you must come back to us at the hospital immediately.",
+    "playerDe": "In Ordnung, ich rufe sofort an, wenn ich Fieber oder starke Schmerzen habe.",
+    "playerEn": "All right, I will call immediately if I have a fever or severe pain.",
+    "task": "Say you will call immediately if you get fever or severe pain."
+   },
+   {
+    "npcDe": "Trinken Sie bitte viel Wasser.",
+    "npcEn": "Please drink plenty of water.",
+    "playerDe": "Ja, ich trinke jeden Tag viel Wasser und ruhe mich zu Hause gut aus.",
+    "playerEn": "Yes, I will drink plenty of water every day and rest well at home.",
+    "task": "Promise to drink plenty of water and rest at home."
+   },
+   {
+    "npcDe": "Sie dürfen drei Tage nicht arbeiten, weil Ihr Körper noch Ruhe braucht, um wieder stark zu werden.",
+    "npcEn": "You must not work for three days because your body still needs rest to become strong again.",
+    "playerDe": "Verstanden, ich arbeite drei Tage nicht.",
+    "playerEn": "Understood, I will not work for three days.",
+    "task": "Confirm you will not work for three days."
+   },
+   {
+    "npcDe": "Gute Besserung und alles Gute!",
+    "npcEn": "Get well soon and all the best!",
+    "playerDe": "Vielen Dank für Ihre Hilfe!",
+    "playerEn": "Thank you very much for your help!",
+    "task": "Thank her for her help."
+   }
+  ],
+  "id": "P-hospital-c4",
+  "intro": "",
+  "npc": "Nurse",
+  "outro": "",
+  "price": "zwanzig Euro",
+  "thing": "die Entlassungsanweisungen",
+  "time": "um zehn Uhr"
+ },
+ {
+  "avatar": "👨‍⚕️",
+  "core": [
+   {
+    "npcDe": "Wir müssen in zwei Wochen noch einmal Ihr Blut kontrollieren, damit wir sehen, ob alles wieder normal ist.",
+    "npcEn": "We need to check your blood again in two weeks so that we can see whether everything is normal again.",
+    "playerDe": "Gern, ich komme in zwei Wochen wieder, weil ich wissen möchte, ob alles gut ist.",
+    "playerEn": "Gladly, I will come back in two weeks because I want to know whether everything is fine.",
+    "task": "Agree to come back in two weeks to check everything is fine."
+   },
+   {
+    "npcDe": "Passt Ihnen Dienstag um zehn Uhr?",
+    "npcEn": "Does Tuesday at ten o'clock suit you?",
+    "playerDe": "Dienstag um zehn Uhr passt gut.",
+    "playerEn": "Tuesday at ten o'clock suits me well.",
+    "task": "Say Tuesday at ten suits you."
+   },
+   {
+    "npcDe": "Bitte bringen Sie Ihre Versichertenkarte und den Brief mit, den Sie heute von uns bekommen haben.",
+    "npcEn": "Please bring your insurance card and the letter that you received from us today.",
+    "playerDe": "Ich bringe die Karte und den Brief mit, damit Sie alles schnell finden können.",
+    "playerEn": "I will bring the card and the letter so that you can find everything quickly.",
+    "task": "Say you will bring the card and the letter."
+   },
+   {
+    "npcDe": "Kommen Sie bitte nüchtern hierher.",
+    "npcEn": "Please come here on an empty stomach.",
+    "playerDe": "Also darf ich morgens nichts essen, aber Wasser darf ich sicher trinken, oder?",
+    "playerEn": "So I must not eat anything in the morning, but I can surely drink water, right?",
+    "task": "Check: no food in the morning, but water is allowed?"
+   },
+   {
+    "npcDe": "Wenn Sie den Termin nicht schaffen, rufen Sie bitte einen Tag vorher an, damit wir einen neuen Termin finden.",
+    "npcEn": "If you cannot make the appointment, please call a day in advance so that we can find a new appointment.",
+    "playerDe": "Gut, ich rufe vorher an.",
+    "playerEn": "Good, I will call in advance.",
+    "task": "Promise to call in advance if needed."
+   },
+   {
+    "npcDe": "Dann bis in zwei Wochen!",
+    "npcEn": "See you in two weeks, then!",
+    "playerDe": "Bis dann, vielen Dank, Herr Doktor!",
+    "playerEn": "See you then, thank you very much, Doctor!",
+    "task": "Say goodbye and thank the doctor."
+   }
+  ],
+  "id": "P-hospital-c5",
+  "intro": "",
+  "npc": "Doctor",
+  "outro": "",
+  "price": "zwanzig Euro",
+  "thing": "den Folgetermin",
+  "time": "um zehn Uhr"
+ },
+ {
+  "avatar": "💁",
+  "core": [
+   {
+    "npcDe": "Besuchszeit ist jeden Tag von zwei bis sieben Uhr, aber auf der Intensivstation gelten andere Regeln für Besucher.",
+    "npcEn": "Visiting hours are every day from two to seven, but different rules apply for visitors in intensive care.",
+    "playerDe": "Ich möchte meinen Freund besuchen, weil er seit gestern hier im Krankenhaus liegt.",
+    "playerEn": "I would like to visit my friend because he has been in hospital here since yesterday.",
+    "task": "Say you want to visit your friend who has been here since yesterday."
+   },
+   {
+    "npcDe": "In welchem Zimmer liegt er?",
+    "npcEn": "Which room is he in?",
+    "playerDe": "Er liegt in Zimmer zwölf.",
+    "playerEn": "He is in room twelve.",
+    "task": "Say he is in room twelve."
+   },
+   {
+    "npcDe": "Blumen dürfen Sie gern mitbringen, aber bitte keine Lilien, weil viele Patienten davon Kopfschmerzen bekommen können.",
+    "npcEn": "You are welcome to bring flowers, but please no lilies, because many patients can get headaches from them.",
+    "playerDe": "Ich habe Rosen gekauft, weil mein Freund Rosen sehr mag und Lilien nicht verträgt.",
+    "playerEn": "I bought roses because my friend likes roses very much and cannot tolerate lilies.",
+    "task": "Say you bought roses because your friend likes them and cannot tolerate lilies."
+   },
+   {
+    "npcDe": "Rosen sind kein Problem.",
+    "npcEn": "Roses are not a problem.",
+    "playerDe": "Wunderbar, dann gehe ich jetzt nach oben, damit ich ihn noch vor dem Abendessen sehe.",
+    "playerEn": "Wonderful, then I will go upstairs now so that I see him before dinner.",
+    "task": "Say you will go upstairs now to see him before dinner."
+   },
+   {
+    "npcDe": "Bitte waschen Sie sich die Hände, bevor Sie das Zimmer betreten, damit keine Bakterien zu den Patienten kommen.",
+    "npcEn": "Please wash your hands before you enter the room so that no bacteria reach the patients.",
+    "playerDe": "Natürlich, ich wasche meine Hände.",
+    "playerEn": "Of course, I will wash my hands.",
+    "task": "Agree to wash your hands."
+   },
+   {
+    "npcDe": "Der Aufzug ist dort drüben.",
+    "npcEn": "The lift is over there.",
+    "playerDe": "Danke, ich finde den Weg.",
+    "playerEn": "Thanks, I will find the way.",
+    "task": "Thank her and say you will find the way."
+   }
+  ],
+  "id": "P-hospital-n1",
+  "intro": "",
+  "npc": "Receptionist",
+  "outro": "",
+  "price": "fünfzehn Euro",
+  "thing": "die Blumen",
+  "time": "um drei Uhr"
+ },
+ {
+  "avatar": "🩺",
+  "core": [
+   {
+    "npcDe": "In diesen Papieren steht alles über Ihre Behandlung, damit Ihr Hausarzt genau weiß, was wir hier gemacht haben.",
+    "npcEn": "These papers contain everything about your treatment so that your GP knows exactly what we did here.",
+    "playerDe": "Können Sie mir bitte erklären, was diese Wörter hier bedeuten, weil ich sie nicht verstehe?",
+    "playerEn": "Can you please explain to me what these words here mean, because I do not understand them?",
+    "task": "Ask her to explain words you do not understand."
+   },
+   {
+    "npcDe": "Welche Seite meinen Sie?",
+    "npcEn": "Which page do you mean?",
+    "playerDe": "Diese Seite hier, ganz oben.",
+    "playerEn": "This page here, right at the top.",
+    "task": "Point to this page, at the top."
+   },
+   {
+    "npcDe": "Das bedeutet, dass Ihre Blutwerte wieder gut sind und dass Sie keine weitere Behandlung brauchen.",
+    "npcEn": "That means that your blood values are good again and that you need no further treatment.",
+    "playerDe": "Das ist eine gute Nachricht, weil ich mir gestern noch große Sorgen gemacht habe.",
+    "playerEn": "That is good news because I was still very worried yesterday.",
+    "task": "Say that is good news because you were worried yesterday."
+   },
+   {
+    "npcDe": "Unterschreiben Sie bitte hier unten.",
+    "npcEn": "Please sign here at the bottom.",
+    "playerDe": "Ich unterschreibe gern, aber ich möchte vorher noch eine Kopie für meine Unterlagen haben.",
+    "playerEn": "I am happy to sign, but first I would like a copy for my records.",
+    "task": "Agree to sign but ask for a copy for your records first."
+   },
+   {
+    "npcDe": "Die Kopie bekommen Sie sofort, und das Original schicken wir direkt an Ihren Hausarzt in Potsdam.",
+    "npcEn": "You will get the copy immediately, and we will send the original directly to your GP in Potsdam.",
+    "playerDe": "Perfekt, das hilft mir sehr.",
+    "playerEn": "Perfect, that helps me a lot.",
+    "task": "Say that helps you a lot."
+   },
+   {
+    "npcDe": "Haben Sie noch Fragen dazu?",
+    "npcEn": "Do you have any more questions about it?",
+    "playerDe": "Nein, jetzt ist alles klar.",
+    "playerEn": "No, everything is clear now.",
+    "task": "Say no, everything is clear now."
+   }
+  ],
+  "id": "P-hospital-n2",
+  "intro": "",
+  "npc": "Doctor",
+  "outro": "",
+  "price": "zwanzig Euro",
+  "thing": "die Entlassungspapiere",
+  "time": "um elf Uhr"
+ },
+ {
+  "avatar": "🩸",
+  "core": [
+   {
+    "npcDe": "Vielen Dank, dass Sie Blut spenden möchten, weil wir im Krankenhaus jeden Tag Blut für Notfälle brauchen.",
+    "npcEn": "Thank you very much for wanting to donate blood, because we need blood for emergencies at the hospital every day.",
+    "playerDe": "Ich spende gern, weil ich weiß, dass mein Blut anderen Menschen helfen kann.",
+    "playerEn": "I am happy to donate because I know that my blood can help other people.",
+    "task": "Say you donate gladly because your blood can help others."
+   },
+   {
+    "npcDe": "Haben Sie heute schon gegessen?",
+    "npcEn": "Have you eaten today yet?",
+    "playerDe": "Ja, ich habe gut gefrühstückt.",
+    "playerEn": "Yes, I had a good breakfast.",
+    "task": "Say yes, you had a good breakfast."
+   },
+   {
+    "npcDe": "Zuerst messen wir Ihren Blutdruck und prüfen Ihr Blut, damit wir sicher sind, dass Sie gesund sind.",
+    "npcEn": "First we measure your blood pressure and check your blood so that we are sure you are healthy.",
+    "playerDe": "In Ordnung, ich habe keine Angst, aber ich bin ein bisschen nervös vor der Nadel.",
+    "playerEn": "All right, I am not afraid, but I am a bit nervous about the needle.",
+    "task": "Say you are not afraid but a bit nervous about the needle."
+   },
+   {
+    "npcDe": "Es dauert nur zehn Minuten.",
+    "npcEn": "It only takes ten minutes.",
+    "playerDe": "Zehn Minuten sind kein Problem, weil ich heute Nachmittag keine Vorlesung an der Universität habe.",
+    "playerEn": "Ten minutes is no problem because I have no lecture at university this afternoon.",
+    "task": "Say ten minutes is fine because you have no lecture this afternoon."
+   },
+   {
+    "npcDe": "Nach der Spende müssen Sie noch fünfzehn Minuten hier sitzen und etwas trinken, damit Ihnen nicht schwindelig wird.",
+    "npcEn": "After donating you must sit here for another fifteen minutes and drink something so that you do not feel dizzy.",
+    "playerDe": "Gut, ich bleibe noch hier.",
+    "playerEn": "Good, I will stay here a while.",
+    "task": "Agree to stay here afterwards."
+   },
+   {
+    "npcDe": "Sie sind ein echter Held!",
+    "npcEn": "You are a real hero!",
+    "playerDe": "Gern geschehen, bis zum nächsten Mal!",
+    "playerEn": "You are welcome, until next time!",
+    "task": "Say you are welcome and see you next time."
+   }
+  ],
+  "id": "P-hospital-n3",
+  "intro": "",
+  "npc": "Nurse",
+  "outro": "",
+  "price": "zehn Euro",
+  "thing": "die Blutspende",
+  "time": "um neun Uhr"
+ },
+ {
+  "id": "P-hospital-w1",
+  "npc": "Doctor",
+  "avatar": "🩺",
+  "thing": "die Einwilligungserklärung",
+  "time": "um sieben Uhr",
+  "price": "zwanzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Morgen, Herr Bhardwaj, wir müssen heute über die Operation sprechen, weil Sie vorher schriftlich einwilligen müssen.",
+    "npcEn": "Good morning, Mr Bhardwaj, we must talk about the operation today because you must consent in writing beforehand.",
+    "playerDe": "Guten Morgen, ich habe Angst, weil ich die Risiken noch nicht ganz verstehe.",
+    "playerEn": "Good morning, I am afraid because I do not yet fully understand the risks.",
+    "task": "Say you are afraid because you don't fully understand the risks."
+   },
+   {
+    "npcDe": "Haben Sie eine Nussallergie?",
+    "npcEn": "Do you have a nut allergy?",
+    "playerDe": "Ja, ich habe eine schwere Nussallergie.",
+    "playerEn": "Yes, I have a severe nut allergy.",
+    "task": "Confirm your severe nut allergy."
+   },
+   {
+    "npcDe": "Das ist wichtig, weil wir die Medikamente prüfen müssen, damit Sie während der Operation keine allergische Reaktion bekommen.",
+    "npcEn": "That is important because we must check the medication so that you do not have an allergic reaction during the operation.",
+    "playerDe": "Können Sie bitte langsam erklären, welche Risiken es bei dieser Operation für mich gibt?",
+    "playerEn": "Can you please slowly explain what risks there are for me with this operation?",
+    "task": "Ask her to slowly explain the risks for you."
+   },
+   {
+    "npcDe": "Verstehen Sie die Einwilligungserklärung?",
+    "npcEn": "Do you understand the consent form?",
+    "playerDe": "Nicht alles, deshalb möchte ich zuerst mit meiner Familie in Indien telefonieren, bevor ich unterschreibe.",
+    "playerEn": "Not everything, so I would like to phone my family in India first before I sign.",
+    "task": "Say not everything, and you want to phone your family in India before signing."
+   },
+   {
+    "npcDe": "Natürlich, Sie dürfen nicht essen oder trinken, wenn die Operation morgen früh um sieben Uhr beginnt.",
+    "npcEn": "Of course, you must not eat or drink if the operation begins tomorrow morning at seven o'clock.",
+    "playerDe": "Ab wann darf ich nichts essen?",
+    "playerEn": "From when may I not eat anything?",
+    "task": "Ask from when you may not eat."
+   },
+   {
+    "npcDe": "Ab Mitternacht, bitte unterschreiben Sie hier.",
+    "npcEn": "From midnight, please sign here.",
+    "playerDe": "Gut, ich unterschreibe, aber bitte notieren Sie meine Nussallergie deutlich.",
+    "playerEn": "Good, I will sign, but please note my nut allergy clearly.",
+    "task": "Agree to sign, but ask her to note your nut allergy clearly."
+   }
+  ]
+ },
+ {
+  "id": "P-hospital-w2",
+  "npc": "Nurse",
+  "avatar": "🏥",
+  "thing": "den Anruf",
+  "time": "um neun Uhr",
+  "price": "zehn Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Abend, Ihre Tante ist gerade in der Notaufnahme, weil sie starke Schmerzen in der Brust hat.",
+    "npcEn": "Good evening, your aunt is in the emergency department right now because she has severe chest pain.",
+    "playerDe": "Oh nein, ich komme sofort, aber bitte sprechen Sie langsam, weil mein Deutsch noch schwach ist.",
+    "playerEn": "Oh no, I will come immediately, but please speak slowly because my German is still weak.",
+    "task": "Say you will come at once, but ask her to speak slowly."
+   },
+   {
+    "npcDe": "Können Sie am Telefon dolmetschen?",
+    "npcEn": "Can you interpret on the phone?",
+    "playerDe": "Ja, ich übersetze für meine Tante.",
+    "playerEn": "Yes, I will translate for my aunt.",
+    "task": "Agree to translate for your aunt."
+   },
+   {
+    "npcDe": "Fragen Sie sie bitte, ob sie Medikamente nimmt oder ob sie eine Allergie gegen Penicillin hat.",
+    "npcEn": "Please ask her whether she takes medication or whether she has an allergy to penicillin.",
+    "playerDe": "Sie sagt, dass sie Blutdrucktabletten nimmt, aber sie hat keine Allergie gegen Penicillin oder Nüsse.",
+    "playerEn": "She says that she takes blood pressure tablets, but she has no allergy to penicillin or nuts.",
+    "task": "Relay that she takes blood pressure tablets and has no penicillin or nut allergy."
+   },
+   {
+    "npcDe": "Wo sind die Schmerzen genau?",
+    "npcEn": "Where exactly is the pain?",
+    "playerDe": "Sie sagt, dass der Schmerz links ist und dass er bis in den Arm geht.",
+    "playerEn": "She says that the pain is on the left and that it goes into her arm.",
+    "task": "Relay that the pain is on the left and goes into her arm."
+   },
+   {
+    "npcDe": "Wir machen jetzt ein EKG, weil wir schnell prüfen müssen, ob ihr Herz ein Problem hat.",
+    "npcEn": "We are doing an ECG now because we must quickly check whether her heart has a problem.",
+    "playerDe": "Bitte rufen Sie mich danach wieder an.",
+    "playerEn": "Please call me again afterwards.",
+    "task": "Ask her to call you again afterwards."
+   },
+   {
+    "npcDe": "Ja, wir rufen in dreißig Minuten an.",
+    "npcEn": "Yes, we will call in thirty minutes.",
+    "playerDe": "Danke, ich fahre jetzt mit dem Fahrrad zum Krankenhaus.",
+    "playerEn": "Thank you, I am cycling to the hospital now.",
+    "task": "Thank her and say you are cycling to the hospital now."
+   }
+  ]
+ },
+ {
+  "id": "P-police-c1",
+  "npc": "Police officer",
+  "avatar": "👮",
+  "thing": "den Reisepass",
+  "time": "um zehn Uhr",
+  "price": "dreißig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, setzen Sie sich bitte, weil wir für die Verlustanzeige zuerst Ihre persönlichen Daten brauchen.",
+    "npcEn": "Hello, please sit down because we first need your personal details for the loss report.",
+    "playerDe": "Guten Tag, ich habe meinen indischen Reisepass verloren, als ich gestern mit dem Fahrrad gefahren bin.",
+    "playerEn": "Hello, I lost my Indian passport when I was cycling yesterday.",
+    "task": "Say you lost your Indian passport while cycling yesterday."
+   },
+   {
+    "npcDe": "Wo haben Sie ihn zuletzt gesehen?",
+    "npcEn": "Where did you last see it?",
+    "playerDe": "Im Supermarkt am Hauptbahnhof gestern Abend.",
+    "playerEn": "In the supermarket at the main station yesterday evening.",
+    "task": "Say in the supermarket at the main station yesterday evening."
+   },
+   {
+    "npcDe": "Wir stellen Ihnen eine Bescheinigung aus, damit Sie bei der Botschaft einen neuen Reisepass beantragen können.",
+    "npcEn": "We will issue you a certificate so that you can apply for a new passport at the embassy.",
+    "playerDe": "Brauche ich auch eine Kopie, weil ich Student in Potsdam bin und bald reisen muss?",
+    "playerEn": "Do I also need a copy because I am a student in Potsdam and must travel soon?",
+    "task": "Ask if you also need a copy, as a student who must travel soon."
+   },
+   {
+    "npcDe": "Haben Sie Ihren Aufenthaltstitel dabei?",
+    "npcEn": "Do you have your residence permit with you?",
+    "playerDe": "Ja, hier ist mein Aufenthaltstitel, aber mein Reisepass war in meiner Jackentasche und ist weg.",
+    "playerEn": "Yes, here is my residence permit, but my passport was in my jacket pocket and is gone.",
+    "task": "Show your residence permit and say your passport was in your jacket pocket."
+   },
+   {
+    "npcDe": "Unterschreiben Sie bitte hier, weil wir die Anzeige nur mit Ihrer Unterschrift an die Botschaft schicken können.",
+    "npcEn": "Please sign here because we can only send the report to the embassy with your signature.",
+    "playerDe": "Bekomme ich eine Kopie für die Botschaft?",
+    "playerEn": "Will I get a copy for the embassy?",
+    "task": "Ask if you will get a copy for the embassy."
+   },
+   {
+    "npcDe": "Ja, hier ist Ihre Kopie.",
+    "npcEn": "Yes, here is your copy.",
+    "playerDe": "Vielen Dank, ich rufe heute noch die indische Botschaft an.",
+    "playerEn": "Thank you very much, I will call the Indian embassy today.",
+    "task": "Thank him and say you will call the Indian embassy today."
+   }
+  ]
+ },
+ {
+  "id": "P-police-c2",
+  "npc": "Police officer",
+  "avatar": "🚓",
+  "thing": "das Fahrrad",
+  "time": "um acht Uhr",
+  "price": "fünfzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Morgen, erzählen Sie bitte genau, was passiert ist, weil wir alle Details für die Anzeige brauchen.",
+    "npcEn": "Good morning, please tell me exactly what happened because we need all the details for the report.",
+    "playerDe": "Mein Fahrrad wurde heute Nacht gestohlen, obwohl es vor meinem Haus in Potsdam abgeschlossen war.",
+    "playerEn": "My bike was stolen last night, although it was locked in front of my house in Potsdam.",
+    "task": "Say your bike was stolen last night although it was locked outside your house."
+   },
+   {
+    "npcDe": "Welche Farbe hat das Fahrrad?",
+    "npcEn": "What colour is the bike?",
+    "playerDe": "Es ist schwarz mit roten Reifen.",
+    "playerEn": "It is black with red tyres.",
+    "task": "Say it is black with red tyres."
+   },
+   {
+    "npcDe": "Haben Sie die Rahmennummer oder ein Foto, damit wir das Fahrrad später eindeutig identifizieren können?",
+    "npcEn": "Do you have the frame number or a photo so that we can clearly identify the bike later?",
+    "playerDe": "Ich habe ein Foto auf meinem Handy, aber die Rahmennummer finde ich leider nicht mehr.",
+    "playerEn": "I have a photo on my phone, but unfortunately I can no longer find the frame number.",
+    "task": "Say you have a photo but cannot find the frame number."
+   },
+   {
+    "npcDe": "War das Schloss auch weg?",
+    "npcEn": "Was the lock gone too?",
+    "playerDe": "Ja, das Schloss lag kaputt auf dem Boden, als ich heute Morgen zur Arbeit wollte.",
+    "playerEn": "Yes, the lock was lying broken on the ground when I wanted to go to work this morning.",
+    "task": "Say the broken lock was on the ground this morning."
+   },
+   {
+    "npcDe": "Wir melden das Fahrrad als gestohlen, weil andere Polizeistationen es dann bei Kontrollen erkennen können.",
+    "npcEn": "We will report the bike as stolen because other police stations can then recognise it during checks.",
+    "playerDe": "Ich brauche es für meine Arbeit.",
+    "playerEn": "I need it for my work.",
+    "task": "Say you need it for your work."
+   },
+   {
+    "npcDe": "Wir melden uns, wenn wir es finden.",
+    "npcEn": "We will get in touch if we find it.",
+    "playerDe": "Danke, hier ist meine Handynummer für Rückfragen.",
+    "playerEn": "Thank you, here is my mobile number for any questions.",
+    "task": "Thank him and give your mobile number for questions."
+   }
+  ]
+ },
+ {
+  "id": "P-police-c3",
+  "npc": "Police officer",
+  "avatar": "👮‍♀️",
+  "thing": "die Geldbörse",
+  "time": "um elf Uhr",
+  "price": "vierzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, was kann ich für Sie tun, weil Sie etwas Wichtiges gefunden zu haben scheinen?",
+    "npcEn": "Hello, what can I do for you, as you seem to have found something important?",
+    "playerDe": "Ich habe diese Geldbörse im Bus gefunden, als ich von meiner Lieferung nach Hause gefahren bin.",
+    "playerEn": "I found this wallet on the bus when I was travelling home from my delivery.",
+    "task": "Say you found this wallet on the bus coming home from a delivery."
+   },
+   {
+    "npcDe": "War Geld in der Geldbörse?",
+    "npcEn": "Was there money in the wallet?",
+    "playerDe": "Ja, aber ich habe nichts genommen.",
+    "playerEn": "Yes, but I took nothing.",
+    "task": "Confirm there was money, but you took nothing."
+   },
+   {
+    "npcDe": "Wir prüfen den Ausweis in der Geldbörse, damit wir die Besitzerin schnell telefonisch erreichen können.",
+    "npcEn": "We will check the ID in the wallet so that we can reach the owner quickly by phone.",
+    "playerDe": "Hier ist mein Ausweis, falls Sie meine Daten für das Protokoll brauchen oder Fragen haben.",
+    "playerEn": "Here is my ID, in case you need my details for the record or have questions.",
+    "task": "Offer your ID in case she needs your details for the record."
+   },
+   {
+    "npcDe": "Möchten Sie eine Fundbescheinigung haben?",
+    "npcEn": "Would you like a found-property receipt?",
+    "playerDe": "Ja bitte, weil ich beweisen möchte, dass ich die Geldbörse ehrlich hier abgegeben habe.",
+    "playerEn": "Yes please, because I want to prove that I honestly handed in the wallet here.",
+    "task": "Ask for the receipt to prove you handed it in honestly."
+   },
+   {
+    "npcDe": "Die Besitzerin bekommt eine Nachricht von uns, weil ihre Adresse auf dem Ausweis in der Geldbörse steht.",
+    "npcEn": "The owner will get a message from us because her address is on the ID in the wallet.",
+    "playerDe": "Gut, hoffentlich meldet sie sich bald.",
+    "playerEn": "Good, hopefully she will get in touch soon.",
+    "task": "Say you hope she gets in touch soon."
+   },
+   {
+    "npcDe": "Vielen Dank für Ihre Ehrlichkeit heute.",
+    "npcEn": "Thank you very much for your honesty today.",
+    "playerDe": "Gern geschehen, ich hoffe, sie freut sich darüber.",
+    "playerEn": "You're welcome, I hope she is pleased about it.",
+    "task": "Say you're welcome and you hope she is pleased."
+   }
+  ]
+ },
+ {
+  "avatar": "👮",
+  "core": [
+   {
+    "npcDe": "Guten Abend, bitte erzählen Sie mir genau, wann der laute Lärm in Ihrem Haus begonnen hat.",
+    "npcEn": "Good evening, please tell me exactly when the loud noise in your building began.",
+    "playerDe": "Der Lärm hat gestern Abend um elf Uhr begonnen, weil die Nachbarn über mir sehr laut Musik gespielt haben.",
+    "playerEn": "The noise began yesterday evening at eleven o'clock because the neighbours above me played very loud music.",
+    "task": "Say when the noise began and why it was loud."
+   },
+   {
+    "npcDe": "Haben Sie schon mit den Nachbarn gesprochen?",
+    "npcEn": "Have you already spoken with the neighbours?",
+    "playerDe": "Ja, aber sie waren sehr unfreundlich.",
+    "playerEn": "Yes, but they were very unfriendly.",
+    "task": "Say yes, but they were unfriendly."
+   },
+   {
+    "npcDe": "Können Sie mir bitte die genaue Adresse und die Nummer Ihrer Wohnung sagen, damit wir alles richtig notieren können?",
+    "npcEn": "Can you please tell me the exact address and the number of your flat so that we can note everything correctly?",
+    "playerDe": "Ich wohne in Potsdam, und meine Wohnung ist im dritten Stock, weil ich dort seit Oktober studiere.",
+    "playerEn": "I live in Potsdam, and my flat is on the third floor because I have been studying there since October.",
+    "task": "Say where you live and on which floor your flat is."
+   },
+   {
+    "npcDe": "Wie lange dauert der Lärm schon?",
+    "npcEn": "How long has the noise been going on?",
+    "playerDe": "Der Lärm dauert schon drei Nächte, deshalb kann ich nicht gut schlafen und muss morgens früh aufstehen.",
+    "playerEn": "The noise has already lasted three nights, so I cannot sleep well and have to get up early in the morning.",
+    "task": "Say how long the noise has lasted and why it is a problem."
+   },
+   {
+    "npcDe": "Wir kommen heute Abend zu Ihrem Haus, wenn der Lärm wieder beginnt und Sie uns noch einmal anrufen.",
+    "npcEn": "We will come to your building this evening if the noise starts again and you call us once more.",
+    "playerDe": "Vielen Dank, das hilft mir sehr.",
+    "playerEn": "Thank you very much, that helps me a lot.",
+    "task": "Thank the officer and say that helps you."
+   },
+   {
+    "npcDe": "Bitte rufen Sie uns dann sofort an.",
+    "npcEn": "Please call us immediately then.",
+    "playerDe": "Das mache ich, vielen Dank und auf Wiedersehen.",
+    "playerEn": "I will do that, thank you very much and goodbye.",
+    "task": "Agree, thank the officer, and say goodbye."
+   }
+  ],
+  "id": "P-police-c4",
+  "intro": "",
+  "npc": "Police officer",
+  "outro": "",
+  "price": "zwanzig Euro",
+  "thing": "den Lärm im Haus",
+  "time": "um zehn Uhr"
+ },
+ {
+  "avatar": "👮",
+  "core": [
+   {
+    "npcDe": "Guten Morgen, bitte zeigen Sie mir Ihren Ausweis, damit ich Ihre Dokumente im Büro schnell finden kann.",
+    "npcEn": "Good morning, please show me your ID so that I can find your documents quickly in the office.",
+    "playerDe": "Hier ist mein Ausweis, und ich möchte meine Dokumente abholen, weil ich sie für die Universität brauche.",
+    "playerEn": "Here is my ID, and I would like to pick up my documents because I need them for the university.",
+    "task": "Show your ID and say you want to pick up your documents."
+   },
+   {
+    "npcDe": "Warten Sie bitte einen Moment hier.",
+    "npcEn": "Please wait a moment here.",
+    "playerDe": "Natürlich, ich warte gern hier.",
+    "playerEn": "Of course, I am happy to wait here.",
+    "task": "Agree to wait here."
+   },
+   {
+    "npcDe": "Ihre Dokumente sind hier, aber Sie müssen noch unterschreiben, bevor Sie sie mit nach Hause nehmen können.",
+    "npcEn": "Your documents are here, but you still have to sign before you can take them home with you.",
+    "playerDe": "Wo soll ich unterschreiben, damit alles richtig ist und ich keine Probleme mit den Dokumenten bekomme?",
+    "playerEn": "Where should I sign so that everything is correct and I do not get any problems with the documents?",
+    "task": "Ask where you should sign."
+   },
+   {
+    "npcDe": "Bitte unterschreiben Sie hier unten.",
+    "npcEn": "Please sign down here.",
+    "playerDe": "Ich unterschreibe hier, weil ich die Dokumente heute unbedingt für meinen MBA-Kurs brauche.",
+    "playerEn": "I will sign here because I absolutely need the documents today for my MBA course.",
+    "task": "Say you will sign because you need the documents for your MBA course."
+   },
+   {
+    "npcDe": "Prüfen Sie bitte alles genau, wenn Sie zu Hause sind, damit Sie fehlende Seiten sofort bei uns melden.",
+    "npcEn": "Please check everything carefully when you are at home so that you report missing pages to us immediately.",
+    "playerDe": "Ja, ich prüfe alles zu Hause.",
+    "playerEn": "Yes, I will check everything at home.",
+    "task": "Say you will check everything at home."
+   },
+   {
+    "npcDe": "Dann sind wir hier fertig.",
+    "npcEn": "Then we are finished here.",
+    "playerDe": "Vielen Dank für Ihre Hilfe heute.",
+    "playerEn": "Thank you very much for your help today.",
+    "task": "Thank the officer for the help."
+   }
+  ],
+  "id": "P-police-c5",
+  "intro": "",
+  "npc": "Police officer",
+  "outro": "",
+  "price": "zwanzig Euro",
+  "thing": "meine Dokumente",
+  "time": "um zehn Uhr"
+ },
+ {
+  "avatar": "👮",
+  "core": [
+   {
+    "npcDe": "Guten Abend, Ihre Nachbarn haben sich beschwert, weil gestern Nacht laute Musik aus Ihrer Wohnung gekommen ist.",
+    "npcEn": "Good evening, your neighbours have complained because loud music came from your flat last night.",
+    "playerDe": "Das tut mir leid, weil ich gestern mit Freunden gekocht habe und wir vielleicht zu laut waren.",
+    "playerEn": "I am sorry because I cooked with friends yesterday and we were perhaps too loud.",
+    "task": "Apologise and explain that you cooked with friends."
+   },
+   {
+    "npcDe": "War es eine große Party?",
+    "npcEn": "Was it a big party?",
+    "playerDe": "Nein, nur drei Freunde waren da.",
+    "playerEn": "No, only three friends were there.",
+    "task": "Say it was not a party, only three friends."
+   },
+   {
+    "npcDe": "Bitte seien Sie nach zehn Uhr leise, damit Ihre Nachbarn schlafen können und keine neue Beschwerde kommt.",
+    "npcEn": "Please be quiet after ten o'clock so that your neighbours can sleep and no new complaint comes.",
+    "playerDe": "Ich verstehe das gut, weil ich auch früh aufstehen muss und nachts meine Ruhe brauche.",
+    "playerEn": "I understand that well because I also have to get up early and need my peace at night.",
+    "task": "Say you understand and also need quiet at night."
+   },
+   {
+    "npcDe": "Verstehen Sie die Regeln hier?",
+    "npcEn": "Do you understand the rules here?",
+    "playerDe": "Ja, ich werde ab heute leiser sein, damit meine Nachbarn keine Probleme mehr mit mir haben.",
+    "playerEn": "Yes, I will be quieter from today so that my neighbours have no more problems with me.",
+    "task": "Promise to be quieter from today."
+   },
+   {
+    "npcDe": "Wenn es noch einmal laut wird, müssen wir wieder kommen und dann kann es eine Strafe geben.",
+    "npcEn": "If it gets loud once more, we will have to come again and then there can be a fine.",
+    "playerDe": "Das passiert nicht noch einmal.",
+    "playerEn": "That will not happen again.",
+    "task": "Say that will not happen again."
+   },
+   {
+    "npcDe": "Gut, dann schönen Abend noch.",
+    "npcEn": "Good, then have a nice evening.",
+    "playerDe": "Danke, Ihnen auch einen schönen Abend.",
+    "playerEn": "Thank you, have a nice evening too.",
+    "task": "Thank the officer and wish a nice evening."
+   }
+  ],
+  "id": "P-police-n1",
+  "intro": "",
+  "npc": "Police officer",
+  "outro": "",
+  "price": "zwanzig Euro",
+  "thing": "die Lärmbeschwerde",
+  "time": "um zehn Uhr"
+ },
+ {
+  "avatar": "👮",
+  "core": [
+   {
+    "npcDe": "Guten Tag, bitte erzählen Sie mir genau, was Sie gestern Abend auf der Straße gesehen haben.",
+    "npcEn": "Good day, please tell me exactly what you saw yesterday evening on the street.",
+    "playerDe": "Ich habe einen Unfall gesehen, als ich mit dem Fahrrad von meiner Arbeit nach Hause gefahren bin.",
+    "playerEn": "I saw an accident when I was cycling home from my work.",
+    "task": "Say you saw an accident while cycling home from work."
+   },
+   {
+    "npcDe": "Welche Farbe hatte das Auto?",
+    "npcEn": "What colour was the car?",
+    "playerDe": "Das Auto war blau und klein.",
+    "playerEn": "The car was blue and small.",
+    "task": "Say the car was blue and small."
+   },
+   {
+    "npcDe": "Können Sie sich erinnern, wohin das Auto gefahren ist, nachdem es das andere Auto berührt hat?",
+    "npcEn": "Can you remember where the car drove after it touched the other car?",
+    "playerDe": "Das Auto ist schnell nach links gefahren, weil der Fahrer nicht anhalten wollte.",
+    "playerEn": "The car drove quickly to the left because the driver did not want to stop.",
+    "task": "Say the car drove left quickly and did not stop."
+   },
+   {
+    "npcDe": "Haben Sie das Kennzeichen gesehen?",
+    "npcEn": "Did you see the number plate?",
+    "playerDe": "Leider nicht, weil alles sehr schnell passiert ist und es schon dunkel auf der Straße war.",
+    "playerEn": "Unfortunately not, because everything happened very quickly and it was already dark on the street.",
+    "task": "Say you did not see it because it was fast and dark."
+   },
+   {
+    "npcDe": "Bitte lesen Sie Ihre Aussage noch einmal, damit wir sicher sind, dass alles richtig geschrieben ist.",
+    "npcEn": "Please read your statement once more so that we are sure that everything is written correctly.",
+    "playerDe": "Ja, alles ist richtig so.",
+    "playerEn": "Yes, everything is correct like that.",
+    "task": "Confirm everything is correct."
+   },
+   {
+    "npcDe": "Bitte unterschreiben Sie die Aussage hier.",
+    "npcEn": "Please sign the statement here.",
+    "playerDe": "Gern, hier ist meine Unterschrift.",
+    "playerEn": "Gladly, here is my signature.",
+    "task": "Agree and give your signature."
+   }
+  ],
+  "id": "P-police-n2",
+  "intro": "",
+  "npc": "Police officer",
+  "outro": "",
+  "price": "zwanzig Euro",
+  "thing": "die Zeugenaussage",
+  "time": "um zehn Uhr"
+ },
+ {
+  "avatar": "👮",
+  "core": [
+   {
+    "npcDe": "Guten Tag, bitte erzählen Sie mir, wo Sie dieses Handy gefunden haben und wann das genau war.",
+    "npcEn": "Good day, please tell me where you found this phone and when that exactly was.",
+    "playerDe": "Ich habe das Handy im Park gefunden, als ich heute Morgen mit dem Fahrrad zur Universität gefahren bin.",
+    "playerEn": "I found the phone in the park when I cycled to the university this morning.",
+    "task": "Say where and when you found the phone."
+   },
+   {
+    "npcDe": "War das Handy noch an?",
+    "npcEn": "Was the phone still on?",
+    "playerDe": "Ja, aber der Bildschirm war kaputt.",
+    "playerEn": "Yes, but the screen was broken.",
+    "task": "Say yes, but the screen was broken."
+   },
+   {
+    "npcDe": "Wir suchen jetzt den Besitzer, damit er sein Handy bald wieder zurückbekommen kann.",
+    "npcEn": "We are now looking for the owner so that he can get his phone back soon.",
+    "playerDe": "Ich hoffe, dass der Besitzer es bald findet, weil ein neues Handy sehr teuer ist.",
+    "playerEn": "I hope that the owner finds it soon because a new phone is very expensive.",
+    "task": "Say you hope the owner gets it back soon."
+   },
+   {
+    "npcDe": "Möchten Sie eine Bestätigung dafür?",
+    "npcEn": "Would you like a confirmation for that?",
+    "playerDe": "Ja bitte, damit ich zeigen kann, dass ich das Handy heute bei Ihnen abgegeben habe.",
+    "playerEn": "Yes please, so that I can show that I handed in the phone to you today.",
+    "task": "Ask for a confirmation that you handed in the phone."
+   },
+   {
+    "npcDe": "Wenn sich niemand meldet, rufen wir Sie an, damit Sie wissen, was mit dem Handy passiert.",
+    "npcEn": "If nobody gets in touch, we will call you so that you know what happens with the phone.",
+    "playerDe": "Gut, meine Nummer steht hier.",
+    "playerEn": "Good, my number is written here.",
+    "task": "Say your number is written here."
+   },
+   {
+    "npcDe": "Vielen Dank für Ihre Ehrlichkeit.",
+    "npcEn": "Thank you very much for your honesty.",
+    "playerDe": "Sehr gern, auf Wiedersehen und schönen Tag.",
+    "playerEn": "With pleasure, goodbye and have a nice day.",
+    "task": "Respond politely and say goodbye."
+   }
+  ],
+  "id": "P-police-n3",
+  "intro": "",
+  "npc": "Police officer",
+  "outro": "",
+  "price": "zwanzig Euro",
+  "thing": "das gefundene Handy",
+  "time": "um zehn Uhr"
+ }
+]

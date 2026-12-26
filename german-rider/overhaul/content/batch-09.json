@@ -1,0 +1,1082 @@
+[
+ {
+  "avatar": "🏛️",
+  "core": [
+   {
+    "npcDe": "Guten Morgen, Ihr Termin ist heute, aber Ihre Aufenthaltserlaubnis ist seit gestern leider schon abgelaufen.",
+    "npcEn": "Good morning, your appointment is today, but unfortunately your residence permit already expired yesterday.",
+    "playerDe": "Ich weiß, deshalb brauche ich dringend eine Verlängerung, weil ich sonst nicht weiter studieren darf.",
+    "playerEn": "I know, that is why I urgently need an extension, because otherwise I am not allowed to continue studying.",
+    "task": "Say you urgently need an extension so you can keep studying."
+   },
+   {
+    "npcDe": "Haben Sie alle Unterlagen dabei?",
+    "npcEn": "Do you have all the documents with you?",
+    "playerDe": "Ja, hier sind Pass und Immatrikulation.",
+    "playerEn": "Yes, here are my passport and enrolment certificate.",
+    "task": "Confirm and hand over your passport and enrolment certificate."
+   },
+   {
+    "npcDe": "Die Krankenversicherung fehlt noch, und ohne einen gültigen Nachweis kann ich den Antrag heute nicht bearbeiten.",
+    "npcEn": "The health insurance is still missing, and without valid proof I cannot process the application today.",
+    "playerDe": "Ich kann den Nachweis sofort per E-Mail schicken, weil meine Versicherung ihn gestern geschickt hat.",
+    "playerEn": "I can send the proof by email immediately, because my insurance sent it to me yesterday.",
+    "task": "Offer to email the insurance proof right away."
+   },
+   {
+    "npcDe": "Gut, dann drucke ich ihn aus.",
+    "npcEn": "Good, then I will print it out.",
+    "playerDe": "Vielen Dank, denn ohne Erlaubnis kann ich auch meine Arbeit als Lieferfahrer nicht machen.",
+    "playerEn": "Thank you very much, because without a permit I also cannot do my work as a delivery rider.",
+    "task": "Thank the clerk and mention your delivery rider job."
+   },
+   {
+    "npcDe": "Sie bekommen jetzt eine Fiktionsbescheinigung, damit Sie legal hier bleiben können, bis die Karte fertig ist.",
+    "npcEn": "You will now receive a temporary residence certificate so that you can stay here legally until the card is ready.",
+    "playerDe": "Wie lange ist sie gültig?",
+    "playerEn": "How long is it valid?",
+    "task": "Ask how long the certificate is valid."
+   },
+   {
+    "npcDe": "Drei Monate, alles Gute!",
+    "npcEn": "Three months, all the best!",
+    "playerDe": "Vielen Dank für Ihre schnelle Hilfe!",
+    "playerEn": "Thank you very much for your quick help!",
+    "task": "Thank the clerk for the quick help."
+   }
+  ],
+  "id": "P-auslaenderbehoerde-w1",
+  "intro": "",
+  "npc": "Clerk",
+  "outro": "",
+  "price": "dreiundneunzig Euro",
+  "thing": "die Verlängerung meiner Aufenthaltserlaubnis",
+  "time": "um acht Uhr"
+ },
+ {
+  "avatar": "⚖️",
+  "core": [
+   {
+    "npcDe": "Ihr Antrag wurde leider abgelehnt, weil Ihr Sperrkonto im letzten Monat nicht genug Geld hatte.",
+    "npcEn": "Unfortunately, your application was rejected because your blocked account did not have enough money last month.",
+    "playerDe": "Das stimmt nicht mehr, weil meine Eltern gestern zusätzliches Geld auf das Konto überwiesen haben.",
+    "playerEn": "That is no longer true, because my parents transferred additional money to the account yesterday.",
+    "task": "Explain that your parents have now transferred more money."
+   },
+   {
+    "npcDe": "Wollen Sie Widerspruch einlegen?",
+    "npcEn": "Do you want to file an appeal?",
+    "playerDe": "Ja, bitte, noch heute.",
+    "playerEn": "Yes, please, today still.",
+    "task": "Say yes, you want to appeal today."
+   },
+   {
+    "npcDe": "Für den Widerspruch brauchen Sie eine schriftliche Begründung und alle neuen Kontoauszüge, sonst ist er ungültig.",
+    "npcEn": "For the appeal you need a written explanation and all the new bank statements, otherwise it is invalid.",
+    "playerDe": "Ich habe die Begründung schon geschrieben, weil ich die Ablehnung gestern per Post bekommen habe.",
+    "playerEn": "I have already written the explanation, because I received the rejection by post yesterday.",
+    "task": "Say you have already written the explanation."
+   },
+   {
+    "npcDe": "Ich stemple die Kopie für Sie.",
+    "npcEn": "I will stamp the copy for you.",
+    "playerDe": "Können Sie mir bitte bestätigen, dass mein Aufenthalt während der Prüfung legal bleibt?",
+    "playerEn": "Can you please confirm to me that my stay remains legal during the review?",
+    "task": "Ask for confirmation that your stay stays legal during the review."
+   },
+   {
+    "npcDe": "Ja, mit dieser Bestätigung dürfen Sie bleiben und arbeiten, bis wir über den Widerspruch entschieden haben.",
+    "npcEn": "Yes, with this confirmation you may stay and work until we have decided on the appeal.",
+    "playerDe": "Wann bekomme ich eine Antwort?",
+    "playerEn": "When will I get an answer?",
+    "task": "Ask when you will receive an answer."
+   },
+   {
+    "npcDe": "In vier Wochen ungefähr.",
+    "npcEn": "In about four weeks.",
+    "playerDe": "Vielen Dank, das beruhigt mich sehr.",
+    "playerEn": "Thank you very much, that reassures me a lot.",
+    "task": "Thank the clerk and say you feel reassured."
+   }
+  ],
+  "id": "P-auslaenderbehoerde-w2",
+  "intro": "",
+  "npc": "Clerk",
+  "outro": "",
+  "price": "fünfzig Euro",
+  "thing": "den Widerspruch gegen die Ablehnung",
+  "time": "um elf Uhr"
+ },
+ {
+  "avatar": "🎓",
+  "core": [
+   {
+    "npcDe": "Willkommen an der Universität Potsdam, für die Immatrikulation brauche ich zuerst Ihren Zulassungsbescheid und Ihren Pass.",
+    "npcEn": "Welcome to the University of Potsdam; for enrolment I first need your admission letter and your passport.",
+    "playerDe": "Hier sind beide Dokumente, weil ich mich heute für den MBA einschreiben möchte.",
+    "playerEn": "Here are both documents, because I would like to enrol in the MBA today.",
+    "task": "Hand over both documents and say you want to enrol in the MBA."
+   },
+   {
+    "npcDe": "Haben Sie den Semesterbeitrag bezahlt?",
+    "npcEn": "Have you paid the semester fee?",
+    "playerDe": "Ja, gestern per Überweisung.",
+    "playerEn": "Yes, yesterday by bank transfer.",
+    "task": "Confirm you paid yesterday by bank transfer."
+   },
+   {
+    "npcDe": "Die Überweisung sehe ich noch nicht, deshalb kann ich Ihre Chipkarte heute leider nicht aktivieren.",
+    "npcEn": "I cannot see the transfer yet, so unfortunately I cannot activate your chip card today.",
+    "playerDe": "Ich zeige Ihnen die Bestätigung meiner Bank, damit Sie sehen, dass ich bezahlt habe.",
+    "playerEn": "I will show you my bank's confirmation so that you can see that I have paid.",
+    "task": "Offer to show your bank confirmation as proof of payment."
+   },
+   {
+    "npcDe": "Danke, das reicht mir.",
+    "npcEn": "Thank you, that is enough for me.",
+    "playerDe": "Wann bekomme ich meine Zugangsdaten für das Online-Portal und für meine universitäre E-Mail-Adresse?",
+    "playerEn": "When will I get my login details for the online portal and for my university email address?",
+    "task": "Ask when you will get your portal and email login details."
+   },
+   {
+    "npcDe": "Sie erhalten alles per E-Mail, sobald die Zahlung im System ist, normalerweise spätestens morgen früh.",
+    "npcEn": "You will receive everything by email as soon as the payment is in the system, normally by tomorrow morning at the latest.",
+    "playerDe": "Kann ich schon Kurse wählen?",
+    "playerEn": "Can I already choose courses?",
+    "task": "Ask whether you can already choose courses."
+   },
+   {
+    "npcDe": "Ja, ab morgen online.",
+    "npcEn": "Yes, online from tomorrow.",
+    "playerDe": "Das ist toll, danke schön!",
+    "playerEn": "That is great, thank you!",
+    "task": "Say that is great and thank the secretary."
+   }
+  ],
+  "id": "P-university-c1",
+  "intro": "",
+  "npc": "Secretary",
+  "outro": "",
+  "price": "dreihundert Euro",
+  "thing": "die Immatrikulationsbescheinigung",
+  "time": "um neun Uhr"
+ },
+ {
+  "avatar": "📝",
+  "core": [
+   {
+    "npcDe": "Die Anmeldung für die Marketingprüfung schließt am Freitag, deshalb sollten Sie sich heute noch registrieren.",
+    "npcEn": "Registration for the marketing exam closes on Friday, so you should register today.",
+    "playerDe": "Ich möchte mich anmelden, weil ich die Prüfung in diesem Semester unbedingt schreiben will.",
+    "playerEn": "I would like to register, because I definitely want to take the exam this semester.",
+    "task": "Say you want to register for the exam this semester."
+   },
+   {
+    "npcDe": "Kennen Sie Ihre Matrikelnummer?",
+    "npcEn": "Do you know your student ID number?",
+    "playerDe": "Ja, sie steht hier.",
+    "playerEn": "Yes, it is written here.",
+    "task": "Confirm your student ID number is written here."
+   },
+   {
+    "npcDe": "Das System zeigt einen Fehler, weil Sie für diesen Kurs noch nicht offiziell eingeschrieben sind.",
+    "npcEn": "The system is showing an error because you are not yet officially enrolled in this course.",
+    "playerDe": "Der Professor hat mich letzte Woche zugelassen, aber vielleicht fehlt noch seine Unterschrift im System.",
+    "playerEn": "The professor admitted me last week, but perhaps his signature is still missing in the system.",
+    "task": "Explain the professor admitted you but his signature may be missing."
+   },
+   {
+    "npcDe": "Ich trage Sie manuell ein.",
+    "npcEn": "I will enter you manually.",
+    "playerDe": "Könnten Sie mir bitte eine Bestätigung geben, damit ich sicher bin, dass alles funktioniert hat?",
+    "playerEn": "Could you please give me a confirmation so that I can be sure everything worked?",
+    "task": "Ask for a confirmation that the registration worked."
+   },
+   {
+    "npcDe": "Hier ist Ihre Bestätigung, und die Prüfung findet am zwanzigsten Februar um zehn Uhr statt.",
+    "npcEn": "Here is your confirmation, and the exam takes place on 20 February at ten o'clock.",
+    "playerDe": "Wo ist der Prüfungsraum?",
+    "playerEn": "Where is the exam room?",
+    "task": "Ask where the exam room is."
+   },
+   {
+    "npcDe": "Im Hauptgebäude, Raum zweihundert.",
+    "npcEn": "In the main building, room two hundred.",
+    "playerDe": "Vielen Dank, ich komme pünktlich.",
+    "playerEn": "Thank you very much, I will arrive on time.",
+    "task": "Thank the secretary and promise to arrive on time."
+   }
+  ],
+  "id": "P-university-c2",
+  "intro": "",
+  "npc": "Secretary",
+  "outro": "",
+  "price": "zehn Euro",
+  "thing": "die Prüfungsanmeldung",
+  "time": "um vierzehn Uhr"
+ },
+ {
+  "avatar": "📚",
+  "core": [
+   {
+    "npcDe": "Guten Tag, setzen Sie sich bitte, und erzählen Sie mir, worüber Sie heute sprechen möchten.",
+    "npcEn": "Hello, please sit down and tell me what you would like to talk about today.",
+    "playerDe": "Ich habe Fragen zu meiner Hausarbeit, weil ich das Thema Marketingstrategie noch nicht ganz verstehe.",
+    "playerEn": "I have questions about my term paper, because I do not yet fully understand the topic of marketing strategy.",
+    "task": "Say you have questions about your term paper on marketing strategy."
+   },
+   {
+    "npcDe": "Was genau ist unklar?",
+    "npcEn": "What exactly is unclear?",
+    "playerDe": "Die Gliederung und die Quellen.",
+    "playerEn": "The structure and the sources.",
+    "task": "Say the structure and the sources are unclear."
+   },
+   {
+    "npcDe": "Ihre Gliederung ist zu breit, deshalb müssen Sie ein engeres Thema wählen, bevor Sie schreiben.",
+    "npcEn": "Your structure is too broad, so you must choose a narrower topic before you write.",
+    "playerDe": "Könnte ich über Netflix schreiben, weil wir dieses Beispiel schon im Seminar ausführlich besprochen haben?",
+    "playerEn": "Could I write about Netflix, because we already discussed this example in detail in the seminar?",
+    "task": "Ask whether you can write about Netflix as discussed in the seminar."
+   },
+   {
+    "npcDe": "Ja, das passt gut.",
+    "npcEn": "Yes, that fits well.",
+    "playerDe": "Wie viele wissenschaftliche Quellen brauche ich mindestens, damit meine Arbeit den Anforderungen der Universität entspricht?",
+    "playerEn": "How many academic sources do I need at minimum so that my paper meets the university's requirements?",
+    "task": "Ask how many academic sources you need at minimum."
+   },
+   {
+    "npcDe": "Mindestens zehn Quellen sind nötig, und Sie sollten nur neue Artikel aus anerkannten Fachzeitschriften verwenden.",
+    "npcEn": "At least ten sources are necessary, and you should only use recent articles from recognised academic journals.",
+    "playerDe": "Bis wann muss ich abgeben?",
+    "playerEn": "By when do I have to submit it?",
+    "task": "Ask by when you have to submit the paper."
+   },
+   {
+    "npcDe": "Bis zum ersten März.",
+    "npcEn": "By 1 March.",
+    "playerDe": "Danke, ich fange heute Abend an.",
+    "playerEn": "Thank you, I will start this evening.",
+    "task": "Thank the professor and say you will start this evening."
+   }
+  ],
+  "id": "P-university-c3",
+  "intro": "",
+  "npc": "Professor",
+  "outro": "",
+  "price": "null Euro",
+  "thing": "meine Hausarbeit",
+  "time": "um sechzehn Uhr"
+ },
+ {
+  "avatar": "🎓",
+  "core": [
+   {
+    "npcDe": "Guten Morgen, Kuldeep, Ihr Semesterticket ist ab heute gültig, aber Ihre Mensa-Karte funktioniert noch nicht im System.",
+    "npcEn": "Good morning, Kuldeep, your semester ticket is valid from today, but your canteen card is not working in the system yet.",
+    "playerDe": "Guten Morgen, ich brauche das Ticket, weil ich jeden Tag mit dem Bus zur Universität fahre.",
+    "playerEn": "Good morning, I need the ticket because I travel to the university by bus every day.",
+    "task": "Say you need the ticket because you take the bus to university daily."
+   },
+   {
+    "npcDe": "Haben Sie Ihren Studentenausweis dabei?",
+    "npcEn": "Do you have your student ID with you?",
+    "playerDe": "Ja, hier ist mein Ausweis.",
+    "playerEn": "Yes, here is my ID.",
+    "task": "Say yes and hand over your ID."
+   },
+   {
+    "npcDe": "Die Mensa-Karte ist leer, weil Ihr Geld erst morgen auf dem Konto ankommt und heute nicht gebucht wird.",
+    "npcEn": "The canteen card is empty because your money will only arrive in the account tomorrow and will not be credited today.",
+    "playerDe": "Das ist schwierig, weil ich heute Mittag in der Mensa essen möchte und kein Bargeld habe.",
+    "playerEn": "That is difficult because I want to eat in the canteen at midday today and have no cash.",
+    "task": "Explain that you want lunch in the canteen today but have no cash."
+   },
+   {
+    "npcDe": "Sie können bar an der Kasse zahlen.",
+    "npcEn": "You can pay in cash at the till.",
+    "playerDe": "Gut, dann zahle ich heute bar, damit ich nicht hungrig in den Kurs gehen muss.",
+    "playerEn": "Good, then I will pay in cash today so that I do not have to go to class hungry.",
+    "task": "Say you will pay cash today so you do not go to class hungry."
+   },
+   {
+    "npcDe": "Wenn die Karte morgen noch nicht geht, kommen Sie bitte wieder hierher, damit wir sie neu aktivieren können.",
+    "npcEn": "If the card still does not work tomorrow, please come back here so that we can activate it again.",
+    "playerDe": "Verstanden, vielen Dank für Ihre Hilfe.",
+    "playerEn": "Understood, thank you very much for your help.",
+    "task": "Confirm you understand and thank the clerk."
+   },
+   {
+    "npcDe": "Gern geschehen, viel Erfolg im Semester!",
+    "npcEn": "You are welcome, good luck in the semester!",
+    "playerDe": "Danke, auf Wiedersehen und einen schönen Tag!",
+    "playerEn": "Thanks, goodbye and have a nice day!",
+    "task": "Say goodbye and wish the clerk a nice day."
+   }
+  ],
+  "id": "P-university-c4",
+  "intro": "",
+  "npc": "Student Office Clerk",
+  "outro": "",
+  "price": "zweihundert Euro",
+  "thing": "einen neuen Mensa-Ausweis",
+  "time": "um neun Uhr"
+ },
+ {
+  "avatar": "📚",
+  "core": [
+   {
+    "npcDe": "Guten Tag, Sie möchten den Kurs wechseln, aber der neue Kurs beginnt schon nächste Woche am Montagmorgen.",
+    "npcEn": "Hello, you want to change courses, but the new course already begins next week on Monday morning.",
+    "playerDe": "Ja, ich möchte wechseln, weil der alte Kurs zeitlich mit meiner Arbeit als Lieferfahrer kollidiert.",
+    "playerEn": "Yes, I want to change because the old course clashes in timing with my work as a delivery rider.",
+    "task": "Say you want to change because the old course clashes with your rider job."
+   },
+   {
+    "npcDe": "Welchen Kurs möchten Sie stattdessen besuchen?",
+    "npcEn": "Which course would you like to attend instead?",
+    "playerDe": "Ich möchte den Marketingkurs am Dienstag.",
+    "playerEn": "I would like the marketing course on Tuesday.",
+    "task": "Name the Tuesday marketing course."
+   },
+   {
+    "npcDe": "Der Marketingkurs ist leider voll, weil sich schon vierzig Studierende angemeldet haben und keine Plätze frei sind.",
+    "npcEn": "Unfortunately the marketing course is full because forty students have already registered and no places are free.",
+    "playerDe": "Gibt es eine Warteliste, auf die ich mich setzen lassen kann, falls jemand den Kurs verlässt?",
+    "playerEn": "Is there a waiting list I can put myself on in case someone leaves the course?",
+    "task": "Ask about a waiting list in case someone drops out."
+   },
+   {
+    "npcDe": "Ja, die Warteliste ist noch offen.",
+    "npcEn": "Yes, the waiting list is still open.",
+    "playerDe": "Bitte setzen Sie mich darauf, weil ich den Kurs für mein MBA-Studium wirklich brauche.",
+    "playerEn": "Please put me on it because I really need the course for my MBA studies.",
+    "task": "Ask to be put on the list because you need the course for your MBA."
+   },
+   {
+    "npcDe": "Wenn ein Platz frei wird, schicken wir Ihnen sofort eine E-Mail, damit Sie sich schnell anmelden können.",
+    "npcEn": "If a place becomes free, we will send you an email immediately so that you can register quickly.",
+    "playerDe": "Perfekt, ich prüfe meine E-Mails täglich.",
+    "playerEn": "Perfect, I check my emails every day.",
+    "task": "Say you check your emails daily."
+   },
+   {
+    "npcDe": "Alles Gute für Ihr Studium!",
+    "npcEn": "All the best for your studies!",
+    "playerDe": "Vielen Dank, bis bald!",
+    "playerEn": "Thank you very much, see you soon!",
+    "task": "Thank the adviser and say see you soon."
+   }
+  ],
+  "id": "P-university-c5",
+  "intro": "",
+  "npc": "Course Adviser",
+  "outro": "",
+  "price": "fünfzehn Euro",
+  "thing": "einen anderen Kurs",
+  "time": "um elf Uhr"
+ },
+ {
+  "avatar": "⚖️",
+  "core": [
+   {
+    "npcDe": "Guten Tag, wir müssen heute über Ihre Hausarbeit sprechen, weil mehrere Abschnitte ohne Quellenangabe aus dem Internet stammen.",
+    "npcEn": "Hello, we must talk about your term paper today because several sections come from the internet without a source reference.",
+    "playerDe": "Ich verstehe das Problem und möchte ehrlich erklären, wie dieser Fehler in meiner Arbeit passiert ist.",
+    "playerEn": "I understand the problem and would like to explain honestly how this mistake happened in my paper.",
+    "task": "Say you understand and want to explain honestly how the mistake happened."
+   },
+   {
+    "npcDe": "Haben Sie den Text selbst geschrieben?",
+    "npcEn": "Did you write the text yourself?",
+    "playerDe": "Ja, aber ich habe Quellen vergessen.",
+    "playerEn": "Yes, but I forgot sources.",
+    "task": "Admit you forgot to cite sources."
+   },
+   {
+    "npcDe": "Das Komitee findet drei lange Absätze, die fast wörtlich aus einer Website kopiert wurden, ohne dass Sie sie zitiert haben.",
+    "npcEn": "The committee finds three long paragraphs that were copied almost word for word from a website without you citing them.",
+    "playerDe": "Ich habe meine Notizen falsch sortiert, sodass fremde Sätze später wie meine eigenen Gedanken aussahen.",
+    "playerEn": "I sorted my notes incorrectly, so that other people's sentences later looked like my own thoughts.",
+    "task": "Explain that badly sorted notes made others' sentences look like your own."
+   },
+   {
+    "npcDe": "Können Sie das schriftlich erklären?",
+    "npcEn": "Can you explain that in writing?",
+    "playerDe": "Ja, ich schreibe heute eine Erklärung, in der ich jeden Fehler offen und genau beschreibe.",
+    "playerEn": "Yes, I will write a statement today in which I describe every mistake openly and precisely.",
+    "task": "Promise a written statement describing every mistake openly."
+   },
+   {
+    "npcDe": "Wenn Ihre Erklärung ehrlich ist, kann das Komitee eine mildere Strafe beschließen, obwohl der Verstoß ernst bleibt.",
+    "npcEn": "If your statement is honest, the committee can decide on a milder penalty, although the offence remains serious.",
+    "playerDe": "Ich akzeptiere die Konsequenzen und lerne daraus.",
+    "playerEn": "I accept the consequences and will learn from it.",
+    "task": "Say you accept the consequences and will learn from it."
+   },
+   {
+    "npcDe": "Reichen Sie die Erklärung bis Freitag ein.",
+    "npcEn": "Submit the statement by Friday.",
+    "playerDe": "Das mache ich, vielen Dank für das Gespräch.",
+    "playerEn": "I will do that, thank you very much for the conversation.",
+    "task": "Confirm you will submit it and thank the officer."
+   }
+  ],
+  "id": "P-university-n1",
+  "intro": "",
+  "npc": "Examination Officer",
+  "outro": "",
+  "price": "null Euro",
+  "thing": "eine schriftliche Erklärung",
+  "time": "um vierzehn Uhr"
+ },
+ {
+  "avatar": "📖",
+  "core": [
+   {
+    "npcDe": "Guten Tag, ich habe Ihr Exposé gelesen und finde Ihr Thema über Lieferdienste in Potsdam sehr interessant.",
+    "npcEn": "Hello, I have read your exposé and find your topic about delivery services in Potsdam very interesting.",
+    "playerDe": "Vielen Dank, ich möchte über faire Arbeitsbedingungen schreiben, weil ich selbst als Lieferfahrer in Berlin arbeite.",
+    "playerEn": "Thank you very much, I want to write about fair working conditions because I work as a delivery rider in Berlin myself.",
+    "task": "Say you want to write about fair working conditions because you are a rider."
+   },
+   {
+    "npcDe": "Haben Sie schon eine Forschungsfrage formuliert?",
+    "npcEn": "Have you already formulated a research question?",
+    "playerDe": "Ja, sie steht auf Seite zwei.",
+    "playerEn": "Yes, it is on page two.",
+    "task": "Say your research question is on page two."
+   },
+   {
+    "npcDe": "Ich betreue dieses Semester schon acht Arbeiten, deshalb kann ich Ihre Arbeit nur übernehmen, wenn Sie früh beginnen.",
+    "npcEn": "I am already supervising eight theses this semester, so I can only take on your thesis if you start early.",
+    "playerDe": "Ich kann nächste Woche beginnen, weil ich meine Kurse und Schichten bereits gut geplant habe.",
+    "playerEn": "I can start next week because I have already planned my courses and shifts well.",
+    "task": "Say you can start next week because your courses and shifts are planned."
+   },
+   {
+    "npcDe": "Wie viele Seiten planen Sie ungefähr?",
+    "npcEn": "Roughly how many pages are you planning?",
+    "playerDe": "Etwa sechzig Seiten, damit ich Theorie, Interviews und meine eigenen Erfahrungen ausführlich verbinden kann.",
+    "playerEn": "About sixty pages, so that I can connect theory, interviews and my own experiences in detail.",
+    "task": "Say about sixty pages to connect theory, interviews and your experience."
+   },
+   {
+    "npcDe": "Wenn Sie mir bis Montag einen Zeitplan schicken, entscheide ich danach endgültig über die Betreuung Ihrer Arbeit.",
+    "npcEn": "If you send me a timetable by Monday, I will then make a final decision about supervising your thesis.",
+    "playerDe": "Den Zeitplan schicke ich am Sonntag.",
+    "playerEn": "I will send the timetable on Sunday.",
+    "task": "Promise to send the timetable on Sunday."
+   },
+   {
+    "npcDe": "Gut, dann hören wir uns Montag.",
+    "npcEn": "Good, then we will talk on Monday.",
+    "playerDe": "Vielen Dank für Ihre Zeit, auf Wiedersehen!",
+    "playerEn": "Thank you very much for your time, goodbye!",
+    "task": "Thank the professor for their time and say goodbye."
+   }
+  ],
+  "id": "P-university-n2",
+  "intro": "",
+  "npc": "Professor",
+  "outro": "",
+  "price": "fünfzig Euro",
+  "thing": "einen Betreuer für meine Masterarbeit",
+  "time": "um sechzehn Uhr"
+ },
+ {
+  "avatar": "🌍",
+  "core": [
+   {
+    "npcDe": "Guten Tag, ein Semester im Ausland ist möglich, aber Sie müssen sich bis Ende Januar vollständig bewerben.",
+    "npcEn": "Hello, a semester abroad is possible, but you must apply in full by the end of January.",
+    "playerDe": "Ich interessiere mich für ein Semester in den Niederlanden, weil dort viele Kurse auf Englisch stattfinden.",
+    "playerEn": "I am interested in a semester in the Netherlands because many courses there take place in English.",
+    "task": "Say you want the Netherlands because many courses are in English."
+   },
+   {
+    "npcDe": "Sprechen Sie schon etwas Niederländisch?",
+    "npcEn": "Do you already speak some Dutch?",
+    "playerDe": "Nein, aber ich lerne schnell Sprachen.",
+    "playerEn": "No, but I learn languages quickly.",
+    "task": "Say no, but that you learn languages quickly."
+   },
+   {
+    "npcDe": "Ihr Visum könnte schwierig werden, weil Sie als indischer Student für manche Länder zusätzliche Dokumente und Nachweise brauchen.",
+    "npcEn": "Your visa could become difficult because, as an Indian student, you need additional documents and proof for some countries.",
+    "playerDe": "Welche Dokumente brauche ich genau, damit ich die Fristen nicht verpasse und alles rechtzeitig einreiche?",
+    "playerEn": "Which documents do I need exactly, so that I do not miss the deadlines and submit everything on time?",
+    "task": "Ask exactly which documents you need to meet the deadlines."
+   },
+   {
+    "npcDe": "Zuerst brauchen Sie eine gültige Krankenversicherung.",
+    "npcEn": "First you need valid health insurance.",
+    "playerDe": "Meine Versicherung gilt in Europa, aber ich prüfe heute noch, ob sie auch dort ausreicht.",
+    "playerEn": "My insurance is valid in Europe, but I will check today whether it is also sufficient there.",
+    "task": "Say your insurance covers Europe but you will check if it suffices there."
+   },
+   {
+    "npcDe": "Wenn Sie alle Unterlagen bis Januar einreichen, haben Sie gute Chancen auf einen Platz an Ihrer Wunschuniversität.",
+    "npcEn": "If you submit all documents by January, you have good chances of a place at your preferred university.",
+    "playerDe": "Ich beginne heute mit der Bewerbung.",
+    "playerEn": "I will start the application today.",
+    "task": "Say you will start the application today."
+   },
+   {
+    "npcDe": "Viel Glück bei Ihrer Bewerbung!",
+    "npcEn": "Good luck with your application!",
+    "playerDe": "Danke schön, ich melde mich bald wieder.",
+    "playerEn": "Thank you very much, I will get in touch again soon.",
+    "task": "Thank the adviser and say you will be in touch soon."
+   }
+  ],
+  "id": "P-university-n3",
+  "intro": "",
+  "npc": "Exchange Adviser",
+  "outro": "",
+  "price": "fünfhundert Euro",
+  "thing": "einen Austauschplatz im Ausland",
+  "time": "um dreizehn Uhr"
+ },
+ {
+  "avatar": "🎓",
+  "core": [
+   {
+    "npcDe": "Leider haben Sie die Prüfung nicht bestanden, weil Ihre Antworten in zwei Aufgaben leider nicht ausgereicht haben.",
+    "npcEn": "Unfortunately, you did not pass the exam because your answers in two tasks were unfortunately not sufficient.",
+    "playerDe": "Das tut mir sehr leid, aber ich möchte die Prüfung gern wiederholen, wenn das möglich ist.",
+    "playerEn": "I am very sorry about that, but I would like to retake the exam if that is possible.",
+    "task": "Say you are sorry and ask to retake the exam if possible."
+   },
+   {
+    "npcDe": "Die Wiederholung ist im März möglich.",
+    "npcEn": "The retake is possible in March.",
+    "playerDe": "Muss ich mich dafür neu anmelden?",
+    "playerEn": "Do I have to register again for it?",
+    "task": "Ask if you have to register again."
+   },
+   {
+    "npcDe": "Ja, und Sie müssen sich bis Freitag anmelden, weil die Plätze im Prüfungsraum sonst leider schon vergeben sind.",
+    "npcEn": "Yes, and you must register by Friday because otherwise the places in the exam room will unfortunately already be taken.",
+    "playerDe": "Ich melde mich heute noch an, obwohl ich am Freitag den ganzen Tag arbeiten muss.",
+    "playerEn": "I will register today, although I have to work all day on Friday.",
+    "task": "Say you will register today although you work all day on Friday."
+   },
+   {
+    "npcDe": "Bringen Sie bitte Ihren Studentenausweis mit.",
+    "npcEn": "Please bring your student ID card with you.",
+    "playerDe": "Natürlich bringe ich ihn mit, weil ich ohne Ausweis nicht in den Prüfungsraum kommen kann.",
+    "playerEn": "Of course I will bring it with me because I cannot enter the exam room without an ID card.",
+    "task": "Say you will bring it because you cannot enter without it."
+   },
+   {
+    "npcDe": "Sie können die alten Aufgaben im Büro sehen, damit Sie verstehen, welche Themen Sie noch lernen müssen.",
+    "npcEn": "You can see the old tasks in the office so that you understand which topics you still need to study.",
+    "playerDe": "Wann kann ich kommen?",
+    "playerEn": "When can I come?",
+    "task": "Ask when you can come."
+   },
+   {
+    "npcDe": "Morgen um zehn Uhr passt gut.",
+    "npcEn": "Tomorrow at ten o'clock works well.",
+    "playerDe": "Vielen Dank, dann komme ich morgen um zehn Uhr ins Büro.",
+    "playerEn": "Thank you very much, then I will come to the office tomorrow at ten o'clock.",
+    "task": "Thank them and confirm tomorrow at ten."
+   }
+  ],
+  "id": "P-university-w1",
+  "intro": "",
+  "npc": "Professor",
+  "outro": "",
+  "price": "fünfzig Euro",
+  "thing": "die Wiederholungsprüfung",
+  "time": "um neun Uhr"
+ },
+ {
+  "avatar": "📋",
+  "core": [
+   {
+    "npcDe": "Wir haben den Verdacht, dass Sie bei der Prüfung unerlaubte Hilfe von einem anderen Studenten bekommen haben.",
+    "npcEn": "We suspect that you received unauthorised help from another student during the exam.",
+    "playerDe": "Das stimmt nicht, weil ich alle Antworten allein geschrieben und mit niemandem gesprochen habe.",
+    "playerEn": "That is not true because I wrote all the answers alone and did not speak to anyone.",
+    "task": "Deny it and say you wrote everything alone."
+   },
+   {
+    "npcDe": "Warum sehen zwei Antworten fast gleich aus?",
+    "npcEn": "Why do two answers look almost the same?",
+    "playerDe": "Wir haben zusammen für die Prüfung gelernt.",
+    "playerEn": "We studied together for the exam.",
+    "task": "Explain that you studied together."
+   },
+   {
+    "npcDe": "Wenn Sie keine Erklärung haben, müssen wir die Prüfung leider als nicht bestanden bewerten und melden.",
+    "npcEn": "If you have no explanation, we unfortunately have to grade the exam as failed and report it.",
+    "playerDe": "Ich kann meine Notizen zeigen, weil ich die Themen vorher wochenlang mit meinen eigenen Notizen gelernt habe.",
+    "playerEn": "I can show my notes because I studied the topics for weeks beforehand with my own notes.",
+    "task": "Offer to show your notes from weeks of studying."
+   },
+   {
+    "npcDe": "Hatten Sie Ihr Handy dabei?",
+    "npcEn": "Did you have your mobile phone with you?",
+    "playerDe": "Nein, mein Handy war in meiner Tasche, weil Handys im Prüfungsraum streng verboten sind.",
+    "playerEn": "No, my mobile phone was in my bag because mobile phones are strictly forbidden in the exam room.",
+    "task": "Say your phone was in your bag because phones are forbidden."
+   },
+   {
+    "npcDe": "Wir prüfen jetzt Ihre Arbeit noch einmal genau, damit wir eine faire Entscheidung für Sie treffen können.",
+    "npcEn": "We will now check your work carefully once again so that we can make a fair decision for you.",
+    "playerDe": "Bitte prüfen Sie alles genau.",
+    "playerEn": "Please check everything carefully.",
+    "task": "Ask them to check everything carefully."
+   },
+   {
+    "npcDe": "Sie bekommen morgen eine E-Mail.",
+    "npcEn": "You will receive an email tomorrow.",
+    "playerDe": "Vielen Dank, ich warte auf Ihre E-Mail und bleibe erreichbar.",
+    "playerEn": "Thank you very much, I will wait for your email and remain reachable.",
+    "task": "Thank them and say you will wait for the email."
+   }
+  ],
+  "id": "P-university-w2",
+  "intro": "",
+  "npc": "Examiner",
+  "outro": "",
+  "price": "null Euro",
+  "thing": "die Anhörung",
+  "time": "um elf Uhr"
+ },
+ {
+  "avatar": "🏦",
+  "core": [
+   {
+    "npcDe": "Guten Tag, Sie möchten ein Studentenkonto öffnen, weil Sie jetzt hier in Potsdam studieren, richtig?",
+    "npcEn": "Hello, you would like to open a student account because you are now studying here in Potsdam, right?",
+    "playerDe": "Ja genau, ich brauche ein Konto, weil ich meine Miete bezahlen und mein Gehalt bekommen muss.",
+    "playerEn": "Yes, exactly, I need an account because I have to pay my rent and receive my salary.",
+    "task": "Confirm and explain you need it for rent and salary."
+   },
+   {
+    "npcDe": "Haben Sie Ihren Pass dabei?",
+    "npcEn": "Do you have your passport with you?",
+    "playerDe": "Ja, hier ist mein Pass.",
+    "playerEn": "Yes, here is my passport.",
+    "task": "Say yes and hand over your passport."
+   },
+   {
+    "npcDe": "Wir brauchen auch Ihre Immatrikulationsbescheinigung, weil das Konto nur für Studenten kostenlos ist und sonst Geld kostet.",
+    "npcEn": "We also need your enrolment certificate because the account is only free for students and otherwise costs money.",
+    "playerDe": "Die Bescheinigung habe ich auf dem Handy, sodass ich sie auch gern per E-Mail schicken kann.",
+    "playerEn": "I have the certificate on my mobile phone, so I can also gladly send it by email.",
+    "task": "Say you have the certificate on your phone and can email it."
+   },
+   {
+    "npcDe": "Das geht per E-Mail.",
+    "npcEn": "That works by email.",
+    "playerDe": "Gut, ich schicke sie sofort, damit wir das Konto heute noch zusammen öffnen können.",
+    "playerEn": "Good, I will send it immediately so that we can still open the account together today.",
+    "task": "Say you will send it immediately to open the account today."
+   },
+   {
+    "npcDe": "Ihre Karte kommt in einer Woche mit der Post, wenn alle Ihre Angaben heute vollständig und richtig sind.",
+    "npcEn": "Your card will arrive by post in a week if all your details are complete and correct today.",
+    "playerDe": "Kann ich schon Geld einzahlen?",
+    "playerEn": "Can I already deposit money?",
+    "task": "Ask if you can already deposit money."
+   },
+   {
+    "npcDe": "Ja, mit Ihrer neuen IBAN.",
+    "npcEn": "Yes, with your new IBAN.",
+    "playerDe": "Perfekt, vielen Dank für Ihre Hilfe und Ihre Geduld.",
+    "playerEn": "Perfect, thank you very much for your help and your patience.",
+    "task": "Thank them for their help and patience."
+   }
+  ],
+  "id": "P-bank-c1",
+  "intro": "",
+  "npc": "Bank Clerk",
+  "outro": "",
+  "price": "fünf Euro",
+  "thing": "das Studentenkonto",
+  "time": "um zehn Uhr"
+ },
+ {
+  "avatar": "💳",
+  "core": [
+   {
+    "npcDe": "Ihre Karte wurde gestern gesperrt, weil jemand dreimal eine falsche PIN am Automaten eingegeben hat.",
+    "npcEn": "Your card was blocked yesterday because someone entered a wrong PIN at the cash machine three times.",
+    "playerDe": "Das war nicht ich, weil ich gestern den ganzen Tag als Lieferfahrer in Berlin gearbeitet habe.",
+    "playerEn": "That was not me because I worked all day yesterday as a delivery rider in Berlin.",
+    "task": "Say it was not you because you were working in Berlin."
+   },
+   {
+    "npcDe": "Brauchen Sie eine neue Karte?",
+    "npcEn": "Do you need a new card?",
+    "playerDe": "Ja, bitte, so schnell wie möglich.",
+    "playerEn": "Yes, please, as quickly as possible.",
+    "task": "Say yes, as quickly as possible."
+   },
+   {
+    "npcDe": "Die neue Karte dauert eine Woche, obwohl wir sie heute sofort für Sie bestellen können.",
+    "npcEn": "The new card will take a week, although we can order it for you immediately today.",
+    "playerDe": "Dann hebe ich heute Bargeld ab, weil ich morgen meine Miete in bar bezahlen muss.",
+    "playerEn": "Then I will withdraw cash today because I have to pay my rent in cash tomorrow.",
+    "task": "Say you will withdraw cash today for tomorrow's rent."
+   },
+   {
+    "npcDe": "Wie viel Geld brauchen Sie?",
+    "npcEn": "How much money do you need?",
+    "playerDe": "Ich brauche zweihundert Euro, damit ich Essen kaufen und meine Miete bezahlen kann.",
+    "playerEn": "I need two hundred euros so that I can buy food and pay my rent.",
+    "task": "Say you need two hundred euros for food and rent."
+   },
+   {
+    "npcDe": "Bitte ändern Sie Ihre PIN sofort, wenn die neue Karte bei Ihnen zu Hause ankommt.",
+    "npcEn": "Please change your PIN immediately when the new card arrives at your home.",
+    "playerDe": "Das mache ich sofort.",
+    "playerEn": "I will do that immediately.",
+    "task": "Promise to do that immediately."
+   },
+   {
+    "npcDe": "Haben Sie noch Fragen?",
+    "npcEn": "Do you have any more questions?",
+    "playerDe": "Nein, vielen Dank, jetzt ist alles klar für mich.",
+    "playerEn": "No, thank you very much, everything is clear to me now.",
+    "task": "Say no and thank them."
+   }
+  ],
+  "id": "P-bank-c2",
+  "intro": "",
+  "npc": "Bank Advisor",
+  "outro": "",
+  "price": "zehn Euro",
+  "thing": "die Ersatzkarte",
+  "time": "um halb zwölf"
+ },
+ {
+  "avatar": "💸",
+  "core": [
+   {
+    "npcDe": "Sie möchten Geld nach Indien überweisen, damit Ihre Familie es dort auf ihrem Konto bekommt, richtig?",
+    "npcEn": "You would like to transfer money to India so that your family receives it there in their account, right?",
+    "playerDe": "Ja genau, ich möchte dreihundert Euro an meine Eltern schicken, weil sie das Geld brauchen.",
+    "playerEn": "Yes, exactly, I would like to send three hundred euros to my parents because they need the money.",
+    "task": "Confirm and say you want to send three hundred euros to your parents."
+   },
+   {
+    "npcDe": "Haben Sie die IBAN Ihrer Eltern?",
+    "npcEn": "Do you have your parents' IBAN?",
+    "playerDe": "Ja, sie steht in dieser Nachricht.",
+    "playerEn": "Yes, it is in this message.",
+    "task": "Say yes, it is in this message."
+   },
+   {
+    "npcDe": "Die Überweisung dauert drei Tage und kostet fünfzehn Euro, weil die Bank in Indien extra Gebühren verlangt.",
+    "npcEn": "The transfer takes three days and costs fifteen euros because the bank in India charges extra fees.",
+    "playerDe": "Das ist teuer, aber ich schicke das Geld trotzdem, weil meine Eltern es dringend brauchen.",
+    "playerEn": "That is expensive, but I will send the money anyway because my parents urgently need it.",
+    "task": "Say it is expensive but you will send it anyway."
+   },
+   {
+    "npcDe": "Soll ich alles ausfüllen?",
+    "npcEn": "Shall I fill everything in?",
+    "playerDe": "Ja bitte, ich prüfe danach alle Angaben, damit kein Fehler bei der Überweisung passiert.",
+    "playerEn": "Yes please, I will check all the details afterwards so that no mistake happens with the transfer.",
+    "task": "Say yes and that you will check all the details afterwards."
+   },
+   {
+    "npcDe": "Bitte unterschreiben Sie hier unten, wenn der Name und die Kontonummer Ihrer Eltern richtig sind.",
+    "npcEn": "Please sign down here if your parents' name and account number are correct.",
+    "playerDe": "Alles ist richtig, ich unterschreibe.",
+    "playerEn": "Everything is correct, I will sign.",
+    "task": "Say everything is correct and you will sign."
+   },
+   {
+    "npcDe": "Sie bekommen eine Bestätigung per E-Mail.",
+    "npcEn": "You will receive a confirmation by email.",
+    "playerDe": "Vielen Dank, dann schicke ich die Bestätigung an meine Eltern.",
+    "playerEn": "Thank you very much, then I will send the confirmation to my parents.",
+    "task": "Thank them and say you will send the confirmation to your parents."
+   }
+  ],
+  "id": "P-bank-c3",
+  "intro": "",
+  "npc": "Bank Clerk",
+  "outro": "",
+  "price": "fünfzehn Euro",
+  "thing": "die Überweisung nach Indien",
+  "time": "um vierzehn Uhr"
+ },
+ {
+  "avatar": "🏦",
+  "core": [
+   {
+    "npcDe": "Guten Morgen, Herr Bhardwaj, was kann ich heute für Sie in unserer Filiale tun?",
+    "npcEn": "Good morning, Mr Bhardwaj, what can I do for you today in our branch?",
+    "playerDe": "Meine Banking-App funktioniert nicht, weil sie jeden TAN-Code als falsch ablehnt.",
+    "playerEn": "My banking app isn't working because it rejects every TAN code as wrong.",
+    "task": "Explain that the app rejects every TAN code."
+   },
+   {
+    "npcDe": "Seit wann besteht dieses Problem genau?",
+    "npcEn": "Exactly how long has this problem existed?",
+    "playerDe": "Seit gestern Abend, nach dem Update.",
+    "playerEn": "Since yesterday evening, after the update.",
+    "task": "Say it started yesterday evening after the update."
+   },
+   {
+    "npcDe": "Leider ist Ihr Zugang aus Sicherheitsgründen gesperrt, weil es drei falsche Versuche gab.",
+    "npcEn": "Unfortunately your access is blocked for security reasons because there were three wrong attempts.",
+    "playerDe": "Können Sie ihn heute entsperren, weil ich morgen dringend meine Miete überweisen muss?",
+    "playerEn": "Can you unblock it today because I urgently have to transfer my rent tomorrow?",
+    "task": "Ask for unblocking today because rent is due tomorrow."
+   },
+   {
+    "npcDe": "Haben Sie Ihren Ausweis dabei?",
+    "npcEn": "Do you have your ID with you?",
+    "playerDe": "Ja, hier ist mein Reisepass, und meine neue Adresse steht auf dieser Meldebescheinigung.",
+    "playerEn": "Yes, here is my passport, and my new address is on this registration certificate.",
+    "task": "Show your passport and registration certificate."
+   },
+   {
+    "npcDe": "Ich entsperre den Zugang jetzt und sende Ihnen einen neuen Aktivierungscode per Post.",
+    "npcEn": "I'll unblock the access now and send you a new activation code by post.",
+    "playerDe": "Wie lange dauert der Versand?",
+    "playerEn": "How long does the delivery take?",
+    "task": "Ask how long the delivery takes."
+   },
+   {
+    "npcDe": "Zwei bis drei Werktage, alles Gute!",
+    "npcEn": "Two to three working days, all the best!",
+    "playerDe": "Jetzt funktioniert die App wieder, vielen Dank!",
+    "playerEn": "Now the app works again, thank you very much!",
+    "task": "Thank the clerk for the quick help."
+   }
+  ],
+  "id": "P-bank-c4",
+  "intro": "",
+  "npc": "Bank clerk",
+  "outro": "",
+  "price": "fünf Euro",
+  "thing": "einen neuen TAN-Code",
+  "time": "um zehn Uhr"
+ },
+ {
+  "avatar": "💶",
+  "core": [
+   {
+    "npcDe": "Guten Tag, ich erkläre Ihnen gern alle Kosten, die für Ihr Studentenkonto anfallen.",
+    "npcEn": "Hello, I'll gladly explain all the costs that apply to your student account.",
+    "playerDe": "Warum wurden mir letzten Monat sieben Euro Gebühren von meinem Konto abgebucht?",
+    "playerEn": "Why were seven euros in fees debited from my account last month?",
+    "task": "Ask why seven euros in fees were debited."
+   },
+   {
+    "npcDe": "Meinen Sie die Buchung vom Montag?",
+    "npcEn": "Do you mean the booking from Monday?",
+    "playerDe": "Ja, genau diese Buchung meine ich.",
+    "playerEn": "Yes, that's exactly the booking I mean.",
+    "task": "Confirm you mean that booking."
+   },
+   {
+    "npcDe": "Die Gebühr entstand, weil Ihr Konto im November zeitweise im Minus war.",
+    "npcEn": "The fee arose because your account was temporarily overdrawn in November.",
+    "playerDe": "Das wusste ich nicht, weil mein Lohn von der Lieferarbeit erst später kam.",
+    "playerEn": "I didn't know that because my pay from the delivery work only came later.",
+    "task": "Explain your delivery pay came late."
+   },
+   {
+    "npcDe": "Soll ich den Dispo erhöhen?",
+    "npcEn": "Should I increase your overdraft?",
+    "playerDe": "Nein, danke, ich möchte lieber eine Warnung, wenn mein Kontostand unter fünfzig Euro fällt.",
+    "playerEn": "No thanks, I'd rather have a warning when my balance falls below fifty euros.",
+    "task": "Decline and ask for a low-balance warning instead."
+   },
+   {
+    "npcDe": "Ich aktiviere die Warnung in der App und erstatte Ihnen diese Gebühr einmalig.",
+    "npcEn": "I'll activate the warning in the app and refund this fee to you as a one-off.",
+    "playerDe": "Das ist sehr freundlich, danke schön.",
+    "playerEn": "That's very kind, thank you.",
+    "task": "Thank the advisor warmly."
+   },
+   {
+    "npcDe": "Gern geschehen, bis zum nächsten Mal!",
+    "npcEn": "You're welcome, until next time!",
+    "playerDe": "Auf Wiedersehen und einen schönen Tag!",
+    "playerEn": "Goodbye and have a nice day!",
+    "task": "Say goodbye and wish a nice day."
+   }
+  ],
+  "id": "P-bank-c5",
+  "intro": "",
+  "npc": "Bank advisor",
+  "outro": "",
+  "price": "sieben Euro",
+  "thing": "eine Übersicht über die Kontogebühren",
+  "time": "um elf Uhr"
+ },
+ {
+  "avatar": "🚨",
+  "core": [
+   {
+    "npcDe": "Guten Morgen, erzählen Sie mir bitte genau, welche Buchung Ihnen verdächtig vorkommt.",
+    "npcEn": "Good morning, please tell me exactly which booking seems suspicious to you.",
+    "playerDe": "Gestern wurden neunundachtzig Euro abgebucht, obwohl ich online gar nichts gekauft habe.",
+    "playerEn": "Yesterday eighty-nine euros were debited although I didn't buy anything online at all.",
+    "task": "Report the unknown eighty-nine-euro debit."
+   },
+   {
+    "npcDe": "Aus welchem Land kam die Buchung?",
+    "npcEn": "Which country did the booking come from?",
+    "playerDe": "Aus einem Land, das ich nicht kenne.",
+    "playerEn": "From a country that I don't know.",
+    "task": "Say the country is unknown to you."
+   },
+   {
+    "npcDe": "Es gab heute Nacht noch zwei weitere Versuche, deshalb sperre ich Ihre Karte sofort.",
+    "npcEn": "There were two more attempts last night, so I'll block your card immediately.",
+    "playerDe": "Bitte sperren Sie alles, weil ich Angst um mein Geld für die Miete habe.",
+    "playerEn": "Please block everything because I'm worried about my money for the rent.",
+    "task": "Ask to block everything, fearing for your rent money."
+   },
+   {
+    "npcDe": "Haben Sie die Karte noch?",
+    "npcEn": "Do you still have the card?",
+    "playerDe": "Ja, sie ist in meiner Tasche, und ich habe meine PIN niemandem gegeben.",
+    "playerEn": "Yes, it's in my bag, and I haven't given my PIN to anyone.",
+    "task": "Confirm you have the card and shared no PIN."
+   },
+   {
+    "npcDe": "Wir melden den Betrug, erstatten den Betrag und schicken Ihnen eine neue Karte.",
+    "npcEn": "We'll report the fraud, refund the amount and send you a new card.",
+    "playerDe": "Wann bekomme ich das Geld zurück?",
+    "playerEn": "When will I get the money back?",
+    "task": "Ask when you'll get the money back."
+   },
+   {
+    "npcDe": "Innerhalb von zehn Tagen, versprochen.",
+    "npcEn": "Within ten days, I promise.",
+    "playerDe": "Danke, jetzt bin ich viel ruhiger.",
+    "playerEn": "Thanks, now I feel much calmer.",
+    "task": "Thank them and say you feel calmer."
+   }
+  ],
+  "id": "P-bank-n1",
+  "intro": "",
+  "npc": "Bank clerk",
+  "outro": "",
+  "price": "neunundachtzig Euro",
+  "thing": "eine unbekannte Abbuchung",
+  "time": "um neun Uhr"
+ },
+ {
+  "avatar": "💳",
+  "core": [
+   {
+    "npcDe": "Guten Tag, wir prüfen gemeinsam, ob eine Kreditkarte für Ihr Studium sinnvoll ist.",
+    "npcEn": "Hello, we'll check together whether a credit card makes sense for your studies.",
+    "playerDe": "Ich brauche eine Karte, weil ich für die Universität ein Flugticket buchen muss.",
+    "playerEn": "I need a card because I have to book a flight ticket for the university.",
+    "task": "Explain you need a card to book a flight."
+   },
+   {
+    "npcDe": "Wie hoch ist Ihr monatliches Einkommen?",
+    "npcEn": "How high is your monthly income?",
+    "playerDe": "Ungefähr sechshundert Euro als Lieferfahrer.",
+    "playerEn": "About six hundred euros as a delivery rider.",
+    "task": "State your monthly income as a rider."
+   },
+   {
+    "npcDe": "Leider brauchen wir einen Einkommensnachweis, weil Sie noch keine lange Kontogeschichte hier haben.",
+    "npcEn": "Unfortunately we need proof of income because you don't yet have a long account history here.",
+    "playerDe": "Ich bringe meine Lohnabrechnung morgen mit, weil mein Chef sie heute erst unterschreibt.",
+    "playerEn": "I'll bring my payslip tomorrow because my boss is only signing it today.",
+    "task": "Promise to bring your payslip tomorrow."
+   },
+   {
+    "npcDe": "Welches Limit wünschen Sie sich?",
+    "npcEn": "What limit would you like?",
+    "playerDe": "Fünfhundert Euro reichen mir, weil ich die Karte nur für Notfälle benutzen möchte.",
+    "playerEn": "Five hundred euros is enough for me because I only want to use the card for emergencies.",
+    "task": "Ask for a five-hundred-euro limit for emergencies."
+   },
+   {
+    "npcDe": "Mit diesem Limit und der Abrechnung können wir den Antrag morgen endgültig einreichen.",
+    "npcEn": "With this limit and the payslip we can finally submit the application tomorrow.",
+    "playerDe": "Was kostet die Karte pro Jahr?",
+    "playerEn": "How much does the card cost per year?",
+    "task": "Ask the yearly cost of the card."
+   },
+   {
+    "npcDe": "Für Studenten ist sie kostenlos.",
+    "npcEn": "For students it's free.",
+    "playerDe": "Perfekt, dann sehen wir uns morgen.",
+    "playerEn": "Perfect, then we'll see each other tomorrow.",
+    "task": "Confirm you'll return tomorrow."
+   }
+  ],
+  "id": "P-bank-n2",
+  "intro": "",
+  "npc": "Bank advisor",
+  "outro": "",
+  "price": "dreißig Euro",
+  "thing": "eine Kreditkarte für Studenten",
+  "time": "um vierzehn Uhr"
+ },
+ {
+  "avatar": "👥",
+  "core": [
+   {
+    "npcDe": "Guten Tag, für ein gemeinsames Konto müssen alle Mitbewohner persönlich hier unterschreiben.",
+    "npcEn": "Hello, for a joint account all flatmates must sign here in person.",
+    "playerDe": "Wir sind drei Studenten und teilen Miete, Strom und Internet in unserer WG.",
+    "playerEn": "We are three students and share rent, electricity and internet in our shared flat.",
+    "task": "Explain three students share the flat's costs."
+   },
+   {
+    "npcDe": "Sind Ihre Mitbewohner heute auch hier?",
+    "npcEn": "Are your flatmates here today too?",
+    "playerDe": "Nein, sie arbeiten beide bis abends.",
+    "playerEn": "No, they're both working until the evening.",
+    "task": "Say both flatmates work until evening."
+   },
+   {
+    "npcDe": "Dann können wir heute nur vorbereiten, weil ohne ihre Ausweise keine Eröffnung möglich ist.",
+    "npcEn": "Then today we can only prepare, because without their IDs opening the account isn't possible.",
+    "playerDe": "Können wir nächste Woche zusammen kommen, wenn alle drei frei haben?",
+    "playerEn": "Can we come together next week when all three of us are free?",
+    "task": "Ask to come together next week when all are free."
+   },
+   {
+    "npcDe": "Dienstag um sechzehn Uhr passt gut.",
+    "npcEn": "Tuesday at four o'clock works well.",
+    "playerDe": "Gut, ich schreibe es in unseren WG-Chat, damit niemand den Termin vergisst.",
+    "playerEn": "Good, I'll write it in our flat chat so nobody forgets the appointment.",
+    "task": "Say you'll message the flat chat about it."
+   },
+   {
+    "npcDe": "Bringen Sie bitte alle Ausweise und die Meldebescheinigungen von allen drei Personen mit.",
+    "npcEn": "Please bring all IDs and the registration certificates of all three people with you.",
+    "playerDe": "Machen wir, vielen Dank dafür.",
+    "playerEn": "We will, thank you very much for that.",
+    "task": "Confirm you'll bring everything and thank them."
+   },
+   {
+    "npcDe": "Bis Dienstag dann, auf Wiedersehen!",
+    "npcEn": "Until Tuesday then, goodbye!",
+    "playerDe": "Bis Dienstag, einen schönen Abend noch!",
+    "playerEn": "Until Tuesday, have a nice evening!",
+    "task": "Say goodbye until Tuesday."
+   }
+  ],
+  "id": "P-bank-n3",
+  "intro": "",
+  "npc": "Bank clerk",
+  "outro": "",
+  "price": "vier Euro",
+  "thing": "ein gemeinsames WG-Konto",
+  "time": "um sechzehn Uhr"
+ }
+]

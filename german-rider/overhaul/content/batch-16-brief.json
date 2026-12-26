@@ -1,0 +1,202 @@
+[
+ {
+  "id": "P-workplace-w1",
+  "mode": "place",
+  "place": "Workplace",
+  "icon": "💼",
+  "placeIdx": 22,
+  "kind": "wild",
+  "idx": 0,
+  "topic": "accident during delivery"
+ },
+ {
+  "id": "P-workplace-w2",
+  "mode": "place",
+  "place": "Workplace",
+  "icon": "💼",
+  "placeIdx": 22,
+  "kind": "wild",
+  "idx": 1,
+  "topic": "customer refuses, aggression"
+ },
+ {
+  "id": "P-hospital-c1",
+  "mode": "place",
+  "place": "Hospital",
+  "icon": "🏥",
+  "placeIdx": 23,
+  "kind": "core",
+  "idx": 0,
+  "topic": "emergency — describing pain"
+ },
+ {
+  "id": "P-hospital-c2",
+  "mode": "place",
+  "place": "Hospital",
+  "icon": "🏥",
+  "placeIdx": 23,
+  "kind": "core",
+  "idx": 1,
+  "topic": "admission & insurance"
+ },
+ {
+  "id": "P-hospital-c3",
+  "mode": "place",
+  "place": "Hospital",
+  "icon": "🏥",
+  "placeIdx": 23,
+  "kind": "core",
+  "idx": 2,
+  "topic": "visiting a friend"
+ },
+ {
+  "id": "P-hospital-c4",
+  "mode": "place",
+  "place": "Hospital",
+  "icon": "🏥",
+  "placeIdx": 23,
+  "kind": "core",
+  "idx": 3,
+  "topic": "discharge instructions"
+ },
+ {
+  "id": "P-hospital-c5",
+  "mode": "place",
+  "place": "Hospital",
+  "icon": "🏥",
+  "placeIdx": 23,
+  "kind": "core",
+  "idx": 4,
+  "topic": "follow-up appointment"
+ },
+ {
+  "id": "P-hospital-n1",
+  "mode": "place",
+  "place": "Hospital",
+  "icon": "🏥",
+  "placeIdx": 23,
+  "kind": "niche",
+  "idx": 0,
+  "topic": "visiting hours & flowers"
+ },
+ {
+  "id": "P-hospital-n2",
+  "mode": "place",
+  "place": "Hospital",
+  "icon": "🏥",
+  "placeIdx": 23,
+  "kind": "niche",
+  "idx": 1,
+  "topic": "discharge papers explained"
+ },
+ {
+  "id": "P-hospital-n3",
+  "mode": "place",
+  "place": "Hospital",
+  "icon": "🏥",
+  "placeIdx": 23,
+  "kind": "niche",
+  "idx": 2,
+  "topic": "blood donation"
+ },
+ {
+  "id": "P-hospital-w1",
+  "mode": "place",
+  "place": "Hospital",
+  "icon": "🏥",
+  "placeIdx": 23,
+  "kind": "wild",
+  "idx": 0,
+  "topic": "surgery consent conversation"
+ },
+ {
+  "id": "P-hospital-w2",
+  "mode": "place",
+  "place": "Hospital",
+  "icon": "🏥",
+  "placeIdx": 23,
+  "kind": "wild",
+  "idx": 1,
+  "topic": "relative emergency, phone interpreting"
+ },
+ {
+  "id": "P-police-c1",
+  "mode": "place",
+  "place": "Police",
+  "icon": "👮",
+  "placeIdx": 24,
+  "kind": "core",
+  "idx": 0,
+  "topic": "lost passport"
+ },
+ {
+  "id": "P-police-c2",
+  "mode": "place",
+  "place": "Police",
+  "icon": "👮",
+  "placeIdx": 24,
+  "kind": "core",
+  "idx": 1,
+  "topic": "stolen bike report"
+ },
+ {
+  "id": "P-police-c3",
+  "mode": "place",
+  "place": "Police",
+  "icon": "👮",
+  "placeIdx": 24,
+  "kind": "core",
+  "idx": 2,
+  "topic": "handing in a found wallet"
+ },
+ {
+  "id": "P-police-c4",
+  "mode": "place",
+  "place": "Police",
+  "icon": "👮",
+  "placeIdx": 24,
+  "kind": "core",
+  "idx": 3,
+  "topic": "noise in the building"
+ },
+ {
+  "id": "P-police-c5",
+  "mode": "place",
+  "place": "Police",
+  "icon": "👮",
+  "placeIdx": 24,
+  "kind": "core",
+  "idx": 4,
+  "topic": "picking up documents"
+ },
+ {
+  "id": "P-police-n1",
+  "mode": "place",
+  "place": "Police",
+  "icon": "👮",
+  "placeIdx": 24,
+  "kind": "niche",
+  "idx": 0,
+  "topic": "noise complaint against you"
+ },
+ {
+  "id": "P-police-n2",
+  "mode": "place",
+  "place": "Police",
+  "icon": "👮",
+  "placeIdx": 24,
+  "kind": "niche",
+  "idx": 1,
+  "topic": "witness statement"
+ },
+ {
+  "id": "P-police-n3",
+  "mode": "place",
+  "place": "Police",
+  "icon": "👮",
+  "placeIdx": 24,
+  "kind": "niche",
+  "idx": 2,
+  "topic": "found phone handed in"
+ }
+]

@@ -1,0 +1,202 @@
+[
+ {
+  "id": "P-furniture-store-w1",
+  "mode": "place",
+  "place": "Furniture Store",
+  "icon": "🛋️",
+  "placeIdx": 34,
+  "kind": "wild",
+  "idx": 0,
+  "topic": "wardrobe doesn't fit through door"
+ },
+ {
+  "id": "P-furniture-store-w2",
+  "mode": "place",
+  "place": "Furniture Store",
+  "icon": "🛋️",
+  "placeIdx": 34,
+  "kind": "wild",
+  "idx": 1,
+  "topic": "delivery to wrong address"
+ },
+ {
+  "id": "P-second-hand-shop-c1",
+  "mode": "place",
+  "place": "Second-Hand Shop",
+  "icon": "♻️",
+  "placeIdx": 35,
+  "kind": "core",
+  "idx": 0,
+  "topic": "winter jacket hunt"
+ },
+ {
+  "id": "P-second-hand-shop-c2",
+  "mode": "place",
+  "place": "Second-Hand Shop",
+  "icon": "♻️",
+  "placeIdx": 35,
+  "kind": "core",
+  "idx": 1,
+  "topic": "bike accessories"
+ },
+ {
+  "id": "P-second-hand-shop-c3",
+  "mode": "place",
+  "place": "Second-Hand Shop",
+  "icon": "♻️",
+  "placeIdx": 35,
+  "kind": "core",
+  "idx": 2,
+  "topic": "kitchen items"
+ },
+ {
+  "id": "P-second-hand-shop-c4",
+  "mode": "place",
+  "place": "Second-Hand Shop",
+  "icon": "♻️",
+  "placeIdx": 35,
+  "kind": "core",
+  "idx": 3,
+  "topic": "donating clothes"
+ },
+ {
+  "id": "P-second-hand-shop-c5",
+  "mode": "place",
+  "place": "Second-Hand Shop",
+  "icon": "♻️",
+  "placeIdx": 35,
+  "kind": "core",
+  "idx": 4,
+  "topic": "price negotiation"
+ },
+ {
+  "id": "P-second-hand-shop-n1",
+  "mode": "place",
+  "place": "Second-Hand Shop",
+  "icon": "♻️",
+  "placeIdx": 35,
+  "kind": "niche",
+  "idx": 0,
+  "topic": "vintage camera"
+ },
+ {
+  "id": "P-second-hand-shop-n2",
+  "mode": "place",
+  "place": "Second-Hand Shop",
+  "icon": "♻️",
+  "placeIdx": 35,
+  "kind": "niche",
+  "idx": 1,
+  "topic": "furniture pickup"
+ },
+ {
+  "id": "P-second-hand-shop-n3",
+  "mode": "place",
+  "place": "Second-Hand Shop",
+  "icon": "♻️",
+  "placeIdx": 35,
+  "kind": "niche",
+  "idx": 2,
+  "topic": "selling your things"
+ },
+ {
+  "id": "P-second-hand-shop-w1",
+  "mode": "place",
+  "place": "Second-Hand Shop",
+  "icon": "♻️",
+  "placeIdx": 35,
+  "kind": "wild",
+  "idx": 0,
+  "topic": "found a wallet in a coat pocket"
+ },
+ {
+  "id": "P-second-hand-shop-w2",
+  "mode": "place",
+  "place": "Second-Hand Shop",
+  "icon": "♻️",
+  "placeIdx": 35,
+  "kind": "wild",
+  "idx": 1,
+  "topic": "allergic to dust, sneezing fit"
+ },
+ {
+  "id": "P-customs-zoll-c1",
+  "mode": "place",
+  "place": "Customs (Zoll)",
+  "icon": "🛃",
+  "placeIdx": 36,
+  "kind": "core",
+  "idx": 0,
+  "topic": "parcel from India held"
+ },
+ {
+  "id": "P-customs-zoll-c2",
+  "mode": "place",
+  "place": "Customs (Zoll)",
+  "icon": "🛃",
+  "placeIdx": 36,
+  "kind": "core",
+  "idx": 1,
+  "topic": "customs declaration"
+ },
+ {
+  "id": "P-customs-zoll-c3",
+  "mode": "place",
+  "place": "Customs (Zoll)",
+  "icon": "🛃",
+  "placeIdx": 36,
+  "kind": "core",
+  "idx": 2,
+  "topic": "paying duty"
+ },
+ {
+  "id": "P-customs-zoll-c4",
+  "mode": "place",
+  "place": "Customs (Zoll)",
+  "icon": "🛃",
+  "placeIdx": 36,
+  "kind": "core",
+  "idx": 3,
+  "topic": "documents needed"
+ },
+ {
+  "id": "P-customs-zoll-c5",
+  "mode": "place",
+  "place": "Customs (Zoll)",
+  "icon": "🛃",
+  "placeIdx": 36,
+  "kind": "core",
+  "idx": 4,
+  "topic": "picking up at Zollamt"
+ },
+ {
+  "id": "P-customs-zoll-n1",
+  "mode": "place",
+  "place": "Customs (Zoll)",
+  "icon": "🛃",
+  "placeIdx": 36,
+  "kind": "niche",
+  "idx": 0,
+  "topic": "spices & food rules"
+ },
+ {
+  "id": "P-customs-zoll-n2",
+  "mode": "place",
+  "place": "Customs (Zoll)",
+  "icon": "🛃",
+  "placeIdx": 36,
+  "kind": "niche",
+  "idx": 1,
+  "topic": "gift vs commercial"
+ },
+ {
+  "id": "P-customs-zoll-n3",
+  "mode": "place",
+  "place": "Customs (Zoll)",
+  "icon": "🛃",
+  "placeIdx": 36,
+  "kind": "niche",
+  "idx": 2,
+  "topic": "importing electronics"
+ }
+]

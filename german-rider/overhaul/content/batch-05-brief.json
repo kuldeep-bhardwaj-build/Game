@@ -1,0 +1,202 @@
+[
+ {
+  "id": "P-supermarket-w1",
+  "mode": "place",
+  "place": "Supermarket",
+  "icon": "🛒",
+  "placeIdx": 0,
+  "kind": "wild",
+  "idx": 0,
+  "topic": "card declined, queue behind you"
+ },
+ {
+  "id": "P-supermarket-w2",
+  "mode": "place",
+  "place": "Supermarket",
+  "icon": "🛒",
+  "placeIdx": 0,
+  "kind": "wild",
+  "idx": 1,
+  "topic": "child lost in store, helping"
+ },
+ {
+  "id": "P-bus-stand-c1",
+  "mode": "place",
+  "place": "Bus Stand",
+  "icon": "🚏",
+  "placeIdx": 1,
+  "kind": "core",
+  "idx": 0,
+  "topic": "first ticket to Hauptbahnhof"
+ },
+ {
+  "id": "P-bus-stand-c2",
+  "mode": "place",
+  "place": "Bus Stand",
+  "icon": "🚏",
+  "placeIdx": 1,
+  "kind": "core",
+  "idx": 1,
+  "topic": "monthly ticket renewal"
+ },
+ {
+  "id": "P-bus-stand-c3",
+  "mode": "place",
+  "place": "Bus Stand",
+  "icon": "🚏",
+  "placeIdx": 1,
+  "kind": "core",
+  "idx": 2,
+  "topic": "lost umbrella"
+ },
+ {
+  "id": "P-bus-stand-c4",
+  "mode": "place",
+  "place": "Bus Stand",
+  "icon": "🚏",
+  "placeIdx": 1,
+  "kind": "core",
+  "idx": 3,
+  "topic": "night bus after late shift"
+ },
+ {
+  "id": "P-bus-stand-c5",
+  "mode": "place",
+  "place": "Bus Stand",
+  "icon": "🚏",
+  "placeIdx": 1,
+  "kind": "core",
+  "idx": 4,
+  "topic": "ticket inspection & diversion"
+ },
+ {
+  "id": "P-bus-stand-n1",
+  "mode": "place",
+  "place": "Bus Stand",
+  "icon": "🚏",
+  "placeIdx": 1,
+  "kind": "niche",
+  "idx": 0,
+  "topic": "strike day alternatives"
+ },
+ {
+  "id": "P-bus-stand-n2",
+  "mode": "place",
+  "place": "Bus Stand",
+  "icon": "🚏",
+  "placeIdx": 1,
+  "kind": "niche",
+  "idx": 1,
+  "topic": "pram/wheelchair help"
+ },
+ {
+  "id": "P-bus-stand-n3",
+  "mode": "place",
+  "place": "Bus Stand",
+  "icon": "🚏",
+  "placeIdx": 1,
+  "kind": "niche",
+  "idx": 2,
+  "topic": "wrong bus, asking driver"
+ },
+ {
+  "id": "P-bus-stand-w1",
+  "mode": "place",
+  "place": "Bus Stand",
+  "icon": "🚏",
+  "placeIdx": 1,
+  "kind": "wild",
+  "idx": 0,
+  "topic": "bus breaks down at night"
+ },
+ {
+  "id": "P-bus-stand-w2",
+  "mode": "place",
+  "place": "Bus Stand",
+  "icon": "🚏",
+  "placeIdx": 1,
+  "kind": "wild",
+  "idx": 1,
+  "topic": "forgotten bag on bus"
+ },
+ {
+  "id": "P-train-station-c1",
+  "mode": "place",
+  "place": "Train Station",
+  "icon": "🚉",
+  "placeIdx": 2,
+  "kind": "core",
+  "idx": 0,
+  "topic": "weekend trip to Berlin"
+ },
+ {
+  "id": "P-train-station-c2",
+  "mode": "place",
+  "place": "Train Station",
+  "icon": "🚉",
+  "placeIdx": 2,
+  "kind": "core",
+  "idx": 1,
+  "topic": "missed connection"
+ },
+ {
+  "id": "P-train-station-c3",
+  "mode": "place",
+  "place": "Train Station",
+  "icon": "🚉",
+  "placeIdx": 2,
+  "kind": "core",
+  "idx": 2,
+  "topic": "bike + group ticket"
+ },
+ {
+  "id": "P-train-station-c4",
+  "mode": "place",
+  "place": "Train Station",
+  "icon": "🚉",
+  "placeIdx": 2,
+  "kind": "core",
+  "idx": 3,
+  "topic": "Hamburg trip, occupied seat"
+ },
+ {
+  "id": "P-train-station-c5",
+  "mode": "place",
+  "place": "Train Station",
+  "icon": "🚉",
+  "placeIdx": 2,
+  "kind": "core",
+  "idx": 4,
+  "topic": "delay refund & lockers"
+ },
+ {
+  "id": "P-train-station-n1",
+  "mode": "place",
+  "place": "Train Station",
+  "icon": "🚉",
+  "placeIdx": 2,
+  "kind": "niche",
+  "idx": 0,
+  "topic": "seat reservation dispute"
+ },
+ {
+  "id": "P-train-station-n2",
+  "mode": "place",
+  "place": "Train Station",
+  "icon": "🚉",
+  "placeIdx": 2,
+  "kind": "niche",
+  "idx": 1,
+  "topic": "bicycle space full"
+ },
+ {
+  "id": "P-train-station-n3",
+  "mode": "place",
+  "place": "Train Station",
+  "icon": "🚉",
+  "placeIdx": 2,
+  "kind": "niche",
+  "idx": 2,
+  "topic": "group split across trains"
+ }
+]

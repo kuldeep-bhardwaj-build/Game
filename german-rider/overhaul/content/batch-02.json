@@ -1,0 +1,1082 @@
+[
+ {
+  "id": "J-21",
+  "npc": "Frau Krüger (market seller)",
+  "avatar": "🧑‍🌾",
+  "thing": "das Gemüse",
+  "time": "um neun Uhr",
+  "price": "acht Euro",
+  "intro": "Saturday morning at the weekly market. Lena sent you with a shopping list and strict instructions: practice your German, no English.",
+  "outro": "You carry home a full bag — and the seller now knows your name.",
+  "core": [
+   {
+    "npcDe": "Guten Morgen! Heute haben wir frische Tomaten, Kartoffeln und sehr gute Äpfel aus der Region.",
+    "npcEn": "Good morning! Today we have fresh tomatoes, potatoes and very good apples from the region.",
+    "playerDe": "Guten Morgen! Ich brauche Gemüse für die Woche, weil ich jeden Abend für meine Mitbewohnerin und mich koche.",
+    "playerEn": "Good morning! I need vegetables for the week because I cook every evening for my flatmate and me.",
+    "task": "Say you need vegetables for the week because you cook every evening."
+   },
+   {
+    "npcDe": "Wie viele Tomaten möchten Sie?",
+    "npcEn": "How many tomatoes would you like?",
+    "playerDe": "Ein Kilo Tomaten, bitte.",
+    "playerEn": "One kilo of tomatoes, please.",
+    "task": "Ask for one kilo of tomatoes."
+   },
+   {
+    "npcDe": "Die Tomaten sind heute leider fast ausverkauft, aber ich habe noch sehr gute Paprika und Zucchini für Sie.",
+    "npcEn": "The tomatoes are unfortunately almost sold out today, but I still have very good peppers and courgettes for you.",
+    "playerDe": "Dann nehme ich Paprika und Zucchini, weil ich damit auch ein gutes Curry kochen kann.",
+    "playerEn": "Then I'll take peppers and courgettes because I can cook a good curry with them too.",
+    "task": "Say you'll take peppers and courgettes for a curry instead."
+   },
+   {
+    "npcDe": "Kochen Sie gern indisch?",
+    "npcEn": "Do you like cooking Indian food?",
+    "playerDe": "Ja, sehr gern, aber meine Mitbewohnerin Lena mag es nicht so scharf, deshalb koche ich immer zwei Versionen.",
+    "playerEn": "Yes, very much, but my flatmate Lena doesn't like it so spicy, so I always cook two versions.",
+    "task": "Explain that Lena doesn't like spicy food, so you cook two versions."
+   },
+   {
+    "npcDe": "Das ist lieb von Ihnen. Hier sind Ihre Sachen, und die Äpfel schenke ich Ihnen zum Probieren dazu.",
+    "npcEn": "That's kind of you. Here are your things, and I'll give you the apples to try as a gift.",
+    "playerDe": "Vielen Dank, das ist sehr nett!",
+    "playerEn": "Thank you very much, that's very kind!",
+    "task": "Thank her warmly."
+   },
+   {
+    "npcDe": "Bis nächsten Samstag, Kuldeep!",
+    "npcEn": "See you next Saturday, Kuldeep!",
+    "playerDe": "Bis Samstag, Frau Krüger!",
+    "playerEn": "See you Saturday, Frau Krüger!",
+    "task": "Say goodbye until Saturday."
+   }
+  ]
+ },
+ {
+  "id": "J-22",
+  "npc": "Herr Wolf (bike mechanic)",
+  "avatar": "🔧",
+  "thing": "das gebrauchte Fahrrad",
+  "time": "um elf Uhr",
+  "price": "neunzig Euro",
+  "intro": "Lena says a bike will change your life in Potsdam. Herr Wolf's shop has a used bike in the window with your name on it — almost.",
+  "outro": "You ride home slowly, proudly, and only slightly wobbly.",
+  "core": [
+   {
+    "npcDe": "Guten Tag! Suchen Sie ein Fahrrad für die Stadt oder für lange Touren am Wochenende?",
+    "npcEn": "Hello! Are you looking for a bike for the city or for long tours at the weekend?",
+    "playerDe": "Ich suche ein günstiges gebrauchtes Fahrrad, weil ich jeden Tag zur Universität in Griebnitzsee fahre.",
+    "playerEn": "I'm looking for a cheap used bike because I travel to the university in Griebnitzsee every day.",
+    "task": "Say you want a cheap used bike for daily university trips."
+   },
+   {
+    "npcDe": "Wie groß sind Sie?",
+    "npcEn": "How tall are you?",
+    "playerDe": "Ich bin einen Meter fünfundsiebzig groß.",
+    "playerEn": "I'm one metre seventy-five tall.",
+    "task": "Say how tall you are."
+   },
+   {
+    "npcDe": "Dieses Fahrrad passt gut zu Ihnen, aber die Bremsen sind alt und wir müssen sie zuerst reparieren.",
+    "npcEn": "This bike suits you well, but the brakes are old and we have to repair them first.",
+    "playerDe": "Wie lange dauert die Reparatur, und kann ich das Fahrrad morgen schon abholen?",
+    "playerEn": "How long does the repair take, and can I pick the bike up tomorrow already?",
+    "task": "Ask how long the repair takes and if you can collect it tomorrow."
+   },
+   {
+    "npcDe": "Haben Sie auch ein Schloss?",
+    "npcEn": "Do you also have a lock?",
+    "playerDe": "Nein, noch nicht. Ich brauche ein gutes Schloss, weil in Potsdam leider viele Fahrräder gestohlen werden.",
+    "playerEn": "No, not yet. I need a good lock because unfortunately many bikes are stolen in Potsdam.",
+    "task": "Say you need a good lock because bikes get stolen."
+   },
+   {
+    "npcDe": "Dann nehmen Sie dieses Schloss dazu. Morgen um elf Uhr ist Ihr Fahrrad fertig und sicher für die Straße.",
+    "npcEn": "Then take this lock as well. Tomorrow at eleven your bike will be ready and safe for the road.",
+    "playerDe": "Perfekt, bis morgen um elf!",
+    "playerEn": "Perfect, see you tomorrow at eleven!",
+    "task": "Confirm tomorrow at eleven."
+   },
+   {
+    "npcDe": "Fahren Sie vorsichtig, junger Mann!",
+    "npcEn": "Ride carefully, young man!",
+    "playerDe": "Mache ich, vielen Dank!",
+    "playerEn": "I will, thank you very much!",
+    "task": "Promise to ride carefully."
+   }
+  ]
+ },
+ {
+  "id": "J-23",
+  "npc": "Trainer Deniz",
+  "avatar": "🏋️",
+  "thing": "das Probetraining",
+  "time": "um achtzehn Uhr",
+  "price": "dreißig Euro",
+  "intro": "Your calisthenics routine needs a winter home. The gym near your flat offers a free trial — Deniz shows you around.",
+  "outro": "The calisthenics corner feels like home already.",
+  "core": [
+   {
+    "npcDe": "Willkommen im Studio! Möchten Sie zuerst die Geräte sehen oder direkt mit dem Training beginnen?",
+    "npcEn": "Welcome to the gym! Would you like to see the equipment first or start training right away?",
+    "playerDe": "Ich mache gern Calisthenics und suche eine Ecke mit Klimmzugstange, weil ich ohne Geräte trainiere.",
+    "playerEn": "I like doing calisthenics and I'm looking for a corner with a pull-up bar because I train without machines.",
+    "task": "Say you do calisthenics and need a pull-up bar corner."
+   },
+   {
+    "npcDe": "Trainieren Sie schon lange?",
+    "npcEn": "Have you been training for long?",
+    "playerDe": "Ja, seit drei Jahren, fast jeden Tag.",
+    "playerEn": "Yes, for three years, almost every day.",
+    "task": "Say you've trained for three years."
+   },
+   {
+    "npcDe": "Unsere Calisthenics-Ecke ist heute leider voll, aber ab achtzehn Uhr ist es dort meistens ruhig und leer.",
+    "npcEn": "Our calisthenics corner is unfortunately full today, but from six in the evening it's usually quiet and empty there.",
+    "playerDe": "Kein Problem, dann komme ich abends, weil ich nach den Vorlesungen sowieso mehr Zeit habe.",
+    "playerEn": "No problem, then I'll come in the evenings because I have more time after lectures anyway.",
+    "task": "Say you'll come in the evenings after lectures."
+   },
+   {
+    "npcDe": "Sind Sie Student?",
+    "npcEn": "Are you a student?",
+    "playerDe": "Ja, ich studiere an der Universität Potsdam. Gibt es einen Studententarif, weil mein Budget als Student klein ist?",
+    "playerEn": "Yes, I study at the University of Potsdam. Is there a student tariff because my budget as a student is small?",
+    "task": "Ask about a student tariff because your budget is small."
+   },
+   {
+    "npcDe": "Ja, Studenten zahlen nur dreißig Euro im Monat und können alle Kurse und die Sauna benutzen.",
+    "npcEn": "Yes, students pay only thirty euros a month and can use all classes and the sauna.",
+    "playerDe": "Das klingt sehr gut!",
+    "playerEn": "That sounds very good!",
+    "task": "React positively."
+   },
+   {
+    "npcDe": "Dann bis zum Probetraining!",
+    "npcEn": "See you at the trial training then!",
+    "playerDe": "Bis dann, ich freue mich!",
+    "playerEn": "See you then, I'm looking forward to it!",
+    "task": "Say you're looking forward to it."
+   }
+  ]
+ },
+ {
+  "id": "J-24",
+  "npc": "Lena (flatmate)",
+  "avatar": "🧑‍🤝‍🧑",
+  "thing": "das Abendessen",
+  "time": "um neunzehn Uhr",
+  "price": "fünfzehn Euro",
+  "intro": "Friday night: Lena and two friends are taking you to their favourite restaurant. Your first dinner out in Germany.",
+  "outro": "You understood almost everything — and the pasta was excellent.",
+  "core": [
+   {
+    "npcDe": "Kuldeep, wir gehen heute in mein Lieblingsrestaurant. Es gibt italienisches Essen und die Preise sind für Studenten okay.",
+    "npcEn": "Kuldeep, today we're going to my favourite restaurant. There's Italian food and the prices are okay for students.",
+    "playerDe": "Das freut mich sehr, weil ich seit meiner Ankunft in Potsdam noch nie in einem Restaurant war.",
+    "playerEn": "That makes me very happy because I haven't been to a restaurant since arriving in Potsdam.",
+    "task": "Say you're happy because it's your first restaurant visit here."
+   },
+   {
+    "npcDe": "Magst du Pasta oder Pizza?",
+    "npcEn": "Do you like pasta or pizza?",
+    "playerDe": "Ich liebe Pasta, besonders mit Tomatensoße.",
+    "playerEn": "I love pasta, especially with tomato sauce.",
+    "task": "Say you love pasta with tomato sauce."
+   },
+   {
+    "npcDe": "Achtung, in der Soße sind manchmal Nüsse. Wir fragen den Kellner lieber vorher, damit nichts passiert.",
+    "npcEn": "Careful, there are sometimes nuts in the sauce. We'd better ask the waiter beforehand so nothing happens.",
+    "playerDe": "Gute Idee. Ich habe eine Nussallergie und muss immer vorher fragen, ob Nüsse im Essen sind.",
+    "playerEn": "Good idea. I have a nut allergy and always have to ask beforehand whether there are nuts in the food.",
+    "task": "Explain your nut allergy and that you must always ask first."
+   },
+   {
+    "npcDe": "Und was trinkst du?",
+    "npcEn": "And what are you drinking?",
+    "playerDe": "Ich trinke Wasser, weil ich keinen Alkohol trinke und morgen früh zum Markt möchte.",
+    "playerEn": "I'll drink water because I don't drink alcohol and want to go to the market early tomorrow.",
+    "task": "Say water, because you don't drink alcohol."
+   },
+   {
+    "npcDe": "Perfekt. Dann bestellen wir jetzt, und du sprichst mit dem Kellner — dein Deutsch ist schon gut genug.",
+    "npcEn": "Perfect. Then we'll order now, and you speak to the waiter — your German is already good enough.",
+    "playerDe": "Okay, ich versuche es!",
+    "playerEn": "Okay, I'll try!",
+    "task": "Agree to try ordering in German."
+   },
+   {
+    "npcDe": "Siehst du? Es hat geklappt!",
+    "npcEn": "See? It worked!",
+    "playerDe": "Ja! Das war gar nicht schwer.",
+    "playerEn": "Yes! That wasn't hard at all.",
+    "task": "Say it wasn't hard at all."
+   }
+  ]
+ },
+ {
+  "id": "J-25",
+  "npc": "Officer Brandt",
+  "avatar": "👮",
+  "thing": "die gefundene Geldbörse",
+  "time": "um zehn Uhr",
+  "price": "fünfzig Euro",
+  "intro": "On the bus you found a wallet under the seat — cards, cash, someone's whole life. Lena says: police station, today.",
+  "outro": "Officer Brandt logs the wallet. Somewhere, a stranger's day just got better.",
+  "core": [
+   {
+    "npcDe": "Guten Tag, wie kann ich Ihnen helfen? Haben Sie etwas verloren oder möchten Sie etwas melden?",
+    "npcEn": "Hello, how can I help you? Have you lost something or would you like to report something?",
+    "playerDe": "Ich habe gestern im Bus eine Geldbörse gefunden und möchte sie hier abgeben, damit der Besitzer sie bekommt.",
+    "playerEn": "I found a wallet on the bus yesterday and would like to hand it in here so the owner gets it.",
+    "task": "Say you found a wallet on the bus and want to hand it in."
+   },
+   {
+    "npcDe": "Wo genau haben Sie sie gefunden?",
+    "npcEn": "Where exactly did you find it?",
+    "playerDe": "Im Bus, unter einem Sitz hinten.",
+    "playerEn": "On the bus, under a seat at the back.",
+    "task": "Say where you found it."
+   },
+   {
+    "npcDe": "In der Geldbörse sind Karten und Geld, aber leider kein Ausweis mit einer Adresse oder Telefonnummer.",
+    "npcEn": "There are cards and money in the wallet, but unfortunately no ID with an address or phone number.",
+    "playerDe": "Oh, das ist schade. Kann die Bank den Besitzer finden, weil seine Karten in der Geldbörse sind?",
+    "playerEn": "Oh, that's a pity. Can the bank find the owner because his cards are in the wallet?",
+    "task": "Ask if the bank can find the owner via his cards."
+   },
+   {
+    "npcDe": "Darf ich Ihren Namen notieren?",
+    "npcEn": "May I note down your name?",
+    "playerDe": "Natürlich. Ich heiße Kuldeep Bhardwaj und wohne seit Oktober als Student hier in Potsdam.",
+    "playerEn": "Of course. My name is Kuldeep Bhardwaj and I've lived here in Potsdam as a student since October.",
+    "task": "Give your name and say you're a student here since October."
+   },
+   {
+    "npcDe": "Vielen Dank für Ihre Ehrlichkeit. Wir melden uns bei der Bank und der Besitzer bekommt seine Sachen zurück.",
+    "npcEn": "Thank you very much for your honesty. We'll contact the bank and the owner will get his things back.",
+    "playerDe": "Das freut mich sehr.",
+    "playerEn": "That makes me very happy.",
+    "task": "Say you're glad."
+   },
+   {
+    "npcDe": "Einen schönen Tag noch!",
+    "npcEn": "Have a nice day!",
+    "playerDe": "Ihnen auch, auf Wiedersehen!",
+    "playerEn": "You too, goodbye!",
+    "task": "Say goodbye."
+   }
+  ]
+ },
+ {
+  "id": "J-26",
+  "npc": "Frau Neumann (university office)",
+  "avatar": "🎓",
+  "thing": "das Semesterticket",
+  "time": "um zwölf Uhr",
+  "price": "zwanzig Euro",
+  "intro": "The university office, queue out the door. You need your semester ticket and Mensa card before lectures really start.",
+  "outro": "Ticket in your phone, Mensa card in your pocket — officially a student now.",
+  "core": [
+   {
+    "npcDe": "Guten Tag! Für das Semesterticket und die Mensakarte brauche ich zuerst Ihre Immatrikulationsbescheinigung und Ihren Ausweis.",
+    "npcEn": "Hello! For the semester ticket and the Mensa card I first need your enrolment certificate and your ID.",
+    "playerDe": "Hier sind meine Unterlagen. Ich bin neu an der Universität und brauche beides für Bus, Bahn und Mensa.",
+    "playerEn": "Here are my documents. I'm new at the university and need both for bus, train and Mensa.",
+    "task": "Hand over your documents and say you need both."
+   },
+   {
+    "npcDe": "Studieren Sie in Griebnitzsee?",
+    "npcEn": "Do you study in Griebnitzsee?",
+    "playerDe": "Ja, MBA General Management, seit Oktober.",
+    "playerEn": "Yes, MBA General Management, since October.",
+    "task": "Say your programme and since when."
+   },
+   {
+    "npcDe": "Das Semesterticket ist digital in der App, aber die Mensakarte bekommen Sie heute leider erst morgen am Automaten.",
+    "npcEn": "The semester ticket is digital in the app, but unfortunately you'll only get the Mensa card tomorrow at the machine.",
+    "playerDe": "Kein Problem. Kann ich morgen in der Mensa auch bar bezahlen, wenn die Karte noch nicht da ist?",
+    "playerEn": "No problem. Can I also pay cash in the Mensa tomorrow if the card isn't there yet?",
+    "task": "Ask if you can pay cash in the Mensa tomorrow."
+   },
+   {
+    "npcDe": "Haben Sie noch Fragen?",
+    "npcEn": "Do you have any more questions?",
+    "playerDe": "Ja, gilt das Ticket auch für Berlin, weil ich am Wochenende gern meine Freunde dort besuchen möchte?",
+    "playerEn": "Yes, is the ticket also valid for Berlin because I'd like to visit my friends there at the weekend?",
+    "task": "Ask if the ticket is valid for Berlin too."
+   },
+   {
+    "npcDe": "Ja, das Ticket gilt in ganz Berlin und Brandenburg, auch nachts und am Wochenende ohne extra Kosten.",
+    "npcEn": "Yes, the ticket is valid in all of Berlin and Brandenburg, also at night and at weekends at no extra cost.",
+    "playerDe": "Perfekt, vielen Dank!",
+    "playerEn": "Perfect, thank you very much!",
+    "task": "Thank her."
+   },
+   {
+    "npcDe": "Viel Erfolg im Studium!",
+    "npcEn": "Good luck with your studies!",
+    "playerDe": "Vielen Dank, auf Wiedersehen!",
+    "playerEn": "Thank you very much, goodbye!",
+    "task": "Say goodbye."
+   }
+  ]
+ },
+ {
+  "id": "J-27",
+  "npc": "Frau Neumann (university office)",
+  "avatar": "🎓",
+  "thing": "die Prüfungsanmeldung",
+  "time": "um sechzehn Uhr",
+  "price": "zehn Euro",
+  "intro": "Act 3 begins with a deadline: exam registration closes Friday. Your portal login works — your German, mostly.",
+  "outro": "Registered for all three exams. Now the real work begins.",
+  "core": [
+   {
+    "npcDe": "Guten Tag, Herr Bhardwaj. Die Anmeldung für die Prüfungen endet am Freitag, danach ist keine Anmeldung mehr möglich.",
+    "npcEn": "Hello, Mr Bhardwaj. Registration for the exams ends on Friday, after that registration is no longer possible.",
+    "playerDe": "Ich möchte mich für drei Prüfungen anmelden, aber im Portal finde ich eine Prüfung leider nicht.",
+    "playerEn": "I'd like to register for three exams, but unfortunately I can't find one exam in the portal.",
+    "task": "Say you want to register for three exams but can't find one."
+   },
+   {
+    "npcDe": "Welche Prüfung fehlt Ihnen?",
+    "npcEn": "Which exam are you missing?",
+    "playerDe": "Marketing, bei Professor Sommer.",
+    "playerEn": "Marketing, with Professor Sommer.",
+    "task": "Name the missing exam."
+   },
+   {
+    "npcDe": "Die Marketingprüfung steht unter einem anderen Namen im System, deshalb finden viele Studenten sie nicht sofort.",
+    "npcEn": "The marketing exam is under a different name in the system, which is why many students don't find it immediately.",
+    "playerDe": "Ah, jetzt sehe ich sie. Muss ich noch etwas unterschreiben, oder ist die Anmeldung online genug?",
+    "playerEn": "Ah, now I see it. Do I still need to sign something, or is online registration enough?",
+    "task": "Ask if you need to sign anything or online is enough."
+   },
+   {
+    "npcDe": "Alles online, keine Unterschrift.",
+    "npcEn": "Everything online, no signature.",
+    "playerDe": "Gut, weil ich am Freitag den ganzen Tag Vorlesungen habe und nicht ins Büro kommen kann.",
+    "playerEn": "Good, because on Friday I have lectures all day and can't come to the office.",
+    "task": "Say good, because Friday you're in lectures all day."
+   },
+   {
+    "npcDe": "Dann sind Sie jetzt für alle drei Prüfungen angemeldet. Die Bestätigung bekommen Sie per E-Mail an Ihre Uni-Adresse.",
+    "npcEn": "Then you're now registered for all three exams. You'll get the confirmation by email to your university address.",
+    "playerDe": "Wunderbar, vielen Dank!",
+    "playerEn": "Wonderful, thank you very much!",
+    "task": "Thank her."
+   },
+   {
+    "npcDe": "Viel Glück bei den Prüfungen!",
+    "npcEn": "Good luck with the exams!",
+    "playerDe": "Danke, ich lerne fleißig!",
+    "playerEn": "Thanks, I'm studying hard!",
+    "task": "Say you're studying hard."
+   }
+  ]
+ },
+ {
+  "id": "J-28",
+  "npc": "Herr Lindner (librarian)",
+  "avatar": "📚",
+  "thing": "den ruhigen Arbeitsplatz",
+  "time": "um acht Uhr",
+  "price": "fünf Euro",
+  "intro": "Exam season. The library quiet room is the most contested territory in Potsdam — Herr Lindner guards it kindly.",
+  "outro": "Your seat by the window is booked for the whole week.",
+  "core": [
+   {
+    "npcDe": "Guten Morgen! In der Prüfungszeit ist der ruhige Lesesaal sehr voll, besonders ab zehn Uhr morgens.",
+    "npcEn": "Good morning! During exam time the quiet reading room is very full, especially from ten in the morning.",
+    "playerDe": "Ich brauche einen ruhigen Arbeitsplatz für diese Woche, weil ich zu Hause mit meiner Mitbewohnerin nicht lernen kann.",
+    "playerEn": "I need a quiet workspace for this week because I can't study at home with my flatmate around.",
+    "task": "Say you need a quiet workspace because home is distracting."
+   },
+   {
+    "npcDe": "Kommen Sie jeden Tag?",
+    "npcEn": "Do you come every day?",
+    "playerDe": "Ja, von acht bis sechzehn Uhr.",
+    "playerEn": "Yes, from eight to four.",
+    "task": "Say your daily times."
+   },
+   {
+    "npcDe": "Am Fenster ist noch ein Platz frei, aber dort darf man nicht telefonieren und keine Gruppenarbeit machen.",
+    "npcEn": "There's still a seat free by the window, but you can't phone or do group work there.",
+    "playerDe": "Das ist perfekt für mich, weil ich allein lerne und mein Handy sowieso immer lautlos ist.",
+    "playerEn": "That's perfect for me because I study alone and my phone is always on silent anyway.",
+    "task": "Say it's perfect because you study alone."
+   },
+   {
+    "npcDe": "Brauchen Sie auch Bücher?",
+    "npcEn": "Do you also need books?",
+    "playerDe": "Ja, ein Marketingbuch. Kann ich es verlängern, wenn ich es länger als vier Wochen brauche?",
+    "playerEn": "Yes, a marketing book. Can I renew it if I need it longer than four weeks?",
+    "task": "Ask if you can renew a book beyond four weeks."
+   },
+   {
+    "npcDe": "Natürlich, online im Konto oder hier bei mir. Ich reserviere den Fensterplatz jetzt für Ihre ganze Woche.",
+    "npcEn": "Of course, online in your account or here with me. I'll reserve the window seat now for your whole week.",
+    "playerDe": "Vielen Dank, Herr Lindner!",
+    "playerEn": "Thank you very much, Mr Lindner!",
+    "task": "Thank him."
+   },
+   {
+    "npcDe": "Gutes Lernen, Herr Bhardwaj!",
+    "npcEn": "Happy studying, Mr Bhardwaj!",
+    "playerDe": "Danke, bis morgen früh!",
+    "playerEn": "Thanks, see you tomorrow morning!",
+    "task": "Say see you tomorrow."
+   }
+  ]
+ },
+ {
+  "id": "J-29",
+  "npc": "Frau Yilmaz (café owner)",
+  "avatar": "☕",
+  "thing": "den großen Tisch",
+  "time": "um fünfzehn Uhr",
+  "price": "zwölf Euro",
+  "intro": "Frau Yilmaz has adopted your study group. Today: four students, one big table, and her famous lentil soup.",
+  "outro": "Soup, coffee, and a table reserved every Thursday.",
+  "core": [
+   {
+    "npcDe": "Kuldeep, mein Lieber! Ihr seid heute zu viert, oder? Der große Tisch am Fenster ist schon für euch frei.",
+    "npcEn": "Kuldeep, my dear! There are four of you today, right? The big table by the window is already free for you.",
+    "playerDe": "Vielen Dank, Frau Yilmaz! Wir lernen heute für die Marketingprüfung und bleiben wahrscheinlich drei Stunden hier.",
+    "playerEn": "Thank you very much, Mrs Yilmaz! We're studying for the marketing exam today and will probably stay three hours.",
+    "task": "Thank her and say you'll study here for three hours."
+   },
+   {
+    "npcDe": "Möchtet ihr zuerst Kaffee?",
+    "npcEn": "Would you like coffee first?",
+    "playerDe": "Ja, vier Kaffee, bitte. Und Wasser.",
+    "playerEn": "Yes, four coffees, please. And water.",
+    "task": "Order four coffees and water."
+   },
+   {
+    "npcDe": "Heute gibt es Linsensuppe, aber Vorsicht: In der Suppe ist ein bisschen Erdnussöl für den Geschmack.",
+    "npcEn": "Today there's lentil soup, but careful: there's a bit of peanut oil in the soup for flavour.",
+    "playerDe": "Oh, dann kann ich die Suppe leider nicht essen, weil ich eine Nussallergie habe. Gibt es etwas anderes?",
+    "playerEn": "Oh, then unfortunately I can't eat the soup because I have a nut allergy. Is there something else?",
+    "task": "Explain you can't eat it due to your nut allergy; ask for alternatives."
+   },
+   {
+    "npcDe": "Natürlich, ich koche extra für dich.",
+    "npcEn": "Of course, I'll cook specially for you.",
+    "playerDe": "Das ist so lieb! Ihre Suppe ohne Nüsse ist mein Lieblingsessen, weil sie wie zu Hause schmeckt.",
+    "playerEn": "That's so kind! Your soup without nuts is my favourite food because it tastes like home.",
+    "task": "Say her nut-free soup tastes like home."
+   },
+   {
+    "npcDe": "Dann mache ich dir eine eigene Portion ohne Öl. Ihr lernt, ich koche — so machen wir das jeden Donnerstag.",
+    "npcEn": "Then I'll make you your own portion without oil. You study, I cook — that's how we'll do it every Thursday.",
+    "playerDe": "Abgemacht, Frau Yilmaz!",
+    "playerEn": "Deal, Mrs Yilmaz!",
+    "task": "Agree to the Thursday deal."
+   },
+   {
+    "npcDe": "Und jetzt: lernen, Kinder!",
+    "npcEn": "And now: study, children!",
+    "playerDe": "Jawohl, Frau Yilmaz!",
+    "playerEn": "Yes, Mrs Yilmaz!",
+    "task": "Playfully obey."
+   }
+  ]
+ },
+ {
+  "id": "J-30",
+  "npc": "Marta (running group leader)",
+  "avatar": "🌳",
+  "thing": "die Laufgruppe",
+  "time": "um sieben Uhr",
+  "price": "zehn Euro",
+  "intro": "Sunday, 7 a.m., Sanssouci park. Marta's running group meets in all weather — today you finally join.",
+  "outro": "Five kilometres later, you have a new Sunday ritual.",
+  "core": [
+   {
+    "npcDe": "Hallo! Du bist neu hier, oder? Wir laufen jeden Sonntag fünf oder zehn Kilometer, ganz ohne Stress und Zeitdruck.",
+    "npcEn": "Hello! You're new here, right? We run five or ten kilometres every Sunday, completely without stress or time pressure.",
+    "playerDe": "Hallo, ich bin Kuldeep. Ich möchte gern mitlaufen, weil ich in Potsdam noch wenige Leute kenne.",
+    "playerEn": "Hello, I'm Kuldeep. I'd like to run with you because I still know few people in Potsdam.",
+    "task": "Introduce yourself and say you want to join to meet people."
+   },
+   {
+    "npcDe": "Fünf oder zehn Kilometer?",
+    "npcEn": "Five or ten kilometres?",
+    "playerDe": "Heute erst einmal fünf, bitte.",
+    "playerEn": "Five for today first, please.",
+    "task": "Choose five kilometres."
+   },
+   {
+    "npcDe": "Kein Problem. Wir laufen langsam und warten immer auf alle, auch wenn jemand eine Pause braucht.",
+    "npcEn": "No problem. We run slowly and always wait for everyone, even if someone needs a break.",
+    "playerDe": "Das ist gut, weil ich zwar fit bin, aber noch nie in einer Gruppe gelaufen bin.",
+    "playerEn": "That's good because although I'm fit, I've never run in a group before.",
+    "task": "Say it's good because you've never run in a group."
+   },
+   {
+    "npcDe": "Kommst du aus Indien?",
+    "npcEn": "Are you from India?",
+    "playerDe": "Ja, aus Nagpur. Ich studiere hier und lerne Deutsch, damit ich mit euch richtig sprechen kann.",
+    "playerEn": "Yes, from Nagpur. I study here and I'm learning German so I can talk to you properly.",
+    "task": "Say you're from Nagpur and learning German to talk properly."
+   },
+   {
+    "npcDe": "Dein Deutsch ist schon gut! Nach dem Lauf trinken wir immer Kaffee zusammen, du bist herzlich eingeladen.",
+    "npcEn": "Your German is already good! After the run we always drink coffee together, you're warmly invited.",
+    "playerDe": "Sehr gern, danke Marta!",
+    "playerEn": "Gladly, thanks Marta!",
+    "task": "Accept the coffee invitation."
+   },
+   {
+    "npcDe": "Dann los, Gruppe!",
+    "npcEn": "Let's go then, group!",
+    "playerDe": "Los geht's!",
+    "playerEn": "Let's go!",
+    "task": "Join the start."
+   }
+  ]
+ },
+ {
+  "id": "J-31",
+  "npc": "Jonas (rider colleague)",
+  "avatar": "🎬",
+  "thing": "die Kinokarten",
+  "time": "um zwanzig Uhr",
+  "price": "neun Euro",
+  "intro": "Jonas from work has a plan: student film night, German film with subtitles, popcorn the size of a suitcase.",
+  "outro": "You understood the jokes before the subtitles. Almost.",
+  "core": [
+   {
+    "npcDe": "Kuldeep, heute ist Studentenfilmabend im Kino. Der Film ist auf Deutsch mit englischen Untertiteln, perfekt für dich.",
+    "npcEn": "Kuldeep, today is student film night at the cinema. The film is in German with English subtitles, perfect for you.",
+    "playerDe": "Das klingt super! Ich möchte mein Deutsch verbessern und Filme helfen mir, weil ich die Wörter im Kontext höre.",
+    "playerEn": "That sounds great! I want to improve my German and films help me because I hear the words in context.",
+    "task": "Say films help because you hear words in context."
+   },
+   {
+    "npcDe": "Popcorn oder Nachos?",
+    "npcEn": "Popcorn or nachos?",
+    "playerDe": "Popcorn, aber bitte ohne Nüsse.",
+    "playerEn": "Popcorn, but please without nuts.",
+    "task": "Choose popcorn without nuts."
+   },
+   {
+    "npcDe": "Die Karten für Studenten sind heute günstiger, aber wir müssen sie vor zwanzig Uhr an der Kasse abholen.",
+    "npcEn": "Tickets for students are cheaper today, but we have to pick them up at the box office before eight.",
+    "playerDe": "Dann treffen wir uns um halb acht vor dem Kino, damit wir noch gute Plätze in der Mitte bekommen.",
+    "playerEn": "Then we'll meet at half past seven in front of the cinema so we still get good seats in the middle.",
+    "task": "Suggest meeting at 7:30 for good middle seats."
+   },
+   {
+    "npcDe": "Bringst du Lena auch mit?",
+    "npcEn": "Are you bringing Lena too?",
+    "playerDe": "Ja, sie kommt auch, weil sie den Film schon lange sehen möchte und heute frei hat.",
+    "playerEn": "Yes, she's coming too because she's wanted to see the film for a long time and is free today.",
+    "task": "Say Lena is coming too."
+   },
+   {
+    "npcDe": "Perfekt, dann sind wir zu dritt. Ich kaufe die Karten online und ihr gebt mir das Geld später zurück.",
+    "npcEn": "Perfect, then there are three of us. I'll buy the tickets online and you give me the money back later.",
+    "playerDe": "Abgemacht, danke Jonas!",
+    "playerEn": "Deal, thanks Jonas!",
+    "task": "Agree and thank Jonas."
+   },
+   {
+    "npcDe": "Bis um halb acht!",
+    "npcEn": "See you at half past seven!",
+    "playerDe": "Bis dann, Jonas!",
+    "playerEn": "See you then, Jonas!",
+    "task": "Say see you then."
+   }
+  ]
+ },
+ {
+  "id": "J-32",
+  "npc": "Frau Krüger (market seller)",
+  "avatar": "🧑‍🌾",
+  "thing": "die Gewürze",
+  "time": "um zehn Uhr",
+  "price": "fünfundzwanzig Euro",
+  "intro": "Six friends, one Indian dinner, your kitchen. Frau Krüger at the market has opinions about your shopping list.",
+  "outro": "Dinner is saved — and Lena has promised to wash up.",
+  "core": [
+   {
+    "npcDe": "Kuldeep, du kaufst heute aber viel ein! Kochst du für ein Fest oder für deine ganze Universität?",
+    "npcEn": "Kuldeep, you're buying a lot today! Are you cooking for a party or for your whole university?",
+    "playerDe": "Ich koche heute indisches Essen für sechs Freunde, weil sie schon lange mein Curry probieren möchten.",
+    "playerEn": "I'm cooking Indian food for six friends today because they've wanted to try my curry for a long time.",
+    "task": "Say you're cooking Indian food for six friends."
+   },
+   {
+    "npcDe": "Brauchst du auch Reis?",
+    "npcEn": "Do you also need rice?",
+    "playerDe": "Ja, zwei Kilo Basmatireis, bitte.",
+    "playerEn": "Yes, two kilos of basmati rice, please.",
+    "task": "Ask for two kilos of basmati rice."
+   },
+   {
+    "npcDe": "Basmati habe ich leider nicht, aber der Langkornreis hier ist auch sehr gut und viel günstiger für Studenten.",
+    "npcEn": "Unfortunately I don't have basmati, but the long-grain rice here is also very good and much cheaper for students.",
+    "playerDe": "Dann nehme ich den Langkornreis, weil meine Freunde den Unterschied sowieso nicht schmecken werden.",
+    "playerEn": "Then I'll take the long-grain rice because my friends won't taste the difference anyway.",
+    "task": "Take the long-grain rice; friends won't taste the difference."
+   },
+   {
+    "npcDe": "Und Gewürze hast du genug?",
+    "npcEn": "And do you have enough spices?",
+    "playerDe": "Ja, meine Mutter hat mir Gewürze aus Indien geschickt, damit mein Essen wie zu Hause schmeckt.",
+    "playerEn": "Yes, my mother sent me spices from India so my food tastes like home.",
+    "task": "Say your mother sent spices from India."
+   },
+   {
+    "npcDe": "Wie schön! Dann wünsche ich euch einen wunderbaren Abend mit gutem Essen und lieben Freunden zusammen.",
+    "npcEn": "How lovely! Then I wish you a wonderful evening with good food and dear friends together.",
+    "playerDe": "Vielen Dank, Frau Krüger!",
+    "playerEn": "Thank you very much, Frau Krüger!",
+    "task": "Thank her."
+   },
+   {
+    "npcDe": "Und erzähl mir nächste Woche alles!",
+    "npcEn": "And tell me everything next week!",
+    "playerDe": "Versprochen, bis Samstag!",
+    "playerEn": "Promised, see you Saturday!",
+    "task": "Promise to tell her."
+   }
+  ]
+ },
+ {
+  "id": "J-33",
+  "npc": "Waiter Stefan",
+  "avatar": "🧑‍🍳",
+  "thing": "das Essen ohne Nüsse",
+  "time": "um neunzehn Uhr",
+  "price": "achtzehn Euro",
+  "intro": "A new restaurant with Jonas and Lena. New kitchen, new menu — the allergy conversation, carefully, in German.",
+  "outro": "Stefan writes it down twice. Dinner is safe and delicious.",
+  "core": [
+   {
+    "npcDe": "Guten Abend und herzlich willkommen! Haben Sie schon gewählt oder brauchen Sie noch einen Moment mit der Karte?",
+    "npcEn": "Good evening and welcome! Have you already chosen or do you need another moment with the menu?",
+    "playerDe": "Ich habe eine wichtige Frage: Ich habe eine Nussallergie und muss wissen, welche Gerichte ohne Nüsse sind.",
+    "playerEn": "I have an important question: I have a nut allergy and need to know which dishes are without nuts.",
+    "task": "Explain your nut allergy and ask which dishes are nut-free."
+   },
+   {
+    "npcDe": "Wie stark ist Ihre Allergie?",
+    "npcEn": "How severe is your allergy?",
+    "playerDe": "Sehr stark. Schon Spuren sind gefährlich.",
+    "playerEn": "Very severe. Even traces are dangerous.",
+    "task": "Say even traces are dangerous."
+   },
+   {
+    "npcDe": "Dann spreche ich direkt mit der Küche. Wir kochen Ihr Essen getrennt und ohne Nussöl, das ist kein Problem.",
+    "npcEn": "Then I'll speak directly with the kitchen. We'll cook your food separately and without nut oil, that's no problem.",
+    "playerDe": "Vielen Dank, das beruhigt mich sehr, weil ich in neuen Restaurants immer ein bisschen Angst habe.",
+    "playerEn": "Thank you very much, that reassures me a lot because I'm always a bit afraid in new restaurants.",
+    "task": "Thank him; new restaurants make you nervous."
+   },
+   {
+    "npcDe": "Möchten Sie die Pasta probieren?",
+    "npcEn": "Would you like to try the pasta?",
+    "playerDe": "Ja, gern, wenn die Soße sicher ohne Nüsse ist und die Küche es bestätigen kann.",
+    "playerEn": "Yes, gladly, if the sauce is definitely without nuts and the kitchen can confirm it.",
+    "task": "Accept the pasta if the kitchen confirms it's nut-free."
+   },
+   {
+    "npcDe": "Die Küche bestätigt es und ich schreibe es groß auf den Zettel, damit wirklich nichts schiefgeht heute Abend.",
+    "npcEn": "The kitchen confirms it and I'll write it big on the ticket so really nothing goes wrong this evening.",
+    "playerDe": "Perfekt, dann nehme ich die Pasta.",
+    "playerEn": "Perfect, then I'll take the pasta.",
+    "task": "Order the pasta."
+   },
+   {
+    "npcDe": "Guten Appetit zusammen!",
+    "npcEn": "Enjoy your meal, everyone!",
+    "playerDe": "Vielen Dank, Stefan!",
+    "playerEn": "Thank you very much, Stefan!",
+    "task": "Thank Stefan."
+   }
+  ]
+ },
+ {
+  "id": "J-34",
+  "npc": "Frau Yilmaz (café owner)",
+  "avatar": "☕",
+  "thing": "die Monatskarte",
+  "time": "um acht Uhr",
+  "price": "dreißig Euro",
+  "intro": "Your monthly ticket expires tomorrow and the app is confusing. Frau Yilmaz, unofficial Potsdam helpdesk, explains over coffee.",
+  "outro": "Ticket renewed, coffee finished, crisis averted.",
+  "core": [
+   {
+    "npcDe": "Kuldeep, du siehst gestresst aus. Setz dich erst einmal hin und erzähl mir, was heute los ist.",
+    "npcEn": "Kuldeep, you look stressed. Sit down first and tell me what's going on today.",
+    "playerDe": "Meine Monatskarte läuft morgen ab und in der App finde ich die Verlängerung einfach nicht, Frau Yilmaz.",
+    "playerEn": "My monthly ticket expires tomorrow and I simply can't find the renewal in the app, Mrs Yilmaz.",
+    "task": "Explain your ticket expires and you can't find the renewal."
+   },
+   {
+    "npcDe": "Zeig mir mal dein Handy.",
+    "npcEn": "Show me your phone.",
+    "playerDe": "Hier, das ist die App.",
+    "playerEn": "Here, this is the app.",
+    "task": "Show her the app."
+   },
+   {
+    "npcDe": "Ah, du musst hier unten klicken, nicht oben. Die App ist wirklich schlecht gemacht, das sagen alle meine Kunden.",
+    "npcEn": "Ah, you have to click down here, not at the top. The app is really badly made, all my customers say that.",
+    "playerDe": "Jetzt sehe ich es! Ich dachte schon, ich muss morgen zu Fuß zur Universität laufen.",
+    "playerEn": "Now I see it! I already thought I'd have to walk to university tomorrow.",
+    "task": "Say you feared walking to university tomorrow."
+   },
+   {
+    "npcDe": "Und dein Semesterticket, mein Lieber?",
+    "npcEn": "And your semester ticket, my dear?",
+    "playerDe": "Das gilt nur im Semester. In den Ferien brauche ich die Monatskarte, weil ich dann zur Arbeit fahre.",
+    "playerEn": "That's only valid during the semester. In the holidays I need the monthly ticket because I travel to work then.",
+    "task": "Explain you need it in the holidays for work."
+   },
+   {
+    "npcDe": "Verstanden. So, fertig verlängert! Jetzt trinkst du in Ruhe deinen Kaffee und der Tag wird gut.",
+    "npcEn": "Understood. There, renewed! Now drink your coffee in peace and the day will be good.",
+    "playerDe": "Sie sind die Beste, Frau Yilmaz!",
+    "playerEn": "You're the best, Mrs Yilmaz!",
+    "task": "Thank her warmly."
+   },
+   {
+    "npcDe": "Immer gern, mein Lieber.",
+    "npcEn": "Always gladly, my dear.",
+    "playerDe": "Bis morgen früh!",
+    "playerEn": "See you tomorrow morning!",
+    "task": "Say see you tomorrow."
+   }
+  ]
+ },
+ {
+  "id": "J-35",
+  "npc": "Jonas (rider colleague)",
+  "avatar": "🎬",
+  "thing": "die Fahrkarte nach Berlin",
+  "time": "um neun Uhr",
+  "price": "zwölf Euro",
+  "intro": "Saturday: Berlin with Jonas. Your semester ticket covers it, but platforms, trains and Jonas's plans need sorting.",
+  "outro": "Berlin, here you come — window seat secured.",
+  "core": [
+   {
+    "npcDe": "Also, Kuldeep: Wir fahren um neun Uhr vom Hauptbahnhof und sind vor zehn in Berlin, wenn der Zug pünktlich ist.",
+    "npcEn": "So, Kuldeep: we leave at nine from the main station and are in Berlin before ten if the train is punctual.",
+    "playerDe": "Mein Semesterticket gilt für Berlin, aber ich weiß nicht, von welchem Gleis unser Zug abfährt.",
+    "playerEn": "My semester ticket is valid for Berlin, but I don't know which platform our train leaves from.",
+    "task": "Say your ticket covers Berlin but you don't know the platform."
+   },
+   {
+    "npcDe": "Gleis drei, wie immer.",
+    "npcEn": "Platform three, as always.",
+    "playerDe": "Gut, dann treffen wir uns dort.",
+    "playerEn": "Good, then we'll meet there.",
+    "task": "Agree to meet at platform three."
+   },
+   {
+    "npcDe": "Der Zug hat heute zehn Minuten Verspätung, aber das ist kein Problem, wir haben den ganzen Tag Zeit.",
+    "npcEn": "The train is ten minutes late today, but that's no problem, we have the whole day.",
+    "playerDe": "Kein Stress. Ich hole uns Kaffee, weil wir noch Zeit haben und es am Gleis kalt ist.",
+    "playerEn": "No stress. I'll get us coffee because we still have time and it's cold on the platform.",
+    "task": "Offer coffee while you wait."
+   },
+   {
+    "npcDe": "Hast du deinen Ausweis dabei?",
+    "npcEn": "Do you have your ID with you?",
+    "playerDe": "Ja, immer. Die Kontrolleure fragen oft nach dem Ausweis, wenn man ein Semesterticket zeigt.",
+    "playerEn": "Yes, always. Inspectors often ask for ID when you show a semester ticket.",
+    "task": "Say you always carry ID for ticket checks."
+   },
+   {
+    "npcDe": "Sehr gut, du bist jetzt ein echter Potsdamer. In Berlin zeige ich dir meine Lieblingsorte und den besten Döner.",
+    "npcEn": "Very good, you're a real Potsdamer now. In Berlin I'll show you my favourite places and the best döner.",
+    "playerDe": "Ohne Nüsse für mich, bitte!",
+    "playerEn": "Without nuts for me, please!",
+    "task": "Remind him: no nuts."
+   },
+   {
+    "npcDe": "Natürlich, versprochen!",
+    "npcEn": "Of course, promised!",
+    "playerDe": "Dann kann Berlin kommen!",
+    "playerEn": "Then Berlin can come!",
+    "task": "Say Berlin can come."
+   }
+  ]
+ },
+ {
+  "id": "J-36",
+  "npc": "Baker Frau Sommer",
+  "avatar": "🥖",
+  "thing": "die Geburtstagstorte",
+  "time": "um zehn Uhr",
+  "price": "zwanzig Euro",
+  "intro": "Lena's birthday is Sunday. The bakery near the market makes cakes to order — if you can explain what you want.",
+  "outro": "A chocolate cake with her name on it. Lena will cry, probably.",
+  "core": [
+   {
+    "npcDe": "Guten Morgen! Möchten Sie eine Torte bestellen? Für Geburtstage brauchen wir die Bestellung zwei Tage vorher.",
+    "npcEn": "Good morning! Would you like to order a cake? For birthdays we need the order two days in advance.",
+    "playerDe": "Ja, ich brauche eine Schokoladentorte für meine Mitbewohnerin Lena, weil sie am Sonntag Geburtstag hat.",
+    "playerEn": "Yes, I need a chocolate cake for my flatmate Lena because it's her birthday on Sunday.",
+    "task": "Order a chocolate cake for Lena's Sunday birthday."
+   },
+   {
+    "npcDe": "Für wie viele Personen?",
+    "npcEn": "For how many people?",
+    "playerDe": "Für acht Personen, bitte.",
+    "playerEn": "For eight people, please.",
+    "task": "Say eight people."
+   },
+   {
+    "npcDe": "Acht Personen, Schokolade — aber Achtung: Unsere Schokoladentorte enthält Haselnüsse in der Creme und im Boden.",
+    "npcEn": "Eight people, chocolate — but careful: our chocolate cake contains hazelnuts in the cream and the base.",
+    "playerDe": "Oh nein, ich habe eine Nussallergie. Können Sie die Torte ohne Nüsse machen, damit ich auch essen kann?",
+    "playerEn": "Oh no, I have a nut allergy. Can you make the cake without nuts so I can eat it too?",
+    "task": "Ask for a nut-free version because of your allergy."
+   },
+   {
+    "npcDe": "Soll ein Name auf die Torte?",
+    "npcEn": "Should a name go on the cake?",
+    "playerDe": "Ja, bitte schreiben Sie ‚Alles Gute, Lena‘, weil sie sich darüber sehr freuen wird.",
+    "playerEn": "Yes, please write 'All the best, Lena' because she'll be very happy about it.",
+    "task": "Ask for 'Alles Gute, Lena' written on it."
+   },
+   {
+    "npcDe": "Ohne Nüsse, mit Namen, für Sonntag um zehn Uhr. Ich schreibe alles auf, damit unsere Konditorin es richtig macht.",
+    "npcEn": "Without nuts, with name, for Sunday at ten. I'll write everything down so our pastry chef makes it correctly.",
+    "playerDe": "Das ist perfekt so, danke!",
+    "playerEn": "That's perfect like that, thanks!",
+    "task": "Thank her."
+   },
+   {
+    "npcDe": "Bis Sonntag, Herr Bhardwaj!",
+    "npcEn": "See you Sunday, Mr Bhardwaj!",
+    "playerDe": "Bis Sonntag um zehn!",
+    "playerEn": "See you Sunday at ten!",
+    "task": "Confirm Sunday at ten."
+   }
+  ]
+ },
+ {
+  "id": "J-37",
+  "npc": "Herr Kaya (mobile shop)",
+  "avatar": "📱",
+  "thing": "den Studentenvertrag",
+  "time": "um elf Uhr",
+  "price": "fünfzehn Euro",
+  "intro": "Your prepaid credit keeps dying mid-shift. Herr Kaya has a student contract with your name on it.",
+  "outro": "Unlimited data, student price, no more dead phone at work.",
+  "core": [
+   {
+    "npcDe": "Guten Tag! Sie haben eine Prepaid-Karte, oder? Für Studenten haben wir jetzt einen Vertrag mit viel Datenvolumen.",
+    "npcEn": "Hello! You have a prepaid card, right? For students we now have a contract with lots of data volume.",
+    "playerDe": "Ja, mein Guthaben ist immer leer, wenn ich arbeite. Ich brauche einen Vertrag, der nicht zu teuer ist.",
+    "playerEn": "Yes, my credit is always empty when I work. I need a contract that isn't too expensive.",
+    "task": "Say your credit dies at work; you need an affordable contract."
+   },
+   {
+    "npcDe": "Sind Sie an der Uni Potsdam?",
+    "npcEn": "Are you at the University of Potsdam?",
+    "playerDe": "Ja, MBA-Student seit Oktober.",
+    "playerEn": "Yes, MBA student since October.",
+    "task": "Confirm you're an MBA student."
+   },
+   {
+    "npcDe": "Mit Studentenausweis zahlen Sie nur fünfzehn Euro im Monat, aber der Vertrag läuft leider vierundzwanzig Monate lang.",
+    "npcEn": "With a student ID you pay only fifteen euros a month, but unfortunately the contract runs for twenty-four months.",
+    "playerDe": "Zwei Jahre ist lang. Was passiert, wenn ich nach dem Studium in eine andere Stadt ziehe?",
+    "playerEn": "Two years is long. What happens if I move to another city after my studies?",
+    "task": "Ask what happens if you move after graduating."
+   },
+   {
+    "npcDe": "Möchten Sie Ihre Nummer behalten?",
+    "npcEn": "Would you like to keep your number?",
+    "playerDe": "Ja, unbedingt, weil alle meine Freunde und meine Arbeit diese Nummer schon kennen.",
+    "playerEn": "Yes, absolutely, because all my friends and my work already know this number.",
+    "task": "Say you must keep your number."
+   },
+   {
+    "npcDe": "Kein Problem, wir übernehmen die Nummer kostenlos. Morgen ist die neue SIM-Karte aktiv und Ihr altes Guthaben bleibt.",
+    "npcEn": "No problem, we'll transfer the number free of charge. Tomorrow the new SIM card is active and your old credit remains.",
+    "playerDe": "Wunderbar, dann machen wir das.",
+    "playerEn": "Wonderful, then let's do it.",
+    "task": "Agree to the contract."
+   },
+   {
+    "npcDe": "Willkommen im Vertrag, Herr Bhardwaj!",
+    "npcEn": "Welcome to the contract, Mr Bhardwaj!",
+    "playerDe": "Vielen Dank, Herr Kaya!",
+    "playerEn": "Thank you very much, Mr Kaya!",
+    "task": "Thank him."
+   }
+  ]
+ },
+ {
+  "id": "J-38",
+  "npc": "Frau Lehmann (bank advisor)",
+  "avatar": "🏦",
+  "thing": "die Überweisung nach Indien",
+  "time": "um vierzehn Uhr",
+  "price": "hundert Euro",
+  "intro": "First salary saved, now money home to Nagpur. Frau Lehmann explains international transfers — slowly, kindly.",
+  "outro": "Money on its way home. Your mother will call tonight.",
+  "core": [
+   {
+    "npcDe": "Guten Tag, Herr Bhardwaj. Sie möchten Geld nach Indien überweisen? Dafür brauche ich die IBAN und den Namen der Bank.",
+    "npcEn": "Hello, Mr Bhardwaj. You'd like to transfer money to India? For that I need the IBAN and the name of the bank.",
+    "playerDe": "Ja, ich möchte meiner Familie in Nagpur Geld schicken, weil ich jetzt neben dem Studium arbeite und spare.",
+    "playerEn": "Yes, I'd like to send money to my family in Nagpur because I now work alongside my studies and save.",
+    "task": "Say you want to send money home from your work savings."
+   },
+   {
+    "npcDe": "Wie viel möchten Sie schicken?",
+    "npcEn": "How much would you like to send?",
+    "playerDe": "Zweihundert Euro, bitte.",
+    "playerEn": "Two hundred euros, please.",
+    "task": "Say two hundred euros."
+   },
+   {
+    "npcDe": "Die Überweisung dauert drei bis fünf Tage und kostet eine Gebühr, weil es eine internationale Zahlung außerhalb Europas ist.",
+    "npcEn": "The transfer takes three to five days and costs a fee because it's an international payment outside Europe.",
+    "playerDe": "Das ist okay. Kann ich das nächste Mal online überweisen, damit ich nicht immer zur Bank kommen muss?",
+    "playerEn": "That's okay. Next time can I transfer online so I don't always have to come to the bank?",
+    "task": "Ask about doing it online next time."
+   },
+   {
+    "npcDe": "Haben Sie die App schon?",
+    "npcEn": "Do you already have the app?",
+    "playerDe": "Ja, aber ich verstehe nicht alles, weil die App nur auf Deutsch ist und viele Wörter neu sind.",
+    "playerEn": "Yes, but I don't understand everything because the app is only in German and many words are new.",
+    "task": "Explain the app is German-only and hard to understand."
+   },
+   {
+    "npcDe": "Ich zeige Ihnen die Schritte in der App, dann können Sie es nächsten Monat allein und ohne Gebühr machen.",
+    "npcEn": "I'll show you the steps in the app, then next month you can do it alone and without a fee.",
+    "playerDe": "Das wäre eine große Hilfe!",
+    "playerEn": "That would be a big help!",
+    "task": "Say that would help a lot."
+   },
+   {
+    "npcDe": "Grüße an Ihre Familie!",
+    "npcEn": "Greetings to your family!",
+    "playerDe": "Vielen Dank, Frau Lehmann!",
+    "playerEn": "Thank you very much, Mrs Lehmann!",
+    "task": "Thank her."
+   }
+  ]
+ },
+ {
+  "id": "J-39",
+  "npc": "Herr Öztürk (Krankenkasse)",
+  "avatar": "🪪",
+  "thing": "die Erstattung",
+  "time": "um neun Uhr",
+  "price": "vierzig Euro",
+  "intro": "A dentist bill, paid upfront, now the reimbursement claim. Herr Öztürk at the Krankenkasse has the forms — and patience.",
+  "outro": "Claim filed. The money should return within two weeks.",
+  "core": [
+   {
+    "npcDe": "Guten Tag, Herr Bhardwaj. Für eine Erstattung brauche ich die Rechnung vom Zahnarzt und Ihre Versichertenkarte.",
+    "npcEn": "Hello, Mr Bhardwaj. For a reimbursement I need the dentist's invoice and your insurance card.",
+    "playerDe": "Hier sind beide. Ich habe die Rechnung selbst bezahlt und möchte das Geld jetzt von der Krankenkasse zurück.",
+    "playerEn": "Here are both. I paid the invoice myself and now want the money back from the health insurer.",
+    "task": "Hand over both and say you paid upfront."
+   },
+   {
+    "npcDe": "Wann war die Behandlung?",
+    "npcEn": "When was the treatment?",
+    "playerDe": "Letzte Woche, am Dienstag.",
+    "playerEn": "Last week, on Tuesday.",
+    "task": "Say last Tuesday."
+   },
+   {
+    "npcDe": "Die Rechnung ist vollständig, aber die Krankenkasse übernimmt leider nur einen Teil der Kosten für diese Behandlung.",
+    "npcEn": "The invoice is complete, but unfortunately the insurer only covers part of the costs for this treatment.",
+    "playerDe": "Wie viel bekomme ich zurück? Als Student ist jeder Euro wichtig, weil mein Budget sehr klein ist.",
+    "playerEn": "How much do I get back? As a student every euro matters because my budget is very small.",
+    "task": "Ask how much you get back; every euro matters."
+   },
+   {
+    "npcDe": "Möchten Sie das Geld aufs Konto?",
+    "npcEn": "Would you like the money to your account?",
+    "playerDe": "Ja, bitte. Meine Bankverbindung ist schon bei Ihnen, weil ich seit Oktober bei Ihnen versichert bin.",
+    "playerEn": "Yes, please. My bank details are already with you because I've been insured with you since October.",
+    "task": "Say yes; they have your bank details since October."
+   },
+   {
+    "npcDe": "Genau, ich sehe es im System. Das Geld ist in ungefähr zwei Wochen auf Ihrem Konto, versprochen.",
+    "npcEn": "Exactly, I see it in the system. The money will be in your account in about two weeks, promised.",
+    "playerDe": "Vielen Dank für Ihre Hilfe!",
+    "playerEn": "Thank you very much for your help!",
+    "task": "Thank him."
+   },
+   {
+    "npcDe": "Gern geschehen, Herr Bhardwaj!",
+    "npcEn": "You're welcome, Mr Bhardwaj!",
+    "playerDe": "Auf Wiedersehen!",
+    "playerEn": "Goodbye!",
+    "task": "Say goodbye."
+   }
+  ]
+ },
+ {
+  "id": "J-40",
+  "npc": "Prof. Sommer",
+  "avatar": "🎓",
+  "thing": "die Sprechstunde",
+  "time": "um sechzehn Uhr",
+  "price": "zehn Euro",
+  "intro": "Prof. Sommer's office hours. Your marketing project idea is ready — your German, you hope, is ready too.",
+  "outro": "She liked the idea. And she answered in German — slowly, but German.",
+  "core": [
+   {
+    "npcDe": "Herr Bhardwaj, kommen Sie herein! Sie wollten über Ihr Marketingprojekt sprechen, wenn ich mich richtig erinnere.",
+    "npcEn": "Mr Bhardwaj, come in! You wanted to talk about your marketing project, if I remember correctly.",
+    "playerDe": "Ja, genau. Ich habe eine Idee für das Projekt und möchte gern Ihre Meinung hören, bevor ich anfange.",
+    "playerEn": "Yes, exactly. I have an idea for the project and would like to hear your opinion before I start.",
+    "task": "Say you have a project idea and want her opinion first."
+   },
+   {
+    "npcDe": "Erzählen Sie mir Ihre Idee.",
+    "npcEn": "Tell me your idea.",
+    "playerDe": "Ich untersuche, warum Kunden wirklich kaufen.",
+    "playerEn": "I'm researching why customers really buy.",
+    "task": "State your project idea briefly."
+   },
+   {
+    "npcDe": "Das ist ein starkes Thema, aber es ist sehr groß. Sie müssen die Frage kleiner machen, sonst wird es zu viel.",
+    "npcEn": "That's a strong topic, but it's very big. You need to make the question smaller, otherwise it becomes too much.",
+    "playerDe": "Verstehe. Ich konzentriere mich auf Studenten in Potsdam, weil ich diese Gruppe gut erreichen und befragen kann.",
+    "playerEn": "I understand. I'll focus on students in Potsdam because I can reach and survey this group well.",
+    "task": "Narrow it to Potsdam students you can survey."
+   },
+   {
+    "npcDe": "Und Ihr Deutsch wird besser!",
+    "npcEn": "And your German is getting better!",
+    "playerDe": "Vielen Dank! Ich lerne jeden Tag, weil ich in Deutschland arbeiten und leben möchte.",
+    "playerEn": "Thank you very much! I learn every day because I want to work and live in Germany.",
+    "task": "Thank her; you learn daily to live and work here."
+   },
+   {
+    "npcDe": "Dann schreiben Sie mir bis nächste Woche eine kurze Übersicht, und wir besprechen den nächsten Schritt zusammen im Seminar.",
+    "npcEn": "Then write me a short overview by next week, and we'll discuss the next step together in the seminar.",
+    "playerDe": "Mache ich, Frau Professor Sommer.",
+    "playerEn": "I will, Professor Sommer.",
+    "task": "Promise the overview."
+   },
+   {
+    "npcDe": "Bis nächste Woche dann!",
+    "npcEn": "Until next week then!",
+    "playerDe": "Bis nächste Woche, danke!",
+    "playerEn": "Until next week, thank you!",
+    "task": "Say goodbye until next week."
+   }
+  ]
+ }
+]

@@ -1,0 +1,202 @@
+[
+ {
+  "id": "P-police-w1",
+  "mode": "place",
+  "place": "Police",
+  "icon": "👮",
+  "placeIdx": 24,
+  "kind": "wild",
+  "idx": 0,
+  "topic": "bike accident, other driver flees"
+ },
+ {
+  "id": "P-police-w2",
+  "mode": "place",
+  "place": "Police",
+  "icon": "👮",
+  "placeIdx": 24,
+  "kind": "wild",
+  "idx": 1,
+  "topic": "identity check without papers"
+ },
+ {
+  "id": "P-volkshochschule-c1",
+  "mode": "place",
+  "place": "Volkshochschule",
+  "icon": "🗣️",
+  "placeIdx": 25,
+  "kind": "core",
+  "idx": 0,
+  "topic": "German course registration"
+ },
+ {
+  "id": "P-volkshochschule-c2",
+  "mode": "place",
+  "place": "Volkshochschule",
+  "icon": "🗣️",
+  "placeIdx": 25,
+  "kind": "core",
+  "idx": 1,
+  "topic": "placement test"
+ },
+ {
+  "id": "P-volkshochschule-c3",
+  "mode": "place",
+  "place": "Volkshochschule",
+  "icon": "🗣️",
+  "placeIdx": 25,
+  "kind": "core",
+  "idx": 2,
+  "topic": "changing course level"
+ },
+ {
+  "id": "P-volkshochschule-c4",
+  "mode": "place",
+  "place": "Volkshochschule",
+  "icon": "🗣️",
+  "placeIdx": 25,
+  "kind": "core",
+  "idx": 3,
+  "topic": "exam registration"
+ },
+ {
+  "id": "P-volkshochschule-c5",
+  "mode": "place",
+  "place": "Volkshochschule",
+  "icon": "🗣️",
+  "placeIdx": 25,
+  "kind": "core",
+  "idx": 4,
+  "topic": "course certificate"
+ },
+ {
+  "id": "P-volkshochschule-n1",
+  "mode": "place",
+  "place": "Volkshochschule",
+  "icon": "🗣️",
+  "placeIdx": 25,
+  "kind": "niche",
+  "idx": 0,
+  "topic": "conversation course"
+ },
+ {
+  "id": "P-volkshochschule-n2",
+  "mode": "place",
+  "place": "Volkshochschule",
+  "icon": "🗣️",
+  "placeIdx": 25,
+  "kind": "niche",
+  "idx": 1,
+  "topic": "exam anxiety advice"
+ },
+ {
+  "id": "P-volkshochschule-n3",
+  "mode": "place",
+  "place": "Volkshochschule",
+  "icon": "🗣️",
+  "placeIdx": 25,
+  "kind": "niche",
+  "idx": 2,
+  "topic": "switching teacher"
+ },
+ {
+  "id": "P-volkshochschule-w1",
+  "mode": "place",
+  "place": "Volkshochschule",
+  "icon": "🗣️",
+  "placeIdx": 25,
+  "kind": "wild",
+  "idx": 0,
+  "topic": "placed in wrong level"
+ },
+ {
+  "id": "P-volkshochschule-w2",
+  "mode": "place",
+  "place": "Volkshochschule",
+  "icon": "🗣️",
+  "placeIdx": 25,
+  "kind": "wild",
+  "idx": 1,
+  "topic": "exam day, ID forgotten"
+ },
+ {
+  "id": "P-cinema-theatre-c1",
+  "mode": "place",
+  "place": "Cinema / Theatre",
+  "icon": "🎬",
+  "placeIdx": 26,
+  "kind": "core",
+  "idx": 0,
+  "topic": "student tickets"
+ },
+ {
+  "id": "P-cinema-theatre-c2",
+  "mode": "place",
+  "place": "Cinema / Theatre",
+  "icon": "🎬",
+  "placeIdx": 26,
+  "kind": "core",
+  "idx": 1,
+  "topic": "choosing seats"
+ },
+ {
+  "id": "P-cinema-theatre-c3",
+  "mode": "place",
+  "place": "Cinema / Theatre",
+  "icon": "🎬",
+  "placeIdx": 26,
+  "kind": "core",
+  "idx": 2,
+  "topic": "film recommendation"
+ },
+ {
+  "id": "P-cinema-theatre-c4",
+  "mode": "place",
+  "place": "Cinema / Theatre",
+  "icon": "🎬",
+  "placeIdx": 26,
+  "kind": "core",
+  "idx": 3,
+  "topic": "sold out — alternative"
+ },
+ {
+  "id": "P-cinema-theatre-c5",
+  "mode": "place",
+  "place": "Cinema / Theatre",
+  "icon": "🎬",
+  "placeIdx": 26,
+  "kind": "core",
+  "idx": 4,
+  "topic": "group booking"
+ },
+ {
+  "id": "P-cinema-theatre-n1",
+  "mode": "place",
+  "place": "Cinema / Theatre",
+  "icon": "🎬",
+  "placeIdx": 26,
+  "kind": "niche",
+  "idx": 0,
+  "topic": "original version (OmU) films"
+ },
+ {
+  "id": "P-cinema-theatre-n2",
+  "mode": "place",
+  "place": "Cinema / Theatre",
+  "icon": "🎬",
+  "placeIdx": 26,
+  "kind": "niche",
+  "idx": 1,
+  "topic": "theatre etiquette & dress"
+ },
+ {
+  "id": "P-cinema-theatre-n3",
+  "mode": "place",
+  "place": "Cinema / Theatre",
+  "icon": "🎬",
+  "placeIdx": 26,
+  "kind": "niche",
+  "idx": 2,
+  "topic": "season subscription"
+ }
+]

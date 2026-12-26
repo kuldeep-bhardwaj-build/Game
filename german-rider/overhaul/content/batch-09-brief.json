@@ -1,0 +1,202 @@
+[
+ {
+  "id": "P-auslaenderbehoerde-w1",
+  "mode": "place",
+  "place": "Ausländerbehörde",
+  "icon": "🛂",
+  "placeIdx": 8,
+  "kind": "wild",
+  "idx": 0,
+  "topic": "permit expired, urgent extension"
+ },
+ {
+  "id": "P-auslaenderbehoerde-w2",
+  "mode": "place",
+  "place": "Ausländerbehörde",
+  "icon": "🛂",
+  "placeIdx": 8,
+  "kind": "wild",
+  "idx": 1,
+  "topic": "application rejected, appeal"
+ },
+ {
+  "id": "P-university-c1",
+  "mode": "place",
+  "place": "University",
+  "icon": "🎓",
+  "placeIdx": 9,
+  "kind": "core",
+  "idx": 0,
+  "topic": "enrolment"
+ },
+ {
+  "id": "P-university-c2",
+  "mode": "place",
+  "place": "University",
+  "icon": "🎓",
+  "placeIdx": 9,
+  "kind": "core",
+  "idx": 1,
+  "topic": "exam registration"
+ },
+ {
+  "id": "P-university-c3",
+  "mode": "place",
+  "place": "University",
+  "icon": "🎓",
+  "placeIdx": 9,
+  "kind": "core",
+  "idx": 2,
+  "topic": "professor's office hours"
+ },
+ {
+  "id": "P-university-c4",
+  "mode": "place",
+  "place": "University",
+  "icon": "🎓",
+  "placeIdx": 9,
+  "kind": "core",
+  "idx": 3,
+  "topic": "semester ticket & Mensa card"
+ },
+ {
+  "id": "P-university-c5",
+  "mode": "place",
+  "place": "University",
+  "icon": "🎓",
+  "placeIdx": 9,
+  "kind": "core",
+  "idx": 4,
+  "topic": "changing a course"
+ },
+ {
+  "id": "P-university-n1",
+  "mode": "place",
+  "place": "University",
+  "icon": "🎓",
+  "placeIdx": 9,
+  "kind": "niche",
+  "idx": 0,
+  "topic": "plagiarism hearing explanation"
+ },
+ {
+  "id": "P-university-n2",
+  "mode": "place",
+  "place": "University",
+  "icon": "🎓",
+  "placeIdx": 9,
+  "kind": "niche",
+  "idx": 1,
+  "topic": "thesis supervisor search"
+ },
+ {
+  "id": "P-university-n3",
+  "mode": "place",
+  "place": "University",
+  "icon": "🎓",
+  "placeIdx": 9,
+  "kind": "niche",
+  "idx": 2,
+  "topic": "semester abroad advice"
+ },
+ {
+  "id": "P-university-w1",
+  "mode": "place",
+  "place": "University",
+  "icon": "🎓",
+  "placeIdx": 9,
+  "kind": "wild",
+  "idx": 0,
+  "topic": "exam failed, retake rules"
+ },
+ {
+  "id": "P-university-w2",
+  "mode": "place",
+  "place": "University",
+  "icon": "🎓",
+  "placeIdx": 9,
+  "kind": "wild",
+  "idx": 1,
+  "topic": "accused of cheating, defending yourself"
+ },
+ {
+  "id": "P-bank-c1",
+  "mode": "place",
+  "place": "Bank",
+  "icon": "🏦",
+  "placeIdx": 10,
+  "kind": "core",
+  "idx": 0,
+  "topic": "opening a student account"
+ },
+ {
+  "id": "P-bank-c2",
+  "mode": "place",
+  "place": "Bank",
+  "icon": "🏦",
+  "placeIdx": 10,
+  "kind": "core",
+  "idx": 1,
+  "topic": "blocked card"
+ },
+ {
+  "id": "P-bank-c3",
+  "mode": "place",
+  "place": "Bank",
+  "icon": "🏦",
+  "placeIdx": 10,
+  "kind": "core",
+  "idx": 2,
+  "topic": "transfer to India"
+ },
+ {
+  "id": "P-bank-c4",
+  "mode": "place",
+  "place": "Bank",
+  "icon": "🏦",
+  "placeIdx": 10,
+  "kind": "core",
+  "idx": 3,
+  "topic": "app / TAN problem"
+ },
+ {
+  "id": "P-bank-c5",
+  "mode": "place",
+  "place": "Bank",
+  "icon": "🏦",
+  "placeIdx": 10,
+  "kind": "core",
+  "idx": 4,
+  "topic": "account fees question"
+ },
+ {
+  "id": "P-bank-n1",
+  "mode": "place",
+  "place": "Bank",
+  "icon": "🏦",
+  "placeIdx": 10,
+  "kind": "niche",
+  "idx": 0,
+  "topic": "suspicious transaction report"
+ },
+ {
+  "id": "P-bank-n2",
+  "mode": "place",
+  "place": "Bank",
+  "icon": "🏦",
+  "placeIdx": 10,
+  "kind": "niche",
+  "idx": 1,
+  "topic": "credit card application"
+ },
+ {
+  "id": "P-bank-n3",
+  "mode": "place",
+  "place": "Bank",
+  "icon": "🏦",
+  "placeIdx": 10,
+  "kind": "niche",
+  "idx": 2,
+  "topic": "joint account for WG"
+ }
+]

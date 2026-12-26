@@ -1,0 +1,1082 @@
+[
+ {
+  "id": "P-customs-zoll-w1",
+  "npc": "Customs officer",
+  "avatar": "🛃",
+  "thing": "das Paket mit Süßigkeiten",
+  "time": "um zehn Uhr",
+  "price": "fünfzehn Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, wir haben Ihr Paket aus Indien geöffnet, weil die Lebensmittel darin nicht klar deklariert waren.",
+    "npcEn": "Hello, we opened your parcel from India because the food items in it were not clearly declared.",
+    "playerDe": "Oh nein, das sind selbstgemachte Süßigkeiten von meiner Mutter für ein Fest zu Hause.",
+    "playerEn": "Oh no, those are homemade sweets from my mother for a festival at home.",
+    "task": "Explain the sweets are homemade by your mother for a festival."
+   },
+   {
+    "npcDe": "Haben Sie eine Zutatenliste dabei?",
+    "npcEn": "Do you have a list of ingredients with you?",
+    "playerDe": "Nein, leider nicht.",
+    "playerEn": "No, unfortunately not.",
+    "task": "Say no, unfortunately not."
+   },
+   {
+    "npcDe": "Ohne Zutatenliste und ohne Haltbarkeitsdatum dürfen wir die Süßigkeiten leider nicht an Sie herausgeben.",
+    "npcEn": "Without an ingredient list and expiry date we unfortunately cannot release the sweets to you.",
+    "playerDe": "Das verstehe ich, aber kann ich wenigstens die anderen Sachen aus dem Paket bekommen?",
+    "playerEn": "I understand, but can I at least get the other things from the parcel?",
+    "task": "Ask if you can at least get the other items."
+   },
+   {
+    "npcDe": "Die Kleidung ist kein Problem.",
+    "npcEn": "The clothes are not a problem.",
+    "playerDe": "Gut, dann nehme ich die Kleidung und die Gewürze mit, wenn das erlaubt ist.",
+    "playerEn": "Good, then I'll take the clothes and the spices, if that is allowed.",
+    "task": "Say you'll take clothes and spices if allowed."
+   },
+   {
+    "npcDe": "Die verpackten Gewürze mit Etikett dürfen Sie mitnehmen, aber die offenen Süßigkeiten müssen wir vernichten.",
+    "npcEn": "You may take the packaged labelled spices, but we must destroy the unpackaged sweets.",
+    "playerDe": "Schade, aber ich verstehe die Regeln.",
+    "playerEn": "A shame, but I understand the rules.",
+    "task": "React briefly with understanding."
+   },
+   {
+    "npcDe": "Unterschreiben Sie bitte hier.",
+    "npcEn": "Please sign here.",
+    "playerDe": "Natürlich, hier ist meine Unterschrift.",
+    "playerEn": "Of course, here is my signature.",
+    "task": "Agree and sign."
+   }
+  ]
+ },
+ {
+  "id": "P-customs-zoll-w2",
+  "npc": "Customs officer",
+  "avatar": "🛃",
+  "thing": "die Zollgebühren",
+  "time": "um elf Uhr",
+  "price": "achtzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, auf Ihrem Paket steht ein Wert von fünf Euro, aber der Inhalt ist deutlich mehr wert.",
+    "npcEn": "Hello, your parcel states a value of five euros, but the contents are clearly worth much more.",
+    "playerDe": "Das war ein Fehler von meinem Bruder, er hat den Wert falsch auf das Formular geschrieben.",
+    "playerEn": "That was a mistake by my brother, he wrote the wrong value on the form.",
+    "task": "Explain your brother wrote the wrong value."
+   },
+   {
+    "npcDe": "Haben Sie eine Rechnung dabei?",
+    "npcEn": "Do you have an invoice with you?",
+    "playerDe": "Ja, hier ist die Rechnung.",
+    "playerEn": "Yes, here is the invoice.",
+    "task": "Say yes, here is the invoice."
+   },
+   {
+    "npcDe": "Mit der Rechnung können wir den richtigen Wert berechnen, aber Sie müssen trotzdem Zoll und Einfuhrsteuer bezahlen.",
+    "npcEn": "With the invoice we can calculate the correct value, but you still have to pay customs duty and import tax.",
+    "playerDe": "Wie viel muss ich insgesamt bezahlen, damit ich das Paket heute mitnehmen kann?",
+    "playerEn": "How much do I have to pay in total so that I can take the parcel today?",
+    "task": "Ask the total so you can take it today."
+   },
+   {
+    "npcDe": "Insgesamt achtzig Euro, bitte.",
+    "npcEn": "Eighty euros in total, please.",
+    "playerDe": "Das ist viel, aber ich bezahle es, weil ich die Bücher für mein Studium brauche.",
+    "playerEn": "That is a lot, but I'll pay it because I need the books for my studies.",
+    "task": "Say you'll pay because you need the books."
+   },
+   {
+    "npcDe": "Sie können mit Karte bezahlen und bekommen eine Quittung, falls Sie den Betrag später prüfen möchten.",
+    "npcEn": "You can pay by card and will get a receipt in case you want to check the amount later.",
+    "playerDe": "Perfekt, ich zahle mit Karte.",
+    "playerEn": "Perfect, I'll pay by card.",
+    "task": "Say briefly you'll pay by card."
+   },
+   {
+    "npcDe": "Hier ist Ihr Paket, bitte.",
+    "npcEn": "Here is your parcel, please.",
+    "playerDe": "Vielen Dank für Ihre Hilfe heute.",
+    "playerEn": "Thank you very much for your help today.",
+    "task": "Thank them briefly."
+   }
+  ]
+ },
+ {
+  "id": "P-tax-office-finanzamt-c1",
+  "npc": "Tax office clerk",
+  "avatar": "🧾",
+  "thing": "meine Steuer-ID",
+  "time": "um neun Uhr",
+  "price": "null Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, wie kann ich Ihnen helfen? Haben Sie einen Termin oder kommen Sie ohne Termin?",
+    "npcEn": "Hello, how can I help you? Do you have an appointment or are you here without one?",
+    "playerDe": "Guten Tag, ich habe eine Frage zu meiner Steuer-ID, weil mein Arbeitgeber danach gefragt hat.",
+    "playerEn": "Hello, I have a question about my tax ID because my employer asked for it.",
+    "task": "Say your employer asked for your tax ID."
+   },
+   {
+    "npcDe": "Haben Sie einen Brief bekommen?",
+    "npcEn": "Did you receive a letter?",
+    "playerDe": "Ja, aber ich finde ihn nicht.",
+    "playerEn": "Yes, but I cannot find it.",
+    "task": "Say yes but you can't find it."
+   },
+   {
+    "npcDe": "Die Steuer-ID steht in dem Brief vom Bundeszentralamt, den Sie nach Ihrer Anmeldung bekommen haben.",
+    "npcEn": "The tax ID is in the letter from the Federal Central Tax Office that you received after registering.",
+    "playerDe": "Kann ich die Nummer hier noch einmal bekommen, oder muss ich einen neuen Brief beantragen?",
+    "playerEn": "Can I get the number here again, or do I have to apply for a new letter?",
+    "task": "Ask if you can get it here or must apply anew."
+   },
+   {
+    "npcDe": "Wir dürfen sie nicht ausdrucken.",
+    "npcEn": "We are not allowed to print it out.",
+    "playerDe": "Dann beantrage ich einen neuen Brief, weil ich die Nummer für meinen Job brauche.",
+    "playerEn": "Then I'll apply for a new letter because I need the number for my job.",
+    "task": "Say you'll apply for a new letter for your job."
+   },
+   {
+    "npcDe": "Das geht online auf der Webseite des Bundeszentralamts und dauert ungefähr zwei bis drei Wochen.",
+    "npcEn": "That can be done online on the Federal Central Tax Office website and takes about two to three weeks.",
+    "playerDe": "Gut, das mache ich heute Abend.",
+    "playerEn": "Good, I'll do that this evening.",
+    "task": "Say briefly you'll do it this evening."
+   },
+   {
+    "npcDe": "Brauchen Sie noch etwas?",
+    "npcEn": "Do you need anything else?",
+    "playerDe": "Nein, vielen Dank für die Erklärung.",
+    "playerEn": "No, thank you very much for the explanation.",
+    "task": "Thank them briefly."
+   }
+  ]
+ },
+ {
+  "id": "P-tax-office-finanzamt-c2",
+  "npc": "Tax office clerk",
+  "avatar": "🧾",
+  "thing": "die Lohnsteuer",
+  "time": "um zehn Uhr",
+  "price": "zweihundert Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, Sie arbeiten als Student und möchten wissen, ob Sie Steuern auf Ihr Gehalt zahlen müssen.",
+    "npcEn": "Hello, you work as a student and would like to know whether you have to pay tax on your salary.",
+    "playerDe": "Ja, genau, ich arbeite als Fahrer und verdiene ungefähr achthundert Euro im Monat.",
+    "playerEn": "Yes, exactly, I work as a rider and earn about eight hundred euros a month.",
+    "task": "Say you work as a rider earning about 800 euros."
+   },
+   {
+    "npcDe": "Haben Sie einen Minijob?",
+    "npcEn": "Do you have a mini-job?",
+    "playerDe": "Nein, es ist ein Werkstudentenjob.",
+    "playerEn": "No, it is a working student job.",
+    "task": "Say it's a working student job."
+   },
+   {
+    "npcDe": "Bei einem Werkstudentenjob zieht der Arbeitgeber Lohnsteuer ab, aber oft bekommen Sie das Geld später zurück.",
+    "npcEn": "With a working student job the employer deducts income tax, but you often get the money back later.",
+    "playerDe": "Heißt das, ich sollte eine Steuererklärung machen, damit ich die Steuer zurückbekomme?",
+    "playerEn": "Does that mean I should file a tax return so that I get the tax back?",
+    "task": "Ask if you should file a return to get tax back."
+   },
+   {
+    "npcDe": "Ja, das lohnt sich meistens.",
+    "npcEn": "Yes, that is usually worthwhile.",
+    "playerDe": "Dann sammle ich alle Unterlagen, weil ich nächstes Jahr eine Steuererklärung machen möchte.",
+    "playerEn": "Then I'll collect all documents because I want to file a tax return next year.",
+    "task": "Say you'll collect documents for next year's return."
+   },
+   {
+    "npcDe": "Sie brauchen die Lohnsteuerbescheinigung von Ihrem Arbeitgeber und Ihre Steuer-ID für die Erklärung.",
+    "npcEn": "You need the wage tax certificate from your employer and your tax ID for the return.",
+    "playerDe": "Verstanden, vielen Dank.",
+    "playerEn": "Understood, thank you very much.",
+    "task": "Confirm briefly."
+   },
+   {
+    "npcDe": "Viel Erfolg im Studium!",
+    "npcEn": "Good luck with your studies!",
+    "playerDe": "Danke, einen schönen Tag noch.",
+    "playerEn": "Thank you, have a nice day.",
+    "task": "Wish them a nice day."
+   }
+  ]
+ },
+ {
+  "id": "P-tax-office-finanzamt-c3",
+  "npc": "Tax office clerk",
+  "avatar": "🧾",
+  "thing": "die Steuererklärung",
+  "time": "um elf Uhr",
+  "price": "fünfzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, Sie möchten zum ersten Mal eine Steuererklärung machen und brauchen Hilfe bei den Grundlagen.",
+    "npcEn": "Hello, you would like to file a tax return for the first time and need help with the basics.",
+    "playerDe": "Ja, ich weiß nicht, welche Formulare ich brauche und wo ich anfangen soll.",
+    "playerEn": "Yes, I don't know which forms I need and where I should start.",
+    "task": "Say you don't know which forms or where to start."
+   },
+   {
+    "npcDe": "Nutzen Sie schon ELSTER?",
+    "npcEn": "Are you already using ELSTER?",
+    "playerDe": "Nein, noch nicht.",
+    "playerEn": "No, not yet.",
+    "task": "Say not yet."
+   },
+   {
+    "npcDe": "ELSTER ist das Online-Portal vom Finanzamt, dort können Sie die Erklärung kostenlos und sicher abgeben.",
+    "npcEn": "ELSTER is the tax office online portal, where you can submit the return free of charge and securely.",
+    "playerDe": "Muss ich mich dort registrieren, bevor ich die Erklärung ausfüllen kann?",
+    "playerEn": "Do I have to register there before I can fill in the return?",
+    "task": "Ask if you must register first."
+   },
+   {
+    "npcDe": "Ja, die Registrierung dauert etwas.",
+    "npcEn": "Yes, registration takes a while.",
+    "playerDe": "Dann registriere ich mich heute, damit ich nächste Woche alles in Ruhe ausfüllen kann.",
+    "playerEn": "Then I'll register today so that I can fill everything in calmly next week.",
+    "task": "Say you'll register today to fill it in next week."
+   },
+   {
+    "npcDe": "Sie brauchen Ihre Steuer-ID, Ihre Lohnsteuerbescheinigung und Belege für Kosten wie Bücher oder Fahrtkosten.",
+    "npcEn": "You need your tax ID, your wage tax certificate and receipts for costs such as books or travel.",
+    "playerDe": "Alles klar, das habe ich.",
+    "playerEn": "All right, I have those.",
+    "task": "Say briefly you have them."
+   },
+   {
+    "npcDe": "Dann kann es losgehen.",
+    "npcEn": "Then you can get started.",
+    "playerDe": "Vielen Dank für die Hilfe.",
+    "playerEn": "Thank you very much for the help.",
+    "task": "Thank them briefly."
+   }
+  ]
+ },
+ {
+  "id": "P-tax-office-finanzamt-c4",
+  "npc": "Tax office clerk",
+  "avatar": "🧾",
+  "thing": "eine Fristverlängerung",
+  "time": "um neun Uhr",
+  "price": "null Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, Ihre Steuererklärung ist bald fällig, aber Sie haben noch nicht alle Unterlagen zusammen.",
+    "npcEn": "Hello, your tax return is due soon, but you do not yet have all your documents together.",
+    "playerDe": "Ja, mein Arbeitgeber hat mir die Bescheinigung noch nicht geschickt, deshalb brauche ich mehr Zeit.",
+    "playerEn": "Yes, my employer has not sent me the certificate yet, so I need more time.",
+    "task": "Explain employer hasn't sent certificate, need more time."
+   },
+   {
+    "npcDe": "Wie viel Zeit brauchen Sie?",
+    "npcEn": "How much time do you need?",
+    "playerDe": "Ungefähr einen Monat mehr.",
+    "playerEn": "About one more month.",
+    "task": "Say about one more month."
+   },
+   {
+    "npcDe": "Sie können schriftlich eine Fristverlängerung beantragen und müssen den Grund kurz erklären.",
+    "npcEn": "You can apply in writing for a deadline extension and must briefly explain the reason.",
+    "playerDe": "Kann ich den Antrag per E-Mail schicken, oder muss es ein Brief sein?",
+    "playerEn": "Can I send the application by email, or does it have to be a letter?",
+    "task": "Ask email or letter."
+   },
+   {
+    "npcDe": "Per E-Mail ist in Ordnung.",
+    "npcEn": "By email is fine.",
+    "playerDe": "Gut, dann schreibe ich heute eine E-Mail und erkläre meine Situation genau.",
+    "playerEn": "Good, then I'll write an email today and explain my situation precisely.",
+    "task": "Say you'll email today explaining situation."
+   },
+   {
+    "npcDe": "Schreiben Sie Ihre Steuernummer in die E-Mail, damit wir Ihren Antrag schnell zuordnen können.",
+    "npcEn": "Write your tax number in the email so that we can assign your application quickly.",
+    "playerDe": "Mache ich, vielen Dank.",
+    "playerEn": "I will, thank you very much.",
+    "task": "Confirm briefly."
+   },
+   {
+    "npcDe": "Alles Gute für Sie!",
+    "npcEn": "All the best to you!",
+    "playerDe": "Danke, auf Wiedersehen.",
+    "playerEn": "Thank you, goodbye.",
+    "task": "Say goodbye briefly."
+   }
+  ]
+ },
+ {
+  "id": "P-tax-office-finanzamt-c5",
+  "npc": "Tax office clerk",
+  "avatar": "🧾",
+  "thing": "den Fehler im Brief",
+  "time": "um zehn Uhr",
+  "price": "null Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, in unserem Brief steht eine falsche Adresse, und Sie möchten den Fehler korrigieren lassen.",
+    "npcEn": "Hello, our letter contains a wrong address and you would like to have the error corrected.",
+    "playerDe": "Ja, ich wohne jetzt in Potsdam, aber im Brief steht noch meine alte Adresse in Berlin.",
+    "playerEn": "Yes, I live in Potsdam now, but the letter still shows my old address in Berlin.",
+    "task": "Explain you live in Potsdam, letter shows Berlin."
+   },
+   {
+    "npcDe": "Haben Sie Ihre Anmeldung dabei?",
+    "npcEn": "Do you have your registration with you?",
+    "playerDe": "Ja, hier ist sie.",
+    "playerEn": "Yes, here it is.",
+    "task": "Say yes, here it is."
+   },
+   {
+    "npcDe": "Mit der Anmeldung kann ich die Adresse in unserem System ändern, das dauert nur wenige Minuten.",
+    "npcEn": "With the registration I can change the address in our system, that only takes a few minutes.",
+    "playerDe": "Bekomme ich dann einen neuen Brief mit der richtigen Adresse für meine Unterlagen?",
+    "playerEn": "Will I then get a new letter with the correct address for my records?",
+    "task": "Ask if you'll get a corrected letter."
+   },
+   {
+    "npcDe": "Ja, der Brief kommt per Post.",
+    "npcEn": "Yes, the letter will come by post.",
+    "playerDe": "Perfekt, dann ist alles richtig und ich muss mir keine Sorgen mehr machen.",
+    "playerEn": "Perfect, then everything is correct and I don't need to worry anymore.",
+    "task": "Say everything is correct, no more worry."
+   },
+   {
+    "npcDe": "Prüfen Sie den neuen Brief bitte genau und melden Sie sich, falls noch etwas falsch ist.",
+    "npcEn": "Please check the new letter carefully and let us know if anything is still wrong.",
+    "playerDe": "Natürlich, das mache ich.",
+    "playerEn": "Of course, I'll do that.",
+    "task": "Confirm briefly."
+   },
+   {
+    "npcDe": "Einen schönen Tag noch!",
+    "npcEn": "Have a nice day!",
+    "playerDe": "Ihnen auch, vielen Dank.",
+    "playerEn": "You too, thank you very much.",
+    "task": "Reply briefly."
+   }
+  ]
+ },
+ {
+  "id": "P-tax-office-finanzamt-n1",
+  "npc": "Tax office clerk",
+  "avatar": "🧾",
+  "thing": "die Stunden Grenze",
+  "time": "um elf Uhr",
+  "price": "null Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, Sie fragen, wie viele Stunden Sie als Werkstudent arbeiten dürfen, ohne Probleme zu bekommen.",
+    "npcEn": "Hello, you are asking how many hours you may work as a working student without getting problems.",
+    "playerDe": "Ja, ich arbeite zwanzig Stunden in der Woche und möchte wissen, ob das erlaubt ist.",
+    "playerEn": "Yes, I work twenty hours a week and would like to know if that is allowed.",
+    "task": "Say you work 20 hours and ask if allowed."
+   },
+   {
+    "npcDe": "Studieren Sie in Vollzeit?",
+    "npcEn": "Are you studying full-time?",
+    "playerDe": "Ja, ich mache meinen MBA.",
+    "playerEn": "Yes, I'm doing my MBA.",
+    "task": "Say you're doing your MBA."
+   },
+   {
+    "npcDe": "Während des Semesters dürfen Werkstudenten höchstens zwanzig Stunden arbeiten, sonst zahlen Sie mehr Sozialversicherung.",
+    "npcEn": "During the semester working students may work at most twenty hours, otherwise you pay more social insurance.",
+    "playerDe": "Und in den Semesterferien darf ich mehr arbeiten, wenn ich keine Vorlesungen habe?",
+    "playerEn": "And during semester holidays may I work more if I have no lectures?",
+    "task": "Ask about working more in holidays."
+   },
+   {
+    "npcDe": "Ja, dann geht auch mehr.",
+    "npcEn": "Yes, then more is possible.",
+    "playerDe": "Gut zu wissen, dann plane ich meine Schichten im Semester immer unter zwanzig Stunden.",
+    "playerEn": "Good to know, then I'll always plan my shifts during semester under twenty hours.",
+    "task": "Say you'll plan shifts under 20 hours."
+   },
+   {
+    "npcDe": "Ihr Arbeitgeber muss die Stunden dokumentieren, damit es bei einer Prüfung keine Probleme gibt.",
+    "npcEn": "Your employer must document the hours so that there are no problems during an inspection.",
+    "playerDe": "Verstanden, ich achte darauf.",
+    "playerEn": "Understood, I'll pay attention to that.",
+    "task": "Confirm briefly."
+   },
+   {
+    "npcDe": "Brauchen Sie noch Informationen?",
+    "npcEn": "Do you need more information?",
+    "playerDe": "Nein, das war alles, danke.",
+    "playerEn": "No, that was all, thanks.",
+    "task": "Say that was all."
+   }
+  ]
+ },
+ {
+  "id": "P-tax-office-finanzamt-n2",
+  "npc": "Tax office clerk",
+  "avatar": "🧾",
+  "thing": "meine Steuerrückzahlung",
+  "time": "um neun Uhr",
+  "price": "dreihundert Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, Sie haben Ihre Steuererklärung vor zwei Monaten abgegeben und warten noch auf Ihre Rückzahlung.",
+    "npcEn": "Hello, you submitted your tax return two months ago and are still waiting for your refund.",
+    "playerDe": "Ja, ich möchte wissen, ob alles in Ordnung ist oder ob noch Unterlagen fehlen.",
+    "playerEn": "Yes, I would like to know whether everything is fine or documents are still missing.",
+    "task": "Ask if everything is fine or documents missing."
+   },
+   {
+    "npcDe": "Haben Sie Ihre Steuernummer dabei?",
+    "npcEn": "Do you have your tax number with you?",
+    "playerDe": "Ja, hier steht sie.",
+    "playerEn": "Yes, here it is.",
+    "task": "Say yes, here it is."
+   },
+   {
+    "npcDe": "Ich sehe, Ihre Erklärung ist in Bearbeitung und wir brauchen noch die Bescheinigung über Ihre Studienkosten.",
+    "npcEn": "I see your return is being processed and we still need the certificate of your study costs.",
+    "playerDe": "Kann ich die Bescheinigung per E-Mail schicken, damit es schneller geht?",
+    "playerEn": "Can I send the certificate by email so that it goes faster?",
+    "task": "Ask to send certificate by email."
+   },
+   {
+    "npcDe": "Ja, das ist möglich.",
+    "npcEn": "Yes, that is possible.",
+    "playerDe": "Gut, ich schicke sie heute noch, weil ich das Geld für meine Miete brauche.",
+    "playerEn": "Good, I'll send it today because I need the money for my rent.",
+    "task": "Say you'll send today, need money for rent."
+   },
+   {
+    "npcDe": "Nach Eingang der Bescheinigung dauert die Bearbeitung normalerweise noch zwei bis vier Wochen.",
+    "npcEn": "After receipt of the certificate processing normally takes another two to four weeks.",
+    "playerDe": "Alles klar, vielen Dank.",
+    "playerEn": "All right, thank you very much.",
+    "task": "Confirm briefly."
+   },
+   {
+    "npcDe": "Melden Sie sich bei Fragen.",
+    "npcEn": "Get in touch if you have questions.",
+    "playerDe": "Mache ich, auf Wiedersehen.",
+    "playerEn": "I will, goodbye.",
+    "task": "Say goodbye briefly."
+   }
+  ]
+ },
+ {
+  "id": "P-tax-office-finanzamt-n3",
+  "npc": "Tax office clerk",
+  "avatar": "🧾",
+  "thing": "die Kirchensteuer",
+  "time": "um zehn Uhr",
+  "price": "null Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, auf Ihrer Lohnabrechnung steht Kirchensteuer, aber Sie sind gar nicht Mitglied in einer Kirche.",
+    "npcEn": "Hello, your payslip shows church tax, but you are not a member of any church at all.",
+    "playerDe": "Genau, ich komme aus Indien und bin in keiner deutschen Kirche, deshalb wundere ich mich.",
+    "playerEn": "Exactly, I come from India and am not in any German church, so I'm surprised.",
+    "task": "Explain you're from India, not in a German church."
+   },
+   {
+    "npcDe": "Was steht in Ihrer Anmeldung?",
+    "npcEn": "What does your registration say?",
+    "playerDe": "Dort steht keine Religion.",
+    "playerEn": "It says no religion there.",
+    "task": "Say it says no religion."
+   },
+   {
+    "npcDe": "Dann hat Ihr Arbeitgeber einen Fehler gemacht und muss die Lohnsteuerklasse und die Kirchensteuer korrigieren.",
+    "npcEn": "Then your employer made a mistake and must correct the tax class and the church tax.",
+    "playerDe": "Bekomme ich das Geld zurück, das schon von meinem Gehalt abgezogen wurde?",
+    "playerEn": "Will I get back the money that was already deducted from my salary?",
+    "task": "Ask if you'll get deducted money back."
+   },
+   {
+    "npcDe": "Ja, über die Steuererklärung.",
+    "npcEn": "Yes, through the tax return.",
+    "playerDe": "Gut, dann spreche ich zuerst mit meinem Arbeitgeber und mache später die Erklärung.",
+    "playerEn": "Good, then I'll first talk to my employer and do the return later.",
+    "task": "Say you'll talk to employer, then do return."
+   },
+   {
+    "npcDe": "Bringen Sie Ihre Anmeldung zum Arbeitgeber, damit er die Daten im System richtig eintragen kann.",
+    "npcEn": "Take your registration to your employer so that he can enter the data correctly in the system.",
+    "playerDe": "Das mache ich morgen früh.",
+    "playerEn": "I'll do that tomorrow morning.",
+    "task": "Say briefly tomorrow morning."
+   },
+   {
+    "npcDe": "Viel Erfolg dabei!",
+    "npcEn": "Good luck with that!",
+    "playerDe": "Vielen Dank für Ihre Hilfe.",
+    "playerEn": "Thank you very much for your help.",
+    "task": "Thank them briefly."
+   }
+  ]
+ },
+ {
+  "id": "P-tax-office-finanzamt-w1",
+  "npc": "Tax office clerk",
+  "avatar": "🧾",
+  "thing": "diesen Brief",
+  "time": "um elf Uhr",
+  "price": "null Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, Sie haben einen langen Brief vom Finanzamt bekommen und verstehen nicht, was Sie tun müssen.",
+    "npcEn": "Hello, you received a long letter from the tax office and do not understand what you have to do.",
+    "playerDe": "Ja, der Brief macht mir Angst, weil dort eine Frist und ein Betrag stehen.",
+    "playerEn": "Yes, the letter scares me because it mentions a deadline and an amount.",
+    "task": "Say letter scares you, deadline and amount."
+   },
+   {
+    "npcDe": "Darf ich den Brief sehen?",
+    "npcEn": "May I see the letter?",
+    "playerDe": "Natürlich, hier ist er.",
+    "playerEn": "Of course, here it is.",
+    "task": "Say of course, here it is."
+   },
+   {
+    "npcDe": "Keine Sorge, das ist nur eine Aufforderung, Ihre Steuererklärung für letztes Jahr abzugeben.",
+    "npcEn": "Don't worry, this is only a request to submit your tax return for last year.",
+    "playerDe": "Muss ich eine Strafe bezahlen, wenn ich die Frist schon verpasst habe?",
+    "playerEn": "Do I have to pay a penalty if I have already missed the deadline?",
+    "task": "Ask about penalty for missed deadline."
+   },
+   {
+    "npcDe": "Noch nicht, Sie haben Zeit.",
+    "npcEn": "Not yet, you still have time.",
+    "playerDe": "Gut, dann mache ich die Erklärung diese Woche und bitte um Hilfe, wenn ich etwas nicht verstehe.",
+    "playerEn": "Good, then I'll do the return this week and ask for help if I don't understand something.",
+    "task": "Say you'll do return this week, ask help if needed."
+   },
+   {
+    "npcDe": "Sie haben noch vier Wochen Zeit und können sich bei Fragen jederzeit hier melden.",
+    "npcEn": "You still have four weeks and can contact us here at any time with questions.",
+    "playerDe": "Das beruhigt mich sehr.",
+    "playerEn": "That reassures me a lot.",
+    "task": "Say briefly you're reassured."
+   },
+   {
+    "npcDe": "Alles wird gut.",
+    "npcEn": "Everything will be fine.",
+    "playerDe": "Vielen Dank, jetzt bin ich ruhiger.",
+    "playerEn": "Thank you very much, now I'm calmer.",
+    "task": "Thank them, you're calmer."
+   }
+  ]
+ },
+ {
+  "id": "P-tax-office-finanzamt-w2",
+  "npc": "Tax office clerk",
+  "avatar": "🧾",
+  "thing": "die Nachzahlung",
+  "time": "um neun Uhr",
+  "price": "sechshundert Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, nach Ihrer Steuererklärung müssen Sie sechshundert Euro nachzahlen, und die Frist ist bald.",
+    "npcEn": "Hello, after your tax return you have to pay an additional six hundred euros, and the deadline is soon.",
+    "playerDe": "Das ist sehr viel Geld für mich als Student, kann ich in Raten bezahlen?",
+    "playerEn": "That is a lot of money for me as a student, can I pay in instalments?",
+    "task": "Ask to pay in instalments."
+   },
+   {
+    "npcDe": "Warum ist es so viel?",
+    "npcEn": "Why is it so much?",
+    "playerDe": "Ich hatte zwei Jobs gleichzeitig.",
+    "playerEn": "I had two jobs at the same time.",
+    "task": "Say you had two jobs at once."
+   },
+   {
+    "npcDe": "Mit zwei Jobs wird oft zu wenig Steuer abgezogen, deshalb kommt es später zu einer Nachzahlung.",
+    "npcEn": "With two jobs too little tax is often deducted, which is why an additional payment arises later.",
+    "playerDe": "Kann ich einen Antrag auf Ratenzahlung stellen, damit ich jeden Monat einen Teil bezahle?",
+    "playerEn": "Can I apply for instalment payment so that I pay part every month?",
+    "task": "Ask to apply for instalments monthly."
+   },
+   {
+    "npcDe": "Ja, das ist möglich.",
+    "npcEn": "Yes, that is possible.",
+    "playerDe": "Dann stelle ich den Antrag heute, weil ich die Frist nicht verpassen möchte.",
+    "playerEn": "Then I'll submit the application today because I don't want to miss the deadline.",
+    "task": "Say you'll apply today to not miss deadline."
+   },
+   {
+    "npcDe": "Füllen Sie dieses Formular aus und schreiben Sie, wie viel Sie monatlich bezahlen können.",
+    "npcEn": "Fill in this form and write how much you can pay monthly.",
+    "playerDe": "Gut, ich kann fünfzig Euro zahlen.",
+    "playerEn": "Good, I can pay fifty euros.",
+    "task": "Say briefly you can pay fifty euros."
+   },
+   {
+    "npcDe": "Wir prüfen Ihren Antrag.",
+    "npcEn": "We will review your application.",
+    "playerDe": "Vielen Dank für Ihr Verständnis.",
+    "playerEn": "Thank you very much for your understanding.",
+    "task": "Thank them for understanding."
+   }
+  ]
+ },
+ {
+  "id": "P-indian-embassy-consulate-c1",
+  "npc": "Consulate officer",
+  "avatar": "🇮🇳",
+  "thing": "meinen neuen Pass",
+  "time": "um zehn Uhr",
+  "price": "sechzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, Ihr indischer Pass läuft in sechs Monaten ab und Sie möchten ihn hier erneuern lassen.",
+    "npcEn": "Hello, your Indian passport expires in six months and you would like to renew it here.",
+    "playerDe": "Ja, ich studiere in Potsdam und kann nicht nach Indien fliegen, nur um den Pass zu erneuern.",
+    "playerEn": "Yes, I study in Potsdam and cannot fly to India just to renew the passport.",
+    "task": "Say you study in Potsdam, can't fly to India."
+   },
+   {
+    "npcDe": "Haben Sie Ihren alten Pass dabei?",
+    "npcEn": "Do you have your old passport with you?",
+    "playerDe": "Ja, und auch Fotos.",
+    "playerEn": "Yes, and photos too.",
+    "task": "Say yes, and photos."
+   },
+   {
+    "npcDe": "Sie brauchen das Formular, Ihre Aufenthaltserlaubnis, eine Meldebescheinigung und die Gebühr für den neuen Pass.",
+    "npcEn": "You need the form, your residence permit, a registration certificate and the fee for the new passport.",
+    "playerDe": "Wie lange dauert es, bis der neue Pass fertig ist und ich ihn abholen kann?",
+    "playerEn": "How long does it take until the new passport is ready and I can collect it?",
+    "task": "Ask how long until ready to collect."
+   },
+   {
+    "npcDe": "Ungefähr vier bis sechs Wochen.",
+    "npcEn": "About four to six weeks.",
+    "playerDe": "Gut, dann habe ich genug Zeit, weil mein alter Pass noch gültig ist.",
+    "playerEn": "Good, then I have enough time because my old passport is still valid.",
+    "task": "Say you have time, old passport still valid."
+   },
+   {
+    "npcDe": "Sie bekommen eine E-Mail von uns, sobald der neue Pass hier bei uns angekommen ist.",
+    "npcEn": "You will receive an email from us as soon as the new passport has arrived here.",
+    "playerDe": "Perfekt, vielen Dank.",
+    "playerEn": "Perfect, thank you very much.",
+    "task": "Confirm briefly."
+   },
+   {
+    "npcDe": "Noch eine Frage?",
+    "npcEn": "Any other question?",
+    "playerDe": "Nein, das war alles.",
+    "playerEn": "No, that was all.",
+    "task": "Say that was all."
+   }
+  ]
+ },
+ {
+  "id": "P-indian-embassy-consulate-c2",
+  "npc": "Consulate officer",
+  "avatar": "🇮🇳",
+  "thing": "die OCI-Karte",
+  "time": "um elf Uhr",
+  "price": "zweihundert Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, Sie möchten wissen, ob Sie eine OCI-Karte beantragen können und welche Vorteile sie hat.",
+    "npcEn": "Hello, you would like to know whether you can apply for an OCI card and what advantages it has.",
+    "playerDe": "Ja, meine Freundin ist Deutsche und wir sprechen über unsere Zukunft in beiden Ländern.",
+    "playerEn": "Yes, my girlfriend is German and we are talking about our future in both countries.",
+    "task": "Mention German girlfriend, future in both countries."
+   },
+   {
+    "npcDe": "Haben Sie einen indischen Pass?",
+    "npcEn": "Do you have an Indian passport?",
+    "playerDe": "Ja, ich bin indischer Staatsbürger.",
+    "playerEn": "Yes, I am an Indian citizen.",
+    "task": "Say you're an Indian citizen."
+   },
+   {
+    "npcDe": "Als indischer Staatsbürger brauchen Sie keine OCI-Karte, sie ist für ehemalige Inder mit anderer Staatsbürgerschaft.",
+    "npcEn": "As an Indian citizen you do not need an OCI card, it is for former Indians with another citizenship.",
+    "playerDe": "Verstehe, dann ist die Karte erst wichtig, wenn ich später die deutsche Staatsbürgerschaft hätte?",
+    "playerEn": "I see, then the card only matters if I later had German citizenship?",
+    "task": "Ask if it only matters with German citizenship later."
+   },
+   {
+    "npcDe": "Genau, so ist es.",
+    "npcEn": "Exactly, that is right.",
+    "playerDe": "Gut, dann weiß ich Bescheid und muss jetzt nichts beantragen oder bezahlen.",
+    "playerEn": "Good, then I know and don't need to apply for or pay anything now.",
+    "task": "Say you know now, nothing to apply/pay."
+   },
+   {
+    "npcDe": "Wenn sich Ihre Situation ändert, finden Sie alle Informationen und Formulare auf unserer Webseite.",
+    "npcEn": "If your situation changes, you will find all information and forms on our website.",
+    "playerDe": "Alles klar, danke schön.",
+    "playerEn": "All right, thank you.",
+    "task": "Confirm briefly."
+   },
+   {
+    "npcDe": "Einen schönen Tag noch!",
+    "npcEn": "Have a nice day!",
+    "playerDe": "Ihnen auch, auf Wiedersehen.",
+    "playerEn": "You too, goodbye.",
+    "task": "Reply briefly."
+   }
+  ]
+ },
+ {
+  "id": "P-indian-embassy-consulate-c3",
+  "npc": "Consulate officer",
+  "avatar": "🇮🇳",
+  "thing": "die Beglaubigung",
+  "time": "um neun Uhr",
+  "price": "zwanzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, Sie brauchen eine Beglaubigung für Ihr indisches Zeugnis, damit die Universität es akzeptiert.",
+    "npcEn": "Hello, you need an attestation for your Indian certificate so that the university accepts it.",
+    "playerDe": "Ja, die Universität Potsdam möchte eine beglaubigte Kopie von meinem Masterzeugnis haben.",
+    "playerEn": "Yes, the University of Potsdam wants a certified copy of my master's certificate.",
+    "task": "Say university wants certified copy of master's."
+   },
+   {
+    "npcDe": "Haben Sie das Original dabei?",
+    "npcEn": "Do you have the original with you?",
+    "playerDe": "Ja, hier ist das Original.",
+    "playerEn": "Yes, here is the original.",
+    "task": "Say yes, here is original."
+   },
+   {
+    "npcDe": "Wir prüfen das Original, stempeln die Kopie und Sie können sie normalerweise am nächsten Tag abholen.",
+    "npcEn": "We check the original, stamp the copy and you can normally collect it the next day.",
+    "playerDe": "Kann ich die beglaubigte Kopie auch per Post bekommen, weil ich in Potsdam wohne?",
+    "playerEn": "Can I also receive the certified copy by post because I live in Potsdam?",
+    "task": "Ask to receive by post, live in Potsdam."
+   },
+   {
+    "npcDe": "Ja, mit einem frankierten Umschlag.",
+    "npcEn": "Yes, with a stamped envelope.",
+    "playerDe": "Gut, ich habe einen Umschlag dabei und schreibe meine Adresse darauf.",
+    "playerEn": "Good, I have an envelope with me and will write my address on it.",
+    "task": "Say you have envelope, will write address."
+   },
+   {
+    "npcDe": "Die Gebühr bezahlen Sie bitte an der Kasse, danach bekommen Sie eine Quittung für Ihre Unterlagen.",
+    "npcEn": "Please pay the fee at the cash desk, afterwards you will get a receipt for your records.",
+    "playerDe": "Mache ich sofort, danke.",
+    "playerEn": "I'll do it right away, thanks.",
+    "task": "Confirm briefly."
+   },
+   {
+    "npcDe": "Bis bald dann!",
+    "npcEn": "See you soon then!",
+    "playerDe": "Vielen Dank, auf Wiedersehen.",
+    "playerEn": "Thank you very much, goodbye.",
+    "task": "Say goodbye briefly."
+   }
+  ]
+ },
+ {
+  "id": "P-indian-embassy-consulate-c4",
+  "npc": "Consulate officer",
+  "avatar": "🇮🇳",
+  "thing": "einen Termin",
+  "time": "um zehn Uhr",
+  "price": "null Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, Sie möchten einen Termin für eine Passangelegenheit, aber online sind alle Termine voll.",
+    "npcEn": "Hello, you would like an appointment for a passport matter, but online all appointments are full.",
+    "playerDe": "Ja, ich schaue jeden Tag auf die Webseite, aber es gibt nie freie Termine.",
+    "playerEn": "Yes, I look at the website every day, but there are never free appointments.",
+    "task": "Say you check daily, never free appointments."
+   },
+   {
+    "npcDe": "Ist es dringend?",
+    "npcEn": "Is it urgent?",
+    "playerDe": "Ja, mein Pass läuft bald ab.",
+    "playerEn": "Yes, my passport expires soon.",
+    "task": "Say passport expires soon."
+   },
+   {
+    "npcDe": "Neue Termine kommen jeden Montagmorgen online, am besten schauen Sie dann sehr früh nach.",
+    "npcEn": "New appointments go online every Monday morning, it is best to check very early then.",
+    "playerDe": "Gibt es auch eine Warteliste, auf die ich mich setzen lassen kann?",
+    "playerEn": "Is there also a waiting list that I can put myself on?",
+    "task": "Ask about waiting list."
+   },
+   {
+    "npcDe": "Leider keine Warteliste.",
+    "npcEn": "Unfortunately no waiting list.",
+    "playerDe": "Dann versuche ich es am Montag früh, weil ich den Termin wirklich brauche.",
+    "playerEn": "Then I'll try early on Monday because I really need the appointment.",
+    "task": "Say you'll try Monday early, really need it."
+   },
+   {
+    "npcDe": "Bringen Sie zum Termin alle Unterlagen mit, damit wir Ihren Antrag sofort bearbeiten können.",
+    "npcEn": "Bring all documents to the appointment so that we can process your application immediately.",
+    "playerDe": "Natürlich, ich bereite alles vor.",
+    "playerEn": "Of course, I'll prepare everything.",
+    "task": "Confirm briefly."
+   },
+   {
+    "npcDe": "Viel Glück am Montag!",
+    "npcEn": "Good luck on Monday!",
+    "playerDe": "Danke, das hoffe ich auch.",
+    "playerEn": "Thanks, I hope so too.",
+    "task": "Reply briefly."
+   }
+  ]
+ },
+ {
+  "id": "P-indian-embassy-consulate-c5",
+  "npc": "Consulate officer",
+  "avatar": "🇮🇳",
+  "thing": "das Notfallzertifikat",
+  "time": "um elf Uhr",
+  "price": "vierzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, Sie haben Ihren Pass verloren und müssen nächste Woche dringend nach Indien fliegen.",
+    "npcEn": "Hello, you have lost your passport and urgently need to fly to India next week.",
+    "playerDe": "Ja, meine Mutter ist krank und ich muss schnell nach Hause, aber ohne Pass geht nichts.",
+    "playerEn": "Yes, my mother is ill and I must go home quickly, but without a passport nothing works.",
+    "task": "Explain mother ill, must go home, no passport."
+   },
+   {
+    "npcDe": "Haben Sie eine Polizeianzeige?",
+    "npcEn": "Do you have a police report?",
+    "playerDe": "Ja, von gestern Abend.",
+    "playerEn": "Yes, from yesterday evening.",
+    "task": "Say yes, from yesterday evening."
+   },
+   {
+    "npcDe": "Mit der Anzeige können wir ein Notfallzertifikat ausstellen, mit dem Sie einmal nach Indien fliegen dürfen.",
+    "npcEn": "With the report we can issue an emergency certificate with which you may fly to India once.",
+    "playerDe": "Wie schnell ist das Zertifikat fertig, weil mein Flug schon am Freitag geht?",
+    "playerEn": "How quickly will the certificate be ready, because my flight is already on Friday?",
+    "task": "Ask how fast, flight Friday."
+   },
+   {
+    "npcDe": "Morgen Nachmittag ist es fertig.",
+    "npcEn": "It will be ready tomorrow afternoon.",
+    "playerDe": "Gott sei Dank, dann schaffe ich meinen Flug und kann bei meiner Mutter sein.",
+    "playerEn": "Thank God, then I'll make my flight and can be with my mother.",
+    "task": "Express relief you'll make flight, be with mother."
+   },
+   {
+    "npcDe": "Bringen Sie morgen Fotos, die Anzeige und Ihre Aufenthaltserlaubnis mit, dann geht alles schnell.",
+    "npcEn": "Bring photos, the report and your residence permit tomorrow, then everything will go quickly.",
+    "playerDe": "Ich bringe alles morgen mit.",
+    "playerEn": "I will bring everything tomorrow.",
+    "task": "Confirm you will bring everything tomorrow."
+   },
+   {
+    "npcDe": "Alles Gute für Ihre Mutter.",
+    "npcEn": "All the best for your mother.",
+    "playerDe": "Danke, das bedeutet mir viel.",
+    "playerEn": "Thank you, that means a lot to me.",
+    "task": "Thank them, it means a lot."
+   }
+  ]
+ },
+ {
+  "id": "P-indian-embassy-consulate-n1",
+  "npc": "Consulate officer",
+  "avatar": "🇮🇳",
+  "thing": "meine Geburtsurkunde",
+  "time": "um neun Uhr",
+  "price": "dreißig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, Sie brauchen eine Kopie Ihrer Geburtsurkunde für eine Behörde hier in Deutschland.",
+    "npcEn": "Hello, you need a copy of your birth certificate for an authority here in Germany.",
+    "playerDe": "Ja, das Standesamt möchte eine beglaubigte Kopie mit deutscher Übersetzung sehen.",
+    "playerEn": "Yes, the registry office wants to see a certified copy with German translation.",
+    "task": "Say registry office wants certified copy with translation."
+   },
+   {
+    "npcDe": "Wo sind Sie geboren?",
+    "npcEn": "Where were you born?",
+    "playerDe": "In Nagpur, in Indien.",
+    "playerEn": "In Nagpur, in India.",
+    "task": "Say in Nagpur, India."
+   },
+   {
+    "npcDe": "Die Kopie müssen Sie in Indien beantragen, wir können sie hier nur beglaubigen und bestätigen.",
+    "npcEn": "You must apply for the copy in India, we can only certify and confirm it here.",
+    "playerDe": "Kann meine Familie in Nagpur die Kopie für mich beantragen und mir schicken?",
+    "playerEn": "Can my family in Nagpur apply for the copy for me and send it to me?",
+    "task": "Ask if family in Nagpur can apply and send."
+   },
+   {
+    "npcDe": "Ja, das ist möglich.",
+    "npcEn": "Yes, that is possible.",
+    "playerDe": "Gut, dann bitte ich meine Eltern um Hilfe und komme danach wieder zu Ihnen.",
+    "playerEn": "Good, then I'll ask my parents for help and come back to you afterwards.",
+    "task": "Say you'll ask parents, then return."
+   },
+   {
+    "npcDe": "Für die Übersetzung brauchen Sie einen vereidigten Übersetzer, eine Liste finden Sie auf unserer Webseite.",
+    "npcEn": "For the translation you need a sworn translator, you will find a list on our website.",
+    "playerDe": "Gut, ich suche einen Übersetzer.",
+    "playerEn": "Good, I will look for a translator.",
+    "task": "Say you will look for a translator."
+   },
+   {
+    "npcDe": "Brauchen Sie noch etwas?",
+    "npcEn": "Do you need anything else?",
+    "playerDe": "Nein, danke für die Information.",
+    "playerEn": "No, thanks for the information.",
+    "task": "Thank for information."
+   }
+  ]
+ },
+ {
+  "id": "P-indian-embassy-consulate-n2",
+  "npc": "Consulate officer",
+  "avatar": "🇮🇳",
+  "thing": "die Vollmacht",
+  "time": "um zehn Uhr",
+  "price": "fünfzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, Sie möchten eine Vollmacht unterschreiben, damit Ihr Vater in Indien für Sie handeln kann.",
+    "npcEn": "Hello, you would like to sign a power of attorney so that your father in India can act for you.",
+    "playerDe": "Ja, es geht um ein Grundstück meiner Familie und ich kann nicht selbst nach Indien reisen.",
+    "playerEn": "Yes, it concerns a piece of land belonging to my family and I cannot travel to India myself.",
+    "task": "Explain family land, can't travel to India."
+   },
+   {
+    "npcDe": "Haben Sie den Text dabei?",
+    "npcEn": "Do you have the text with you?",
+    "playerDe": "Ja, mein Anwalt hat ihn geschickt.",
+    "playerEn": "Yes, my lawyer sent it.",
+    "task": "Say lawyer sent it."
+   },
+   {
+    "npcDe": "Sie unterschreiben die Vollmacht hier vor uns, wir stempeln sie und sie ist dann in Indien gültig.",
+    "npcEn": "You sign the power of attorney here in front of us, we stamp it and it is then valid in India.",
+    "playerDe": "Muss ich Zeugen mitbringen, oder reicht meine Unterschrift hier bei Ihnen?",
+    "playerEn": "Do I need to bring witnesses, or is my signature here with you enough?",
+    "task": "Ask witnesses or signature enough."
+   },
+   {
+    "npcDe": "Ihre Unterschrift hier reicht.",
+    "npcEn": "Your signature here is enough.",
+    "playerDe": "Gut, dann unterschreibe ich jetzt und schicke das Dokument per Kurier nach Indien.",
+    "playerEn": "Good, then I'll sign now and send the document by courier to India.",
+    "task": "Say you'll sign now, courier to India."
+   },
+   {
+    "npcDe": "Machen Sie vorher eine Kopie für sich, falls das Original auf dem Postweg verloren geht.",
+    "npcEn": "Make a copy for yourself beforehand in case the original gets lost in the post.",
+    "playerDe": "Das ist ein guter Tipp.",
+    "playerEn": "That is a good tip.",
+    "task": "Say briefly good tip."
+   },
+   {
+    "npcDe": "Hier ist Ihr Stempel.",
+    "npcEn": "Here is your stamp.",
+    "playerDe": "Danke, jetzt schicke ich es ab.",
+    "playerEn": "Thanks, now I will send it off.",
+    "task": "Say now you will send it off."
+   }
+  ]
+ },
+ {
+  "id": "P-indian-embassy-consulate-n3",
+  "npc": "Consulate officer",
+  "avatar": "🇮🇳",
+  "thing": "das Visum für meinen Freund",
+  "time": "um elf Uhr",
+  "price": "achtzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, Ihr deutscher Freund möchte mit Ihnen nach Indien reisen und braucht ein Visum dafür.",
+    "npcEn": "Hello, your German friend would like to travel to India with you and needs a visa for that.",
+    "playerDe": "Ja, wir fliegen im Dezember zu meiner Familie und er freut sich schon sehr darauf.",
+    "playerEn": "Yes, we are flying to my family in December and he is already very much looking forward to it.",
+    "task": "Say flying to family in December, he's excited."
+   },
+   {
+    "npcDe": "Hat er einen Reisepass?",
+    "npcEn": "Does he have a passport?",
+    "playerDe": "Ja, er ist noch fünf Jahre gültig.",
+    "playerEn": "Yes, it is still valid for five years.",
+    "task": "Say valid five more years."
+   },
+   {
+    "npcDe": "Er kann ein E-Visum online beantragen, das geht schnell und er muss nicht hierher kommen.",
+    "npcEn": "He can apply for an e-visa online, that is quick and he does not need to come here.",
+    "playerDe": "Wie lange darf er mit dem E-Visum in Indien bleiben und was kostet es?",
+    "playerEn": "How long may he stay in India with the e-visa and what does it cost?",
+    "task": "Ask duration and cost of e-visa."
+   },
+   {
+    "npcDe": "Bis zu dreißig Tage.",
+    "npcEn": "Up to thirty days.",
+    "playerDe": "Perfekt, wir bleiben nur drei Wochen und besuchen meine Familie in Nagpur.",
+    "playerEn": "Perfect, we are only staying three weeks and visiting my family in Nagpur.",
+    "task": "Say only three weeks, visiting family in Nagpur."
+   },
+   {
+    "npcDe": "Er sollte das Visum mindestens eine Woche vor dem Flug beantragen, damit alles rechtzeitig fertig ist.",
+    "npcEn": "He should apply for the visa at least a week before the flight so that everything is ready in time.",
+    "playerDe": "Ich sage es ihm heute Abend.",
+    "playerEn": "I'll tell him this evening.",
+    "task": "Say briefly you'll tell him tonight."
+   },
+   {
+    "npcDe": "Gute Reise für Sie beide!",
+    "npcEn": "Have a good trip, both of you!",
+    "playerDe": "Danke, wir freuen uns schon.",
+    "playerEn": "Thanks, we are already looking forward to it.",
+    "task": "Say you are looking forward to it."
+   }
+  ]
+ }
+]

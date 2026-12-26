@@ -1,0 +1,1082 @@
+[
+ {
+  "id": "P-hotel-w1",
+  "npc": "Hotel receptionist",
+  "avatar": "🧑‍💼",
+  "thing": "ein Zimmer",
+  "time": "um acht Uhr",
+  "price": "neunzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Es tut mir sehr leid, aber unser Hotel ist heute Nacht leider komplett ausgebucht und Ihr Zimmer ist nicht frei.",
+    "npcEn": "I'm very sorry, but our hotel is completely booked out tonight and your room is not available.",
+    "playerDe": "Das kann nicht sein, weil ich das Zimmer schon vor zwei Wochen online gebucht und bezahlt habe.",
+    "playerEn": "That can't be, because I booked and paid for the room online two weeks ago.",
+    "task": "Say you booked and paid two weeks ago."
+   },
+   {
+    "npcDe": "Haben Sie eine Buchungsnummer?",
+    "npcEn": "Do you have a booking number?",
+    "playerDe": "Ja, hier ist meine Bestätigung.",
+    "playerEn": "Yes, here is my confirmation.",
+    "task": "Show your confirmation."
+   },
+   {
+    "npcDe": "Ich sehe Ihre Buchung, aber ein technischer Fehler hat leider zwei Gäste für dasselbe Zimmer eingetragen.",
+    "npcEn": "I can see your booking, but a technical error entered two guests for the same room.",
+    "playerDe": "Ich brauche heute Nacht ein Zimmer, weil meine Eltern morgen früh hier ankommen und kein Hotel kennen.",
+    "playerEn": "I need a room tonight because my parents arrive here tomorrow morning and don't know any hotel.",
+    "task": "Explain why you urgently need a room tonight."
+   },
+   {
+    "npcDe": "Ist ein Partnerhotel okay?",
+    "npcEn": "Is a partner hotel okay?",
+    "playerDe": "Ja, wenn es in der Nähe ist und Sie den Transport und die Kosten vollständig übernehmen.",
+    "playerEn": "Yes, if it is nearby and you fully cover the transport and costs.",
+    "task": "Accept if nearby and they cover transport and costs."
+   },
+   {
+    "npcDe": "Wir buchen Ihnen ein Zimmer im Hotel am Bahnhof und bezahlen auch das Taxi dorthin für Sie.",
+    "npcEn": "We'll book you a room at the station hotel and also pay for the taxi there.",
+    "playerDe": "Gut, bitte rufen Sie das Taxi.",
+    "playerEn": "Good, please call the taxi.",
+    "task": "Ask them to call the taxi."
+   },
+   {
+    "npcDe": "Das Taxi kommt in zehn Minuten.",
+    "npcEn": "The taxi will come in ten minutes.",
+    "playerDe": "Vielen Dank, ich warte draußen am Eingang.",
+    "playerEn": "Thank you, I'll wait outside at the entrance.",
+    "task": "Say you'll wait at the entrance."
+   }
+  ]
+ },
+ {
+  "id": "P-hotel-w2",
+  "npc": "Hotel night receptionist",
+  "avatar": "🌙",
+  "thing": "den Sammelplatz",
+  "time": "um drei Uhr",
+  "price": "null Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Bitte verlassen Sie sofort Ihr Zimmer und gehen Sie ruhig über die Treppe zum Sammelplatz vor dem Hotel.",
+    "npcEn": "Please leave your room immediately and go calmly via the stairs to the assembly point in front of the hotel.",
+    "playerDe": "Ich habe den Alarm gehört, aber ich weiß nicht, wo der Sammelplatz ist und ob der Aufzug sicher ist.",
+    "playerEn": "I heard the alarm, but I don't know where the assembly point is or whether the lift is safe.",
+    "task": "Ask where to go and whether the lift is safe."
+   },
+   {
+    "npcDe": "Nehmen Sie nicht den Aufzug!",
+    "npcEn": "Do not take the lift!",
+    "playerDe": "Verstanden, ich nehme die Treppe.",
+    "playerEn": "Understood, I'll take the stairs.",
+    "task": "Confirm you'll take the stairs."
+   },
+   {
+    "npcDe": "Im zweiten Stock gibt es Rauch, deshalb müssen alle Gäste draußen warten, bis die Feuerwehr alles geprüft hat.",
+    "npcEn": "There is smoke on the second floor, so all guests must wait outside until the fire brigade has checked everything.",
+    "playerDe": "Meine Eltern sind noch oben im Zimmer und sie verstehen nur wenig Deutsch, deshalb muss ich sie holen.",
+    "playerEn": "My parents are still upstairs in their room and understand little German, so I must fetch them.",
+    "task": "Explain your parents are still upstairs."
+   },
+   {
+    "npcDe": "Welche Zimmernummer haben sie?",
+    "npcEn": "What room number are they in?",
+    "playerDe": "Sie sind in Zimmer zweihundertvier, direkt neben der Treppe, und meine Mutter braucht ihre Medikamente dringend.",
+    "playerEn": "They are in room two hundred four, right next to the stairs, and my mother urgently needs her medication.",
+    "task": "Give the room number and mention medication."
+   },
+   {
+    "npcDe": "Ein Mitarbeiter geht jetzt mit Ihnen nach oben und hilft Ihren Eltern sicher nach unten zum Eingang.",
+    "npcEn": "A staff member will go upstairs with you now and help your parents down safely to the entrance.",
+    "playerDe": "Danke, wir beeilen uns jetzt.",
+    "playerEn": "Thanks, we'll hurry now.",
+    "task": "Say you'll hurry."
+   },
+   {
+    "npcDe": "Alle sind jetzt in Sicherheit.",
+    "npcEn": "Everyone is safe now.",
+    "playerDe": "Gott sei Dank, wir sind alle draußen.",
+    "playerEn": "Thank God, we are all outside.",
+    "task": "Express relief that everyone is outside."
+   }
+  ]
+ },
+ {
+  "id": "P-museum-c1",
+  "npc": "Museum ticket desk staff",
+  "avatar": "🏛️",
+  "thing": "eine Eintrittskarte",
+  "time": "um zehn Uhr",
+  "price": "fünf Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag und willkommen im Museum, heute haben wir eine neue Ausstellung über die Geschichte von Potsdam eröffnet.",
+    "npcEn": "Hello and welcome to the museum; today we opened a new exhibition about the history of Potsdam.",
+    "playerDe": "Guten Tag, ich möchte eine Eintrittskarte kaufen und fragen, ob es einen Rabatt für Studenten gibt.",
+    "playerEn": "Hello, I'd like to buy a ticket and ask whether there is a student discount.",
+    "task": "Ask for a ticket and student discount."
+   },
+   {
+    "npcDe": "Haben Sie einen Studentenausweis?",
+    "npcEn": "Do you have a student ID?",
+    "playerDe": "Ja, hier ist mein Ausweis.",
+    "playerEn": "Yes, here is my ID.",
+    "task": "Show your student ID."
+   },
+   {
+    "npcDe": "Mit dem Ausweis kostet die Karte nur fünf Euro statt neun Euro und gilt für alle Räume.",
+    "npcEn": "With the ID the ticket costs only five euros instead of nine and is valid for all rooms.",
+    "playerDe": "Das ist sehr gut, weil ich als Student jeden Monat auf mein Geld achten muss.",
+    "playerEn": "That's very good because as a student I must watch my money every month.",
+    "task": "Say the discount helps your budget."
+   },
+   {
+    "npcDe": "Möchten Sie auch einen Audioguide?",
+    "npcEn": "Would you also like an audio guide?",
+    "playerDe": "Nein, danke, ich möchte heute nur in Ruhe die Bilder und Texte ansehen.",
+    "playerEn": "No thanks, today I just want to look at the pictures and texts in peace.",
+    "task": "Decline and say you want to look in peace."
+   },
+   {
+    "npcDe": "Die Ausstellung ist auf drei Etagen verteilt und Sie können bis achtzehn Uhr im Museum bleiben.",
+    "npcEn": "The exhibition is spread over three floors and you can stay in the museum until six p.m.",
+    "playerDe": "Perfekt, dann habe ich genug Zeit.",
+    "playerEn": "Perfect, then I have enough time.",
+    "task": "Say you have enough time."
+   },
+   {
+    "npcDe": "Viel Spaß bei Ihrem Besuch!",
+    "npcEn": "Enjoy your visit!",
+    "playerDe": "Vielen Dank, ich freue mich darauf.",
+    "playerEn": "Thank you, I'm looking forward to it.",
+    "task": "Thank them."
+   }
+  ]
+ },
+ {
+  "id": "P-museum-c2",
+  "npc": "Museum guide",
+  "avatar": "🧑‍🏫",
+  "thing": "eine Führung",
+  "time": "um vierzehn Uhr",
+  "price": "drei Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Unsere Führungen durch die Ausstellung beginnen heute um elf Uhr, um vierzehn Uhr und noch einmal um sechzehn Uhr.",
+    "npcEn": "Our guided tours of the exhibition start today at eleven, two and four o'clock.",
+    "playerDe": "Ich möchte gern an einer Führung teilnehmen, weil ich mehr über die Geschichte der Stadt lernen möchte.",
+    "playerEn": "I'd like to join a tour because I want to learn more about the city's history.",
+    "task": "Say you want to join to learn the history."
+   },
+   {
+    "npcDe": "Welche Uhrzeit passt Ihnen?",
+    "npcEn": "Which time suits you?",
+    "playerDe": "Vierzehn Uhr passt mir am besten.",
+    "playerEn": "Two o'clock suits me best.",
+    "task": "Choose two o'clock."
+   },
+   {
+    "npcDe": "Die Führung dauert ungefähr eine Stunde und der Treffpunkt ist unten neben der großen Treppe im Eingang.",
+    "npcEn": "The tour lasts about an hour and the meeting point is downstairs next to the large staircase in the entrance.",
+    "playerDe": "Muss ich mich vorher anmelden oder kann ich einfach kurz vor vierzehn Uhr zum Treffpunkt kommen?",
+    "playerEn": "Do I need to register beforehand or can I simply come to the meeting point shortly before two?",
+    "task": "Ask whether registration is needed."
+   },
+   {
+    "npcDe": "Eine Anmeldung ist nicht nötig.",
+    "npcEn": "Registration is not necessary.",
+    "playerDe": "Gut, dann schaue ich vorher noch die ersten Räume allein an und komme pünktlich zurück.",
+    "playerEn": "Good, then I'll look at the first rooms alone beforehand and come back on time.",
+    "task": "Say you'll look around first and return on time."
+   },
+   {
+    "npcDe": "Bitte seien Sie fünf Minuten früher dort, weil die Gruppe pünktlich startet und später niemand mehr dazukommen kann.",
+    "npcEn": "Please be there five minutes early because the group starts on time and nobody can join later.",
+    "playerDe": "Ich werde pünktlich am Treffpunkt sein.",
+    "playerEn": "I will be at the meeting point on time.",
+    "task": "Promise to be on time."
+   },
+   {
+    "npcDe": "Dann bis später bei der Führung!",
+    "npcEn": "See you later at the tour!",
+    "playerDe": "Bis später und vielen Dank!",
+    "playerEn": "See you later and thank you!",
+    "task": "Say goodbye until later."
+   }
+  ]
+ },
+ {
+  "id": "P-museum-c3",
+  "npc": "Museum desk staff",
+  "avatar": "🎧",
+  "thing": "einen Audioguide",
+  "time": "um elf Uhr",
+  "price": "zwei Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Der Audioguide erklärt alle wichtigen Bilder und Objekte und ist in mehreren Sprachen für unsere Besucher verfügbar.",
+    "npcEn": "The audio guide explains all important pictures and objects and is available in several languages for our visitors.",
+    "playerDe": "Gibt es den Audioguide auch auf Englisch, weil mein Deutsch noch nicht gut genug für alle Texte ist?",
+    "playerEn": "Is the audio guide also available in English because my German isn't good enough for all the texts yet?",
+    "task": "Ask for English because your German is limited."
+   },
+   {
+    "npcDe": "Ja, Englisch ist möglich.",
+    "npcEn": "Yes, English is possible.",
+    "playerDe": "Dann nehme ich Englisch, bitte.",
+    "playerEn": "Then I'll take English, please.",
+    "task": "Choose English."
+   },
+   {
+    "npcDe": "Sie bekommen Kopfhörer dazu und können die Lautstärke an der Seite des Geräts selbst leiser oder lauter stellen.",
+    "npcEn": "You get headphones with it and can adjust the volume yourself on the side of the device.",
+    "playerDe": "Kann ich zwischendurch Pause machen, wenn ich ein Bild länger ansehen oder ein Foto machen möchte?",
+    "playerEn": "Can I pause in between if I want to look at a picture longer or take a photo?",
+    "task": "Ask whether you can pause."
+   },
+   {
+    "npcDe": "Ja, mit dieser Taste hier.",
+    "npcEn": "Yes, with this button here.",
+    "playerDe": "Sehr gut, dann kann ich alles in meinem eigenen Tempo hören und besser verstehen.",
+    "playerEn": "Very good, then I can listen at my own pace and understand better.",
+    "task": "Say you can listen at your own pace."
+   },
+   {
+    "npcDe": "Am Ende geben Sie das Gerät bitte wieder an der Kasse ab, damit wir es für andere Besucher vorbereiten können.",
+    "npcEn": "At the end please return the device at the desk so we can prepare it for other visitors.",
+    "playerDe": "Natürlich, ich bringe es zurück.",
+    "playerEn": "Of course, I'll bring it back.",
+    "task": "Promise to return it."
+   },
+   {
+    "npcDe": "Haben Sie noch eine Frage?",
+    "npcEn": "Do you have another question?",
+    "playerDe": "Nein, jetzt ist alles klar.",
+    "playerEn": "No, everything is clear now.",
+    "task": "Say everything is clear."
+   }
+  ]
+ },
+ {
+  "id": "P-museum-c4",
+  "npc": "Cloakroom attendant",
+  "avatar": "🧥",
+  "thing": "meinen Rucksack",
+  "time": "um zwölf Uhr",
+  "price": "null Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Große Taschen und Rucksäcke dürfen leider nicht mit in die Ausstellung, aber unsere Garderobe ist gleich hier links.",
+    "npcEn": "Large bags and backpacks unfortunately may not go into the exhibition, but our cloakroom is right here on the left.",
+    "playerDe": "Kann ich meinen Rucksack und meine Jacke hier abgeben, weil ich sie in den Räumen nicht brauche?",
+    "playerEn": "Can I leave my backpack and jacket here because I don't need them in the rooms?",
+    "task": "Ask to leave backpack and jacket."
+   },
+   {
+    "npcDe": "Natürlich, geben Sie mir beides.",
+    "npcEn": "Of course, give me both.",
+    "playerDe": "Hier sind Jacke und Rucksack.",
+    "playerEn": "Here are the jacket and backpack.",
+    "task": "Hand over both items."
+   },
+   {
+    "npcDe": "Sie bekommen eine Nummer von mir und mit dieser Nummer holen Sie Ihre Sachen später wieder bei mir ab.",
+    "npcEn": "You get a number from me and with this number you collect your things from me later.",
+    "playerDe": "Ich habe mein Handy und mein Portemonnaie noch in der Jackentasche, soll ich sie besser herausnehmen?",
+    "playerEn": "My phone and wallet are still in my jacket pocket; should I take them out?",
+    "task": "Ask about valuables in your jacket."
+   },
+   {
+    "npcDe": "Wertsachen nehmen Sie bitte mit.",
+    "npcEn": "Please take valuables with you.",
+    "playerDe": "Gut, ich nehme Handy und Portemonnaie mit und lasse nur die Jacke hier.",
+    "playerEn": "Good, I'll take my phone and wallet and leave only the jacket here.",
+    "task": "Say you'll take valuables with you."
+   },
+   {
+    "npcDe": "Die Garderobe ist kostenlos und bleibt heute bis zum Schluss der Ausstellung für alle Besucher geöffnet.",
+    "npcEn": "The cloakroom is free and stays open today until the exhibition closes for all visitors.",
+    "playerDe": "Das ist praktisch, vielen Dank dafür.",
+    "playerEn": "That's practical, thank you for that.",
+    "task": "Say that's practical."
+   },
+   {
+    "npcDe": "Ihre Nummer ist die siebenundzwanzig.",
+    "npcEn": "Your number is twenty-seven.",
+    "playerDe": "Siebenundzwanzig, ich merke sie mir.",
+    "playerEn": "Twenty-seven, I'll remember it.",
+    "task": "Repeat and memorise the number."
+   }
+  ]
+ },
+ {
+  "id": "P-museum-c5",
+  "npc": "Museum attendant",
+  "avatar": "🖼️",
+  "thing": "die Sonderausstellung",
+  "time": "um fünfzehn Uhr",
+  "price": "fünf Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Unsere Sonderausstellung zeigt alte Fotografien aus Potsdam und läuft nur noch bis zum Ende dieses Monats hier.",
+    "npcEn": "Our special exhibition shows old photographs of Potsdam and runs only until the end of this month.",
+    "playerDe": "Ich habe von der Sonderausstellung gehört und möchte sie sehen, bevor sie nächste Woche leider schon endet.",
+    "playerEn": "I heard about the special exhibition and want to see it before it ends next week.",
+    "task": "Say you want to see it before it ends."
+   },
+   {
+    "npcDe": "Sie ist im zweiten Stock.",
+    "npcEn": "It is on the second floor.",
+    "playerDe": "Ist der Eintritt extra zu bezahlen?",
+    "playerEn": "Do I have to pay extra for entry?",
+    "task": "Ask if entry costs extra."
+   },
+   {
+    "npcDe": "Mit Ihrer normalen Karte können Sie auch die Sonderausstellung besuchen und müssen nichts zusätzlich dafür bezahlen.",
+    "npcEn": "With your normal ticket you can also visit the special exhibition and pay nothing extra.",
+    "playerDe": "Das freut mich, weil ich besonders die alten Fotos vom Hauptbahnhof und vom Schloss sehen möchte.",
+    "playerEn": "I'm glad because I especially want to see the old photos of the main station and palace.",
+    "task": "Say which photos interest you."
+   },
+   {
+    "npcDe": "Dort gibt es auch einen Film.",
+    "npcEn": "There is also a film there.",
+    "playerDe": "Wie lang ist der Film und wann beginnt er heute Nachmittag im Ausstellungsraum?",
+    "playerEn": "How long is the film and when does it start this afternoon in the exhibition room?",
+    "task": "Ask film length and start time."
+   },
+   {
+    "npcDe": "Der Film dauert zwanzig Minuten und beginnt jede volle Stunde, der nächste also um fünfzehn Uhr genau.",
+    "npcEn": "The film lasts twenty minutes and starts every hour, the next at three o'clock exactly.",
+    "playerDe": "Dann schaue ich ihn um fünfzehn Uhr.",
+    "playerEn": "Then I'll watch it at three o'clock.",
+    "task": "Say you'll watch at three."
+   },
+   {
+    "npcDe": "Viel Freude bei den Fotografien!",
+    "npcEn": "Enjoy the photographs!",
+    "playerDe": "Danke, ich bin schon gespannt.",
+    "playerEn": "Thanks, I'm already curious.",
+    "task": "Say you're curious."
+   }
+  ]
+ },
+ {
+  "id": "P-museum-n1",
+  "npc": "Museum desk staff",
+  "avatar": "🎟️",
+  "thing": "eine Jahreskarte",
+  "time": "um zehn Uhr",
+  "price": "dreißig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Mit unserer Jahreskarte können Sie das Museum ein ganzes Jahr lang so oft besuchen, wie Sie möchten.",
+    "npcEn": "With our annual pass you can visit the museum as often as you like for a whole year.",
+    "playerDe": "Ich komme oft hierher und überlege, ob sich eine Jahreskarte für mich als Student wirklich lohnt.",
+    "playerEn": "I come here often and am considering whether an annual pass is really worth it for me as a student.",
+    "task": "Say you're considering whether it pays off."
+   },
+   {
+    "npcDe": "Wie oft kommen Sie ungefähr?",
+    "npcEn": "About how often do you come?",
+    "playerDe": "Vielleicht einmal im Monat.",
+    "playerEn": "Maybe once a month.",
+    "task": "Say once a month."
+   },
+   {
+    "npcDe": "Dann lohnt sich die Karte schon nach vier Besuchen und Sie sparen bei jedem weiteren Besuch Geld.",
+    "npcEn": "Then the pass pays off after four visits and you save money on every further visit.",
+    "playerDe": "Gilt die Jahreskarte auch für Sonderausstellungen oder muss ich dafür jedes Mal extra bezahlen?",
+    "playerEn": "Does the annual pass also cover special exhibitions or must I pay extra each time?",
+    "task": "Ask about special exhibitions."
+   },
+   {
+    "npcDe": "Sonderausstellungen sind auch inklusive.",
+    "npcEn": "Special exhibitions are also included.",
+    "playerDe": "Dann nehme ich die Jahreskarte, weil ich die neuen Ausstellungen immer sehen möchte.",
+    "playerEn": "Then I'll take the annual pass because I always want to see the new exhibitions.",
+    "task": "Decide to buy the pass."
+   },
+   {
+    "npcDe": "Ich brauche nur Ihren Namen und ein Foto, dann ist die Karte in wenigen Minuten für Sie fertig.",
+    "npcEn": "I only need your name and a photo, then the pass will be ready in a few minutes.",
+    "playerDe": "Hier ist mein Studentenausweis dafür.",
+    "playerEn": "Here is my student ID for that.",
+    "task": "Show your student ID."
+   },
+   {
+    "npcDe": "Ihre Jahreskarte ist jetzt fertig.",
+    "npcEn": "Your annual pass is ready now.",
+    "playerDe": "Wunderbar, dann komme ich bald wieder.",
+    "playerEn": "Wonderful, then I'll come again soon.",
+    "task": "Say you'll return soon."
+   }
+  ]
+ },
+ {
+  "id": "P-museum-n2",
+  "npc": "Museum attendant",
+  "avatar": "📸",
+  "thing": "ein Foto",
+  "time": "um dreizehn Uhr",
+  "price": "null Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Fotografieren ist in den meisten Räumen erlaubt, aber bitte benutzen Sie dabei niemals einen Blitz oder ein Stativ.",
+    "npcEn": "Photography is allowed in most rooms, but please never use a flash or tripod.",
+    "playerDe": "Darf ich mit meinem Handy Fotos machen, wenn ich den Blitz vorher ausschalte und niemanden störe?",
+    "playerEn": "May I take photos with my phone if I switch off the flash and don't disturb anyone?",
+    "task": "Ask permission for phone photos without flash."
+   },
+   {
+    "npcDe": "Ja, das ist erlaubt.",
+    "npcEn": "Yes, that is allowed.",
+    "playerDe": "Gut, ich schalte den Blitz aus.",
+    "playerEn": "Good, I'll switch off the flash.",
+    "task": "Say you'll switch off flash."
+   },
+   {
+    "npcDe": "Nur im Raum mit den alten Briefen ist Fotografieren verboten, weil das Licht das Papier sonst beschädigen kann.",
+    "npcEn": "Only in the room with old letters is photography forbidden because light can damage the paper.",
+    "playerDe": "Ich verstehe das und werde in diesem Raum mein Handy in der Tasche lassen, versprochen.",
+    "playerEn": "I understand and will leave my phone in my bag in that room, I promise.",
+    "task": "Promise to keep phone away there."
+   },
+   {
+    "npcDe": "Videos sind leider nicht erlaubt.",
+    "npcEn": "Videos are unfortunately not allowed.",
+    "playerDe": "Kein Problem, ich mache nur ein paar Fotos für meine Familie in Indien.",
+    "playerEn": "No problem, I'll only take a few photos for my family in India.",
+    "task": "Say only photos for family."
+   },
+   {
+    "npcDe": "Wenn Sie die Fotos online zeigen, schreiben Sie bitte den Namen des Museums und der Ausstellung dazu.",
+    "npcEn": "If you show the photos online, please add the name of the museum and exhibition.",
+    "playerDe": "Natürlich, das mache ich gern.",
+    "playerEn": "Of course, I'll gladly do that.",
+    "task": "Agree to credit the museum."
+   },
+   {
+    "npcDe": "Dann viel Spaß beim Fotografieren!",
+    "npcEn": "Then enjoy taking photos!",
+    "playerDe": "Danke für die klare Erklärung.",
+    "playerEn": "Thanks for the clear explanation.",
+    "task": "Thank them for explaining."
+   }
+  ]
+ },
+ {
+  "id": "P-museum-n3",
+  "npc": "Workshop instructor",
+  "avatar": "🎨",
+  "thing": "den Workshop",
+  "time": "um zehn Uhr",
+  "price": "acht Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Am Samstag bieten wir einen Workshop für Studenten an, in dem Sie selbst ein kleines Kunstwerk gestalten können.",
+    "npcEn": "On Saturday we offer a workshop for students where you can create a small artwork yourself.",
+    "playerDe": "Das klingt interessant, weil ich gern praktisch arbeite und andere Studenten aus Potsdam kennenlernen möchte.",
+    "playerEn": "That sounds interesting because I like practical work and want to meet other students from Potsdam.",
+    "task": "Say why the workshop interests you."
+   },
+   {
+    "npcDe": "Möchten Sie sich anmelden?",
+    "npcEn": "Would you like to register?",
+    "playerDe": "Ja, gern für Samstag.",
+    "playerEn": "Yes, gladly for Saturday.",
+    "task": "Register for Saturday."
+   },
+   {
+    "npcDe": "Der Workshop beginnt um zehn Uhr, dauert drei Stunden und alle Materialien sind im Preis schon enthalten.",
+    "npcEn": "The workshop starts at ten, lasts three hours and all materials are included in the price.",
+    "playerDe": "Was kostet die Teilnahme für Studenten und muss ich etwas von zu Hause mitbringen?",
+    "playerEn": "What does participation cost for students and must I bring anything from home?",
+    "task": "Ask price and materials."
+   },
+   {
+    "npcDe": "Es kostet acht Euro.",
+    "npcEn": "It costs eight euros.",
+    "playerDe": "Das ist fair, ich bezahle jetzt gleich hier an der Kasse mit Karte.",
+    "playerEn": "That's fair, I'll pay right now at the desk by card.",
+    "task": "Say you'll pay by card."
+   },
+   {
+    "npcDe": "Bitte kommen Sie zehn Minuten früher, damit wir pünktlich beginnen und jeder einen guten Platz bekommen kann.",
+    "npcEn": "Please come ten minutes early so we can start on time and everyone gets a good place.",
+    "playerDe": "Ich komme um halb zehn.",
+    "playerEn": "I'll come at half past nine.",
+    "task": "Say you'll arrive early."
+   },
+   {
+    "npcDe": "Wir sehen uns am Samstag!",
+    "npcEn": "See you on Saturday!",
+    "playerDe": "Ich freue mich auf den Workshop.",
+    "playerEn": "I'm looking forward to the workshop.",
+    "task": "Say you look forward to it."
+   }
+  ]
+ },
+ {
+  "id": "P-museum-w1",
+  "npc": "Museum attendant",
+  "avatar": "🧭",
+  "thing": "meine Gruppe",
+  "time": "um sechzehn Uhr",
+  "price": "null Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Sie sehen besorgt aus, kann ich Ihnen helfen oder suchen Sie jemanden hier im Museum?",
+    "npcEn": "You look worried; can I help you or are you looking for someone in the museum?",
+    "playerDe": "Ich habe meine Gruppe verloren, weil ich zu lange vor einem Bild stehen geblieben bin.",
+    "playerEn": "I lost my group because I stood too long in front of a picture.",
+    "task": "Explain you lost your group."
+   },
+   {
+    "npcDe": "Wo haben Sie sie zuletzt gesehen?",
+    "npcEn": "Where did you last see them?",
+    "playerDe": "Im Raum mit den alten Karten.",
+    "playerEn": "In the room with the old maps.",
+    "task": "Say where you last saw them."
+   },
+   {
+    "npcDe": "Die Gruppe ist wahrscheinlich schon im nächsten Stock, aber wir können sie über den Lautsprecher rufen lassen.",
+    "npcEn": "The group is probably already on the next floor, but we can have them called over the loudspeaker.",
+    "playerDe": "Mein Handy ist leer und ich weiß nicht, in welchem Raum meine Freunde jetzt sind.",
+    "playerEn": "My phone is dead and I don't know which room my friends are in now.",
+    "task": "Explain your phone is dead."
+   },
+   {
+    "npcDe": "Wie heißt Ihre Gruppe?",
+    "npcEn": "What is your group called?",
+    "playerDe": "Wir sind Studenten von der Universität Potsdam und unsere Lehrerin trägt eine rote Jacke.",
+    "playerEn": "We are students from the University of Potsdam and our teacher is wearing a red jacket.",
+    "task": "Describe your group and teacher."
+   },
+   {
+    "npcDe": "Ich rufe die Gruppe jetzt über den Lautsprecher und Sie warten bitte hier neben der Information auf sie.",
+    "npcEn": "I'll call the group over the loudspeaker now and please wait here next to the information desk.",
+    "playerDe": "Gut, ich bleibe hier stehen.",
+    "playerEn": "Good, I'll stay standing here.",
+    "task": "Say you'll wait here."
+   },
+   {
+    "npcDe": "Ihre Gruppe kommt schon zurück.",
+    "npcEn": "Your group is coming back already.",
+    "playerDe": "Da sind sie, vielen Dank!",
+    "playerEn": "There they are, thank you!",
+    "task": "React when you see them."
+   }
+  ]
+ },
+ {
+  "id": "P-museum-w2",
+  "npc": "Museum security guard",
+  "avatar": "🛡️",
+  "thing": "das Bild",
+  "time": "um siebzehn Uhr",
+  "price": "null Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Bitte bleiben Sie hier stehen, der Alarm ist angegangen und ich muss kurz mit Ihnen sprechen.",
+    "npcEn": "Please stay here; the alarm went off and I need to speak with you briefly.",
+    "playerDe": "Es tut mir leid, ich habe das Bild nur kurz berührt, weil ich das Detail besser sehen wollte.",
+    "playerEn": "I'm sorry, I only touched the picture briefly because I wanted to see the detail better.",
+    "task": "Apologise and explain."
+   },
+   {
+    "npcDe": "Haben Sie etwas beschädigt?",
+    "npcEn": "Did you damage anything?",
+    "playerDe": "Nein, ich glaube nicht.",
+    "playerEn": "No, I don't think so.",
+    "task": "Say you don't think so."
+   },
+   {
+    "npcDe": "Wir prüfen das Bild jetzt gemeinsam, aber bitte fassen Sie in Zukunft keine Objekte im Museum mehr an.",
+    "npcEn": "We'll check the picture together now, but please don't touch any museum objects in future.",
+    "playerDe": "Ich verstehe das völlig und es wird nicht wieder passieren, das verspreche ich Ihnen wirklich.",
+    "playerEn": "I completely understand and it won't happen again, I truly promise you.",
+    "task": "Promise it won't happen again."
+   },
+   {
+    "npcDe": "Der Alarm ist jetzt aus.",
+    "npcEn": "The alarm is off now.",
+    "playerDe": "Muss ich eine Strafe bezahlen oder darf ich die Ausstellung weiter ansehen?",
+    "playerEn": "Must I pay a fine or may I continue viewing the exhibition?",
+    "task": "Ask about a fine."
+   },
+   {
+    "npcDe": "Wenn nichts kaputt ist, dürfen Sie bleiben, aber bitte halten Sie immer genug Abstand zu den Bildern.",
+    "npcEn": "If nothing is broken you may stay, but please always keep enough distance from the pictures.",
+    "playerDe": "Natürlich, ich bleibe ab jetzt zurück.",
+    "playerEn": "Of course, I'll stay back from now on.",
+    "task": "Promise to keep distance."
+   },
+   {
+    "npcDe": "Dann ist alles wieder gut.",
+    "npcEn": "Then everything is fine again.",
+    "playerDe": "Danke für Ihr Verständnis heute.",
+    "playerEn": "Thanks for your understanding today.",
+    "task": "Thank them for understanding."
+   }
+  ]
+ },
+ {
+  "id": "P-swimming-pool-c1",
+  "npc": "Pool cashier",
+  "avatar": "🏊",
+  "thing": "einen Spind",
+  "time": "um neun Uhr",
+  "price": "vier Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, der Eintritt für Studenten kostet heute vier Euro und die Umkleidekabinen sind gleich hinter der Kasse.",
+    "npcEn": "Hello, entry for students costs four euros today and the changing rooms are right behind the desk.",
+    "playerDe": "Ich möchte gern schwimmen gehen und brauche auch einen Spind für meine Tasche und meine Kleidung.",
+    "playerEn": "I'd like to go swimming and also need a locker for my bag and clothes.",
+    "task": "Ask for entry and a locker."
+   },
+   {
+    "npcDe": "Haben Sie ein Schloss dabei?",
+    "npcEn": "Do you have a lock with you?",
+    "playerDe": "Nein, leider habe ich keins.",
+    "playerEn": "No, unfortunately I don't have one.",
+    "task": "Say you have no lock."
+   },
+   {
+    "npcDe": "Sie können an der Kasse ein Schloss ausleihen und bekommen Ihr Geld später bei der Rückgabe zurück.",
+    "npcEn": "You can borrow a lock at the desk and get your money back when you return it.",
+    "playerDe": "Gut, dann leihe ich ein Schloss, weil ich mein Handy und meine Schlüssel sicher aufbewahren möchte.",
+    "playerEn": "Good, then I'll borrow a lock because I want to keep my phone and keys safe.",
+    "task": "Borrow a lock for valuables."
+   },
+   {
+    "npcDe": "Die Duschen sind vor dem Becken.",
+    "npcEn": "The showers are before the pool.",
+    "playerDe": "Muss ich vor dem Schwimmen duschen oder kann ich direkt ins Wasser gehen?",
+    "playerEn": "Must I shower before swimming or can I go straight into the water?",
+    "task": "Ask about showering first."
+   },
+   {
+    "npcDe": "Bitte duschen Sie vorher kurz, das ist hier eine wichtige Regel für alle Besucher im Schwimmbad.",
+    "npcEn": "Please shower briefly beforehand; that is an important rule for all visitors here.",
+    "playerDe": "Natürlich, das mache ich zuerst.",
+    "playerEn": "Of course, I'll do that first.",
+    "task": "Agree to shower first."
+   },
+   {
+    "npcDe": "Viel Spaß im Wasser heute!",
+    "npcEn": "Have fun in the water today!",
+    "playerDe": "Danke, ich freue mich aufs Schwimmen.",
+    "playerEn": "Thanks, I'm looking forward to swimming.",
+    "task": "Thank them."
+   }
+  ]
+ },
+ {
+  "id": "P-swimming-pool-c2",
+  "npc": "Lifeguard",
+  "avatar": "🛟",
+  "thing": "die rechte Bahn",
+  "time": "um acht Uhr",
+  "price": "vier Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Die Bahnen sind nach Tempo getrennt, damit langsame und schnelle Schwimmer sich nicht gegenseitig im Becken stören.",
+    "npcEn": "The lanes are separated by speed so slow and fast swimmers don't disturb each other in the pool.",
+    "playerDe": "Ich schwimme noch nicht sehr schnell und möchte wissen, welche Bahn für mich am besten ist.",
+    "playerEn": "I don't swim very fast yet and want to know which lane is best for me.",
+    "task": "Ask which lane suits a slow swimmer."
+   },
+   {
+    "npcDe": "Nehmen Sie die rechte Bahn.",
+    "npcEn": "Take the right-hand lane.",
+    "playerDe": "Die rechte Bahn, verstanden.",
+    "playerEn": "The right lane, understood.",
+    "task": "Confirm the lane."
+   },
+   {
+    "npcDe": "Bitte schwimmen Sie immer im Kreis und bleiben Sie auf Ihrer Seite, damit niemand zusammenstößt.",
+    "npcEn": "Please always swim in a circle and stay on your side so nobody collides.",
+    "playerDe": "Was mache ich, wenn jemand schneller ist und mich in der Bahn überholen möchte?",
+    "playerEn": "What do I do if someone is faster and wants to overtake me in the lane?",
+    "task": "Ask about being overtaken."
+   },
+   {
+    "npcDe": "Lassen Sie ihn einfach vorbei.",
+    "npcEn": "Just let him pass.",
+    "playerDe": "Gut, dann schwimme ich langsamer und mache am Rand kurz Platz für ihn.",
+    "playerEn": "Good, then I'll swim slower and briefly make room at the edge for him.",
+    "task": "Say you'll make room."
+   },
+   {
+    "npcDe": "Am Ende der Bahn können Sie sich ausruhen, aber bitte blockieren Sie dort nicht den Weg für andere.",
+    "npcEn": "At the end of the lane you can rest, but please don't block the way for others there.",
+    "playerDe": "Ich ruhe mich am Rand aus.",
+    "playerEn": "I'll rest at the edge.",
+    "task": "Say you'll rest at the edge."
+   },
+   {
+    "npcDe": "Dann viel Erfolg beim Training!",
+    "npcEn": "Good luck with training!",
+    "playerDe": "Danke für die guten Tipps.",
+    "playerEn": "Thanks for the good tips.",
+    "task": "Thank them for tips."
+   }
+  ]
+ },
+ {
+  "id": "P-swimming-pool-c3",
+  "npc": "Sauna attendant",
+  "avatar": "🧖",
+  "thing": "ein Handtuch",
+  "time": "um achtzehn Uhr",
+  "price": "zwölf Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "In der Sauna gibt es feste Regeln, damit sich alle Gäste wohlfühlen und niemand gesundheitliche Probleme bekommt.",
+    "npcEn": "There are fixed rules in the sauna so all guests feel comfortable and nobody gets health problems.",
+    "playerDe": "Ich war noch nie in einer deutschen Sauna und möchte wissen, was ich beachten muss.",
+    "playerEn": "I've never been in a German sauna and want to know what I must observe.",
+    "task": "Ask about sauna rules as a beginner."
+   },
+   {
+    "npcDe": "Haben Sie ein großes Handtuch?",
+    "npcEn": "Do you have a large towel?",
+    "playerDe": "Ja, ich habe eins dabei.",
+    "playerEn": "Yes, I have one with me.",
+    "task": "Confirm you have a towel."
+   },
+   {
+    "npcDe": "Bitte sitzen Sie immer auf dem Handtuch und duschen Sie vorher und nachher gründlich mit Seife.",
+    "npcEn": "Please always sit on the towel and shower thoroughly with soap before and after.",
+    "playerDe": "Wie lange darf ich in der Sauna bleiben, wenn es mir zu heiß wird?",
+    "playerEn": "How long may I stay in the sauna if it gets too hot for me?",
+    "task": "Ask how long to stay."
+   },
+   {
+    "npcDe": "Hören Sie auf Ihren Körper.",
+    "npcEn": "Listen to your body.",
+    "playerDe": "Dann bleibe ich zuerst nur fünf Minuten und gehe danach langsam nach draußen.",
+    "playerEn": "Then I'll stay only five minutes first and go outside slowly afterwards.",
+    "task": "Say you'll start with five minutes."
+   },
+   {
+    "npcDe": "Nach der Sauna sollten Sie viel Wasser trinken und sich in Ruhe im Ruheraum etwas ausruhen.",
+    "npcEn": "After the sauna you should drink lots of water and rest quietly in the relaxation room.",
+    "playerDe": "Ich trinke danach viel Wasser.",
+    "playerEn": "I'll drink lots of water afterwards.",
+    "task": "Say you'll drink water."
+   },
+   {
+    "npcDe": "Dann genießen Sie die Wärme!",
+    "npcEn": "Then enjoy the warmth!",
+    "playerDe": "Danke, ich bin schon gespannt darauf.",
+    "playerEn": "Thanks, I'm already curious about it.",
+    "task": "Thank them."
+   }
+  ]
+ },
+ {
+  "id": "P-swimming-pool-c4",
+  "npc": "Pool course coordinator",
+  "avatar": "📋",
+  "thing": "einen Schwimmkurs",
+  "time": "um achtzehn Uhr",
+  "price": "sechzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Unsere Schwimmkurse für Erwachsene beginnen nächsten Monat und es gibt noch freie Plätze am Abend für Sie.",
+    "npcEn": "Our swimming courses for adults start next month and there are still free evening places for you.",
+    "playerDe": "Ich möchte meine Technik verbessern und suche einen Kurs, der zu meinen Vorlesungen an der Universität passt.",
+    "playerEn": "I want to improve my technique and am looking for a course that fits my university lectures.",
+    "task": "Say you want a course fitting your lectures."
+   },
+   {
+    "npcDe": "Wann haben Sie Zeit?",
+    "npcEn": "When do you have time?",
+    "playerDe": "Abends ab achtzehn Uhr.",
+    "playerEn": "Evenings from six o'clock.",
+    "task": "Say evenings from six."
+   },
+   {
+    "npcDe": "Der Kurs am Dienstag beginnt um achtzehn Uhr dreißig und dauert insgesamt acht Wochen mit einem Trainer.",
+    "npcEn": "The Tuesday course starts at six thirty and lasts eight weeks in total with a trainer.",
+    "playerDe": "Das passt gut, weil ich dienstags keine späte Vorlesung habe und danach direkt hierher kommen kann.",
+    "playerEn": "That fits well because I have no late lecture on Tuesdays and can come straight here afterwards.",
+    "task": "Say Tuesday fits your schedule."
+   },
+   {
+    "npcDe": "Möchten Sie sich gleich anmelden?",
+    "npcEn": "Would you like to register right away?",
+    "playerDe": "Ja, bitte melden Sie mich für den Dienstagskurs an und sagen Sie mir den Preis.",
+    "playerEn": "Yes, please register me for the Tuesday course and tell me the price.",
+    "task": "Register and ask the price."
+   },
+   {
+    "npcDe": "Der Kurs kostet sechzig Euro und Sie können den Betrag heute mit Karte oder später online bezahlen.",
+    "npcEn": "The course costs sixty euros and you can pay today by card or later online.",
+    "playerDe": "Ich bezahle heute mit Karte.",
+    "playerEn": "I'll pay today by card.",
+    "task": "Say you'll pay by card."
+   },
+   {
+    "npcDe": "Ihre Anmeldung ist jetzt bestätigt.",
+    "npcEn": "Your registration is confirmed now.",
+    "playerDe": "Perfekt, dann bis nächsten Dienstag.",
+    "playerEn": "Perfect, see you next Tuesday.",
+    "task": "Say see you Tuesday."
+   }
+  ]
+ },
+ {
+  "id": "P-swimming-pool-c5",
+  "npc": "Lifeguard",
+  "avatar": "🥽",
+  "thing": "meine Schwimmbrille",
+  "time": "um neun Uhr",
+  "price": "null Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Sie suchen etwas im Becken, kann ich Ihnen helfen oder haben Sie etwas im Wasser verloren?",
+    "npcEn": "You're looking for something in the pool; can I help or have you lost something in the water?",
+    "playerDe": "Ich habe meine Schwimmbrille verloren, weil sie mir beim Springen vom Rand ins Wasser gefallen ist.",
+    "playerEn": "I lost my goggles because they fell into the water when I jumped from the edge.",
+    "task": "Explain you lost your goggles."
+   },
+   {
+    "npcDe": "Wo genau war das ungefähr?",
+    "npcEn": "Where exactly was that, roughly?",
+    "playerDe": "Neben der dritten Bahn dort.",
+    "playerEn": "Next to the third lane there.",
+    "task": "Say where it happened."
+   },
+   {
+    "npcDe": "Ich schaue mit der Stange am Boden nach und frage auch die anderen Schwimmer in der Nähe.",
+    "npcEn": "I'll check the bottom with the pole and also ask the other swimmers nearby.",
+    "playerDe": "Die Brille ist schwarz und blau und ich brauche sie, weil meine Augen im Chlorwasser brennen.",
+    "playerEn": "The goggles are black and blue and I need them because my eyes burn in chlorinated water.",
+    "task": "Describe the goggles and why you need them."
+   },
+   {
+    "npcDe": "Ist das hier Ihre Brille?",
+    "npcEn": "Are these your goggles?",
+    "playerDe": "Ja, genau das ist sie, vielen Dank für Ihre schnelle Hilfe im Becken.",
+    "playerEn": "Yes, those are exactly them, thank you for your quick help in the pool.",
+    "task": "Confirm and thank them."
+   },
+   {
+    "npcDe": "Bitte passen Sie beim nächsten Mal besser auf und stellen Sie die Brille vorher etwas enger ein.",
+    "npcEn": "Please take better care next time and adjust the goggles tighter beforehand.",
+    "playerDe": "Das mache ich ab jetzt.",
+    "playerEn": "I'll do that from now on.",
+    "task": "Promise to adjust them."
+   },
+   {
+    "npcDe": "Dann weiter viel Spaß hier!",
+    "npcEn": "Then continue having fun here!",
+    "playerDe": "Danke, jetzt kann ich weiterschwimmen.",
+    "playerEn": "Thanks, now I can keep swimming.",
+    "task": "Say you can keep swimming."
+   }
+  ]
+ },
+ {
+  "id": "P-swimming-pool-n1",
+  "npc": "Pool cashier",
+  "avatar": "🎫",
+  "thing": "eine Saisonkarte",
+  "time": "um neun Uhr",
+  "price": "achtzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Mit unserer Saisonkarte können Sie den ganzen Sommer jeden Tag schwimmen und sparen dabei viel Geld.",
+    "npcEn": "With our season ticket you can swim every day all summer and save a lot of money.",
+    "playerDe": "Ich komme im Sommer oft hierher und möchte wissen, ob sich eine Saisonkarte für mich lohnt.",
+    "playerEn": "I come here often in summer and want to know whether a season ticket is worth it for me.",
+    "task": "Ask whether a season ticket pays off."
+   },
+   {
+    "npcDe": "Wie oft kommen Sie wöchentlich?",
+    "npcEn": "How often do you come weekly?",
+    "playerDe": "Ungefähr dreimal pro Woche.",
+    "playerEn": "About three times a week.",
+    "task": "Say three times a week."
+   },
+   {
+    "npcDe": "Dann lohnt sich die Karte sehr schnell, weil ein einzelner Eintritt für Studenten vier Euro kostet.",
+    "npcEn": "Then the ticket pays off very quickly because single entry for students costs four euros.",
+    "playerDe": "Gilt die Saisonkarte auch für die Sauna oder nur für das Schwimmbecken und die Liegewiese?",
+    "playerEn": "Does the season ticket also cover the sauna or only the pool and sunbathing lawn?",
+    "task": "Ask what the ticket covers."
+   },
+   {
+    "npcDe": "Die Sauna ist nicht inklusive.",
+    "npcEn": "The sauna is not included.",
+    "playerDe": "Das ist okay, ich möchte hauptsächlich schwimmen und danach in der Sonne lernen.",
+    "playerEn": "That's okay, I mainly want to swim and afterwards study in the sun.",
+    "task": "Accept and explain your use."
+   },
+   {
+    "npcDe": "Die Karte gilt von Mai bis September und Sie brauchen nur ein Foto für den Ausweis.",
+    "npcEn": "The ticket is valid from May to September and you only need a photo for the pass.",
+    "playerDe": "Hier ist mein Studentenausweis mit Foto.",
+    "playerEn": "Here is my student ID with photo.",
+    "task": "Show ID with photo."
+   },
+   {
+    "npcDe": "Ihre Saisonkarte ist jetzt bereit.",
+    "npcEn": "Your season ticket is ready now.",
+    "playerDe": "Toll, dann komme ich morgen wieder.",
+    "playerEn": "Great, then I'll come again tomorrow.",
+    "task": "Say you'll return tomorrow."
+   }
+  ]
+ },
+ {
+  "id": "P-swimming-pool-n2",
+  "npc": "Aqua fitness instructor",
+  "avatar": "💪",
+  "thing": "den Aqua-Fitness-Kurs",
+  "time": "um siebzehn Uhr",
+  "price": "fünfzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Unser Aqua-Fitness-Kurs findet zweimal pro Woche im warmen Becken statt und ist für alle Level geeignet.",
+    "npcEn": "Our aqua fitness class takes place twice a week in the warm pool and suits all levels.",
+    "playerDe": "Ich möchte gern fit bleiben und suche einen Kurs, der gut für meine Gelenke ist.",
+    "playerEn": "I want to stay fit and am looking for a class that is good for my joints.",
+    "task": "Say you want joint-friendly fitness."
+   },
+   {
+    "npcDe": "Haben Sie schon Erfahrung damit?",
+    "npcEn": "Do you already have experience with it?",
+    "playerDe": "Nein, das ist mein erstes Mal.",
+    "playerEn": "No, this is my first time.",
+    "task": "Say it's your first time."
+   },
+   {
+    "npcDe": "Das ist kein Problem, die Trainerin zeigt alle Übungen langsam und Sie machen einfach mit, so gut Sie können.",
+    "npcEn": "That's no problem; the instructor shows all exercises slowly and you simply join in as well as you can.",
+    "playerDe": "Muss ich gut schwimmen können oder ist das Wasser im Kursbecken nicht so tief?",
+    "playerEn": "Must I be a good swimmer or is the water in the class pool not so deep?",
+    "task": "Ask about water depth."
+   },
+   {
+    "npcDe": "Das Wasser ist brusttief dort.",
+    "npcEn": "The water is chest-deep there.",
+    "playerDe": "Dann fühle ich mich sicher und melde mich für den Kurs am Donnerstag an.",
+    "playerEn": "Then I feel safe and will register for the Thursday class.",
+    "task": "Register for Thursday."
+   },
+   {
+    "npcDe": "Bitte bringen Sie eine Trinkflasche mit und kommen Sie zehn Minuten früher zur ersten Stunde hierher.",
+    "npcEn": "Please bring a water bottle and come ten minutes early to the first session here.",
+    "playerDe": "Ich bringe Wasser und Handtuch mit.",
+    "playerEn": "I'll bring water and a towel.",
+    "task": "Say what you'll bring."
+   },
+   {
+    "npcDe": "Wir sehen uns am Donnerstag!",
+    "npcEn": "See you on Thursday!",
+    "playerDe": "Ich freue mich auf den Kurs.",
+    "playerEn": "I'm looking forward to the class.",
+    "task": "Say you look forward to it."
+   }
+  ]
+ },
+ {
+  "id": "P-swimming-pool-n3",
+  "npc": "Lifeguard",
+  "avatar": "🤿",
+  "thing": "das Sprungbrett",
+  "time": "um fünfzehn Uhr",
+  "price": "null Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Das Sprungbrett ist nur für geübte Schwimmer geöffnet und ein Mitarbeiter muss immer in der Nähe sein.",
+    "npcEn": "The diving board is open only for experienced swimmers and a staff member must always be nearby.",
+    "playerDe": "Ich möchte gern vom Brett springen, aber ich weiß nicht, welche Regeln hier im Bad gelten.",
+    "playerEn": "I'd like to jump from the board but don't know which rules apply here at the pool.",
+    "task": "Ask about diving board rules."
+   },
+   {
+    "npcDe": "Können Sie sicher schwimmen?",
+    "npcEn": "Can you swim safely?",
+    "playerDe": "Ja, ich schwimme seit Jahren.",
+    "playerEn": "Yes, I've been swimming for years.",
+    "task": "Confirm you swim well."
+   },
+   {
+    "npcDe": "Bitte springen Sie nur, wenn das Wasser unter dem Brett frei ist und niemand dort schwimmt.",
+    "npcEn": "Please jump only when the water under the board is clear and nobody is swimming there.",
+    "playerDe": "Darf ich auch einen Salto machen oder sind nur normale Sprünge vom Brett erlaubt?",
+    "playerEn": "May I also do a somersault or are only normal jumps from the board allowed?",
+    "task": "Ask about somersaults."
+   },
+   {
+    "npcDe": "Saltos sind hier verboten.",
+    "npcEn": "Somersaults are forbidden here.",
+    "playerDe": "Verstanden, ich springe nur gerade ins Wasser und passe auf andere Schwimmer auf.",
+    "playerEn": "Understood, I'll only jump straight into the water and watch out for other swimmers.",
+    "task": "Promise straight jumps only."
+   },
+   {
+    "npcDe": "Nach dem Sprung schwimmen Sie bitte sofort zum Rand, damit der nächste Springer sicher starten kann.",
+    "npcEn": "After jumping please swim immediately to the edge so the next jumper can start safely.",
+    "playerDe": "Natürlich, ich schwimme direkt weg.",
+    "playerEn": "Of course, I'll swim away directly.",
+    "task": "Promise to swim away."
+   },
+   {
+    "npcDe": "Dann viel Spaß beim Springen!",
+    "npcEn": "Then enjoy jumping!",
+    "playerDe": "Danke, ich passe gut auf.",
+    "playerEn": "Thanks, I'll take good care.",
+    "task": "Promise to be careful."
+   }
+  ]
+ }
+]

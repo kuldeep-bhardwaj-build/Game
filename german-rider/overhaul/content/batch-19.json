@@ -1,0 +1,1082 @@
+[
+ {
+  "id": "P-electronics-repair-w1",
+  "npc": "Technician",
+  "avatar": "🔧",
+  "thing": "das Handy",
+  "time": "um elf Uhr",
+  "price": "achtzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, kommen Sie bitte herein und zeigen Sie mir das Gerät, damit ich den Schaden genau sehen kann.",
+    "npcEn": "Hello, please come in and show me the device so I can see the damage exactly.",
+    "playerDe": "Mein Handy ist gestern in die Havel gefallen, und jetzt geht der Bildschirm überhaupt nicht mehr an.",
+    "playerEn": "My phone fell into the Havel yesterday, and now the screen won't turn on at all.",
+    "task": "Explain your phone fell in the river and the screen is dead."
+   },
+   {
+    "npcDe": "Wie lange lag es im Wasser?",
+    "npcEn": "How long was it in the water?",
+    "playerDe": "Nur ungefähr zwei Minuten.",
+    "playerEn": "Only about two minutes.",
+    "task": "Say it was only about two minutes."
+   },
+   {
+    "npcDe": "Das ist gut, aber Wasser kann innen trotzdem Schäden machen, deshalb müssen wir es heute noch öffnen und trocknen.",
+    "npcEn": "That is good, but water can still cause damage inside, so we must open and dry it today.",
+    "playerDe": "Bitte retten Sie zuerst meine Fotos, weil darauf wichtige Bilder von meiner Familie in Indien sind.",
+    "playerEn": "Please save my photos first, because there are important pictures of my family in India on it.",
+    "task": "Ask them to save your family photos first."
+   },
+   {
+    "npcDe": "Haben Sie ein Backup gemacht?",
+    "npcEn": "Did you make a backup?",
+    "playerDe": "Leider nicht, weil ich das Handy erst seit zwei Monaten habe und alles noch neu ist.",
+    "playerEn": "Unfortunately not, because I've only had the phone for two months and everything is still new.",
+    "task": "Say no backup because the phone is new."
+   },
+   {
+    "npcDe": "Wir reinigen die Platine, prüfen den Akku und rufen Sie morgen an, wenn wir mehr wissen.",
+    "npcEn": "We will clean the circuit board, check the battery and call you tomorrow when we know more.",
+    "playerDe": "Das klingt gut, danke.",
+    "playerEn": "That sounds good, thanks.",
+    "task": "Say that sounds good."
+   },
+   {
+    "npcDe": "Lassen Sie es bitte hier.",
+    "npcEn": "Please leave it here.",
+    "playerDe": "In Ordnung, ich hole es morgen wieder ab.",
+    "playerEn": "All right, I'll pick it up again tomorrow.",
+    "task": "Say you'll collect it tomorrow."
+   }
+  ]
+ },
+ {
+  "id": "P-electronics-repair-w2",
+  "npc": "Technician",
+  "avatar": "🔧",
+  "thing": "das Tablet",
+  "time": "um zwölf Uhr",
+  "price": "zweihundert Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Hallo, ich habe Ihr Tablet geprüft und muss Ihnen leider eine schlechte Nachricht über die Reparatur geben.",
+    "npcEn": "Hello, I checked your tablet and unfortunately must give you bad news about the repair.",
+    "playerDe": "Oh nein, was ist kaputt, und wie viel würde die Reparatur insgesamt ungefähr kosten?",
+    "playerEn": "Oh no, what is broken, and roughly how much would the repair cost in total?",
+    "task": "Ask what is broken and the total cost."
+   },
+   {
+    "npcDe": "Der Bildschirm ist komplett defekt.",
+    "npcEn": "The screen is completely defective.",
+    "playerDe": "Und der Preis dafür?",
+    "playerEn": "And the price for that?",
+    "task": "Ask the price."
+   },
+   {
+    "npcDe": "Die Reparatur kostet mehr als ein neues Gerät, weil das Ersatzteil sehr teuer und schwer zu bekommen ist.",
+    "npcEn": "The repair costs more than a new device because the spare part is very expensive and hard to get.",
+    "playerDe": "Dann lohnt sich das nicht, weil ich als Student jeden Euro zweimal umdrehen muss.",
+    "playerEn": "Then it's not worth it, because as a student I have to think twice about every euro.",
+    "task": "Say it isn't worth it on a student budget."
+   },
+   {
+    "npcDe": "Soll ich die Daten sichern?",
+    "npcEn": "Shall I back up the data?",
+    "playerDe": "Ja, bitte kopieren Sie meine Dokumente, damit ich für die Universität nichts Wichtiges verliere.",
+    "playerEn": "Yes, please copy my documents so I don't lose anything important for university.",
+    "task": "Ask them to copy your university documents."
+   },
+   {
+    "npcDe": "Ich speichere alles auf einen USB-Stick und gebe Ihnen das alte Gerät danach wieder zurück.",
+    "npcEn": "I'll save everything on a USB stick and then give you the old device back.",
+    "playerDe": "Perfekt, so machen wir es.",
+    "playerEn": "Perfect, let's do it that way.",
+    "task": "Agree to that plan."
+   },
+   {
+    "npcDe": "Kommen Sie morgen wieder vorbei.",
+    "npcEn": "Come back tomorrow.",
+    "playerDe": "Gut, bis morgen und vielen Dank.",
+    "playerEn": "Good, see you tomorrow and thank you very much.",
+    "task": "Say goodbye until tomorrow."
+   }
+  ]
+ },
+ {
+  "id": "P-garage-car-workshop-c1",
+  "npc": "Mechanic",
+  "avatar": "🧑‍🔧",
+  "thing": "den Servicetermin",
+  "time": "um neun Uhr",
+  "price": "zweihundert Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Morgen, unsere Werkstatt hat diese Woche noch freie Termine, wenn Sie Ihr Auto bald bringen möchten.",
+    "npcEn": "Good morning, our workshop still has free appointments this week if you want to bring your car soon.",
+    "playerDe": "Ich möchte einen Servicetermin buchen, weil mein Auto seit einem Jahr keine Inspektion mehr hatte.",
+    "playerEn": "I would like to book a service appointment because my car hasn't had an inspection for a year.",
+    "task": "Book a service, no inspection for a year."
+   },
+   {
+    "npcDe": "Welcher Tag passt Ihnen?",
+    "npcEn": "Which day suits you?",
+    "playerDe": "Freitag wäre am besten.",
+    "playerEn": "Friday would be best.",
+    "task": "Say Friday is best."
+   },
+   {
+    "npcDe": "Am Freitag ist um neun Uhr noch ein Platz frei, aber Sie müssen das Auto morgens hier lassen.",
+    "npcEn": "On Friday at nine there is still a free slot, but you must leave the car here in the morning.",
+    "playerDe": "Das geht, weil ich an diesem Tag keine Vorlesungen an der Universität habe.",
+    "playerEn": "That works because I have no lectures at university that day.",
+    "task": "Say it works, no lectures that day."
+   },
+   {
+    "npcDe": "Brauchen Sie ein Ersatzfahrzeug?",
+    "npcEn": "Do you need a replacement vehicle?",
+    "playerDe": "Nein danke, ich fahre mit dem Bus zur Uni und hole das Auto abends ab.",
+    "playerEn": "No thanks, I'll take the bus to university and collect the car in the evening.",
+    "task": "Decline, you'll take the bus."
+   },
+   {
+    "npcDe": "Wir prüfen Öl, Bremsen und Reifen und rufen Sie an, wenn wir etwas Wichtiges finden.",
+    "npcEn": "We check oil, brakes and tyres and call you if we find something important.",
+    "playerDe": "Sehr gut, ich bin einverstanden.",
+    "playerEn": "Very good, I agree.",
+    "task": "Agree to the checks."
+   },
+   {
+    "npcDe": "Dann bis Freitag um neun.",
+    "npcEn": "Then see you Friday at nine.",
+    "playerDe": "Bis Freitag, vielen Dank für Ihre Hilfe.",
+    "playerEn": "See you Friday, thank you for your help.",
+    "task": "Say goodbye until Friday."
+   }
+  ]
+ },
+ {
+  "id": "P-garage-car-workshop-c2",
+  "npc": "Mechanic",
+  "avatar": "🧑‍🔧",
+  "thing": "das Geräusch",
+  "time": "um zehn Uhr",
+  "price": "hundert Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, beschreiben Sie mir bitte genau, wann Sie das Geräusch im Auto hören können.",
+    "npcEn": "Hello, please describe exactly when you can hear the noise in the car.",
+    "playerDe": "Seit Montag höre ich ein lautes Klopfen, wenn ich langsam über schlechte Straßen fahre.",
+    "playerEn": "Since Monday I've heard a loud knocking when I drive slowly over bad roads.",
+    "task": "Describe a knocking noise on bad roads."
+   },
+   {
+    "npcDe": "Kommt es von vorne?",
+    "npcEn": "Does it come from the front?",
+    "playerDe": "Ja, von vorne links.",
+    "playerEn": "Yes, from the front left.",
+    "task": "Say front left."
+   },
+   {
+    "npcDe": "Das könnte ein defektes Lager oder eine lose Schraube sein, deshalb machen wir zuerst eine Probefahrt zusammen.",
+    "npcEn": "That could be a defective bearing or a loose screw, so first we'll do a test drive together.",
+    "playerDe": "Gern, ich fahre mit Ihnen mit, damit ich Ihnen das Geräusch genau zeigen kann.",
+    "playerEn": "Gladly, I'll ride with you so I can show you the noise exactly.",
+    "task": "Offer to ride along and show it."
+   },
+   {
+    "npcDe": "Ist es beim Bremsen lauter?",
+    "npcEn": "Is it louder when braking?",
+    "playerDe": "Nein, beim Bremsen ist es leise, aber in Kurven wird das Klopfen deutlich stärker.",
+    "playerEn": "No, when braking it's quiet, but in curves the knocking becomes much stronger.",
+    "task": "Say quiet braking, stronger in curves."
+   },
+   {
+    "npcDe": "Nach der Probefahrt heben wir das Auto an und prüfen alle Teile an der Vorderachse.",
+    "npcEn": "After the test drive we lift the car and check all parts on the front axle.",
+    "playerDe": "In Ordnung, machen Sie das.",
+    "playerEn": "All right, do that.",
+    "task": "Agree to the inspection."
+   },
+   {
+    "npcDe": "Warten Sie bitte im Büro.",
+    "npcEn": "Please wait in the office.",
+    "playerDe": "Alles klar, ich warte hier.",
+    "playerEn": "All right, I'll wait here.",
+    "task": "Say you'll wait here."
+   }
+  ]
+ },
+ {
+  "id": "P-garage-car-workshop-c3",
+  "npc": "Mechanic",
+  "avatar": "🧑‍🔧",
+  "thing": "die Winterreifen",
+  "time": "um acht Uhr",
+  "price": "sechzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Hallo, jetzt im Herbst wollen viele Kunden ihre Reifen wechseln, deshalb sind unsere Termine schnell voll.",
+    "npcEn": "Hello, now in autumn many customers want to change tyres, so our appointments fill quickly.",
+    "playerDe": "Ich brauche Winterreifen, weil ich im Dezember mit dem Auto nach Hamburg fahren möchte.",
+    "playerEn": "I need winter tyres because I want to drive to Hamburg by car in December.",
+    "task": "Say you need winter tyres for Hamburg."
+   },
+   {
+    "npcDe": "Haben Sie eigene Reifen?",
+    "npcEn": "Do you have your own tyres?",
+    "playerDe": "Ja, sie liegen im Kofferraum.",
+    "playerEn": "Yes, they are in the boot.",
+    "task": "Say they're in the boot."
+   },
+   {
+    "npcDe": "Wir wechseln alle vier Reifen, prüfen den Luftdruck und lagern die Sommerreifen gern für Sie ein.",
+    "npcEn": "We change all four tyres, check the air pressure and gladly store the summer tyres for you.",
+    "playerDe": "Die Einlagerung wäre praktisch, weil meine Wohnung in Potsdam leider keinen Keller hat.",
+    "playerEn": "Storage would be practical because my flat in Potsdam unfortunately has no cellar.",
+    "task": "Accept storage, no cellar at home."
+   },
+   {
+    "npcDe": "Wie alt sind die Reifen?",
+    "npcEn": "How old are the tyres?",
+    "playerDe": "Sie sind drei Jahre alt, aber das Profil sieht meiner Meinung nach noch gut aus.",
+    "playerEn": "They are three years old, but in my opinion the tread still looks good.",
+    "task": "Say three years old, tread looks good."
+   },
+   {
+    "npcDe": "Wir messen das Profil genau und sagen Ihnen ehrlich, ob die Reifen noch sicher sind.",
+    "npcEn": "We measure the tread exactly and tell you honestly whether the tyres are still safe.",
+    "playerDe": "Das ist mir sehr wichtig.",
+    "playerEn": "That is very important to me.",
+    "task": "Say safety is important."
+   },
+   {
+    "npcDe": "Ihr Termin ist morgen früh.",
+    "npcEn": "Your appointment is tomorrow morning.",
+    "playerDe": "Gut, ich komme um acht Uhr.",
+    "playerEn": "Good, I'll come at eight.",
+    "task": "Confirm eight o'clock."
+   }
+  ]
+ },
+ {
+  "id": "P-garage-car-workshop-c4",
+  "npc": "Inspector",
+  "avatar": "🧑‍🔧",
+  "thing": "die TÜV-Prüfung",
+  "time": "um elf Uhr",
+  "price": "hundertfünfzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, für die Hauptuntersuchung brauchen wir Ihren Fahrzeugschein und ungefähr eine Stunde Zeit heute.",
+    "npcEn": "Hello, for the main inspection we need your vehicle registration and about an hour today.",
+    "playerDe": "Hier ist der Schein, und ich hoffe, dass mein altes Auto die Prüfung besteht.",
+    "playerEn": "Here is the document, and I hope my old car passes the inspection.",
+    "task": "Hand over the document, hope it passes."
+   },
+   {
+    "npcDe": "Wie alt ist das Auto?",
+    "npcEn": "How old is the car?",
+    "playerDe": "Es ist zwölf Jahre alt.",
+    "playerEn": "It is twelve years old.",
+    "task": "Say twelve years old."
+   },
+   {
+    "npcDe": "Wir prüfen Bremsen, Licht und Abgase, und danach bekommen Sie einen Bericht mit allen Ergebnissen.",
+    "npcEn": "We check brakes, lights and emissions, and afterwards you get a report with all results.",
+    "playerDe": "Bitte erklären Sie mir den Bericht später, weil mein Deutsch noch nicht so gut ist.",
+    "playerEn": "Please explain the report to me later because my German is not that good yet.",
+    "task": "Ask them to explain the report."
+   },
+   {
+    "npcDe": "Gibt es bekannte Probleme?",
+    "npcEn": "Are there known problems?",
+    "playerDe": "Die Handbremse ist schwach, und manchmal leuchtet eine Lampe im Armaturenbrett auf.",
+    "playerEn": "The handbrake is weak, and sometimes a light comes on in the dashboard.",
+    "task": "Mention weak handbrake and warning light."
+   },
+   {
+    "npcDe": "Dann schauen wir uns diese Punkte besonders genau an und reparieren Kleinigkeiten vielleicht sofort hier.",
+    "npcEn": "Then we'll look at those points especially closely and maybe repair small things right away here.",
+    "playerDe": "Das wäre wirklich sehr hilfreich.",
+    "playerEn": "That would really be very helpful.",
+    "task": "Say that would help."
+   },
+   {
+    "npcDe": "Bitte warten Sie eine Stunde.",
+    "npcEn": "Please wait an hour.",
+    "playerDe": "Kein Problem, ich trinke einen Kaffee.",
+    "playerEn": "No problem, I'll drink a coffee.",
+    "task": "Say you'll have coffee."
+   }
+  ]
+ },
+ {
+  "id": "P-garage-car-workshop-c5",
+  "npc": "Mechanic",
+  "avatar": "🧑‍🔧",
+  "thing": "den Kostenvoranschlag",
+  "time": "um vierzehn Uhr",
+  "price": "dreihundert Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Hallo, bevor wir mit der Reparatur beginnen, bekommen Sie von uns immer einen schriftlichen Kostenvoranschlag.",
+    "npcEn": "Hello, before we start the repair you always get a written cost estimate from us.",
+    "playerDe": "Das ist gut, weil ich als Student vorher genau wissen muss, was alles kostet.",
+    "playerEn": "That is good because as a student I must know exactly beforehand what everything costs.",
+    "task": "Say you need exact costs beforehand."
+   },
+   {
+    "npcDe": "Was ist denn kaputt?",
+    "npcEn": "What is broken then?",
+    "playerDe": "Die Kupplung ist wahrscheinlich defekt.",
+    "playerEn": "The clutch is probably defective.",
+    "task": "Say the clutch is probably defective."
+   },
+   {
+    "npcDe": "Die Arbeit dauert ungefähr vier Stunden, und das Ersatzteil müssen wir erst beim Hersteller bestellen.",
+    "npcEn": "The work takes about four hours, and we must first order the spare part from the manufacturer.",
+    "playerDe": "Können Sie mir den Preis bitte aufschreiben, damit ich zu Hause in Ruhe entscheiden kann?",
+    "playerEn": "Can you write the price down for me so I can decide in peace at home?",
+    "task": "Ask for the price in writing."
+   },
+   {
+    "npcDe": "Möchten Sie Originalteile haben?",
+    "npcEn": "Would you like original parts?",
+    "playerDe": "Nein, günstigere Teile sind okay, solange sie sicher und von guter Qualität sind.",
+    "playerEn": "No, cheaper parts are okay as long as they are safe and of good quality.",
+    "task": "Choose cheaper but safe parts."
+   },
+   {
+    "npcDe": "Dann schicke ich Ihnen den Kostenvoranschlag heute Abend per E-Mail mit allen Preisen und Arbeiten.",
+    "npcEn": "Then I'll send you the estimate this evening by email with all prices and work.",
+    "playerDe": "Perfekt, ich warte auf die E-Mail.",
+    "playerEn": "Perfect, I'll wait for the email.",
+    "task": "Say you'll wait for the email."
+   },
+   {
+    "npcDe": "Melden Sie sich einfach morgen.",
+    "npcEn": "Just get in touch tomorrow.",
+    "playerDe": "Mache ich, auf Wiedersehen.",
+    "playerEn": "I will, goodbye.",
+    "task": "Say you'll get in touch."
+   }
+  ]
+ },
+ {
+  "id": "P-garage-car-workshop-n1",
+  "npc": "Mechanic",
+  "avatar": "🧑‍🔧",
+  "thing": "die Warnleuchte",
+  "time": "um neun Uhr",
+  "price": "siebzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, welche Lampe leuchtet denn in Ihrem Auto, und seit wann sehen Sie dieses Zeichen?",
+    "npcEn": "Hello, which light is on in your car, and since when have you seen this sign?",
+    "playerDe": "Seit gestern leuchtet eine gelbe Lampe, und ich weiß leider nicht, was sie bedeutet.",
+    "playerEn": "Since yesterday a yellow light has been on, and unfortunately I don't know what it means.",
+    "task": "Say a yellow light since yesterday, meaning unknown."
+   },
+   {
+    "npcDe": "Ist sie rot oder gelb?",
+    "npcEn": "Is it red or yellow?",
+    "playerDe": "Sie ist gelb und blinkt.",
+    "playerEn": "It is yellow and flashing.",
+    "task": "Say yellow and flashing."
+   },
+   {
+    "npcDe": "Gelb bedeutet meistens, dass Sie bald in die Werkstatt sollten, aber Rot wäre wirklich gefährlich.",
+    "npcEn": "Yellow usually means you should go to the workshop soon, but red would be really dangerous.",
+    "playerDe": "Ich bin heute trotzdem langsam gefahren, weil ich Angst vor einem größeren Schaden hatte.",
+    "playerEn": "I still drove slowly today because I was afraid of bigger damage.",
+    "task": "Say you drove slowly, afraid of damage."
+   },
+   {
+    "npcDe": "Haben Sie Öl geprüft?",
+    "npcEn": "Have you checked the oil?",
+    "playerDe": "Nein, das habe ich noch nie gemacht, weil ich mich mit Autos nicht auskenne.",
+    "playerEn": "No, I've never done that because I don't know about cars.",
+    "task": "Say never checked, you know little about cars."
+   },
+   {
+    "npcDe": "Wir lesen den Fehlerspeicher aus und erklären Ihnen danach genau, welches Teil ein Problem hat.",
+    "npcEn": "We read the fault memory and then explain exactly which part has a problem.",
+    "playerDe": "Bitte erklären Sie es einfach.",
+    "playerEn": "Please explain it simply.",
+    "task": "Ask for a simple explanation."
+   },
+   {
+    "npcDe": "Fahren Sie bitte vorsichtig weiter.",
+    "npcEn": "Please drive on carefully.",
+    "playerDe": "Ja, ich fahre direkt nach Hause.",
+    "playerEn": "Yes, I'll drive straight home.",
+    "task": "Say you'll drive straight home."
+   }
+  ]
+ },
+ {
+  "id": "P-garage-car-workshop-n2",
+  "npc": "Mechanic",
+  "avatar": "🧑‍🔧",
+  "thing": "den Mietwagen",
+  "time": "um acht Uhr",
+  "price": "vierzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Hallo, während der Reparatur können Sie bei uns einen kleinen Mietwagen für wenig Geld bekommen.",
+    "npcEn": "Hello, during the repair you can get a small rental car from us for little money.",
+    "playerDe": "Das wäre toll, weil ich morgen zur Arbeit muss und der Bus sehr lange braucht.",
+    "playerEn": "That would be great because I must go to work tomorrow and the bus takes very long.",
+    "task": "Accept, you need it for work."
+   },
+   {
+    "npcDe": "Haben Sie Ihren Führerschein dabei?",
+    "npcEn": "Do you have your driving licence with you?",
+    "playerDe": "Ja, hier ist mein Führerschein.",
+    "playerEn": "Yes, here is my driving licence.",
+    "task": "Hand over your licence."
+   },
+   {
+    "npcDe": "Der Mietwagen kostet vierzig Euro pro Tag, und die Versicherung ist in diesem Preis schon enthalten.",
+    "npcEn": "The rental car costs forty euros per day, and insurance is already included in this price.",
+    "playerDe": "Das ist fair, aber ich muss zuerst prüfen, ob mein Budget diesen Monat reicht.",
+    "playerEn": "That is fair, but I must first check whether my budget this month is enough.",
+    "task": "Say fair, but check your budget."
+   },
+   {
+    "npcDe": "Wie lange brauchen Sie ihn?",
+    "npcEn": "How long do you need it?",
+    "playerDe": "Nur zwei Tage, weil mein Auto am Mittwoch hoffentlich wieder fertig ist.",
+    "playerEn": "Only two days because my car will hopefully be ready again on Wednesday.",
+    "task": "Say two days until Wednesday."
+   },
+   {
+    "npcDe": "Dann unterschreiben Sie bitte hier und bringen Sie den Wagen mit vollem Tank zurück.",
+    "npcEn": "Then please sign here and bring the car back with a full tank.",
+    "playerDe": "In Ordnung, ich unterschreibe jetzt.",
+    "playerEn": "All right, I'll sign now.",
+    "task": "Say you'll sign now."
+   },
+   {
+    "npcDe": "Hier sind Ihre Schlüssel.",
+    "npcEn": "Here are your keys.",
+    "playerDe": "Danke, bis Mittwoch dann.",
+    "playerEn": "Thanks, see you Wednesday then.",
+    "task": "Say see you Wednesday."
+   }
+  ]
+ },
+ {
+  "id": "P-garage-car-workshop-n3",
+  "npc": "Mechanic",
+  "avatar": "🧑‍🔧",
+  "thing": "das Auto",
+  "time": "um fünfzehn Uhr",
+  "price": "dreitausend Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, wenn Sie Ihr Auto verkaufen möchten, prüfen wir es und machen Ihnen ein Angebot.",
+    "npcEn": "Hello, if you want to sell your car, we check it and make you an offer.",
+    "playerDe": "Ich ziehe bald um und brauche das Auto danach nicht mehr für die Universität.",
+    "playerEn": "I'm moving soon and after that won't need the car for university anymore.",
+    "task": "Say you're moving and won't need it."
+   },
+   {
+    "npcDe": "Wie viele Kilometer hat es?",
+    "npcEn": "How many kilometres does it have?",
+    "playerDe": "Ungefähr hundertzwanzigtausend Kilometer.",
+    "playerEn": "About one hundred twenty thousand kilometres.",
+    "task": "Give the mileage."
+   },
+   {
+    "npcDe": "Der Zustand ist wichtig, deshalb schauen wir uns Motor, Reifen und alle Papiere genau an.",
+    "npcEn": "The condition is important, so we look closely at engine, tyres and all papers.",
+    "playerDe": "Alle Papiere sind vollständig, und ich habe jede Reparatur in einem Ordner gesammelt.",
+    "playerEn": "All papers are complete, and I collected every repair in a folder.",
+    "task": "Say papers complete, repairs in a folder."
+   },
+   {
+    "npcDe": "Hatten Sie einen Unfall?",
+    "npcEn": "Did you have an accident?",
+    "playerDe": "Nur einen kleinen Kratzer an der Tür, aber der Motor läuft noch sehr gut.",
+    "playerEn": "Only a small scratch on the door, but the engine still runs very well.",
+    "task": "Mention only a small scratch."
+   },
+   {
+    "npcDe": "Wir geben Ihnen morgen ein schriftliches Angebot, und Sie können dann in Ruhe entscheiden.",
+    "npcEn": "We'll give you a written offer tomorrow, and you can then decide in peace.",
+    "playerDe": "Gut, ich warte bis morgen.",
+    "playerEn": "Good, I'll wait until tomorrow.",
+    "task": "Say you'll wait."
+   },
+   {
+    "npcDe": "Bringen Sie bitte beide Schlüssel.",
+    "npcEn": "Please bring both keys.",
+    "playerDe": "Ja, ich bringe beide mit.",
+    "playerEn": "Yes, I'll bring both.",
+    "task": "Say you'll bring both keys."
+   }
+  ]
+ },
+ {
+  "id": "P-garage-car-workshop-w1",
+  "npc": "Mechanic",
+  "avatar": "🧑‍🔧",
+  "thing": "die Batterie",
+  "time": "um sieben Uhr",
+  "price": "hundertzwanzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Morgen, erzählen Sie mir schnell, was passiert ist, damit wir Ihnen sofort helfen können.",
+    "npcEn": "Good morning, tell me quickly what happened so we can help you immediately.",
+    "playerDe": "Mein Auto startet nicht, und ich muss in einer Stunde zum Flughafen nach Berlin fahren!",
+    "playerEn": "My car won't start, and I have to drive to the airport in Berlin in an hour!",
+    "task": "Urgent: car won't start, airport in an hour."
+   },
+   {
+    "npcDe": "Macht es ein Geräusch?",
+    "npcEn": "Does it make a noise?",
+    "playerDe": "Nur ein leises Klicken.",
+    "playerEn": "Only a quiet clicking.",
+    "task": "Say only quiet clicking."
+   },
+   {
+    "npcDe": "Das klingt nach einer leeren Batterie, aber wir prüfen auch den Anlasser und alle Kabel.",
+    "npcEn": "That sounds like a flat battery, but we also check the starter and all cables.",
+    "playerDe": "Bitte beeilen Sie sich, weil mein Flug nach Indien heute Mittag von Berlin startet.",
+    "playerEn": "Please hurry because my flight to India leaves Berlin at midday today.",
+    "task": "Urge hurry, flight to India at midday."
+   },
+   {
+    "npcDe": "Haben Sie Starthilfekabel dabei?",
+    "npcEn": "Do you have jump leads with you?",
+    "playerDe": "Nein, leider nicht, aber mein Nachbar hat ein Auto und könnte uns vielleicht helfen.",
+    "playerEn": "No, unfortunately not, but my neighbour has a car and could perhaps help us.",
+    "task": "Say no cables, neighbour could help."
+   },
+   {
+    "npcDe": "Wir kommen mit einem Techniker zu Ihnen und bringen eine neue Batterie zur Sicherheit mit.",
+    "npcEn": "We'll come to you with a technician and bring a new battery to be safe.",
+    "playerDe": "Das rettet meinen Tag, danke!",
+    "playerEn": "That saves my day, thanks!",
+    "task": "Say that saves your day."
+   },
+   {
+    "npcDe": "Bleiben Sie bitte beim Auto.",
+    "npcEn": "Please stay by the car.",
+    "playerDe": "Ja, ich warte hier draußen.",
+    "playerEn": "Yes, I'll wait out here.",
+    "task": "Say you'll wait outside."
+   }
+  ]
+ },
+ {
+  "id": "P-garage-car-workshop-w2",
+  "npc": "Mechanic",
+  "avatar": "🧑‍🔧",
+  "thing": "den Unfallschaden",
+  "time": "um zehn Uhr",
+  "price": "zweitausend Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Hallo, setzen Sie sich erst einmal hin und erzählen Sie mir ruhig, was gestern passiert ist.",
+    "npcEn": "Hello, sit down first and calmly tell me what happened yesterday.",
+    "playerDe": "Ein anderes Auto hat mich an der Kreuzung getroffen, und die ganze Seite ist kaputt.",
+    "playerEn": "Another car hit me at the crossing, and the whole side is damaged.",
+    "task": "Describe being hit at the crossing."
+   },
+   {
+    "npcDe": "Sind Sie verletzt?",
+    "npcEn": "Are you injured?",
+    "playerDe": "Nein, mir geht es gut.",
+    "playerEn": "No, I'm fine.",
+    "task": "Say you're fine."
+   },
+   {
+    "npcDe": "Wir fotografieren den Schaden, schreiben einen Bericht und schicken alles direkt an Ihre Versicherung weiter.",
+    "npcEn": "We photograph the damage, write a report and send everything directly to your insurance.",
+    "playerDe": "Die Versicherung braucht auch die Nummer vom anderen Fahrer, die habe ich hier auf Papier.",
+    "playerEn": "The insurance also needs the other driver's number, which I have here on paper.",
+    "task": "Offer the other driver's number."
+   },
+   {
+    "npcDe": "Haben Sie die Polizei gerufen?",
+    "npcEn": "Did you call the police?",
+    "playerDe": "Ja, die Polizei war da und hat alles aufgenommen, weil der Schaden ziemlich groß ist.",
+    "playerEn": "Yes, the police were there and recorded everything because the damage is quite large.",
+    "task": "Say police recorded everything."
+   },
+   {
+    "npcDe": "Dann dürfen wir erst reparieren, wenn die Versicherung die Kosten schriftlich für Sie übernimmt.",
+    "npcEn": "Then we may only repair once the insurance covers the costs for you in writing.",
+    "playerDe": "Verstanden, ich rufe dort an.",
+    "playerEn": "Understood, I'll call them.",
+    "task": "Say you'll call the insurer."
+   },
+   {
+    "npcDe": "Passen Sie gut auf sich auf.",
+    "npcEn": "Take good care of yourself.",
+    "playerDe": "Danke, ich melde mich morgen.",
+    "playerEn": "Thanks, I'll be in touch tomorrow.",
+    "task": "Say you'll be in touch tomorrow."
+   }
+  ]
+ },
+ {
+  "id": "P-dentist-c1",
+  "npc": "Dental receptionist",
+  "avatar": "🦷",
+  "thing": "den Kontrolltermin",
+  "time": "um zehn Uhr",
+  "price": "fünfzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, schön, dass Sie anrufen, wir haben diese Woche noch einen freien Termin zur Kontrolle.",
+    "npcEn": "Hello, nice that you're calling, we still have a free check-up appointment this week.",
+    "playerDe": "Ich möchte einen Kontrolltermin machen, weil meine letzte Untersuchung in Indien vor einem Jahr war.",
+    "playerEn": "I would like to make a check-up appointment because my last examination in India was a year ago.",
+    "task": "Book a check-up, last one a year ago in India."
+   },
+   {
+    "npcDe": "Haben Sie Schmerzen?",
+    "npcEn": "Do you have pain?",
+    "playerDe": "Nein, zum Glück nicht.",
+    "playerEn": "No, fortunately not.",
+    "task": "Say no pain."
+   },
+   {
+    "npcDe": "Dann passt der Termin am Dienstag gut, und bringen Sie bitte Ihre Versicherungskarte mit in die Praxis.",
+    "npcEn": "Then Tuesday's appointment fits well, and please bring your insurance card to the practice.",
+    "playerDe": "Dienstag um zehn Uhr passt mir, weil meine Vorlesung erst am Nachmittag beginnt.",
+    "playerEn": "Tuesday at ten suits me because my lecture only starts in the afternoon.",
+    "task": "Confirm Tuesday ten, lecture in afternoon."
+   },
+   {
+    "npcDe": "Sind Sie neu bei uns?",
+    "npcEn": "Are you new with us?",
+    "playerDe": "Ja, ich studiere in Potsdam und suche einen Zahnarzt in der Nähe meiner Wohnung.",
+    "playerEn": "Yes, I study in Potsdam and am looking for a dentist near my flat.",
+    "task": "Say new, looking for a nearby dentist."
+   },
+   {
+    "npcDe": "Wir schicken Ihnen eine Erinnerung per SMS und erklären Ihnen beim ersten Besuch alles ganz genau.",
+    "npcEn": "We'll send you a reminder by text and explain everything exactly at your first visit.",
+    "playerDe": "Das ist sehr nett, danke.",
+    "playerEn": "That is very kind, thanks.",
+    "task": "Thank them."
+   },
+   {
+    "npcDe": "Dann bis Dienstag um zehn.",
+    "npcEn": "Then see you Tuesday at ten.",
+    "playerDe": "Bis Dienstag, auf Wiederhören.",
+    "playerEn": "See you Tuesday, goodbye on the phone.",
+    "task": "Say goodbye until Tuesday."
+   }
+  ]
+ },
+ {
+  "id": "P-dentist-c2",
+  "npc": "Dentist",
+  "avatar": "🦷",
+  "thing": "den schmerzenden Zahn",
+  "time": "um neun Uhr",
+  "price": "sechzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Hallo, beschreiben Sie mir bitte genau, wo es weh tut und seit wann die Schmerzen da sind.",
+    "npcEn": "Hello, please describe exactly where it hurts and since when the pain has been there.",
+    "playerDe": "Seit zwei Tagen tut mein Zahn hinten links weh, besonders wenn ich etwas Kaltes trinke.",
+    "playerEn": "For two days my back left tooth has hurt, especially when I drink something cold.",
+    "task": "Describe back-left tooth pain with cold drinks."
+   },
+   {
+    "npcDe": "Ist der Schmerz stark?",
+    "npcEn": "Is the pain strong?",
+    "playerDe": "Ja, nachts ist er schlimm.",
+    "playerEn": "Yes, at night it's bad.",
+    "task": "Say bad at night."
+   },
+   {
+    "npcDe": "Wir machen ein Röntgenbild und schauen uns den Zahn an, damit wir die Ursache sicher finden.",
+    "npcEn": "We'll take an X-ray and look at the tooth so we can find the cause safely.",
+    "playerDe": "Bitte machen Sie das schnell, weil ich wegen der Schmerzen kaum schlafen kann.",
+    "playerEn": "Please do that quickly because I can hardly sleep due to the pain.",
+    "task": "Ask for speed, you can't sleep."
+   },
+   {
+    "npcDe": "Nehmen Sie Tabletten dagegen?",
+    "npcEn": "Are you taking tablets for it?",
+    "playerDe": "Gestern habe ich eine Tablette genommen, aber heute Morgen kamen die Schmerzen leider wieder zurück.",
+    "playerEn": "Yesterday I took a tablet, but this morning the pain unfortunately came back.",
+    "task": "Say tablet yesterday, pain returned."
+   },
+   {
+    "npcDe": "Nach dem Bild entscheiden wir zusammen, ob der Zahn eine Füllung oder eine andere Behandlung braucht.",
+    "npcEn": "After the image we decide together whether the tooth needs a filling or another treatment.",
+    "playerDe": "In Ordnung, ich vertraue Ihnen.",
+    "playerEn": "All right, I trust you.",
+    "task": "Say you trust them."
+   },
+   {
+    "npcDe": "Setzen Sie sich bitte hin.",
+    "npcEn": "Please sit down.",
+    "playerDe": "Gut, ich bin bereit.",
+    "playerEn": "Good, I'm ready.",
+    "task": "Say you're ready."
+   }
+  ]
+ },
+ {
+  "id": "P-dentist-c3",
+  "npc": "Dentist",
+  "avatar": "🦷",
+  "thing": "die Füllung",
+  "time": "um elf Uhr",
+  "price": "neunzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, der Zahn braucht eine neue Füllung, und ich erkläre Ihnen jetzt die verschiedenen Möglichkeiten.",
+    "npcEn": "Hello, the tooth needs a new filling, and I'll now explain the different options.",
+    "playerDe": "Bitte erklären Sie auch die Kosten, weil ich als Student nicht viel Geld habe.",
+    "playerEn": "Please also explain the costs because as a student I don't have much money.",
+    "task": "Ask about costs, student budget."
+   },
+   {
+    "npcDe": "Möchten Sie Kunststoff oder Keramik?",
+    "npcEn": "Would you like plastic or ceramic?",
+    "playerDe": "Was ist günstiger für mich?",
+    "playerEn": "Which is cheaper for me?",
+    "task": "Ask which is cheaper."
+   },
+   {
+    "npcDe": "Kunststoff ist günstiger und sieht gut aus, aber Keramik hält meistens deutlich länger im Zahn.",
+    "npcEn": "Plastic is cheaper and looks good, but ceramic usually lasts much longer in the tooth.",
+    "playerDe": "Dann nehme ich Kunststoff, weil ich jetzt sparen muss und später vielleicht Keramik machen lasse.",
+    "playerEn": "Then I'll take plastic because I must save now and maybe have ceramic done later.",
+    "task": "Choose plastic to save money."
+   },
+   {
+    "npcDe": "Haben Sie Angst vor Spritzen?",
+    "npcEn": "Are you afraid of injections?",
+    "playerDe": "Ein bisschen, aber mit einer Betäubung ist es für mich bestimmt viel leichter.",
+    "playerEn": "A little, but with anaesthetic it will definitely be much easier for me.",
+    "task": "Admit a little fear, anaesthetic helps."
+   },
+   {
+    "npcDe": "Wir machen die Füllung heute fertig, und danach sollten Sie zwei Stunden nichts essen.",
+    "npcEn": "We'll finish the filling today, and afterwards you shouldn't eat anything for two hours.",
+    "playerDe": "Verstanden, ich esse später etwas.",
+    "playerEn": "Understood, I'll eat something later.",
+    "task": "Say you'll eat later."
+   },
+   {
+    "npcDe": "Öffnen Sie bitte den Mund.",
+    "npcEn": "Please open your mouth.",
+    "playerDe": "Okay, ich bin soweit.",
+    "playerEn": "Okay, I'm ready.",
+    "task": "Say you're ready."
+   }
+  ]
+ },
+ {
+  "id": "P-dentist-c4",
+  "npc": "Dental hygienist",
+  "avatar": "🦷",
+  "thing": "die Zahnreinigung",
+  "time": "um vierzehn Uhr",
+  "price": "achtzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Hallo, eine professionelle Zahnreinigung empfehlen wir einmal im Jahr für gesunde Zähne und gesundes Zahnfleisch.",
+    "npcEn": "Hello, we recommend professional cleaning once a year for healthy teeth and gums.",
+    "playerDe": "Ich möchte das machen, weil ich oft Tee trinke und meine Zähne dunkler werden.",
+    "playerEn": "I would like to do that because I often drink tea and my teeth are getting darker.",
+    "task": "Say tea stains your teeth."
+   },
+   {
+    "npcDe": "Blutet Ihr Zahnfleisch manchmal?",
+    "npcEn": "Do your gums bleed sometimes?",
+    "playerDe": "Ja, beim Zähneputzen manchmal.",
+    "playerEn": "Yes, sometimes when brushing.",
+    "task": "Say sometimes when brushing."
+   },
+   {
+    "npcDe": "Wir entfernen Zahnstein und Beläge vorsichtig, und danach polieren wir alle Zähne für ein glattes Gefühl.",
+    "npcEn": "We carefully remove tartar and deposits, and then polish all teeth for a smooth feeling.",
+    "playerDe": "Tut das weh, weil mein Zahnfleisch empfindlich ist und ich ein bisschen Angst habe?",
+    "playerEn": "Does that hurt, because my gums are sensitive and I'm a bit afraid?",
+    "task": "Ask if it hurts, sensitive gums."
+   },
+   {
+    "npcDe": "Wie oft putzen Sie?",
+    "npcEn": "How often do you brush?",
+    "playerDe": "Zweimal am Tag, morgens und abends, und manchmal benutze ich auch Zahnseide zu Hause.",
+    "playerEn": "Twice a day, morning and evening, and sometimes I also use dental floss at home.",
+    "task": "Say twice daily plus sometimes floss."
+   },
+   {
+    "npcDe": "Nach der Reinigung zeigen wir Ihnen die richtige Technik für Zahnseide und eine weiche Zahnbürste.",
+    "npcEn": "After cleaning we'll show you the right technique for floss and a soft toothbrush.",
+    "playerDe": "Das lerne ich gern dazu.",
+    "playerEn": "I'd gladly learn that too.",
+    "task": "Say you'd like to learn."
+   },
+   {
+    "npcDe": "Der Termin dauert eine Stunde.",
+    "npcEn": "The appointment takes an hour.",
+    "playerDe": "Gut, ich habe genug Zeit.",
+    "playerEn": "Good, I have enough time.",
+    "task": "Say you have time."
+   }
+  ]
+ },
+ {
+  "id": "P-dentist-c5",
+  "npc": "Dental receptionist",
+  "avatar": "🦷",
+  "thing": "die Kostenübernahme",
+  "time": "um zehn Uhr",
+  "price": "achtzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, viele Behandlungen zahlt die Krankenkasse, aber manche Leistungen müssen Patienten selbst bezahlen.",
+    "npcEn": "Hello, health insurance pays for many treatments, but some services patients must pay themselves.",
+    "playerDe": "Können Sie mir sagen, welche Kosten meine Versicherung bei dieser Behandlung genau übernimmt?",
+    "playerEn": "Can you tell me exactly which costs my insurance covers for this treatment?",
+    "task": "Ask exactly what insurance covers."
+   },
+   {
+    "npcDe": "Haben Sie Ihre Karte dabei?",
+    "npcEn": "Do you have your card with you?",
+    "playerDe": "Ja, hier ist meine Karte.",
+    "playerEn": "Yes, here is my card.",
+    "task": "Hand over your card."
+   },
+   {
+    "npcDe": "Die Kontrolle und die einfache Füllung sind kostenlos, aber die Reinigung kostet achtzig Euro extra.",
+    "npcEn": "The check-up and simple filling are free, but cleaning costs eighty euros extra.",
+    "playerDe": "Das ist okay, wenn ich den Preis vorher weiß und keine Überraschung später kommt.",
+    "playerEn": "That is okay if I know the price beforehand and no surprise comes later.",
+    "task": "Accept if no surprises."
+   },
+   {
+    "npcDe": "Möchten Sie eine Rechnung?",
+    "npcEn": "Would you like an invoice?",
+    "playerDe": "Ja bitte, vielleicht gibt mir die Krankenkasse einen Teil vom Geld später zurück.",
+    "playerEn": "Yes please, maybe the health insurer will give me part of the money back later.",
+    "task": "Ask for invoice for possible refund."
+   },
+   {
+    "npcDe": "Wir schreiben alles genau auf die Rechnung, damit Sie sie problemlos bei der Kasse einreichen können.",
+    "npcEn": "We write everything exactly on the invoice so you can submit it to the insurer without problems.",
+    "playerDe": "Perfekt, das hilft mir sehr.",
+    "playerEn": "Perfect, that helps me a lot.",
+    "task": "Say that helps."
+   },
+   {
+    "npcDe": "Fragen Sie gern jederzeit nach.",
+    "npcEn": "Feel free to ask anytime.",
+    "playerDe": "Danke, jetzt ist alles klar.",
+    "playerEn": "Thanks, now everything is clear.",
+    "task": "Say all clear."
+   }
+  ]
+ },
+ {
+  "id": "P-dentist-n1",
+  "npc": "Dentist",
+  "avatar": "🦷",
+  "thing": "den Weisheitszahn",
+  "time": "um neun Uhr",
+  "price": "hundertfünfzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Hallo, Ihr Weisheitszahn wächst schief und drückt gegen den anderen Zahn, deshalb sollten wir ihn entfernen.",
+    "npcEn": "Hello, your wisdom tooth is growing crooked and pressing against the other tooth, so we should remove it.",
+    "playerDe": "Ich habe Angst vor der Operation, weil ich so etwas noch nie erlebt habe.",
+    "playerEn": "I'm afraid of the operation because I've never experienced anything like that.",
+    "task": "Admit fear of the operation."
+   },
+   {
+    "npcDe": "Tut der Zahn weh?",
+    "npcEn": "Does the tooth hurt?",
+    "playerDe": "Ja, seit einer Woche.",
+    "playerEn": "Yes, for a week.",
+    "task": "Say pain for a week."
+   },
+   {
+    "npcDe": "Wir betäuben alles gut, und die Entfernung dauert meistens nur zwanzig Minuten in unserer Praxis.",
+    "npcEn": "We anaesthetise everything well, and removal usually takes only twenty minutes in our practice.",
+    "playerDe": "Kann ich danach zur Universität gehen, oder muss ich zu Hause im Bett bleiben?",
+    "playerEn": "Can I go to university afterwards, or must I stay in bed at home?",
+    "task": "Ask about university afterwards."
+   },
+   {
+    "npcDe": "Haben Sie eine Begleitperson?",
+    "npcEn": "Do you have someone to accompany you?",
+    "playerDe": "Mein Mitbewohner kann mich abholen, weil ich nach der Betäubung nicht allein fahren möchte.",
+    "playerEn": "My flatmate can pick me up because I don't want to travel alone after the anaesthetic.",
+    "task": "Say flatmate can collect you."
+   },
+   {
+    "npcDe": "Sie bekommen Kühlpacks und Tabletten von uns, und am nächsten Tag kontrollieren wir die Wunde.",
+    "npcEn": "You'll get cold packs and tablets from us, and the next day we check the wound.",
+    "playerDe": "Das beruhigt mich ein wenig.",
+    "playerEn": "That calms me a little.",
+    "task": "Say that calms you."
+   },
+   {
+    "npcDe": "Wir machen einen Termin aus.",
+    "npcEn": "We'll make an appointment.",
+    "playerDe": "Gut, nächste Woche passt mir.",
+    "playerEn": "Good, next week suits me.",
+    "task": "Say next week suits."
+   }
+  ]
+ },
+ {
+  "id": "P-dentist-n2",
+  "npc": "Dentist",
+  "avatar": "🦷",
+  "thing": "die Knirschschiene",
+  "time": "um elf Uhr",
+  "price": "hundert Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, Sie knirschen nachts mit den Zähnen, und das kann Ihre Zähne langsam kaputt machen.",
+    "npcEn": "Hello, you grind your teeth at night, and that can slowly damage your teeth.",
+    "playerDe": "Mein Mitbewohner hört das Geräusch, und morgens tut mein Kiefer oft richtig weh.",
+    "playerEn": "My flatmate hears the noise, and in the morning my jaw often really hurts.",
+    "task": "Say flatmate hears it, jaw hurts."
+   },
+   {
+    "npcDe": "Wachen Sie davon auf?",
+    "npcEn": "Do you wake up from it?",
+    "playerDe": "Manchmal wache ich davon auf.",
+    "playerEn": "Sometimes I wake up from it.",
+    "task": "Say sometimes."
+   },
+   {
+    "npcDe": "Eine Schiene für die Nacht schützt Ihre Zähne, und wir machen sie genau für Ihren Mund.",
+    "npcEn": "A night guard protects your teeth, and we make it exactly for your mouth.",
+    "playerDe": "Ist die Schiene bequem, weil ich sonst nachts bestimmt nicht gut schlafen kann?",
+    "playerEn": "Is the guard comfortable, because otherwise I certainly won't sleep well at night?",
+    "task": "Ask if the guard is comfortable."
+   },
+   {
+    "npcDe": "Haben Sie viel Stress?",
+    "npcEn": "Do you have a lot of stress?",
+    "playerDe": "Ja, vor Prüfungen habe ich Stress, und dann knirsche ich wahrscheinlich noch viel mehr.",
+    "playerEn": "Yes, before exams I have stress, and then I probably grind even more.",
+    "task": "Say exam stress makes it worse."
+   },
+   {
+    "npcDe": "Wir nehmen einen Abdruck von Ihren Zähnen, und die Schiene ist in einer Woche fertig.",
+    "npcEn": "We take an impression of your teeth, and the guard will be ready in a week.",
+    "playerDe": "In Ordnung, machen wir das.",
+    "playerEn": "All right, let's do that.",
+    "task": "Agree to the impression."
+   },
+   {
+    "npcDe": "Kommen Sie nächste Woche wieder.",
+    "npcEn": "Come back next week.",
+    "playerDe": "Ja, ich komme nächsten Dienstag.",
+    "playerEn": "Yes, I'll come next Tuesday.",
+    "task": "Confirm next Tuesday."
+   }
+  ]
+ },
+ {
+  "id": "P-dentist-n3",
+  "npc": "Dentist",
+  "avatar": "🦷",
+  "thing": "die Zweitmeinung",
+  "time": "um zwölf Uhr",
+  "price": "fünfzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Hallo, natürlich dürfen Sie eine zweite Meinung hören, bevor Sie sich für eine große Behandlung entscheiden.",
+    "npcEn": "Hello, of course you may hear a second opinion before deciding on major treatment.",
+    "playerDe": "Ein anderer Zahnarzt möchte zwei Zähne ziehen, und ich möchte zuerst Ihre Meinung hören.",
+    "playerEn": "Another dentist wants to pull two teeth, and I would like to hear your opinion first.",
+    "task": "Explain another dentist wants to pull two teeth."
+   },
+   {
+    "npcDe": "Haben Sie die Röntgenbilder?",
+    "npcEn": "Do you have the X-rays?",
+    "playerDe": "Ja, ich habe sie dabei.",
+    "playerEn": "Yes, I have them with me.",
+    "task": "Say you brought X-rays."
+   },
+   {
+    "npcDe": "Ich schaue mir die Bilder in Ruhe an und erkläre Ihnen danach alle Möglichkeiten ganz ehrlich.",
+    "npcEn": "I'll look at the images in peace and then explain all options to you quite honestly.",
+    "playerDe": "Das ist mir wichtig, weil ich meine eigenen Zähne so lange wie möglich behalten möchte.",
+    "playerEn": "That is important to me because I want to keep my own teeth as long as possible.",
+    "task": "Say you want to keep your teeth."
+   },
+   {
+    "npcDe": "Haben Sie aktuell Schmerzen?",
+    "npcEn": "Do you currently have pain?",
+    "playerDe": "Nur manchmal, aber ich kann normal essen und muss keine Tabletten dagegen nehmen.",
+    "playerEn": "Only sometimes, but I can eat normally and don't need tablets for it.",
+    "task": "Say occasional pain, eating normally."
+   },
+   {
+    "npcDe": "Meiner Meinung nach können wir einen Zahn retten, und nur der andere ist wirklich kaputt.",
+    "npcEn": "In my opinion we can save one tooth, and only the other is really damaged.",
+    "playerDe": "Das ist eine gute Nachricht.",
+    "playerEn": "That is good news.",
+    "task": "React to good news."
+   },
+   {
+    "npcDe": "Entscheiden Sie in Ruhe zu Hause.",
+    "npcEn": "Decide in peace at home.",
+    "playerDe": "Danke, ich melde mich bald.",
+    "playerEn": "Thanks, I'll be in touch soon.",
+    "task": "Say you'll be in touch soon."
+   }
+  ]
+ }
+]

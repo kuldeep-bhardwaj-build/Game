@@ -1,0 +1,5336 @@
+{
+ "places": [
+  {
+   "name": "Supermarket",
+   "icon": "🛒"
+  },
+  {
+   "name": "Bus Stand",
+   "icon": "🚏"
+  },
+  {
+   "name": "Train Station",
+   "icon": "🚉"
+  },
+  {
+   "name": "Doctor",
+   "icon": "🩺"
+  },
+  {
+   "name": "Pharmacy",
+   "icon": "💊"
+  },
+  {
+   "name": "Park",
+   "icon": "🌳"
+  },
+  {
+   "name": "Restaurant",
+   "icon": "🍽️"
+  },
+  {
+   "name": "Bürgeramt",
+   "icon": "🏛️"
+  },
+  {
+   "name": "Ausländerbehörde",
+   "icon": "🛂"
+  },
+  {
+   "name": "University",
+   "icon": "🎓"
+  },
+  {
+   "name": "Bank",
+   "icon": "🏦"
+  },
+  {
+   "name": "Landlord / WG",
+   "icon": "🏠"
+  },
+  {
+   "name": "Krankenkasse",
+   "icon": "🪪"
+  },
+  {
+   "name": "Bakery",
+   "icon": "🥖"
+  },
+  {
+   "name": "Café",
+   "icon": "☕"
+  },
+  {
+   "name": "Weekly Market",
+   "icon": "🧺"
+  },
+  {
+   "name": "Post / Paketshop",
+   "icon": "📦"
+  },
+  {
+   "name": "Hairdresser",
+   "icon": "💇"
+  },
+  {
+   "name": "Bike Repair",
+   "icon": "🚲"
+  },
+  {
+   "name": "Mobile Shop",
+   "icon": "📱"
+  },
+  {
+   "name": "Library",
+   "icon": "📚"
+  },
+  {
+   "name": "Gym",
+   "icon": "🏋️"
+  },
+  {
+   "name": "Workplace",
+   "icon": "💼"
+  },
+  {
+   "name": "Hospital",
+   "icon": "🏥"
+  },
+  {
+   "name": "Police",
+   "icon": "👮"
+  },
+  {
+   "name": "Volkshochschule",
+   "icon": "🗣️"
+  },
+  {
+   "name": "Cinema / Theatre",
+   "icon": "🎬"
+  },
+  {
+   "name": "Airport",
+   "icon": "✈️"
+  },
+  {
+   "name": "Electronics Repair",
+   "icon": "🔌"
+  },
+  {
+   "name": "Garage (Car Workshop)",
+   "icon": "🚗"
+  },
+  {
+   "name": "Dentist",
+   "icon": "🦷"
+  },
+  {
+   "name": "Optician",
+   "icon": "👓"
+  },
+  {
+   "name": "Locksmith (Schlüsseldienst)",
+   "icon": "🔑"
+  },
+  {
+   "name": "Handwerker (Plumber / Electrician)",
+   "icon": "🛠️"
+  },
+  {
+   "name": "Furniture Store",
+   "icon": "🛋️"
+  },
+  {
+   "name": "Second-Hand Shop",
+   "icon": "♻️"
+  },
+  {
+   "name": "Customs (Zoll)",
+   "icon": "🛃"
+  },
+  {
+   "name": "Tax Office (Finanzamt)",
+   "icon": "🧾"
+  },
+  {
+   "name": "Indian Embassy / Consulate",
+   "icon": "🇮🇳"
+  },
+  {
+   "name": "Driving School (Fahrschule)",
+   "icon": "🚘"
+  },
+  {
+   "name": "Hotel",
+   "icon": "🏨"
+  },
+  {
+   "name": "Museum",
+   "icon": "🏛️"
+  },
+  {
+   "name": "Swimming Pool",
+   "icon": "🏊"
+  },
+  {
+   "name": "Bookshop",
+   "icon": "📖"
+  },
+  {
+   "name": "Internet / Utilities Provider",
+   "icon": "🌐"
+  }
+ ],
+ "placeScenarios": [
+  {
+   "id": "P-supermarket-c1",
+   "mode": "place",
+   "place": "Supermarket",
+   "icon": "🛒",
+   "placeIdx": 0,
+   "kind": "core",
+   "idx": 0,
+   "topic": "weekly shopping list"
+  },
+  {
+   "id": "P-supermarket-c2",
+   "mode": "place",
+   "place": "Supermarket",
+   "icon": "🛒",
+   "placeIdx": 0,
+   "kind": "core",
+   "idx": 1,
+   "topic": "returning spoiled milk"
+  },
+  {
+   "id": "P-supermarket-c3",
+   "mode": "place",
+   "place": "Supermarket",
+   "icon": "🛒",
+   "placeIdx": 0,
+   "kind": "core",
+   "idx": 2,
+   "topic": "cooking for six friends"
+  },
+  {
+   "id": "P-supermarket-c4",
+   "mode": "place",
+   "place": "Supermarket",
+   "icon": "🛒",
+   "placeIdx": 0,
+   "kind": "core",
+   "idx": 3,
+   "topic": "home delivery"
+  },
+  {
+   "id": "P-supermarket-c5",
+   "mode": "place",
+   "place": "Supermarket",
+   "icon": "🛒",
+   "placeIdx": 0,
+   "kind": "core",
+   "idx": 4,
+   "topic": "Pfand & loyalty card"
+  },
+  {
+   "id": "P-supermarket-n1",
+   "mode": "place",
+   "place": "Supermarket",
+   "icon": "🛒",
+   "placeIdx": 0,
+   "kind": "niche",
+   "idx": 0,
+   "topic": "spice aisle hunt"
+  },
+  {
+   "id": "P-supermarket-n2",
+   "mode": "place",
+   "place": "Supermarket",
+   "icon": "🛒",
+   "placeIdx": 0,
+   "kind": "niche",
+   "idx": 1,
+   "topic": "deposit machine rejects bottles"
+  },
+  {
+   "id": "P-supermarket-n3",
+   "mode": "place",
+   "place": "Supermarket",
+   "icon": "🛒",
+   "placeIdx": 0,
+   "kind": "niche",
+   "idx": 2,
+   "topic": "asking for Indian ingredients"
+  },
+  {
+   "id": "P-supermarket-w1",
+   "mode": "place",
+   "place": "Supermarket",
+   "icon": "🛒",
+   "placeIdx": 0,
+   "kind": "wild",
+   "idx": 0,
+   "topic": "card declined, queue behind you"
+  },
+  {
+   "id": "P-supermarket-w2",
+   "mode": "place",
+   "place": "Supermarket",
+   "icon": "🛒",
+   "placeIdx": 0,
+   "kind": "wild",
+   "idx": 1,
+   "topic": "child lost in store, helping"
+  },
+  {
+   "id": "P-bus-stand-c1",
+   "mode": "place",
+   "place": "Bus Stand",
+   "icon": "🚏",
+   "placeIdx": 1,
+   "kind": "core",
+   "idx": 0,
+   "topic": "first ticket to Hauptbahnhof"
+  },
+  {
+   "id": "P-bus-stand-c2",
+   "mode": "place",
+   "place": "Bus Stand",
+   "icon": "🚏",
+   "placeIdx": 1,
+   "kind": "core",
+   "idx": 1,
+   "topic": "monthly ticket renewal"
+  },
+  {
+   "id": "P-bus-stand-c3",
+   "mode": "place",
+   "place": "Bus Stand",
+   "icon": "🚏",
+   "placeIdx": 1,
+   "kind": "core",
+   "idx": 2,
+   "topic": "lost umbrella"
+  },
+  {
+   "id": "P-bus-stand-c4",
+   "mode": "place",
+   "place": "Bus Stand",
+   "icon": "🚏",
+   "placeIdx": 1,
+   "kind": "core",
+   "idx": 3,
+   "topic": "night bus after late shift"
+  },
+  {
+   "id": "P-bus-stand-c5",
+   "mode": "place",
+   "place": "Bus Stand",
+   "icon": "🚏",
+   "placeIdx": 1,
+   "kind": "core",
+   "idx": 4,
+   "topic": "ticket inspection & diversion"
+  },
+  {
+   "id": "P-bus-stand-n1",
+   "mode": "place",
+   "place": "Bus Stand",
+   "icon": "🚏",
+   "placeIdx": 1,
+   "kind": "niche",
+   "idx": 0,
+   "topic": "strike day alternatives"
+  },
+  {
+   "id": "P-bus-stand-n2",
+   "mode": "place",
+   "place": "Bus Stand",
+   "icon": "🚏",
+   "placeIdx": 1,
+   "kind": "niche",
+   "idx": 1,
+   "topic": "pram/wheelchair help"
+  },
+  {
+   "id": "P-bus-stand-n3",
+   "mode": "place",
+   "place": "Bus Stand",
+   "icon": "🚏",
+   "placeIdx": 1,
+   "kind": "niche",
+   "idx": 2,
+   "topic": "wrong bus, asking driver"
+  },
+  {
+   "id": "P-bus-stand-w1",
+   "mode": "place",
+   "place": "Bus Stand",
+   "icon": "🚏",
+   "placeIdx": 1,
+   "kind": "wild",
+   "idx": 0,
+   "topic": "bus breaks down at night"
+  },
+  {
+   "id": "P-bus-stand-w2",
+   "mode": "place",
+   "place": "Bus Stand",
+   "icon": "🚏",
+   "placeIdx": 1,
+   "kind": "wild",
+   "idx": 1,
+   "topic": "forgotten bag on bus"
+  },
+  {
+   "id": "P-train-station-c1",
+   "mode": "place",
+   "place": "Train Station",
+   "icon": "🚉",
+   "placeIdx": 2,
+   "kind": "core",
+   "idx": 0,
+   "topic": "weekend trip to Berlin"
+  },
+  {
+   "id": "P-train-station-c2",
+   "mode": "place",
+   "place": "Train Station",
+   "icon": "🚉",
+   "placeIdx": 2,
+   "kind": "core",
+   "idx": 1,
+   "topic": "missed connection"
+  },
+  {
+   "id": "P-train-station-c3",
+   "mode": "place",
+   "place": "Train Station",
+   "icon": "🚉",
+   "placeIdx": 2,
+   "kind": "core",
+   "idx": 2,
+   "topic": "bike + group ticket"
+  },
+  {
+   "id": "P-train-station-c4",
+   "mode": "place",
+   "place": "Train Station",
+   "icon": "🚉",
+   "placeIdx": 2,
+   "kind": "core",
+   "idx": 3,
+   "topic": "Hamburg trip, occupied seat"
+  },
+  {
+   "id": "P-train-station-c5",
+   "mode": "place",
+   "place": "Train Station",
+   "icon": "🚉",
+   "placeIdx": 2,
+   "kind": "core",
+   "idx": 4,
+   "topic": "delay refund & lockers"
+  },
+  {
+   "id": "P-train-station-n1",
+   "mode": "place",
+   "place": "Train Station",
+   "icon": "🚉",
+   "placeIdx": 2,
+   "kind": "niche",
+   "idx": 0,
+   "topic": "seat reservation dispute"
+  },
+  {
+   "id": "P-train-station-n2",
+   "mode": "place",
+   "place": "Train Station",
+   "icon": "🚉",
+   "placeIdx": 2,
+   "kind": "niche",
+   "idx": 1,
+   "topic": "bicycle space full"
+  },
+  {
+   "id": "P-train-station-n3",
+   "mode": "place",
+   "place": "Train Station",
+   "icon": "🚉",
+   "placeIdx": 2,
+   "kind": "niche",
+   "idx": 2,
+   "topic": "group split across trains"
+  },
+  {
+   "id": "P-train-station-w1",
+   "mode": "place",
+   "place": "Train Station",
+   "icon": "🚉",
+   "placeIdx": 2,
+   "kind": "wild",
+   "idx": 0,
+   "topic": "train strike, stranded"
+  },
+  {
+   "id": "P-train-station-w2",
+   "mode": "place",
+   "place": "Train Station",
+   "icon": "🚉",
+   "placeIdx": 2,
+   "kind": "wild",
+   "idx": 1,
+   "topic": "wrong train to another city"
+  },
+  {
+   "id": "P-doctor-c1",
+   "mode": "place",
+   "place": "Doctor",
+   "icon": "🩺",
+   "placeIdx": 3,
+   "kind": "core",
+   "idx": 0,
+   "topic": "cold and fever"
+  },
+  {
+   "id": "P-doctor-c2",
+   "mode": "place",
+   "place": "Doctor",
+   "icon": "🩺",
+   "placeIdx": 3,
+   "kind": "core",
+   "idx": 1,
+   "topic": "allergy test"
+  },
+  {
+   "id": "P-doctor-c3",
+   "mode": "place",
+   "place": "Doctor",
+   "icon": "🩺",
+   "placeIdx": 3,
+   "kind": "core",
+   "idx": 2,
+   "topic": "blood results & vitamin D"
+  },
+  {
+   "id": "P-doctor-c4",
+   "mode": "place",
+   "place": "Doctor",
+   "icon": "🩺",
+   "placeIdx": 3,
+   "kind": "core",
+   "idx": 3,
+   "topic": "sleep & university stress"
+  },
+  {
+   "id": "P-doctor-c5",
+   "mode": "place",
+   "place": "Doctor",
+   "icon": "🩺",
+   "placeIdx": 3,
+   "kind": "core",
+   "idx": 4,
+   "topic": "vaccination for India trip"
+  },
+  {
+   "id": "P-doctor-n1",
+   "mode": "place",
+   "place": "Doctor",
+   "icon": "🩺",
+   "placeIdx": 3,
+   "kind": "niche",
+   "idx": 0,
+   "topic": "second opinion request"
+  },
+  {
+   "id": "P-doctor-n2",
+   "mode": "place",
+   "place": "Doctor",
+   "icon": "🩺",
+   "placeIdx": 3,
+   "kind": "niche",
+   "idx": 1,
+   "topic": "vaccination record from India"
+  },
+  {
+   "id": "P-doctor-n3",
+   "mode": "place",
+   "place": "Doctor",
+   "icon": "🩺",
+   "placeIdx": 3,
+   "kind": "niche",
+   "idx": 2,
+   "topic": "referral (Überweisung)"
+  },
+  {
+   "id": "P-doctor-w1",
+   "mode": "place",
+   "place": "Doctor",
+   "icon": "🩺",
+   "placeIdx": 3,
+   "kind": "wild",
+   "idx": 0,
+   "topic": "allergic reaction, urgent"
+  },
+  {
+   "id": "P-doctor-w2",
+   "mode": "place",
+   "place": "Doctor",
+   "icon": "🩺",
+   "placeIdx": 3,
+   "kind": "wild",
+   "idx": 1,
+   "topic": "fainting in waiting room"
+  },
+  {
+   "id": "P-pharmacy-c1",
+   "mode": "place",
+   "place": "Pharmacy",
+   "icon": "💊",
+   "placeIdx": 4,
+   "kind": "core",
+   "idx": 0,
+   "topic": "prescription pickup"
+  },
+  {
+   "id": "P-pharmacy-c2",
+   "mode": "place",
+   "place": "Pharmacy",
+   "icon": "💊",
+   "placeIdx": 4,
+   "kind": "core",
+   "idx": 1,
+   "topic": "travel medicine kit"
+  },
+  {
+   "id": "P-pharmacy-c3",
+   "mode": "place",
+   "place": "Pharmacy",
+   "icon": "💊",
+   "placeIdx": 4,
+   "kind": "core",
+   "idx": 2,
+   "topic": "blood pressure & generic medicine"
+  },
+  {
+   "id": "P-pharmacy-c4",
+   "mode": "place",
+   "place": "Pharmacy",
+   "icon": "💊",
+   "placeIdx": 4,
+   "kind": "core",
+   "idx": 3,
+   "topic": "expired prescription"
+  },
+  {
+   "id": "P-pharmacy-c5",
+   "mode": "place",
+   "place": "Pharmacy",
+   "icon": "💊",
+   "placeIdx": 4,
+   "kind": "core",
+   "idx": 4,
+   "topic": "emergency pharmacy (Notdienst)"
+  },
+  {
+   "id": "P-pharmacy-n1",
+   "mode": "place",
+   "place": "Pharmacy",
+   "icon": "💊",
+   "placeIdx": 4,
+   "kind": "niche",
+   "idx": 0,
+   "topic": "medicine interaction question"
+  },
+  {
+   "id": "P-pharmacy-n2",
+   "mode": "place",
+   "place": "Pharmacy",
+   "icon": "💊",
+   "placeIdx": 4,
+   "kind": "niche",
+   "idx": 1,
+   "topic": "thermometer & fever advice"
+  },
+  {
+   "id": "P-pharmacy-n3",
+   "mode": "place",
+   "place": "Pharmacy",
+   "icon": "💊",
+   "placeIdx": 4,
+   "kind": "niche",
+   "idx": 2,
+   "topic": "travel first-aid list"
+  },
+  {
+   "id": "P-pharmacy-w1",
+   "mode": "place",
+   "place": "Pharmacy",
+   "icon": "💊",
+   "placeIdx": 4,
+   "kind": "wild",
+   "idx": 0,
+   "topic": "wrong medicine dispensed"
+  },
+  {
+   "id": "P-pharmacy-w2",
+   "mode": "place",
+   "place": "Pharmacy",
+   "icon": "💊",
+   "placeIdx": 4,
+   "kind": "wild",
+   "idx": 1,
+   "topic": "bee sting, antihistamine rush"
+  },
+  {
+   "id": "P-park-c1",
+   "mode": "place",
+   "place": "Park",
+   "icon": "🌳",
+   "placeIdx": 5,
+   "kind": "core",
+   "idx": 0,
+   "topic": "picnic with friends"
+  },
+  {
+   "id": "P-park-c2",
+   "mode": "place",
+   "place": "Park",
+   "icon": "🌳",
+   "placeIdx": 5,
+   "kind": "core",
+   "idx": 1,
+   "topic": "joining a running group"
+  },
+  {
+   "id": "P-park-c3",
+   "mode": "place",
+   "place": "Park",
+   "icon": "🌳",
+   "placeIdx": 5,
+   "kind": "core",
+   "idx": 2,
+   "topic": "community garden"
+  },
+  {
+   "id": "P-park-c4",
+   "mode": "place",
+   "place": "Park",
+   "icon": "🌳",
+   "placeIdx": 5,
+   "kind": "core",
+   "idx": 3,
+   "topic": "palace tour & student discount"
+  },
+  {
+   "id": "P-park-c5",
+   "mode": "place",
+   "place": "Park",
+   "icon": "🌳",
+   "placeIdx": 5,
+   "kind": "core",
+   "idx": 4,
+   "topic": "rain shelter & coffee invitation"
+  },
+  {
+   "id": "P-park-n1",
+   "mode": "place",
+   "place": "Park",
+   "icon": "🌳",
+   "placeIdx": 5,
+   "kind": "niche",
+   "idx": 0,
+   "topic": "lost dog, helping owner"
+  },
+  {
+   "id": "P-park-n2",
+   "mode": "place",
+   "place": "Park",
+   "icon": "🌳",
+   "placeIdx": 5,
+   "kind": "niche",
+   "idx": 1,
+   "topic": "barbecue rules (Grillplatz)"
+  },
+  {
+   "id": "P-park-n3",
+   "mode": "place",
+   "place": "Park",
+   "icon": "🌳",
+   "placeIdx": 5,
+   "kind": "niche",
+   "idx": 2,
+   "topic": "yoga group joining"
+  },
+  {
+   "id": "P-park-w1",
+   "mode": "place",
+   "place": "Park",
+   "icon": "🌳",
+   "placeIdx": 5,
+   "kind": "wild",
+   "idx": 0,
+   "topic": "thunderstorm, shelter with strangers"
+  },
+  {
+   "id": "P-park-w2",
+   "mode": "place",
+   "place": "Park",
+   "icon": "🌳",
+   "placeIdx": 5,
+   "kind": "wild",
+   "idx": 1,
+   "topic": "injured jogger, first aid"
+  },
+  {
+   "id": "P-restaurant-c1",
+   "mode": "place",
+   "place": "Restaurant",
+   "icon": "🍽️",
+   "placeIdx": 6,
+   "kind": "core",
+   "idx": 0,
+   "topic": "table reservation"
+  },
+  {
+   "id": "P-restaurant-c2",
+   "mode": "place",
+   "place": "Restaurant",
+   "icon": "🍽️",
+   "placeIdx": 6,
+   "kind": "core",
+   "idx": 1,
+   "topic": "dinner with nut allergy"
+  },
+  {
+   "id": "P-restaurant-c3",
+   "mode": "place",
+   "place": "Restaurant",
+   "icon": "🍽️",
+   "placeIdx": 6,
+   "kind": "core",
+   "idx": 2,
+   "topic": "catering for university event"
+  },
+  {
+   "id": "P-restaurant-c4",
+   "mode": "place",
+   "place": "Restaurant",
+   "icon": "🍽️",
+   "placeIdx": 6,
+   "kind": "core",
+   "idx": 3,
+   "topic": "birthday dinner, splitting the bill"
+  },
+  {
+   "id": "P-restaurant-c5",
+   "mode": "place",
+   "place": "Restaurant",
+   "icon": "🍽️",
+   "placeIdx": 6,
+   "kind": "core",
+   "idx": 4,
+   "topic": "wrong dish served"
+  },
+  {
+   "id": "P-restaurant-n1",
+   "mode": "place",
+   "place": "Restaurant",
+   "icon": "🍽️",
+   "placeIdx": 6,
+   "kind": "niche",
+   "idx": 0,
+   "topic": "vegan tasting menu"
+  },
+  {
+   "id": "P-restaurant-n2",
+   "mode": "place",
+   "place": "Restaurant",
+   "icon": "🍽️",
+   "placeIdx": 6,
+   "kind": "niche",
+   "idx": 1,
+   "topic": "complaining politely about wait"
+  },
+  {
+   "id": "P-restaurant-n3",
+   "mode": "place",
+   "place": "Restaurant",
+   "icon": "🍽️",
+   "placeIdx": 6,
+   "kind": "niche",
+   "idx": 2,
+   "topic": "asking chef for recipe"
+  },
+  {
+   "id": "P-restaurant-w1",
+   "mode": "place",
+   "place": "Restaurant",
+   "icon": "🍽️",
+   "placeIdx": 6,
+   "kind": "wild",
+   "idx": 0,
+   "topic": "allergic reaction at table"
+  },
+  {
+   "id": "P-restaurant-w2",
+   "mode": "place",
+   "place": "Restaurant",
+   "icon": "🍽️",
+   "placeIdx": 6,
+   "kind": "wild",
+   "idx": 1,
+   "topic": "forgot wallet after eating"
+  },
+  {
+   "id": "P-buergeramt-c1",
+   "mode": "place",
+   "place": "Bürgeramt",
+   "icon": "🏛️",
+   "placeIdx": 7,
+   "kind": "core",
+   "idx": 0,
+   "topic": "Anmeldung (first registration)"
+  },
+  {
+   "id": "P-buergeramt-c2",
+   "mode": "place",
+   "place": "Bürgeramt",
+   "icon": "🏛️",
+   "placeIdx": 7,
+   "kind": "core",
+   "idx": 1,
+   "topic": "booking an appointment"
+  },
+  {
+   "id": "P-buergeramt-c3",
+   "mode": "place",
+   "place": "Bürgeramt",
+   "icon": "🏛️",
+   "placeIdx": 7,
+   "kind": "core",
+   "idx": 2,
+   "topic": "missing document"
+  },
+  {
+   "id": "P-buergeramt-c4",
+   "mode": "place",
+   "place": "Bürgeramt",
+   "icon": "🏛️",
+   "placeIdx": 7,
+   "kind": "core",
+   "idx": 3,
+   "topic": "change of address"
+  },
+  {
+   "id": "P-buergeramt-c5",
+   "mode": "place",
+   "place": "Bürgeramt",
+   "icon": "🏛️",
+   "placeIdx": 7,
+   "kind": "core",
+   "idx": 4,
+   "topic": "registration certificate copy"
+  },
+  {
+   "id": "P-buergeramt-n1",
+   "mode": "place",
+   "place": "Bürgeramt",
+   "icon": "🏛️",
+   "placeIdx": 7,
+   "kind": "niche",
+   "idx": 0,
+   "topic": "name spelling correction"
+  },
+  {
+   "id": "P-buergeramt-n2",
+   "mode": "place",
+   "place": "Bürgeramt",
+   "icon": "🏛️",
+   "placeIdx": 7,
+   "kind": "niche",
+   "idx": 1,
+   "topic": "certificate for marriage"
+  },
+  {
+   "id": "P-buergeramt-n3",
+   "mode": "place",
+   "place": "Bürgeramt",
+   "icon": "🏛️",
+   "placeIdx": 7,
+   "kind": "niche",
+   "idx": 2,
+   "topic": "lost Anmeldung paper"
+  },
+  {
+   "id": "P-buergeramt-w1",
+   "mode": "place",
+   "place": "Bürgeramt",
+   "icon": "🏛️",
+   "placeIdx": 7,
+   "kind": "wild",
+   "idx": 0,
+   "topic": "appointment system crash"
+  },
+  {
+   "id": "P-buergeramt-w2",
+   "mode": "place",
+   "place": "Bürgeramt",
+   "icon": "🏛️",
+   "placeIdx": 7,
+   "kind": "wild",
+   "idx": 1,
+   "topic": "wrong address registered"
+  },
+  {
+   "id": "P-auslaenderbehoerde-c1",
+   "mode": "place",
+   "place": "Ausländerbehörde",
+   "icon": "🛂",
+   "placeIdx": 8,
+   "kind": "core",
+   "idx": 0,
+   "topic": "residence permit application"
+  },
+  {
+   "id": "P-auslaenderbehoerde-c2",
+   "mode": "place",
+   "place": "Ausländerbehörde",
+   "icon": "🛂",
+   "placeIdx": 8,
+   "kind": "core",
+   "idx": 1,
+   "topic": "blocked account proof"
+  },
+  {
+   "id": "P-auslaenderbehoerde-c3",
+   "mode": "place",
+   "place": "Ausländerbehörde",
+   "icon": "🛂",
+   "placeIdx": 8,
+   "kind": "core",
+   "idx": 2,
+   "topic": "permit extension"
+  },
+  {
+   "id": "P-auslaenderbehoerde-c4",
+   "mode": "place",
+   "place": "Ausländerbehörde",
+   "icon": "🛂",
+   "placeIdx": 8,
+   "kind": "core",
+   "idx": 3,
+   "topic": "work permission (20h/week)"
+  },
+  {
+   "id": "P-auslaenderbehoerde-c5",
+   "mode": "place",
+   "place": "Ausländerbehörde",
+   "icon": "🛂",
+   "placeIdx": 8,
+   "kind": "core",
+   "idx": 4,
+   "topic": "travelling & absence rules"
+  },
+  {
+   "id": "P-auslaenderbehoerde-n1",
+   "mode": "place",
+   "place": "Ausländerbehörde",
+   "icon": "🛂",
+   "placeIdx": 8,
+   "kind": "niche",
+   "idx": 0,
+   "topic": "changing university/programme"
+  },
+  {
+   "id": "P-auslaenderbehoerde-n2",
+   "mode": "place",
+   "place": "Ausländerbehörde",
+   "icon": "🛂",
+   "placeIdx": 8,
+   "kind": "niche",
+   "idx": 1,
+   "topic": "internship permission"
+  },
+  {
+   "id": "P-auslaenderbehoerde-n3",
+   "mode": "place",
+   "place": "Ausländerbehörde",
+   "icon": "🛂",
+   "placeIdx": 8,
+   "kind": "niche",
+   "idx": 2,
+   "topic": "family visit invitation letter"
+  },
+  {
+   "id": "P-auslaenderbehoerde-w1",
+   "mode": "place",
+   "place": "Ausländerbehörde",
+   "icon": "🛂",
+   "placeIdx": 8,
+   "kind": "wild",
+   "idx": 0,
+   "topic": "permit expired, urgent extension"
+  },
+  {
+   "id": "P-auslaenderbehoerde-w2",
+   "mode": "place",
+   "place": "Ausländerbehörde",
+   "icon": "🛂",
+   "placeIdx": 8,
+   "kind": "wild",
+   "idx": 1,
+   "topic": "application rejected, appeal"
+  },
+  {
+   "id": "P-university-c1",
+   "mode": "place",
+   "place": "University",
+   "icon": "🎓",
+   "placeIdx": 9,
+   "kind": "core",
+   "idx": 0,
+   "topic": "enrolment"
+  },
+  {
+   "id": "P-university-c2",
+   "mode": "place",
+   "place": "University",
+   "icon": "🎓",
+   "placeIdx": 9,
+   "kind": "core",
+   "idx": 1,
+   "topic": "exam registration"
+  },
+  {
+   "id": "P-university-c3",
+   "mode": "place",
+   "place": "University",
+   "icon": "🎓",
+   "placeIdx": 9,
+   "kind": "core",
+   "idx": 2,
+   "topic": "professor's office hours"
+  },
+  {
+   "id": "P-university-c4",
+   "mode": "place",
+   "place": "University",
+   "icon": "🎓",
+   "placeIdx": 9,
+   "kind": "core",
+   "idx": 3,
+   "topic": "semester ticket & Mensa card"
+  },
+  {
+   "id": "P-university-c5",
+   "mode": "place",
+   "place": "University",
+   "icon": "🎓",
+   "placeIdx": 9,
+   "kind": "core",
+   "idx": 4,
+   "topic": "changing a course"
+  },
+  {
+   "id": "P-university-n1",
+   "mode": "place",
+   "place": "University",
+   "icon": "🎓",
+   "placeIdx": 9,
+   "kind": "niche",
+   "idx": 0,
+   "topic": "plagiarism hearing explanation"
+  },
+  {
+   "id": "P-university-n2",
+   "mode": "place",
+   "place": "University",
+   "icon": "🎓",
+   "placeIdx": 9,
+   "kind": "niche",
+   "idx": 1,
+   "topic": "thesis supervisor search"
+  },
+  {
+   "id": "P-university-n3",
+   "mode": "place",
+   "place": "University",
+   "icon": "🎓",
+   "placeIdx": 9,
+   "kind": "niche",
+   "idx": 2,
+   "topic": "semester abroad advice"
+  },
+  {
+   "id": "P-university-w1",
+   "mode": "place",
+   "place": "University",
+   "icon": "🎓",
+   "placeIdx": 9,
+   "kind": "wild",
+   "idx": 0,
+   "topic": "exam failed, retake rules"
+  },
+  {
+   "id": "P-university-w2",
+   "mode": "place",
+   "place": "University",
+   "icon": "🎓",
+   "placeIdx": 9,
+   "kind": "wild",
+   "idx": 1,
+   "topic": "accused of cheating, defending yourself"
+  },
+  {
+   "id": "P-bank-c1",
+   "mode": "place",
+   "place": "Bank",
+   "icon": "🏦",
+   "placeIdx": 10,
+   "kind": "core",
+   "idx": 0,
+   "topic": "opening a student account"
+  },
+  {
+   "id": "P-bank-c2",
+   "mode": "place",
+   "place": "Bank",
+   "icon": "🏦",
+   "placeIdx": 10,
+   "kind": "core",
+   "idx": 1,
+   "topic": "blocked card"
+  },
+  {
+   "id": "P-bank-c3",
+   "mode": "place",
+   "place": "Bank",
+   "icon": "🏦",
+   "placeIdx": 10,
+   "kind": "core",
+   "idx": 2,
+   "topic": "transfer to India"
+  },
+  {
+   "id": "P-bank-c4",
+   "mode": "place",
+   "place": "Bank",
+   "icon": "🏦",
+   "placeIdx": 10,
+   "kind": "core",
+   "idx": 3,
+   "topic": "app / TAN problem"
+  },
+  {
+   "id": "P-bank-c5",
+   "mode": "place",
+   "place": "Bank",
+   "icon": "🏦",
+   "placeIdx": 10,
+   "kind": "core",
+   "idx": 4,
+   "topic": "account fees question"
+  },
+  {
+   "id": "P-bank-n1",
+   "mode": "place",
+   "place": "Bank",
+   "icon": "🏦",
+   "placeIdx": 10,
+   "kind": "niche",
+   "idx": 0,
+   "topic": "suspicious transaction report"
+  },
+  {
+   "id": "P-bank-n2",
+   "mode": "place",
+   "place": "Bank",
+   "icon": "🏦",
+   "placeIdx": 10,
+   "kind": "niche",
+   "idx": 1,
+   "topic": "credit card application"
+  },
+  {
+   "id": "P-bank-n3",
+   "mode": "place",
+   "place": "Bank",
+   "icon": "🏦",
+   "placeIdx": 10,
+   "kind": "niche",
+   "idx": 2,
+   "topic": "joint account for WG"
+  },
+  {
+   "id": "P-bank-w1",
+   "mode": "place",
+   "place": "Bank",
+   "icon": "🏦",
+   "placeIdx": 10,
+   "kind": "wild",
+   "idx": 0,
+   "topic": "card swallowed by ATM abroad"
+  },
+  {
+   "id": "P-bank-w2",
+   "mode": "place",
+   "place": "Bank",
+   "icon": "🏦",
+   "placeIdx": 10,
+   "kind": "wild",
+   "idx": 1,
+   "topic": "money sent to wrong person"
+  },
+  {
+   "id": "P-landlord-wg-c1",
+   "mode": "place",
+   "place": "Landlord / WG",
+   "icon": "🏠",
+   "placeIdx": 11,
+   "kind": "core",
+   "idx": 0,
+   "topic": "flat viewing"
+  },
+  {
+   "id": "P-landlord-wg-c2",
+   "mode": "place",
+   "place": "Landlord / WG",
+   "icon": "🏠",
+   "placeIdx": 11,
+   "kind": "core",
+   "idx": 1,
+   "topic": "contract & deposit"
+  },
+  {
+   "id": "P-landlord-wg-c3",
+   "mode": "place",
+   "place": "Landlord / WG",
+   "icon": "🏠",
+   "placeIdx": 11,
+   "kind": "core",
+   "idx": 2,
+   "topic": "heating broken"
+  },
+  {
+   "id": "P-landlord-wg-c4",
+   "mode": "place",
+   "place": "Landlord / WG",
+   "icon": "🏠",
+   "placeIdx": 11,
+   "kind": "core",
+   "idx": 3,
+   "topic": "flatmate chores & quiet hours"
+  },
+  {
+   "id": "P-landlord-wg-c5",
+   "mode": "place",
+   "place": "Landlord / WG",
+   "icon": "🏠",
+   "placeIdx": 11,
+   "kind": "core",
+   "idx": 4,
+   "topic": "moving-out inspection"
+  },
+  {
+   "id": "P-landlord-wg-n1",
+   "mode": "place",
+   "place": "Landlord / WG",
+   "icon": "🏠",
+   "placeIdx": 11,
+   "kind": "niche",
+   "idx": 0,
+   "topic": "WG casting interview"
+  },
+  {
+   "id": "P-landlord-wg-n2",
+   "mode": "place",
+   "place": "Landlord / WG",
+   "icon": "🏠",
+   "placeIdx": 11,
+   "kind": "niche",
+   "idx": 1,
+   "topic": "neighbour noise (Ruhezeit)"
+  },
+  {
+   "id": "P-landlord-wg-n3",
+   "mode": "place",
+   "place": "Landlord / WG",
+   "icon": "🏠",
+   "placeIdx": 11,
+   "kind": "niche",
+   "idx": 2,
+   "topic": "subletting for summer"
+  },
+  {
+   "id": "P-landlord-wg-w1",
+   "mode": "place",
+   "place": "Landlord / WG",
+   "icon": "🏠",
+   "placeIdx": 11,
+   "kind": "wild",
+   "idx": 0,
+   "topic": "landlord sells the flat"
+  },
+  {
+   "id": "P-landlord-wg-w2",
+   "mode": "place",
+   "place": "Landlord / WG",
+   "icon": "🏠",
+   "placeIdx": 11,
+   "kind": "wild",
+   "idx": 1,
+   "topic": "water damage from your bathroom"
+  },
+  {
+   "id": "P-krankenkasse-c1",
+   "mode": "place",
+   "place": "Krankenkasse",
+   "icon": "🪪",
+   "placeIdx": 12,
+   "kind": "core",
+   "idx": 0,
+   "topic": "signing up (student tariff)"
+  },
+  {
+   "id": "P-krankenkasse-c2",
+   "mode": "place",
+   "place": "Krankenkasse",
+   "icon": "🪪",
+   "placeIdx": 12,
+   "kind": "core",
+   "idx": 1,
+   "topic": "lost insurance card"
+  },
+  {
+   "id": "P-krankenkasse-c3",
+   "mode": "place",
+   "place": "Krankenkasse",
+   "icon": "🪪",
+   "placeIdx": 12,
+   "kind": "core",
+   "idx": 2,
+   "topic": "reimbursement claim"
+  },
+  {
+   "id": "P-krankenkasse-c4",
+   "mode": "place",
+   "place": "Krankenkasse",
+   "icon": "🪪",
+   "placeIdx": 12,
+   "kind": "core",
+   "idx": 3,
+   "topic": "coverage when travelling"
+  },
+  {
+   "id": "P-krankenkasse-c5",
+   "mode": "place",
+   "place": "Krankenkasse",
+   "icon": "🪪",
+   "placeIdx": 12,
+   "kind": "core",
+   "idx": 4,
+   "topic": "certificate for university"
+  },
+  {
+   "id": "P-krankenkasse-n1",
+   "mode": "place",
+   "place": "Krankenkasse",
+   "icon": "🪪",
+   "placeIdx": 12,
+   "kind": "niche",
+   "idx": 0,
+   "topic": "bonus programme points"
+  },
+  {
+   "id": "P-krankenkasse-n2",
+   "mode": "place",
+   "place": "Krankenkasse",
+   "icon": "🪪",
+   "placeIdx": 12,
+   "kind": "niche",
+   "idx": 1,
+   "topic": "dental costs coverage"
+  },
+  {
+   "id": "P-krankenkasse-n3",
+   "mode": "place",
+   "place": "Krankenkasse",
+   "icon": "🪪",
+   "placeIdx": 12,
+   "kind": "niche",
+   "idx": 2,
+   "topic": "therapy waiting list"
+  },
+  {
+   "id": "P-krankenkasse-w1",
+   "mode": "place",
+   "place": "Krankenkasse",
+   "icon": "🪪",
+   "placeIdx": 12,
+   "kind": "wild",
+   "idx": 0,
+   "topic": "bill received, insurer refuses"
+  },
+  {
+   "id": "P-krankenkasse-w2",
+   "mode": "place",
+   "place": "Krankenkasse",
+   "icon": "🪪",
+   "placeIdx": 12,
+   "kind": "wild",
+   "idx": 1,
+   "topic": "treatment abroad emergency claim"
+  },
+  {
+   "id": "P-bakery-c1",
+   "mode": "place",
+   "place": "Bakery",
+   "icon": "🥖",
+   "placeIdx": 13,
+   "kind": "core",
+   "idx": 0,
+   "topic": "morning rolls"
+  },
+  {
+   "id": "P-bakery-c2",
+   "mode": "place",
+   "place": "Bakery",
+   "icon": "🥖",
+   "placeIdx": 13,
+   "kind": "core",
+   "idx": 1,
+   "topic": "sliced bread & pretzels"
+  },
+  {
+   "id": "P-bakery-c3",
+   "mode": "place",
+   "place": "Bakery",
+   "icon": "🥖",
+   "placeIdx": 13,
+   "kind": "core",
+   "idx": 2,
+   "topic": "birthday cake order"
+  },
+  {
+   "id": "P-bakery-c4",
+   "mode": "place",
+   "place": "Bakery",
+   "icon": "🥖",
+   "placeIdx": 13,
+   "kind": "core",
+   "idx": 3,
+   "topic": "ingredients & allergy"
+  },
+  {
+   "id": "P-bakery-c5",
+   "mode": "place",
+   "place": "Bakery",
+   "icon": "🥖",
+   "placeIdx": 13,
+   "kind": "core",
+   "idx": 4,
+   "topic": "Sunday pre-order"
+  },
+  {
+   "id": "P-bakery-n1",
+   "mode": "place",
+   "place": "Bakery",
+   "icon": "🥖",
+   "placeIdx": 13,
+   "kind": "niche",
+   "idx": 0,
+   "topic": "gluten-free options"
+  },
+  {
+   "id": "P-bakery-n2",
+   "mode": "place",
+   "place": "Bakery",
+   "icon": "🥖",
+   "placeIdx": 13,
+   "kind": "niche",
+   "idx": 1,
+   "topic": "ordering for office party"
+  },
+  {
+   "id": "P-bakery-n3",
+   "mode": "place",
+   "place": "Bakery",
+   "icon": "🥖",
+   "placeIdx": 13,
+   "kind": "niche",
+   "idx": 2,
+   "topic": "yesterday's bread discount"
+  },
+  {
+   "id": "P-bakery-w1",
+   "mode": "place",
+   "place": "Bakery",
+   "icon": "🥖",
+   "placeIdx": 13,
+   "kind": "wild",
+   "idx": 0,
+   "topic": "wasp in the shop panic"
+  },
+  {
+   "id": "P-bakery-w2",
+   "mode": "place",
+   "place": "Bakery",
+   "icon": "🥖",
+   "placeIdx": 13,
+   "kind": "wild",
+   "idx": 1,
+   "topic": "paid with 100€ note, no change"
+  },
+  {
+   "id": "P-caf-c1",
+   "mode": "place",
+   "place": "Café",
+   "icon": "☕",
+   "placeIdx": 14,
+   "kind": "core",
+   "idx": 0,
+   "topic": "ordering coffee"
+  },
+  {
+   "id": "P-caf-c2",
+   "mode": "place",
+   "place": "Café",
+   "icon": "☕",
+   "placeIdx": 14,
+   "kind": "core",
+   "idx": 1,
+   "topic": "wifi & laptop working"
+  },
+  {
+   "id": "P-caf-c3",
+   "mode": "place",
+   "place": "Café",
+   "icon": "☕",
+   "placeIdx": 14,
+   "kind": "core",
+   "idx": 2,
+   "topic": "paying separately"
+  },
+  {
+   "id": "P-caf-c4",
+   "mode": "place",
+   "place": "Café",
+   "icon": "☕",
+   "placeIdx": 14,
+   "kind": "core",
+   "idx": 3,
+   "topic": "regular's small talk"
+  },
+  {
+   "id": "P-caf-c5",
+   "mode": "place",
+   "place": "Café",
+   "icon": "☕",
+   "placeIdx": 14,
+   "kind": "core",
+   "idx": 4,
+   "topic": "cake recommendation"
+  },
+  {
+   "id": "P-caf-n1",
+   "mode": "place",
+   "place": "Café",
+   "icon": "☕",
+   "placeIdx": 14,
+   "kind": "niche",
+   "idx": 0,
+   "topic": "reserving for book club"
+  },
+  {
+   "id": "P-caf-n2",
+   "mode": "place",
+   "place": "Café",
+   "icon": "☕",
+   "placeIdx": 14,
+   "kind": "niche",
+   "idx": 1,
+   "topic": "laptop charger borrowing"
+  },
+  {
+   "id": "P-caf-n3",
+   "mode": "place",
+   "place": "Café",
+   "icon": "☕",
+   "placeIdx": 14,
+   "kind": "niche",
+   "idx": 2,
+   "topic": "decaf & oat milk debate"
+  },
+  {
+   "id": "P-caf-w1",
+   "mode": "place",
+   "place": "Café",
+   "icon": "☕",
+   "placeIdx": 14,
+   "kind": "wild",
+   "idx": 0,
+   "topic": "spilled coffee on stranger's laptop"
+  },
+  {
+   "id": "P-caf-w2",
+   "mode": "place",
+   "place": "Café",
+   "icon": "☕",
+   "placeIdx": 14,
+   "kind": "wild",
+   "idx": 1,
+   "topic": "café closing, you're mid-exam-prep"
+  },
+  {
+   "id": "P-weekly-market-c1",
+   "mode": "place",
+   "place": "Weekly Market",
+   "icon": "🧺",
+   "placeIdx": 15,
+   "kind": "core",
+   "idx": 0,
+   "topic": "vegetables & quantities"
+  },
+  {
+   "id": "P-weekly-market-c2",
+   "mode": "place",
+   "place": "Weekly Market",
+   "icon": "🧺",
+   "placeIdx": 15,
+   "kind": "core",
+   "idx": 1,
+   "topic": "fruit tasting"
+  },
+  {
+   "id": "P-weekly-market-c3",
+   "mode": "place",
+   "place": "Weekly Market",
+   "icon": "🧺",
+   "placeIdx": 15,
+   "kind": "core",
+   "idx": 2,
+   "topic": "eggs & honey"
+  },
+  {
+   "id": "P-weekly-market-c4",
+   "mode": "place",
+   "place": "Weekly Market",
+   "icon": "🧺",
+   "placeIdx": 15,
+   "kind": "core",
+   "idx": 3,
+   "topic": "seasonal produce"
+  },
+  {
+   "id": "P-weekly-market-c5",
+   "mode": "place",
+   "place": "Weekly Market",
+   "icon": "🧺",
+   "placeIdx": 15,
+   "kind": "core",
+   "idx": 4,
+   "topic": "flowers as a gift"
+  },
+  {
+   "id": "P-weekly-market-n1",
+   "mode": "place",
+   "place": "Weekly Market",
+   "icon": "🧺",
+   "placeIdx": 15,
+   "kind": "niche",
+   "idx": 0,
+   "topic": "haggling politely"
+  },
+  {
+   "id": "P-weekly-market-n2",
+   "mode": "place",
+   "place": "Weekly Market",
+   "icon": "🧺",
+   "placeIdx": 15,
+   "kind": "niche",
+   "idx": 1,
+   "topic": "unknown vegetable, asking recipe"
+  },
+  {
+   "id": "P-weekly-market-n3",
+   "mode": "place",
+   "place": "Weekly Market",
+   "icon": "🧺",
+   "placeIdx": 15,
+   "kind": "niche",
+   "idx": 2,
+   "topic": "honey from local beekeeper"
+  },
+  {
+   "id": "P-weekly-market-w1",
+   "mode": "place",
+   "place": "Weekly Market",
+   "icon": "🧺",
+   "placeIdx": 15,
+   "kind": "wild",
+   "idx": 0,
+   "topic": "wallet stolen at market"
+  },
+  {
+   "id": "P-weekly-market-w2",
+   "mode": "place",
+   "place": "Weekly Market",
+   "icon": "🧺",
+   "placeIdx": 15,
+   "kind": "wild",
+   "idx": 1,
+   "topic": "sudden hail, helping pack stall"
+  },
+  {
+   "id": "P-post-paketshop-c1",
+   "mode": "place",
+   "place": "Post / Paketshop",
+   "icon": "📦",
+   "placeIdx": 16,
+   "kind": "core",
+   "idx": 0,
+   "topic": "parcel to India"
+  },
+  {
+   "id": "P-post-paketshop-c2",
+   "mode": "place",
+   "place": "Post / Paketshop",
+   "icon": "📦",
+   "placeIdx": 16,
+   "kind": "core",
+   "idx": 1,
+   "topic": "missed delivery pickup"
+  },
+  {
+   "id": "P-post-paketshop-c3",
+   "mode": "place",
+   "place": "Post / Paketshop",
+   "icon": "📦",
+   "placeIdx": 16,
+   "kind": "core",
+   "idx": 2,
+   "topic": "returning an online order"
+  },
+  {
+   "id": "P-post-paketshop-c4",
+   "mode": "place",
+   "place": "Post / Paketshop",
+   "icon": "📦",
+   "placeIdx": 16,
+   "kind": "core",
+   "idx": 3,
+   "topic": "letter & stamps"
+  },
+  {
+   "id": "P-post-paketshop-c5",
+   "mode": "place",
+   "place": "Post / Paketshop",
+   "icon": "📦",
+   "placeIdx": 16,
+   "kind": "core",
+   "idx": 4,
+   "topic": "wrong address label"
+  },
+  {
+   "id": "P-post-paketshop-n1",
+   "mode": "place",
+   "place": "Post / Paketshop",
+   "icon": "📦",
+   "placeIdx": 16,
+   "kind": "niche",
+   "idx": 0,
+   "topic": "fragile parcel packing"
+  },
+  {
+   "id": "P-post-paketshop-n2",
+   "mode": "place",
+   "place": "Post / Paketshop",
+   "icon": "📦",
+   "placeIdx": 16,
+   "kind": "niche",
+   "idx": 1,
+   "topic": "pickup for flatmate with Vollmacht"
+  },
+  {
+   "id": "P-post-paketshop-n3",
+   "mode": "place",
+   "place": "Post / Paketshop",
+   "icon": "📦",
+   "placeIdx": 16,
+   "kind": "niche",
+   "idx": 2,
+   "topic": "poste restante"
+  },
+  {
+   "id": "P-post-paketshop-w1",
+   "mode": "place",
+   "place": "Post / Paketshop",
+   "icon": "📦",
+   "placeIdx": 16,
+   "kind": "wild",
+   "idx": 0,
+   "topic": "parcel delivered to wrong house"
+  },
+  {
+   "id": "P-post-paketshop-w2",
+   "mode": "place",
+   "place": "Post / Paketshop",
+   "icon": "📦",
+   "placeIdx": 16,
+   "kind": "wild",
+   "idx": 1,
+   "topic": "customs form filled wrong"
+  },
+  {
+   "id": "P-hairdresser-c1",
+   "mode": "place",
+   "place": "Hairdresser",
+   "icon": "💇",
+   "placeIdx": 17,
+   "kind": "core",
+   "idx": 0,
+   "topic": "booking an appointment"
+  },
+  {
+   "id": "P-hairdresser-c2",
+   "mode": "place",
+   "place": "Hairdresser",
+   "icon": "💇",
+   "placeIdx": 17,
+   "kind": "core",
+   "idx": 1,
+   "topic": "describing the cut"
+  },
+  {
+   "id": "P-hairdresser-c3",
+   "mode": "place",
+   "place": "Hairdresser",
+   "icon": "💇",
+   "placeIdx": 17,
+   "kind": "core",
+   "idx": 2,
+   "topic": "wash & styling"
+  },
+  {
+   "id": "P-hairdresser-c4",
+   "mode": "place",
+   "place": "Hairdresser",
+   "icon": "💇",
+   "placeIdx": 17,
+   "kind": "core",
+   "idx": 3,
+   "topic": "price & tip"
+  },
+  {
+   "id": "P-hairdresser-c5",
+   "mode": "place",
+   "place": "Hairdresser",
+   "icon": "💇",
+   "placeIdx": 17,
+   "kind": "core",
+   "idx": 4,
+   "topic": "too short — complaint"
+  },
+  {
+   "id": "P-hairdresser-n1",
+   "mode": "place",
+   "place": "Hairdresser",
+   "icon": "💇",
+   "placeIdx": 17,
+   "kind": "niche",
+   "idx": 0,
+   "topic": "colour consultation"
+  },
+  {
+   "id": "P-hairdresser-n2",
+   "mode": "place",
+   "place": "Hairdresser",
+   "icon": "💇",
+   "placeIdx": 17,
+   "kind": "niche",
+   "idx": 1,
+   "topic": "beard trim"
+  },
+  {
+   "id": "P-hairdresser-n3",
+   "mode": "place",
+   "place": "Hairdresser",
+   "icon": "💇",
+   "placeIdx": 17,
+   "kind": "niche",
+   "idx": 2,
+   "topic": "wedding hairstyle trial"
+  },
+  {
+   "id": "P-hairdresser-w1",
+   "mode": "place",
+   "place": "Hairdresser",
+   "icon": "💇",
+   "placeIdx": 17,
+   "kind": "wild",
+   "idx": 0,
+   "topic": "allergic to hair dye"
+  },
+  {
+   "id": "P-hairdresser-w2",
+   "mode": "place",
+   "place": "Hairdresser",
+   "icon": "💇",
+   "placeIdx": 17,
+   "kind": "wild",
+   "idx": 1,
+   "topic": "haircut disaster before photos"
+  },
+  {
+   "id": "P-bike-repair-c1",
+   "mode": "place",
+   "place": "Bike Repair",
+   "icon": "🚲",
+   "placeIdx": 18,
+   "kind": "core",
+   "idx": 0,
+   "topic": "flat tyre"
+  },
+  {
+   "id": "P-bike-repair-c2",
+   "mode": "place",
+   "place": "Bike Repair",
+   "icon": "🚲",
+   "placeIdx": 18,
+   "kind": "core",
+   "idx": 1,
+   "topic": "brakes not working"
+  },
+  {
+   "id": "P-bike-repair-c3",
+   "mode": "place",
+   "place": "Bike Repair",
+   "icon": "🚲",
+   "placeIdx": 18,
+   "kind": "core",
+   "idx": 2,
+   "topic": "price estimate & time"
+  },
+  {
+   "id": "P-bike-repair-c4",
+   "mode": "place",
+   "place": "Bike Repair",
+   "icon": "🚲",
+   "placeIdx": 18,
+   "kind": "core",
+   "idx": 3,
+   "topic": "lock & helmet"
+  },
+  {
+   "id": "P-bike-repair-c5",
+   "mode": "place",
+   "place": "Bike Repair",
+   "icon": "🚲",
+   "placeIdx": 18,
+   "kind": "core",
+   "idx": 4,
+   "topic": "annual check-up"
+  },
+  {
+   "id": "P-bike-repair-n1",
+   "mode": "place",
+   "place": "Bike Repair",
+   "icon": "🚲",
+   "placeIdx": 18,
+   "kind": "niche",
+   "idx": 0,
+   "topic": "e-bike battery check"
+  },
+  {
+   "id": "P-bike-repair-n2",
+   "mode": "place",
+   "place": "Bike Repair",
+   "icon": "🚲",
+   "placeIdx": 18,
+   "kind": "niche",
+   "idx": 1,
+   "topic": "winter tyres for bike"
+  },
+  {
+   "id": "P-bike-repair-n3",
+   "mode": "place",
+   "place": "Bike Repair",
+   "icon": "🚲",
+   "placeIdx": 18,
+   "kind": "niche",
+   "idx": 2,
+   "topic": "stolen bike, insurance paper"
+  },
+  {
+   "id": "P-bike-repair-w1",
+   "mode": "place",
+   "place": "Bike Repair",
+   "icon": "🚲",
+   "placeIdx": 18,
+   "kind": "wild",
+   "idx": 0,
+   "topic": "chain breaks on tour"
+  },
+  {
+   "id": "P-bike-repair-w2",
+   "mode": "place",
+   "place": "Bike Repair",
+   "icon": "🚲",
+   "placeIdx": 18,
+   "kind": "wild",
+   "idx": 1,
+   "topic": "bike towed/removed by city"
+  },
+  {
+   "id": "P-mobile-shop-c1",
+   "mode": "place",
+   "place": "Mobile Shop",
+   "icon": "📱",
+   "placeIdx": 19,
+   "kind": "core",
+   "idx": 0,
+   "topic": "SIM card & prepaid"
+  },
+  {
+   "id": "P-mobile-shop-c2",
+   "mode": "place",
+   "place": "Mobile Shop",
+   "icon": "📱",
+   "placeIdx": 19,
+   "kind": "core",
+   "idx": 1,
+   "topic": "student contract"
+  },
+  {
+   "id": "P-mobile-shop-c3",
+   "mode": "place",
+   "place": "Mobile Shop",
+   "icon": "📱",
+   "placeIdx": 19,
+   "kind": "core",
+   "idx": 2,
+   "topic": "broken screen"
+  },
+  {
+   "id": "P-mobile-shop-c4",
+   "mode": "place",
+   "place": "Mobile Shop",
+   "icon": "📱",
+   "placeIdx": 19,
+   "kind": "core",
+   "idx": 3,
+   "topic": "keeping my number"
+  },
+  {
+   "id": "P-mobile-shop-c5",
+   "mode": "place",
+   "place": "Mobile Shop",
+   "icon": "📱",
+   "placeIdx": 19,
+   "kind": "core",
+   "idx": 4,
+   "topic": "roaming in India"
+  },
+  {
+   "id": "P-mobile-shop-n1",
+   "mode": "place",
+   "place": "Mobile Shop",
+   "icon": "📱",
+   "placeIdx": 19,
+   "kind": "niche",
+   "idx": 0,
+   "topic": "eSIM setup"
+  },
+  {
+   "id": "P-mobile-shop-n2",
+   "mode": "place",
+   "place": "Mobile Shop",
+   "icon": "📱",
+   "placeIdx": 19,
+   "kind": "niche",
+   "idx": 1,
+   "topic": "contract cancellation letter"
+  },
+  {
+   "id": "P-mobile-shop-n3",
+   "mode": "place",
+   "place": "Mobile Shop",
+   "icon": "📱",
+   "placeIdx": 19,
+   "kind": "niche",
+   "idx": 2,
+   "topic": "trade-in old phone"
+  },
+  {
+   "id": "P-mobile-shop-w1",
+   "mode": "place",
+   "place": "Mobile Shop",
+   "icon": "📱",
+   "placeIdx": 19,
+   "kind": "wild",
+   "idx": 0,
+   "topic": "phone stolen, SIM block"
+  },
+  {
+   "id": "P-mobile-shop-w2",
+   "mode": "place",
+   "place": "Mobile Shop",
+   "icon": "📱",
+   "placeIdx": 19,
+   "kind": "wild",
+   "idx": 1,
+   "topic": "huge roaming bill dispute"
+  },
+  {
+   "id": "P-library-c1",
+   "mode": "place",
+   "place": "Library",
+   "icon": "📚",
+   "placeIdx": 20,
+   "kind": "core",
+   "idx": 0,
+   "topic": "library card"
+  },
+  {
+   "id": "P-library-c2",
+   "mode": "place",
+   "place": "Library",
+   "icon": "📚",
+   "placeIdx": 20,
+   "kind": "core",
+   "idx": 1,
+   "topic": "borrowing & extending"
+  },
+  {
+   "id": "P-library-c3",
+   "mode": "place",
+   "place": "Library",
+   "icon": "📚",
+   "placeIdx": 20,
+   "kind": "core",
+   "idx": 2,
+   "topic": "printing & scanning"
+  },
+  {
+   "id": "P-library-c4",
+   "mode": "place",
+   "place": "Library",
+   "icon": "📚",
+   "placeIdx": 20,
+   "kind": "core",
+   "idx": 3,
+   "topic": "quiet room reservation"
+  },
+  {
+   "id": "P-library-c5",
+   "mode": "place",
+   "place": "Library",
+   "icon": "📚",
+   "placeIdx": 20,
+   "kind": "core",
+   "idx": 4,
+   "topic": "lost book fee"
+  },
+  {
+   "id": "P-library-n1",
+   "mode": "place",
+   "place": "Library",
+   "icon": "📚",
+   "placeIdx": 20,
+   "kind": "niche",
+   "idx": 0,
+   "topic": "interlibrary loan"
+  },
+  {
+   "id": "P-library-n2",
+   "mode": "place",
+   "place": "Library",
+   "icon": "📚",
+   "placeIdx": 20,
+   "kind": "niche",
+   "idx": 1,
+   "topic": "group study room booking"
+  },
+  {
+   "id": "P-library-n3",
+   "mode": "place",
+   "place": "Library",
+   "icon": "📚",
+   "placeIdx": 20,
+   "kind": "niche",
+   "idx": 2,
+   "topic": "archive access"
+  },
+  {
+   "id": "P-library-w1",
+   "mode": "place",
+   "place": "Library",
+   "icon": "📚",
+   "placeIdx": 20,
+   "kind": "wild",
+   "idx": 0,
+   "topic": "fire alarm during exam prep"
+  },
+  {
+   "id": "P-library-w2",
+   "mode": "place",
+   "place": "Library",
+   "icon": "📚",
+   "placeIdx": 20,
+   "kind": "wild",
+   "idx": 1,
+   "topic": "accused of damaging a book"
+  },
+  {
+   "id": "P-gym-c1",
+   "mode": "place",
+   "place": "Gym",
+   "icon": "🏋️",
+   "placeIdx": 21,
+   "kind": "core",
+   "idx": 0,
+   "topic": "trial training"
+  },
+  {
+   "id": "P-gym-c2",
+   "mode": "place",
+   "place": "Gym",
+   "icon": "🏋️",
+   "placeIdx": 21,
+   "kind": "core",
+   "idx": 1,
+   "topic": "membership contract"
+  },
+  {
+   "id": "P-gym-c3",
+   "mode": "place",
+   "place": "Gym",
+   "icon": "🏋️",
+   "placeIdx": 21,
+   "kind": "core",
+   "idx": 2,
+   "topic": "class schedule"
+  },
+  {
+   "id": "P-gym-c4",
+   "mode": "place",
+   "place": "Gym",
+   "icon": "🏋️",
+   "placeIdx": 21,
+   "kind": "core",
+   "idx": 3,
+   "topic": "pausing contract for travel"
+  },
+  {
+   "id": "P-gym-c5",
+   "mode": "place",
+   "place": "Gym",
+   "icon": "🏋️",
+   "placeIdx": 21,
+   "kind": "core",
+   "idx": 4,
+   "topic": "training partner"
+  },
+  {
+   "id": "P-gym-n1",
+   "mode": "place",
+   "place": "Gym",
+   "icon": "🏋️",
+   "placeIdx": 21,
+   "kind": "niche",
+   "idx": 0,
+   "topic": "personal training trial"
+  },
+  {
+   "id": "P-gym-n2",
+   "mode": "place",
+   "place": "Gym",
+   "icon": "🏋️",
+   "placeIdx": 21,
+   "kind": "niche",
+   "idx": 1,
+   "topic": "sauna etiquette"
+  },
+  {
+   "id": "P-gym-n3",
+   "mode": "place",
+   "place": "Gym",
+   "icon": "🏋️",
+   "placeIdx": 21,
+   "kind": "niche",
+   "idx": 2,
+   "topic": "bringing a guest"
+  },
+  {
+   "id": "P-gym-w1",
+   "mode": "place",
+   "place": "Gym",
+   "icon": "🏋️",
+   "placeIdx": 21,
+   "kind": "wild",
+   "idx": 0,
+   "topic": "injury during training"
+  },
+  {
+   "id": "P-gym-w2",
+   "mode": "place",
+   "place": "Gym",
+   "icon": "🏋️",
+   "placeIdx": 21,
+   "kind": "wild",
+   "idx": 1,
+   "topic": "locker broken into"
+  },
+  {
+   "id": "P-workplace-c1",
+   "mode": "place",
+   "place": "Workplace",
+   "icon": "💼",
+   "placeIdx": 22,
+   "kind": "core",
+   "idx": 0,
+   "topic": "first shift introduction"
+  },
+  {
+   "id": "P-workplace-c2",
+   "mode": "place",
+   "place": "Workplace",
+   "icon": "💼",
+   "placeIdx": 22,
+   "kind": "core",
+   "idx": 1,
+   "topic": "swapping a shift"
+  },
+  {
+   "id": "P-workplace-c3",
+   "mode": "place",
+   "place": "Workplace",
+   "icon": "💼",
+   "placeIdx": 22,
+   "kind": "core",
+   "idx": 2,
+   "topic": "calling in sick"
+  },
+  {
+   "id": "P-workplace-c4",
+   "mode": "place",
+   "place": "Workplace",
+   "icon": "💼",
+   "placeIdx": 22,
+   "kind": "core",
+   "idx": 3,
+   "topic": "payslip question"
+  },
+  {
+   "id": "P-workplace-c5",
+   "mode": "place",
+   "place": "Workplace",
+   "icon": "💼",
+   "placeIdx": 22,
+   "kind": "core",
+   "idx": 4,
+   "topic": "customer complaint"
+  },
+  {
+   "id": "P-workplace-n1",
+   "mode": "place",
+   "place": "Workplace",
+   "icon": "💼",
+   "placeIdx": 22,
+   "kind": "niche",
+   "idx": 0,
+   "topic": "asking for raise"
+  },
+  {
+   "id": "P-workplace-n2",
+   "mode": "place",
+   "place": "Workplace",
+   "icon": "💼",
+   "placeIdx": 22,
+   "kind": "niche",
+   "idx": 1,
+   "topic": "conflict with colleague"
+  },
+  {
+   "id": "P-workplace-n3",
+   "mode": "place",
+   "place": "Workplace",
+   "icon": "💼",
+   "placeIdx": 22,
+   "kind": "niche",
+   "idx": 2,
+   "topic": "training a new rider"
+  },
+  {
+   "id": "P-workplace-w1",
+   "mode": "place",
+   "place": "Workplace",
+   "icon": "💼",
+   "placeIdx": 22,
+   "kind": "wild",
+   "idx": 0,
+   "topic": "accident during delivery"
+  },
+  {
+   "id": "P-workplace-w2",
+   "mode": "place",
+   "place": "Workplace",
+   "icon": "💼",
+   "placeIdx": 22,
+   "kind": "wild",
+   "idx": 1,
+   "topic": "customer refuses, aggression"
+  },
+  {
+   "id": "P-hospital-c1",
+   "mode": "place",
+   "place": "Hospital",
+   "icon": "🏥",
+   "placeIdx": 23,
+   "kind": "core",
+   "idx": 0,
+   "topic": "emergency — describing pain"
+  },
+  {
+   "id": "P-hospital-c2",
+   "mode": "place",
+   "place": "Hospital",
+   "icon": "🏥",
+   "placeIdx": 23,
+   "kind": "core",
+   "idx": 1,
+   "topic": "admission & insurance"
+  },
+  {
+   "id": "P-hospital-c3",
+   "mode": "place",
+   "place": "Hospital",
+   "icon": "🏥",
+   "placeIdx": 23,
+   "kind": "core",
+   "idx": 2,
+   "topic": "visiting a friend"
+  },
+  {
+   "id": "P-hospital-c4",
+   "mode": "place",
+   "place": "Hospital",
+   "icon": "🏥",
+   "placeIdx": 23,
+   "kind": "core",
+   "idx": 3,
+   "topic": "discharge instructions"
+  },
+  {
+   "id": "P-hospital-c5",
+   "mode": "place",
+   "place": "Hospital",
+   "icon": "🏥",
+   "placeIdx": 23,
+   "kind": "core",
+   "idx": 4,
+   "topic": "follow-up appointment"
+  },
+  {
+   "id": "P-hospital-n1",
+   "mode": "place",
+   "place": "Hospital",
+   "icon": "🏥",
+   "placeIdx": 23,
+   "kind": "niche",
+   "idx": 0,
+   "topic": "visiting hours & flowers"
+  },
+  {
+   "id": "P-hospital-n2",
+   "mode": "place",
+   "place": "Hospital",
+   "icon": "🏥",
+   "placeIdx": 23,
+   "kind": "niche",
+   "idx": 1,
+   "topic": "discharge papers explained"
+  },
+  {
+   "id": "P-hospital-n3",
+   "mode": "place",
+   "place": "Hospital",
+   "icon": "🏥",
+   "placeIdx": 23,
+   "kind": "niche",
+   "idx": 2,
+   "topic": "blood donation"
+  },
+  {
+   "id": "P-hospital-w1",
+   "mode": "place",
+   "place": "Hospital",
+   "icon": "🏥",
+   "placeIdx": 23,
+   "kind": "wild",
+   "idx": 0,
+   "topic": "surgery consent conversation"
+  },
+  {
+   "id": "P-hospital-w2",
+   "mode": "place",
+   "place": "Hospital",
+   "icon": "🏥",
+   "placeIdx": 23,
+   "kind": "wild",
+   "idx": 1,
+   "topic": "relative emergency, phone interpreting"
+  },
+  {
+   "id": "P-police-c1",
+   "mode": "place",
+   "place": "Police",
+   "icon": "👮",
+   "placeIdx": 24,
+   "kind": "core",
+   "idx": 0,
+   "topic": "lost passport"
+  },
+  {
+   "id": "P-police-c2",
+   "mode": "place",
+   "place": "Police",
+   "icon": "👮",
+   "placeIdx": 24,
+   "kind": "core",
+   "idx": 1,
+   "topic": "stolen bike report"
+  },
+  {
+   "id": "P-police-c3",
+   "mode": "place",
+   "place": "Police",
+   "icon": "👮",
+   "placeIdx": 24,
+   "kind": "core",
+   "idx": 2,
+   "topic": "handing in a found wallet"
+  },
+  {
+   "id": "P-police-c4",
+   "mode": "place",
+   "place": "Police",
+   "icon": "👮",
+   "placeIdx": 24,
+   "kind": "core",
+   "idx": 3,
+   "topic": "noise in the building"
+  },
+  {
+   "id": "P-police-c5",
+   "mode": "place",
+   "place": "Police",
+   "icon": "👮",
+   "placeIdx": 24,
+   "kind": "core",
+   "idx": 4,
+   "topic": "picking up documents"
+  },
+  {
+   "id": "P-police-n1",
+   "mode": "place",
+   "place": "Police",
+   "icon": "👮",
+   "placeIdx": 24,
+   "kind": "niche",
+   "idx": 0,
+   "topic": "noise complaint against you"
+  },
+  {
+   "id": "P-police-n2",
+   "mode": "place",
+   "place": "Police",
+   "icon": "👮",
+   "placeIdx": 24,
+   "kind": "niche",
+   "idx": 1,
+   "topic": "witness statement"
+  },
+  {
+   "id": "P-police-n3",
+   "mode": "place",
+   "place": "Police",
+   "icon": "👮",
+   "placeIdx": 24,
+   "kind": "niche",
+   "idx": 2,
+   "topic": "found phone handed in"
+  },
+  {
+   "id": "P-police-w1",
+   "mode": "place",
+   "place": "Police",
+   "icon": "👮",
+   "placeIdx": 24,
+   "kind": "wild",
+   "idx": 0,
+   "topic": "bike accident, other driver flees"
+  },
+  {
+   "id": "P-police-w2",
+   "mode": "place",
+   "place": "Police",
+   "icon": "👮",
+   "placeIdx": 24,
+   "kind": "wild",
+   "idx": 1,
+   "topic": "identity check without papers"
+  },
+  {
+   "id": "P-volkshochschule-c1",
+   "mode": "place",
+   "place": "Volkshochschule",
+   "icon": "🗣️",
+   "placeIdx": 25,
+   "kind": "core",
+   "idx": 0,
+   "topic": "German course registration"
+  },
+  {
+   "id": "P-volkshochschule-c2",
+   "mode": "place",
+   "place": "Volkshochschule",
+   "icon": "🗣️",
+   "placeIdx": 25,
+   "kind": "core",
+   "idx": 1,
+   "topic": "placement test"
+  },
+  {
+   "id": "P-volkshochschule-c3",
+   "mode": "place",
+   "place": "Volkshochschule",
+   "icon": "🗣️",
+   "placeIdx": 25,
+   "kind": "core",
+   "idx": 2,
+   "topic": "changing course level"
+  },
+  {
+   "id": "P-volkshochschule-c4",
+   "mode": "place",
+   "place": "Volkshochschule",
+   "icon": "🗣️",
+   "placeIdx": 25,
+   "kind": "core",
+   "idx": 3,
+   "topic": "exam registration"
+  },
+  {
+   "id": "P-volkshochschule-c5",
+   "mode": "place",
+   "place": "Volkshochschule",
+   "icon": "🗣️",
+   "placeIdx": 25,
+   "kind": "core",
+   "idx": 4,
+   "topic": "course certificate"
+  },
+  {
+   "id": "P-volkshochschule-n1",
+   "mode": "place",
+   "place": "Volkshochschule",
+   "icon": "🗣️",
+   "placeIdx": 25,
+   "kind": "niche",
+   "idx": 0,
+   "topic": "conversation course"
+  },
+  {
+   "id": "P-volkshochschule-n2",
+   "mode": "place",
+   "place": "Volkshochschule",
+   "icon": "🗣️",
+   "placeIdx": 25,
+   "kind": "niche",
+   "idx": 1,
+   "topic": "exam anxiety advice"
+  },
+  {
+   "id": "P-volkshochschule-n3",
+   "mode": "place",
+   "place": "Volkshochschule",
+   "icon": "🗣️",
+   "placeIdx": 25,
+   "kind": "niche",
+   "idx": 2,
+   "topic": "switching teacher"
+  },
+  {
+   "id": "P-volkshochschule-w1",
+   "mode": "place",
+   "place": "Volkshochschule",
+   "icon": "🗣️",
+   "placeIdx": 25,
+   "kind": "wild",
+   "idx": 0,
+   "topic": "placed in wrong level"
+  },
+  {
+   "id": "P-volkshochschule-w2",
+   "mode": "place",
+   "place": "Volkshochschule",
+   "icon": "🗣️",
+   "placeIdx": 25,
+   "kind": "wild",
+   "idx": 1,
+   "topic": "exam day, ID forgotten"
+  },
+  {
+   "id": "P-cinema-theatre-c1",
+   "mode": "place",
+   "place": "Cinema / Theatre",
+   "icon": "🎬",
+   "placeIdx": 26,
+   "kind": "core",
+   "idx": 0,
+   "topic": "student tickets"
+  },
+  {
+   "id": "P-cinema-theatre-c2",
+   "mode": "place",
+   "place": "Cinema / Theatre",
+   "icon": "🎬",
+   "placeIdx": 26,
+   "kind": "core",
+   "idx": 1,
+   "topic": "choosing seats"
+  },
+  {
+   "id": "P-cinema-theatre-c3",
+   "mode": "place",
+   "place": "Cinema / Theatre",
+   "icon": "🎬",
+   "placeIdx": 26,
+   "kind": "core",
+   "idx": 2,
+   "topic": "film recommendation"
+  },
+  {
+   "id": "P-cinema-theatre-c4",
+   "mode": "place",
+   "place": "Cinema / Theatre",
+   "icon": "🎬",
+   "placeIdx": 26,
+   "kind": "core",
+   "idx": 3,
+   "topic": "sold out — alternative"
+  },
+  {
+   "id": "P-cinema-theatre-c5",
+   "mode": "place",
+   "place": "Cinema / Theatre",
+   "icon": "🎬",
+   "placeIdx": 26,
+   "kind": "core",
+   "idx": 4,
+   "topic": "group booking"
+  },
+  {
+   "id": "P-cinema-theatre-n1",
+   "mode": "place",
+   "place": "Cinema / Theatre",
+   "icon": "🎬",
+   "placeIdx": 26,
+   "kind": "niche",
+   "idx": 0,
+   "topic": "original version (OmU) films"
+  },
+  {
+   "id": "P-cinema-theatre-n2",
+   "mode": "place",
+   "place": "Cinema / Theatre",
+   "icon": "🎬",
+   "placeIdx": 26,
+   "kind": "niche",
+   "idx": 1,
+   "topic": "theatre etiquette & dress"
+  },
+  {
+   "id": "P-cinema-theatre-n3",
+   "mode": "place",
+   "place": "Cinema / Theatre",
+   "icon": "🎬",
+   "placeIdx": 26,
+   "kind": "niche",
+   "idx": 2,
+   "topic": "season subscription"
+  },
+  {
+   "id": "P-cinema-theatre-w1",
+   "mode": "place",
+   "place": "Cinema / Theatre",
+   "icon": "🎬",
+   "placeIdx": 26,
+   "kind": "wild",
+   "idx": 0,
+   "topic": "sold out premiere, waitlist"
+  },
+  {
+   "id": "P-cinema-theatre-w2",
+   "mode": "place",
+   "place": "Cinema / Theatre",
+   "icon": "🎬",
+   "placeIdx": 26,
+   "kind": "wild",
+   "idx": 1,
+   "topic": "phone ringing during play, apologising"
+  },
+  {
+   "id": "P-airport-c1",
+   "mode": "place",
+   "place": "Airport",
+   "icon": "✈️",
+   "placeIdx": 27,
+   "kind": "core",
+   "idx": 0,
+   "topic": "check-in & baggage"
+  },
+  {
+   "id": "P-airport-c2",
+   "mode": "place",
+   "place": "Airport",
+   "icon": "✈️",
+   "placeIdx": 27,
+   "kind": "core",
+   "idx": 1,
+   "topic": "security questions"
+  },
+  {
+   "id": "P-airport-c3",
+   "mode": "place",
+   "place": "Airport",
+   "icon": "✈️",
+   "placeIdx": 27,
+   "kind": "core",
+   "idx": 2,
+   "topic": "gate change"
+  },
+  {
+   "id": "P-airport-c4",
+   "mode": "place",
+   "place": "Airport",
+   "icon": "✈️",
+   "placeIdx": 27,
+   "kind": "core",
+   "idx": 3,
+   "topic": "lost luggage report"
+  },
+  {
+   "id": "P-airport-c5",
+   "mode": "place",
+   "place": "Airport",
+   "icon": "✈️",
+   "placeIdx": 27,
+   "kind": "core",
+   "idx": 4,
+   "topic": "flight to India"
+  },
+  {
+   "id": "P-airport-n1",
+   "mode": "place",
+   "place": "Airport",
+   "icon": "✈️",
+   "placeIdx": 27,
+   "kind": "niche",
+   "idx": 0,
+   "topic": "excess baggage negotiation"
+  },
+  {
+   "id": "P-airport-n2",
+   "mode": "place",
+   "place": "Airport",
+   "icon": "✈️",
+   "placeIdx": 27,
+   "kind": "niche",
+   "idx": 1,
+   "topic": "visa/residence check at border"
+  },
+  {
+   "id": "P-airport-n3",
+   "mode": "place",
+   "place": "Airport",
+   "icon": "✈️",
+   "placeIdx": 27,
+   "kind": "niche",
+   "idx": 2,
+   "topic": "missed connection rebooking"
+  },
+  {
+   "id": "P-airport-w1",
+   "mode": "place",
+   "place": "Airport",
+   "icon": "✈️",
+   "placeIdx": 27,
+   "kind": "wild",
+   "idx": 0,
+   "topic": "passport lost before flight"
+  },
+  {
+   "id": "P-airport-w2",
+   "mode": "place",
+   "place": "Airport",
+   "icon": "✈️",
+   "placeIdx": 27,
+   "kind": "wild",
+   "idx": 1,
+   "topic": "customs opens suitcase of spices"
+  },
+  {
+   "id": "P-electronics-repair-c1",
+   "mode": "place",
+   "place": "Electronics Repair",
+   "icon": "🔌",
+   "placeIdx": 28,
+   "kind": "core",
+   "idx": 0,
+   "topic": "cracked phone screen"
+  },
+  {
+   "id": "P-electronics-repair-c2",
+   "mode": "place",
+   "place": "Electronics Repair",
+   "icon": "🔌",
+   "placeIdx": 28,
+   "kind": "core",
+   "idx": 1,
+   "topic": "laptop won't start"
+  },
+  {
+   "id": "P-electronics-repair-c3",
+   "mode": "place",
+   "place": "Electronics Repair",
+   "icon": "🔌",
+   "placeIdx": 28,
+   "kind": "core",
+   "idx": 2,
+   "topic": "battery replacement"
+  },
+  {
+   "id": "P-electronics-repair-c4",
+   "mode": "place",
+   "place": "Electronics Repair",
+   "icon": "🔌",
+   "placeIdx": 28,
+   "kind": "core",
+   "idx": 3,
+   "topic": "repair estimate & time"
+  },
+  {
+   "id": "P-electronics-repair-c5",
+   "mode": "place",
+   "place": "Electronics Repair",
+   "icon": "🔌",
+   "placeIdx": 28,
+   "kind": "core",
+   "idx": 4,
+   "topic": "warranty claim"
+  },
+  {
+   "id": "P-electronics-repair-n1",
+   "mode": "place",
+   "place": "Electronics Repair",
+   "icon": "🔌",
+   "placeIdx": 28,
+   "kind": "niche",
+   "idx": 0,
+   "topic": "water damage rescue"
+  },
+  {
+   "id": "P-electronics-repair-n2",
+   "mode": "place",
+   "place": "Electronics Repair",
+   "icon": "🔌",
+   "placeIdx": 28,
+   "kind": "niche",
+   "idx": 1,
+   "topic": "data recovery question"
+  },
+  {
+   "id": "P-electronics-repair-n3",
+   "mode": "place",
+   "place": "Electronics Repair",
+   "icon": "🔌",
+   "placeIdx": 28,
+   "kind": "niche",
+   "idx": 2,
+   "topic": "spare part ordering"
+  },
+  {
+   "id": "P-electronics-repair-w1",
+   "mode": "place",
+   "place": "Electronics Repair",
+   "icon": "🔌",
+   "placeIdx": 28,
+   "kind": "wild",
+   "idx": 0,
+   "topic": "phone dropped in the Havel"
+  },
+  {
+   "id": "P-electronics-repair-w2",
+   "mode": "place",
+   "place": "Electronics Repair",
+   "icon": "🔌",
+   "placeIdx": 28,
+   "kind": "wild",
+   "idx": 1,
+   "topic": "repair costs more than the device"
+  },
+  {
+   "id": "P-garage-car-workshop-c1",
+   "mode": "place",
+   "place": "Garage (Car Workshop)",
+   "icon": "🚗",
+   "placeIdx": 29,
+   "kind": "core",
+   "idx": 0,
+   "topic": "booking a service"
+  },
+  {
+   "id": "P-garage-car-workshop-c2",
+   "mode": "place",
+   "place": "Garage (Car Workshop)",
+   "icon": "🚗",
+   "placeIdx": 29,
+   "kind": "core",
+   "idx": 1,
+   "topic": "strange noise diagnosis"
+  },
+  {
+   "id": "P-garage-car-workshop-c3",
+   "mode": "place",
+   "place": "Garage (Car Workshop)",
+   "icon": "🚗",
+   "placeIdx": 29,
+   "kind": "core",
+   "idx": 2,
+   "topic": "tyre change (winter/summer)"
+  },
+  {
+   "id": "P-garage-car-workshop-c4",
+   "mode": "place",
+   "place": "Garage (Car Workshop)",
+   "icon": "🚗",
+   "placeIdx": 29,
+   "kind": "core",
+   "idx": 3,
+   "topic": "TÜV inspection"
+  },
+  {
+   "id": "P-garage-car-workshop-c5",
+   "mode": "place",
+   "place": "Garage (Car Workshop)",
+   "icon": "🚗",
+   "placeIdx": 29,
+   "kind": "core",
+   "idx": 4,
+   "topic": "price estimate"
+  },
+  {
+   "id": "P-garage-car-workshop-n1",
+   "mode": "place",
+   "place": "Garage (Car Workshop)",
+   "icon": "🚗",
+   "placeIdx": 29,
+   "kind": "niche",
+   "idx": 0,
+   "topic": "warning light explanation"
+  },
+  {
+   "id": "P-garage-car-workshop-n2",
+   "mode": "place",
+   "place": "Garage (Car Workshop)",
+   "icon": "🚗",
+   "placeIdx": 29,
+   "kind": "niche",
+   "idx": 1,
+   "topic": "rental car during repair"
+  },
+  {
+   "id": "P-garage-car-workshop-n3",
+   "mode": "place",
+   "place": "Garage (Car Workshop)",
+   "icon": "🚗",
+   "placeIdx": 29,
+   "kind": "niche",
+   "idx": 2,
+   "topic": "selling the car"
+  },
+  {
+   "id": "P-garage-car-workshop-w1",
+   "mode": "place",
+   "place": "Garage (Car Workshop)",
+   "icon": "🚗",
+   "placeIdx": 29,
+   "kind": "wild",
+   "idx": 0,
+   "topic": "car won't start before a trip"
+  },
+  {
+   "id": "P-garage-car-workshop-w2",
+   "mode": "place",
+   "place": "Garage (Car Workshop)",
+   "icon": "🚗",
+   "placeIdx": 29,
+   "kind": "wild",
+   "idx": 1,
+   "topic": "accident damage & insurance"
+  },
+  {
+   "id": "P-dentist-c1",
+   "mode": "place",
+   "place": "Dentist",
+   "icon": "🦷",
+   "placeIdx": 30,
+   "kind": "core",
+   "idx": 0,
+   "topic": "check-up appointment"
+  },
+  {
+   "id": "P-dentist-c2",
+   "mode": "place",
+   "place": "Dentist",
+   "icon": "🦷",
+   "placeIdx": 30,
+   "kind": "core",
+   "idx": 1,
+   "topic": "tooth pain description"
+  },
+  {
+   "id": "P-dentist-c3",
+   "mode": "place",
+   "place": "Dentist",
+   "icon": "🦷",
+   "placeIdx": 30,
+   "kind": "core",
+   "idx": 2,
+   "topic": "filling options & cost"
+  },
+  {
+   "id": "P-dentist-c4",
+   "mode": "place",
+   "place": "Dentist",
+   "icon": "🦷",
+   "placeIdx": 30,
+   "kind": "core",
+   "idx": 3,
+   "topic": "cleaning (Prophylaxe)"
+  },
+  {
+   "id": "P-dentist-c5",
+   "mode": "place",
+   "place": "Dentist",
+   "icon": "🦷",
+   "placeIdx": 30,
+   "kind": "core",
+   "idx": 4,
+   "topic": "insurance coverage"
+  },
+  {
+   "id": "P-dentist-n1",
+   "mode": "place",
+   "place": "Dentist",
+   "icon": "🦷",
+   "placeIdx": 30,
+   "kind": "niche",
+   "idx": 0,
+   "topic": "wisdom tooth removal"
+  },
+  {
+   "id": "P-dentist-n2",
+   "mode": "place",
+   "place": "Dentist",
+   "icon": "🦷",
+   "placeIdx": 30,
+   "kind": "niche",
+   "idx": 1,
+   "topic": "mouth guard for grinding"
+  },
+  {
+   "id": "P-dentist-n3",
+   "mode": "place",
+   "place": "Dentist",
+   "icon": "🦷",
+   "placeIdx": 30,
+   "kind": "niche",
+   "idx": 2,
+   "topic": "second opinion"
+  },
+  {
+   "id": "P-dentist-w1",
+   "mode": "place",
+   "place": "Dentist",
+   "icon": "🦷",
+   "placeIdx": 30,
+   "kind": "wild",
+   "idx": 0,
+   "topic": "broken tooth on Sunday"
+  },
+  {
+   "id": "P-dentist-w2",
+   "mode": "place",
+   "place": "Dentist",
+   "icon": "🦷",
+   "placeIdx": 30,
+   "kind": "wild",
+   "idx": 1,
+   "topic": "swelling at midnight, emergency service"
+  },
+  {
+   "id": "P-optician-c1",
+   "mode": "place",
+   "place": "Optician",
+   "icon": "👓",
+   "placeIdx": 31,
+   "kind": "core",
+   "idx": 0,
+   "topic": "eye test"
+  },
+  {
+   "id": "P-optician-c2",
+   "mode": "place",
+   "place": "Optician",
+   "icon": "👓",
+   "placeIdx": 31,
+   "kind": "core",
+   "idx": 1,
+   "topic": "choosing frames"
+  },
+  {
+   "id": "P-optician-c3",
+   "mode": "place",
+   "place": "Optician",
+   "icon": "👓",
+   "placeIdx": 31,
+   "kind": "core",
+   "idx": 2,
+   "topic": "lens options & price"
+  },
+  {
+   "id": "P-optician-c4",
+   "mode": "place",
+   "place": "Optician",
+   "icon": "👓",
+   "placeIdx": 31,
+   "kind": "core",
+   "idx": 3,
+   "topic": "contact lenses"
+  },
+  {
+   "id": "P-optician-c5",
+   "mode": "place",
+   "place": "Optician",
+   "icon": "👓",
+   "placeIdx": 31,
+   "kind": "core",
+   "idx": 4,
+   "topic": "repair of glasses"
+  },
+  {
+   "id": "P-optician-n1",
+   "mode": "place",
+   "place": "Optician",
+   "icon": "👓",
+   "placeIdx": 31,
+   "kind": "niche",
+   "idx": 0,
+   "topic": "prescription from India"
+  },
+  {
+   "id": "P-optician-n2",
+   "mode": "place",
+   "place": "Optician",
+   "icon": "👓",
+   "placeIdx": 31,
+   "kind": "niche",
+   "idx": 1,
+   "topic": "sunglasses with strength"
+  },
+  {
+   "id": "P-optician-n3",
+   "mode": "place",
+   "place": "Optician",
+   "icon": "👓",
+   "placeIdx": 31,
+   "kind": "niche",
+   "idx": 2,
+   "topic": "student discount"
+  },
+  {
+   "id": "P-optician-w1",
+   "mode": "place",
+   "place": "Optician",
+   "icon": "👓",
+   "placeIdx": 31,
+   "kind": "wild",
+   "idx": 0,
+   "topic": "glasses broken before an exam"
+  },
+  {
+   "id": "P-optician-w2",
+   "mode": "place",
+   "place": "Optician",
+   "icon": "👓",
+   "placeIdx": 31,
+   "kind": "wild",
+   "idx": 1,
+   "topic": "lost glasses on a train"
+  },
+  {
+   "id": "P-locksmith-schluesseldienst-c1",
+   "mode": "place",
+   "place": "Locksmith (Schlüsseldienst)",
+   "icon": "🔑",
+   "placeIdx": 32,
+   "kind": "core",
+   "idx": 0,
+   "topic": "locked out, calling for help"
+  },
+  {
+   "id": "P-locksmith-schluesseldienst-c2",
+   "mode": "place",
+   "place": "Locksmith (Schlüsseldienst)",
+   "icon": "🔑",
+   "placeIdx": 32,
+   "kind": "core",
+   "idx": 1,
+   "topic": "price before opening"
+  },
+  {
+   "id": "P-locksmith-schluesseldienst-c3",
+   "mode": "place",
+   "place": "Locksmith (Schlüsseldienst)",
+   "icon": "🔑",
+   "placeIdx": 32,
+   "kind": "core",
+   "idx": 2,
+   "topic": "spare key copy"
+  },
+  {
+   "id": "P-locksmith-schluesseldienst-c4",
+   "mode": "place",
+   "place": "Locksmith (Schlüsseldienst)",
+   "icon": "🔑",
+   "placeIdx": 32,
+   "kind": "core",
+   "idx": 3,
+   "topic": "new lock cylinder"
+  },
+  {
+   "id": "P-locksmith-schluesseldienst-c5",
+   "mode": "place",
+   "place": "Locksmith (Schlüsseldienst)",
+   "icon": "🔑",
+   "placeIdx": 32,
+   "kind": "core",
+   "idx": 4,
+   "topic": "landlord permission"
+  },
+  {
+   "id": "P-locksmith-schluesseldienst-n1",
+   "mode": "place",
+   "place": "Locksmith (Schlüsseldienst)",
+   "icon": "🔑",
+   "placeIdx": 32,
+   "kind": "niche",
+   "idx": 0,
+   "topic": "key broken in the lock"
+  },
+  {
+   "id": "P-locksmith-schluesseldienst-n2",
+   "mode": "place",
+   "place": "Locksmith (Schlüsseldienst)",
+   "icon": "🔑",
+   "placeIdx": 32,
+   "kind": "niche",
+   "idx": 1,
+   "topic": "mailbox key lost"
+  },
+  {
+   "id": "P-locksmith-schluesseldienst-n3",
+   "mode": "place",
+   "place": "Locksmith (Schlüsseldienst)",
+   "icon": "🔑",
+   "placeIdx": 32,
+   "kind": "niche",
+   "idx": 2,
+   "topic": "smart lock question"
+  },
+  {
+   "id": "P-locksmith-schluesseldienst-w1",
+   "mode": "place",
+   "place": "Locksmith (Schlüsseldienst)",
+   "icon": "🔑",
+   "placeIdx": 32,
+   "kind": "wild",
+   "idx": 0,
+   "topic": "locked out at 2 a.m. in winter"
+  },
+  {
+   "id": "P-locksmith-schluesseldienst-w2",
+   "mode": "place",
+   "place": "Locksmith (Schlüsseldienst)",
+   "icon": "🔑",
+   "placeIdx": 32,
+   "kind": "wild",
+   "idx": 1,
+   "topic": "cat locked inside, stove on"
+  },
+  {
+   "id": "P-handwerker-plumber-electrician-c1",
+   "mode": "place",
+   "place": "Handwerker (Plumber / Electrician)",
+   "icon": "🛠️",
+   "placeIdx": 33,
+   "kind": "core",
+   "idx": 0,
+   "topic": "leaking tap appointment"
+  },
+  {
+   "id": "P-handwerker-plumber-electrician-c2",
+   "mode": "place",
+   "place": "Handwerker (Plumber / Electrician)",
+   "icon": "🛠️",
+   "placeIdx": 33,
+   "kind": "core",
+   "idx": 1,
+   "topic": "no hot water"
+  },
+  {
+   "id": "P-handwerker-plumber-electrician-c3",
+   "mode": "place",
+   "place": "Handwerker (Plumber / Electrician)",
+   "icon": "🛠️",
+   "placeIdx": 33,
+   "kind": "core",
+   "idx": 2,
+   "topic": "power socket repair"
+  },
+  {
+   "id": "P-handwerker-plumber-electrician-c4",
+   "mode": "place",
+   "place": "Handwerker (Plumber / Electrician)",
+   "icon": "🛠️",
+   "placeIdx": 33,
+   "kind": "core",
+   "idx": 3,
+   "topic": "cost estimate"
+  },
+  {
+   "id": "P-handwerker-plumber-electrician-c5",
+   "mode": "place",
+   "place": "Handwerker (Plumber / Electrician)",
+   "icon": "🛠️",
+   "placeIdx": 33,
+   "kind": "core",
+   "idx": 4,
+   "topic": "warranty on work"
+  },
+  {
+   "id": "P-handwerker-plumber-electrician-n1",
+   "mode": "place",
+   "place": "Handwerker (Plumber / Electrician)",
+   "icon": "🛠️",
+   "placeIdx": 33,
+   "kind": "niche",
+   "idx": 0,
+   "topic": "mould in bathroom"
+  },
+  {
+   "id": "P-handwerker-plumber-electrician-n2",
+   "mode": "place",
+   "place": "Handwerker (Plumber / Electrician)",
+   "icon": "🛠️",
+   "placeIdx": 33,
+   "kind": "niche",
+   "idx": 1,
+   "topic": "radiator bleeding (entlüften)"
+  },
+  {
+   "id": "P-handwerker-plumber-electrician-n3",
+   "mode": "place",
+   "place": "Handwerker (Plumber / Electrician)",
+   "icon": "🛠️",
+   "placeIdx": 33,
+   "kind": "niche",
+   "idx": 2,
+   "topic": "Schornsteinfeger visit"
+  },
+  {
+   "id": "P-handwerker-plumber-electrician-w1",
+   "mode": "place",
+   "place": "Handwerker (Plumber / Electrician)",
+   "icon": "🛠️",
+   "placeIdx": 33,
+   "kind": "wild",
+   "idx": 0,
+   "topic": "burst pipe flooding neighbour"
+  },
+  {
+   "id": "P-handwerker-plumber-electrician-w2",
+   "mode": "place",
+   "place": "Handwerker (Plumber / Electrician)",
+   "icon": "🛠️",
+   "placeIdx": 33,
+   "kind": "wild",
+   "idx": 1,
+   "topic": "total power outage at night"
+  },
+  {
+   "id": "P-furniture-store-c1",
+   "mode": "place",
+   "place": "Furniture Store",
+   "icon": "🛋️",
+   "placeIdx": 34,
+   "kind": "core",
+   "idx": 0,
+   "topic": "desk & chair for studying"
+  },
+  {
+   "id": "P-furniture-store-c2",
+   "mode": "place",
+   "place": "Furniture Store",
+   "icon": "🛋️",
+   "placeIdx": 34,
+   "kind": "core",
+   "idx": 1,
+   "topic": "delivery & assembly"
+  },
+  {
+   "id": "P-furniture-store-c3",
+   "mode": "place",
+   "place": "Furniture Store",
+   "icon": "🛋️",
+   "placeIdx": 34,
+   "kind": "core",
+   "idx": 2,
+   "topic": "mattress advice"
+  },
+  {
+   "id": "P-furniture-store-c4",
+   "mode": "place",
+   "place": "Furniture Store",
+   "icon": "🛋️",
+   "placeIdx": 34,
+   "kind": "core",
+   "idx": 3,
+   "topic": "return/exchange"
+  },
+  {
+   "id": "P-furniture-store-c5",
+   "mode": "place",
+   "place": "Furniture Store",
+   "icon": "🛋️",
+   "placeIdx": 34,
+   "kind": "core",
+   "idx": 4,
+   "topic": "student discount"
+  },
+  {
+   "id": "P-furniture-store-n1",
+   "mode": "place",
+   "place": "Furniture Store",
+   "icon": "🛋️",
+   "placeIdx": 34,
+   "kind": "niche",
+   "idx": 0,
+   "topic": "second-hand section"
+  },
+  {
+   "id": "P-furniture-store-n2",
+   "mode": "place",
+   "place": "Furniture Store",
+   "icon": "🛋️",
+   "placeIdx": 34,
+   "kind": "niche",
+   "idx": 1,
+   "topic": "measuring a small room"
+  },
+  {
+   "id": "P-furniture-store-n3",
+   "mode": "place",
+   "place": "Furniture Store",
+   "icon": "🛋️",
+   "placeIdx": 34,
+   "kind": "niche",
+   "idx": 2,
+   "topic": "payment in instalments"
+  },
+  {
+   "id": "P-furniture-store-w1",
+   "mode": "place",
+   "place": "Furniture Store",
+   "icon": "🛋️",
+   "placeIdx": 34,
+   "kind": "wild",
+   "idx": 0,
+   "topic": "wardrobe doesn't fit through door"
+  },
+  {
+   "id": "P-furniture-store-w2",
+   "mode": "place",
+   "place": "Furniture Store",
+   "icon": "🛋️",
+   "placeIdx": 34,
+   "kind": "wild",
+   "idx": 1,
+   "topic": "delivery to wrong address"
+  },
+  {
+   "id": "P-second-hand-shop-c1",
+   "mode": "place",
+   "place": "Second-Hand Shop",
+   "icon": "♻️",
+   "placeIdx": 35,
+   "kind": "core",
+   "idx": 0,
+   "topic": "winter jacket hunt"
+  },
+  {
+   "id": "P-second-hand-shop-c2",
+   "mode": "place",
+   "place": "Second-Hand Shop",
+   "icon": "♻️",
+   "placeIdx": 35,
+   "kind": "core",
+   "idx": 1,
+   "topic": "bike accessories"
+  },
+  {
+   "id": "P-second-hand-shop-c3",
+   "mode": "place",
+   "place": "Second-Hand Shop",
+   "icon": "♻️",
+   "placeIdx": 35,
+   "kind": "core",
+   "idx": 2,
+   "topic": "kitchen items"
+  },
+  {
+   "id": "P-second-hand-shop-c4",
+   "mode": "place",
+   "place": "Second-Hand Shop",
+   "icon": "♻️",
+   "placeIdx": 35,
+   "kind": "core",
+   "idx": 3,
+   "topic": "donating clothes"
+  },
+  {
+   "id": "P-second-hand-shop-c5",
+   "mode": "place",
+   "place": "Second-Hand Shop",
+   "icon": "♻️",
+   "placeIdx": 35,
+   "kind": "core",
+   "idx": 4,
+   "topic": "price negotiation"
+  },
+  {
+   "id": "P-second-hand-shop-n1",
+   "mode": "place",
+   "place": "Second-Hand Shop",
+   "icon": "♻️",
+   "placeIdx": 35,
+   "kind": "niche",
+   "idx": 0,
+   "topic": "vintage camera"
+  },
+  {
+   "id": "P-second-hand-shop-n2",
+   "mode": "place",
+   "place": "Second-Hand Shop",
+   "icon": "♻️",
+   "placeIdx": 35,
+   "kind": "niche",
+   "idx": 1,
+   "topic": "furniture pickup"
+  },
+  {
+   "id": "P-second-hand-shop-n3",
+   "mode": "place",
+   "place": "Second-Hand Shop",
+   "icon": "♻️",
+   "placeIdx": 35,
+   "kind": "niche",
+   "idx": 2,
+   "topic": "selling your things"
+  },
+  {
+   "id": "P-second-hand-shop-w1",
+   "mode": "place",
+   "place": "Second-Hand Shop",
+   "icon": "♻️",
+   "placeIdx": 35,
+   "kind": "wild",
+   "idx": 0,
+   "topic": "found a wallet in a coat pocket"
+  },
+  {
+   "id": "P-second-hand-shop-w2",
+   "mode": "place",
+   "place": "Second-Hand Shop",
+   "icon": "♻️",
+   "placeIdx": 35,
+   "kind": "wild",
+   "idx": 1,
+   "topic": "allergic to dust, sneezing fit"
+  },
+  {
+   "id": "P-customs-zoll-c1",
+   "mode": "place",
+   "place": "Customs (Zoll)",
+   "icon": "🛃",
+   "placeIdx": 36,
+   "kind": "core",
+   "idx": 0,
+   "topic": "parcel from India held"
+  },
+  {
+   "id": "P-customs-zoll-c2",
+   "mode": "place",
+   "place": "Customs (Zoll)",
+   "icon": "🛃",
+   "placeIdx": 36,
+   "kind": "core",
+   "idx": 1,
+   "topic": "customs declaration"
+  },
+  {
+   "id": "P-customs-zoll-c3",
+   "mode": "place",
+   "place": "Customs (Zoll)",
+   "icon": "🛃",
+   "placeIdx": 36,
+   "kind": "core",
+   "idx": 2,
+   "topic": "paying duty"
+  },
+  {
+   "id": "P-customs-zoll-c4",
+   "mode": "place",
+   "place": "Customs (Zoll)",
+   "icon": "🛃",
+   "placeIdx": 36,
+   "kind": "core",
+   "idx": 3,
+   "topic": "documents needed"
+  },
+  {
+   "id": "P-customs-zoll-c5",
+   "mode": "place",
+   "place": "Customs (Zoll)",
+   "icon": "🛃",
+   "placeIdx": 36,
+   "kind": "core",
+   "idx": 4,
+   "topic": "picking up at Zollamt"
+  },
+  {
+   "id": "P-customs-zoll-n1",
+   "mode": "place",
+   "place": "Customs (Zoll)",
+   "icon": "🛃",
+   "placeIdx": 36,
+   "kind": "niche",
+   "idx": 0,
+   "topic": "spices & food rules"
+  },
+  {
+   "id": "P-customs-zoll-n2",
+   "mode": "place",
+   "place": "Customs (Zoll)",
+   "icon": "🛃",
+   "placeIdx": 36,
+   "kind": "niche",
+   "idx": 1,
+   "topic": "gift vs commercial"
+  },
+  {
+   "id": "P-customs-zoll-n3",
+   "mode": "place",
+   "place": "Customs (Zoll)",
+   "icon": "🛃",
+   "placeIdx": 36,
+   "kind": "niche",
+   "idx": 2,
+   "topic": "importing electronics"
+  },
+  {
+   "id": "P-customs-zoll-w1",
+   "mode": "place",
+   "place": "Customs (Zoll)",
+   "icon": "🛃",
+   "placeIdx": 36,
+   "kind": "wild",
+   "idx": 0,
+   "topic": "parcel of homemade sweets seized"
+  },
+  {
+   "id": "P-customs-zoll-w2",
+   "mode": "place",
+   "place": "Customs (Zoll)",
+   "icon": "🛃",
+   "placeIdx": 36,
+   "kind": "wild",
+   "idx": 1,
+   "topic": "wrong value declared by sender"
+  },
+  {
+   "id": "P-tax-office-finanzamt-c1",
+   "mode": "place",
+   "place": "Tax Office (Finanzamt)",
+   "icon": "🧾",
+   "placeIdx": 37,
+   "kind": "core",
+   "idx": 0,
+   "topic": "tax ID (Steuer-ID) question"
+  },
+  {
+   "id": "P-tax-office-finanzamt-c2",
+   "mode": "place",
+   "place": "Tax Office (Finanzamt)",
+   "icon": "🧾",
+   "placeIdx": 37,
+   "kind": "core",
+   "idx": 1,
+   "topic": "student job & taxes"
+  },
+  {
+   "id": "P-tax-office-finanzamt-c3",
+   "mode": "place",
+   "place": "Tax Office (Finanzamt)",
+   "icon": "🧾",
+   "placeIdx": 37,
+   "kind": "core",
+   "idx": 2,
+   "topic": "tax return basics"
+  },
+  {
+   "id": "P-tax-office-finanzamt-c4",
+   "mode": "place",
+   "place": "Tax Office (Finanzamt)",
+   "icon": "🧾",
+   "placeIdx": 37,
+   "kind": "core",
+   "idx": 3,
+   "topic": "deadline extension"
+  },
+  {
+   "id": "P-tax-office-finanzamt-c5",
+   "mode": "place",
+   "place": "Tax Office (Finanzamt)",
+   "icon": "🧾",
+   "placeIdx": 37,
+   "kind": "core",
+   "idx": 4,
+   "topic": "correcting a letter"
+  },
+  {
+   "id": "P-tax-office-finanzamt-n1",
+   "mode": "place",
+   "place": "Tax Office (Finanzamt)",
+   "icon": "🧾",
+   "placeIdx": 37,
+   "kind": "niche",
+   "idx": 0,
+   "topic": "working student limits"
+  },
+  {
+   "id": "P-tax-office-finanzamt-n2",
+   "mode": "place",
+   "place": "Tax Office (Finanzamt)",
+   "icon": "🧾",
+   "placeIdx": 37,
+   "kind": "niche",
+   "idx": 1,
+   "topic": "refund status"
+  },
+  {
+   "id": "P-tax-office-finanzamt-n3",
+   "mode": "place",
+   "place": "Tax Office (Finanzamt)",
+   "icon": "🧾",
+   "placeIdx": 37,
+   "kind": "niche",
+   "idx": 2,
+   "topic": "church tax question"
+  },
+  {
+   "id": "P-tax-office-finanzamt-w1",
+   "mode": "place",
+   "place": "Tax Office (Finanzamt)",
+   "icon": "🧾",
+   "placeIdx": 37,
+   "kind": "wild",
+   "idx": 0,
+   "topic": "scary official letter you can't read"
+  },
+  {
+   "id": "P-tax-office-finanzamt-w2",
+   "mode": "place",
+   "place": "Tax Office (Finanzamt)",
+   "icon": "🧾",
+   "placeIdx": 37,
+   "kind": "wild",
+   "idx": 1,
+   "topic": "tax back-payment demand"
+  },
+  {
+   "id": "P-indian-embassy-consulate-c1",
+   "mode": "place",
+   "place": "Indian Embassy / Consulate",
+   "icon": "🇮🇳",
+   "placeIdx": 38,
+   "kind": "core",
+   "idx": 0,
+   "topic": "passport renewal"
+  },
+  {
+   "id": "P-indian-embassy-consulate-c2",
+   "mode": "place",
+   "place": "Indian Embassy / Consulate",
+   "icon": "🇮🇳",
+   "placeIdx": 38,
+   "kind": "core",
+   "idx": 1,
+   "topic": "OCI card question"
+  },
+  {
+   "id": "P-indian-embassy-consulate-c3",
+   "mode": "place",
+   "place": "Indian Embassy / Consulate",
+   "icon": "🇮🇳",
+   "placeIdx": 38,
+   "kind": "core",
+   "idx": 2,
+   "topic": "document attestation"
+  },
+  {
+   "id": "P-indian-embassy-consulate-c4",
+   "mode": "place",
+   "place": "Indian Embassy / Consulate",
+   "icon": "🇮🇳",
+   "placeIdx": 38,
+   "kind": "core",
+   "idx": 3,
+   "topic": "appointment booking"
+  },
+  {
+   "id": "P-indian-embassy-consulate-c5",
+   "mode": "place",
+   "place": "Indian Embassy / Consulate",
+   "icon": "🇮🇳",
+   "placeIdx": 38,
+   "kind": "core",
+   "idx": 4,
+   "topic": "emergency certificate"
+  },
+  {
+   "id": "P-indian-embassy-consulate-n1",
+   "mode": "place",
+   "place": "Indian Embassy / Consulate",
+   "icon": "🇮🇳",
+   "placeIdx": 38,
+   "kind": "niche",
+   "idx": 0,
+   "topic": "birth certificate copy"
+  },
+  {
+   "id": "P-indian-embassy-consulate-n2",
+   "mode": "place",
+   "place": "Indian Embassy / Consulate",
+   "icon": "🇮🇳",
+   "placeIdx": 38,
+   "kind": "niche",
+   "idx": 1,
+   "topic": "power of attorney"
+  },
+  {
+   "id": "P-indian-embassy-consulate-n3",
+   "mode": "place",
+   "place": "Indian Embassy / Consulate",
+   "icon": "🇮🇳",
+   "placeIdx": 38,
+   "kind": "niche",
+   "idx": 2,
+   "topic": "visa for a German friend"
+  },
+  {
+   "id": "P-indian-embassy-consulate-w1",
+   "mode": "place",
+   "place": "Indian Embassy / Consulate",
+   "icon": "🇮🇳",
+   "placeIdx": 38,
+   "kind": "wild",
+   "idx": 0,
+   "topic": "passport stolen before travel"
+  },
+  {
+   "id": "P-indian-embassy-consulate-w2",
+   "mode": "place",
+   "place": "Indian Embassy / Consulate",
+   "icon": "🇮🇳",
+   "placeIdx": 38,
+   "kind": "wild",
+   "idx": 1,
+   "topic": "documents lost in post"
+  },
+  {
+   "id": "P-driving-school-fahrschule-c1",
+   "mode": "place",
+   "place": "Driving School (Fahrschule)",
+   "icon": "🚘",
+   "placeIdx": 39,
+   "kind": "core",
+   "idx": 0,
+   "topic": "converting Indian licence"
+  },
+  {
+   "id": "P-driving-school-fahrschule-c2",
+   "mode": "place",
+   "place": "Driving School (Fahrschule)",
+   "icon": "🚘",
+   "placeIdx": 39,
+   "kind": "core",
+   "idx": 1,
+   "topic": "theory lessons"
+  },
+  {
+   "id": "P-driving-school-fahrschule-c3",
+   "mode": "place",
+   "place": "Driving School (Fahrschule)",
+   "icon": "🚘",
+   "placeIdx": 39,
+   "kind": "core",
+   "idx": 2,
+   "topic": "practical lesson booking"
+  },
+  {
+   "id": "P-driving-school-fahrschule-c4",
+   "mode": "place",
+   "place": "Driving School (Fahrschule)",
+   "icon": "🚘",
+   "placeIdx": 39,
+   "kind": "core",
+   "idx": 3,
+   "topic": "exam date"
+  },
+  {
+   "id": "P-driving-school-fahrschule-c5",
+   "mode": "place",
+   "place": "Driving School (Fahrschule)",
+   "icon": "🚘",
+   "placeIdx": 39,
+   "kind": "core",
+   "idx": 4,
+   "topic": "costs & packages"
+  },
+  {
+   "id": "P-driving-school-fahrschule-n1",
+   "mode": "place",
+   "place": "Driving School (Fahrschule)",
+   "icon": "🚘",
+   "placeIdx": 39,
+   "kind": "niche",
+   "idx": 0,
+   "topic": "first-aid course"
+  },
+  {
+   "id": "P-driving-school-fahrschule-n2",
+   "mode": "place",
+   "place": "Driving School (Fahrschule)",
+   "icon": "🚘",
+   "placeIdx": 39,
+   "kind": "niche",
+   "idx": 1,
+   "topic": "eye test certificate"
+  },
+  {
+   "id": "P-driving-school-fahrschule-n3",
+   "mode": "place",
+   "place": "Driving School (Fahrschule)",
+   "icon": "🚘",
+   "placeIdx": 39,
+   "kind": "niche",
+   "idx": 2,
+   "topic": "automatic vs manual"
+  },
+  {
+   "id": "P-driving-school-fahrschule-w1",
+   "mode": "place",
+   "place": "Driving School (Fahrschule)",
+   "icon": "🚘",
+   "placeIdx": 39,
+   "kind": "wild",
+   "idx": 0,
+   "topic": "failing theory exam"
+  },
+  {
+   "id": "P-driving-school-fahrschule-w2",
+   "mode": "place",
+   "place": "Driving School (Fahrschule)",
+   "icon": "🚘",
+   "placeIdx": 39,
+   "kind": "wild",
+   "idx": 1,
+   "topic": "instructor says you're not ready"
+  },
+  {
+   "id": "P-hotel-c1",
+   "mode": "place",
+   "place": "Hotel",
+   "icon": "🏨",
+   "placeIdx": 40,
+   "kind": "core",
+   "idx": 0,
+   "topic": "booking a room for parents"
+  },
+  {
+   "id": "P-hotel-c2",
+   "mode": "place",
+   "place": "Hotel",
+   "icon": "🏨",
+   "placeIdx": 40,
+   "kind": "core",
+   "idx": 1,
+   "topic": "check-in late at night"
+  },
+  {
+   "id": "P-hotel-c3",
+   "mode": "place",
+   "place": "Hotel",
+   "icon": "🏨",
+   "placeIdx": 40,
+   "kind": "core",
+   "idx": 2,
+   "topic": "breakfast & parking"
+  },
+  {
+   "id": "P-hotel-c4",
+   "mode": "place",
+   "place": "Hotel",
+   "icon": "🏨",
+   "placeIdx": 40,
+   "kind": "core",
+   "idx": 3,
+   "topic": "room problem (noise/heating)"
+  },
+  {
+   "id": "P-hotel-c5",
+   "mode": "place",
+   "place": "Hotel",
+   "icon": "🏨",
+   "placeIdx": 40,
+   "kind": "core",
+   "idx": 4,
+   "topic": "checkout & invoice"
+  },
+  {
+   "id": "P-hotel-n1",
+   "mode": "place",
+   "place": "Hotel",
+   "icon": "🏨",
+   "placeIdx": 40,
+   "kind": "niche",
+   "idx": 0,
+   "topic": "extending stay"
+  },
+  {
+   "id": "P-hotel-n2",
+   "mode": "place",
+   "place": "Hotel",
+   "icon": "🏨",
+   "placeIdx": 40,
+   "kind": "niche",
+   "idx": 1,
+   "topic": "lost item in room"
+  },
+  {
+   "id": "P-hotel-n3",
+   "mode": "place",
+   "place": "Hotel",
+   "icon": "🏨",
+   "placeIdx": 40,
+   "kind": "niche",
+   "idx": 2,
+   "topic": "group booking"
+  },
+  {
+   "id": "P-hotel-w1",
+   "mode": "place",
+   "place": "Hotel",
+   "icon": "🏨",
+   "placeIdx": 40,
+   "kind": "wild",
+   "idx": 0,
+   "topic": "overbooked, no room"
+  },
+  {
+   "id": "P-hotel-w2",
+   "mode": "place",
+   "place": "Hotel",
+   "icon": "🏨",
+   "placeIdx": 40,
+   "kind": "wild",
+   "idx": 1,
+   "topic": "fire alarm at 3 a.m."
+  },
+  {
+   "id": "P-museum-c1",
+   "mode": "place",
+   "place": "Museum",
+   "icon": "🏛️",
+   "placeIdx": 41,
+   "kind": "core",
+   "idx": 0,
+   "topic": "tickets & student discount"
+  },
+  {
+   "id": "P-museum-c2",
+   "mode": "place",
+   "place": "Museum",
+   "icon": "🏛️",
+   "placeIdx": 41,
+   "kind": "core",
+   "idx": 1,
+   "topic": "guided tour times"
+  },
+  {
+   "id": "P-museum-c3",
+   "mode": "place",
+   "place": "Museum",
+   "icon": "🏛️",
+   "placeIdx": 41,
+   "kind": "core",
+   "idx": 2,
+   "topic": "audio guide language"
+  },
+  {
+   "id": "P-museum-c4",
+   "mode": "place",
+   "place": "Museum",
+   "icon": "🏛️",
+   "placeIdx": 41,
+   "kind": "core",
+   "idx": 3,
+   "topic": "cloakroom & bags"
+  },
+  {
+   "id": "P-museum-c5",
+   "mode": "place",
+   "place": "Museum",
+   "icon": "🏛️",
+   "placeIdx": 41,
+   "kind": "core",
+   "idx": 4,
+   "topic": "special exhibition"
+  },
+  {
+   "id": "P-museum-n1",
+   "mode": "place",
+   "place": "Museum",
+   "icon": "🏛️",
+   "placeIdx": 41,
+   "kind": "niche",
+   "idx": 0,
+   "topic": "museum pass"
+  },
+  {
+   "id": "P-museum-n2",
+   "mode": "place",
+   "place": "Museum",
+   "icon": "🏛️",
+   "placeIdx": 41,
+   "kind": "niche",
+   "idx": 1,
+   "topic": "photography rules"
+  },
+  {
+   "id": "P-museum-n3",
+   "mode": "place",
+   "place": "Museum",
+   "icon": "🏛️",
+   "placeIdx": 41,
+   "kind": "niche",
+   "idx": 2,
+   "topic": "workshop for students"
+  },
+  {
+   "id": "P-museum-w1",
+   "mode": "place",
+   "place": "Museum",
+   "icon": "🏛️",
+   "placeIdx": 41,
+   "kind": "wild",
+   "idx": 0,
+   "topic": "lost your group inside"
+  },
+  {
+   "id": "P-museum-w2",
+   "mode": "place",
+   "place": "Museum",
+   "icon": "🏛️",
+   "placeIdx": 41,
+   "kind": "wild",
+   "idx": 1,
+   "topic": "alarm goes off, you touched something"
+  },
+  {
+   "id": "P-swimming-pool-c1",
+   "mode": "place",
+   "place": "Swimming Pool",
+   "icon": "🏊",
+   "placeIdx": 42,
+   "kind": "core",
+   "idx": 0,
+   "topic": "entry & locker"
+  },
+  {
+   "id": "P-swimming-pool-c2",
+   "mode": "place",
+   "place": "Swimming Pool",
+   "icon": "🏊",
+   "placeIdx": 42,
+   "kind": "core",
+   "idx": 1,
+   "topic": "swimming lanes etiquette"
+  },
+  {
+   "id": "P-swimming-pool-c3",
+   "mode": "place",
+   "place": "Swimming Pool",
+   "icon": "🏊",
+   "placeIdx": 42,
+   "kind": "core",
+   "idx": 2,
+   "topic": "sauna rules"
+  },
+  {
+   "id": "P-swimming-pool-c4",
+   "mode": "place",
+   "place": "Swimming Pool",
+   "icon": "🏊",
+   "placeIdx": 42,
+   "kind": "core",
+   "idx": 3,
+   "topic": "course booking"
+  },
+  {
+   "id": "P-swimming-pool-c5",
+   "mode": "place",
+   "place": "Swimming Pool",
+   "icon": "🏊",
+   "placeIdx": 42,
+   "kind": "core",
+   "idx": 4,
+   "topic": "lost goggles"
+  },
+  {
+   "id": "P-swimming-pool-n1",
+   "mode": "place",
+   "place": "Swimming Pool",
+   "icon": "🏊",
+   "placeIdx": 42,
+   "kind": "niche",
+   "idx": 0,
+   "topic": "season ticket"
+  },
+  {
+   "id": "P-swimming-pool-n2",
+   "mode": "place",
+   "place": "Swimming Pool",
+   "icon": "🏊",
+   "placeIdx": 42,
+   "kind": "niche",
+   "idx": 1,
+   "topic": "aqua fitness class"
+  },
+  {
+   "id": "P-swimming-pool-n3",
+   "mode": "place",
+   "place": "Swimming Pool",
+   "icon": "🏊",
+   "placeIdx": 42,
+   "kind": "niche",
+   "idx": 2,
+   "topic": "diving board rules"
+  },
+  {
+   "id": "P-swimming-pool-w1",
+   "mode": "place",
+   "place": "Swimming Pool",
+   "icon": "🏊",
+   "placeIdx": 42,
+   "kind": "wild",
+   "idx": 0,
+   "topic": "cramp in deep water"
+  },
+  {
+   "id": "P-swimming-pool-w2",
+   "mode": "place",
+   "place": "Swimming Pool",
+   "icon": "🏊",
+   "placeIdx": 42,
+   "kind": "wild",
+   "idx": 1,
+   "topic": "locker key lost, clothes inside"
+  },
+  {
+   "id": "P-bookshop-c1",
+   "mode": "place",
+   "place": "Bookshop",
+   "icon": "📖",
+   "placeIdx": 43,
+   "kind": "core",
+   "idx": 0,
+   "topic": "ordering a textbook"
+  },
+  {
+   "id": "P-bookshop-c2",
+   "mode": "place",
+   "place": "Bookshop",
+   "icon": "📖",
+   "placeIdx": 43,
+   "kind": "core",
+   "idx": 1,
+   "topic": "German learning books"
+  },
+  {
+   "id": "P-bookshop-c3",
+   "mode": "place",
+   "place": "Bookshop",
+   "icon": "📖",
+   "placeIdx": 43,
+   "kind": "core",
+   "idx": 2,
+   "topic": "gift recommendation"
+  },
+  {
+   "id": "P-bookshop-c4",
+   "mode": "place",
+   "place": "Bookshop",
+   "icon": "📖",
+   "placeIdx": 43,
+   "kind": "core",
+   "idx": 3,
+   "topic": "e-book vs print"
+  },
+  {
+   "id": "P-bookshop-c5",
+   "mode": "place",
+   "place": "Bookshop",
+   "icon": "📖",
+   "placeIdx": 43,
+   "kind": "core",
+   "idx": 4,
+   "topic": "return policy"
+  },
+  {
+   "id": "P-bookshop-n1",
+   "mode": "place",
+   "place": "Bookshop",
+   "icon": "📖",
+   "placeIdx": 43,
+   "kind": "niche",
+   "idx": 0,
+   "topic": "signed copy event"
+  },
+  {
+   "id": "P-bookshop-n2",
+   "mode": "place",
+   "place": "Bookshop",
+   "icon": "📖",
+   "placeIdx": 43,
+   "kind": "niche",
+   "idx": 1,
+   "topic": "ordering from India"
+  },
+  {
+   "id": "P-bookshop-n3",
+   "mode": "place",
+   "place": "Bookshop",
+   "icon": "📖",
+   "placeIdx": 43,
+   "kind": "niche",
+   "idx": 2,
+   "topic": "reading corner & café"
+  },
+  {
+   "id": "P-bookshop-w1",
+   "mode": "place",
+   "place": "Bookshop",
+   "icon": "📖",
+   "placeIdx": 43,
+   "kind": "wild",
+   "idx": 0,
+   "topic": "book needed tomorrow, out of stock"
+  },
+  {
+   "id": "P-bookshop-w2",
+   "mode": "place",
+   "place": "Bookshop",
+   "icon": "📖",
+   "placeIdx": 43,
+   "kind": "wild",
+   "idx": 1,
+   "topic": "wrong edition for the course"
+  },
+  {
+   "id": "P-internet-utilities-provider-c1",
+   "mode": "place",
+   "place": "Internet / Utilities Provider",
+   "icon": "🌐",
+   "placeIdx": 44,
+   "kind": "core",
+   "idx": 0,
+   "topic": "new internet contract"
+  },
+  {
+   "id": "P-internet-utilities-provider-c2",
+   "mode": "place",
+   "place": "Internet / Utilities Provider",
+   "icon": "🌐",
+   "placeIdx": 44,
+   "kind": "core",
+   "idx": 1,
+   "topic": "slow connection complaint"
+  },
+  {
+   "id": "P-internet-utilities-provider-c3",
+   "mode": "place",
+   "place": "Internet / Utilities Provider",
+   "icon": "🌐",
+   "placeIdx": 44,
+   "kind": "core",
+   "idx": 2,
+   "topic": "electricity tariff"
+  },
+  {
+   "id": "P-internet-utilities-provider-c4",
+   "mode": "place",
+   "place": "Internet / Utilities Provider",
+   "icon": "🌐",
+   "placeIdx": 44,
+   "kind": "core",
+   "idx": 3,
+   "topic": "meter reading (Zählerstand)"
+  },
+  {
+   "id": "P-internet-utilities-provider-c5",
+   "mode": "place",
+   "place": "Internet / Utilities Provider",
+   "icon": "🌐",
+   "placeIdx": 44,
+   "kind": "core",
+   "idx": 4,
+   "topic": "moving house transfer"
+  },
+  {
+   "id": "P-internet-utilities-provider-n1",
+   "mode": "place",
+   "place": "Internet / Utilities Provider",
+   "icon": "🌐",
+   "placeIdx": 44,
+   "kind": "niche",
+   "idx": 0,
+   "topic": "router replacement"
+  },
+  {
+   "id": "P-internet-utilities-provider-n2",
+   "mode": "place",
+   "place": "Internet / Utilities Provider",
+   "icon": "🌐",
+   "placeIdx": 44,
+   "kind": "niche",
+   "idx": 1,
+   "topic": "bill too high, explaining usage"
+  },
+  {
+   "id": "P-internet-utilities-provider-n3",
+   "mode": "place",
+   "place": "Internet / Utilities Provider",
+   "icon": "🌐",
+   "placeIdx": 44,
+   "kind": "niche",
+   "idx": 2,
+   "topic": "cancelling contract (Kündigung)"
+  },
+  {
+   "id": "P-internet-utilities-provider-w1",
+   "mode": "place",
+   "place": "Internet / Utilities Provider",
+   "icon": "🌐",
+   "placeIdx": 44,
+   "kind": "wild",
+   "idx": 0,
+   "topic": "internet dead before online exam"
+  },
+  {
+   "id": "P-internet-utilities-provider-w2",
+   "mode": "place",
+   "place": "Internet / Utilities Provider",
+   "icon": "🌐",
+   "placeIdx": 44,
+   "kind": "wild",
+   "idx": 1,
+   "topic": "double billing dispute"
+  }
+ ],
+ "journey": [
+  {
+   "id": "J-01",
+   "mode": "journey",
+   "n": 1,
+   "act": "Act 1 — Arrival Week (Episodes 1–12)",
+   "place": "Train Station",
+   "icon": "🚉",
+   "topic": "arriving at Potsdam Hauptbahnhof, finding the exit & bus"
+  },
+  {
+   "id": "J-02",
+   "mode": "journey",
+   "n": 2,
+   "act": "Act 1 — Arrival Week (Episodes 1–12)",
+   "place": "Bus Stand",
+   "icon": "🚏",
+   "topic": "first bus ride, showing the address, asking where to get off"
+  },
+  {
+   "id": "J-03",
+   "mode": "journey",
+   "n": 3,
+   "act": "Act 1 — Arrival Week (Episodes 1–12)",
+   "place": "Landlord",
+   "icon": "🏠",
+   "topic": "getting the keys from Herr Berger, flat rules"
+  },
+  {
+   "id": "J-04",
+   "mode": "journey",
+   "n": 4,
+   "act": "Act 1 — Arrival Week (Episodes 1–12)",
+   "place": "Supermarket",
+   "icon": "🛒",
+   "topic": "first food shop with an empty kitchen"
+  },
+  {
+   "id": "J-05",
+   "mode": "journey",
+   "n": 5,
+   "act": "Act 1 — Arrival Week (Episodes 1–12)",
+   "place": "Bakery",
+   "icon": "🥖",
+   "topic": "first German morning, rolls & pretzels"
+  },
+  {
+   "id": "J-06",
+   "mode": "journey",
+   "n": 6,
+   "act": "Act 1 — Arrival Week (Episodes 1–12)",
+   "place": "Mobile Shop",
+   "icon": "📱",
+   "topic": "SIM card so you can call home"
+  },
+  {
+   "id": "J-07",
+   "mode": "journey",
+   "n": 7,
+   "act": "Act 1 — Arrival Week (Episodes 1–12)",
+   "place": "Café",
+   "icon": "☕",
+   "topic": "wifi, messaging family, meeting Frau Yilmaz"
+  },
+  {
+   "id": "J-08",
+   "mode": "journey",
+   "n": 8,
+   "act": "Act 1 — Arrival Week (Episodes 1–12)",
+   "place": "Bürgeramt",
+   "icon": "🏛️",
+   "topic": "Anmeldung with Lena's help"
+  },
+  {
+   "id": "J-09",
+   "mode": "journey",
+   "n": 9,
+   "act": "Act 1 — Arrival Week (Episodes 1–12)",
+   "place": "Bank",
+   "icon": "🏦",
+   "topic": "opening the student account"
+  },
+  {
+   "id": "J-10",
+   "mode": "journey",
+   "n": 10,
+   "act": "Act 1 — Arrival Week (Episodes 1–12)",
+   "place": "Krankenkasse",
+   "icon": "🪪",
+   "topic": "signing up for health insurance"
+  },
+  {
+   "id": "J-11",
+   "mode": "journey",
+   "n": 11,
+   "act": "Act 1 — Arrival Week (Episodes 1–12)",
+   "place": "University",
+   "icon": "🎓",
+   "topic": "enrolment at Griebnitzsee"
+  },
+  {
+   "id": "J-12",
+   "mode": "journey",
+   "n": 12,
+   "act": "Act 1 — Arrival Week (Episodes 1–12)",
+   "place": "Park",
+   "icon": "🌳",
+   "topic": "first walk in Sanssouci, meeting Lena's friends"
+  },
+  {
+   "id": "J-13",
+   "mode": "journey",
+   "n": 13,
+   "act": "Act 2 — Paperwork & Home (13–26)",
+   "place": "Ausländerbehörde",
+   "icon": "🛂",
+   "topic": "residence permit application"
+  },
+  {
+   "id": "J-14",
+   "mode": "journey",
+   "n": 14,
+   "act": "Act 2 — Paperwork & Home (13–26)",
+   "place": "Landlord",
+   "icon": "🏠",
+   "topic": "the heating doesn't work"
+  },
+  {
+   "id": "J-15",
+   "mode": "journey",
+   "n": 15,
+   "act": "Act 2 — Paperwork & Home (13–26)",
+   "place": "Post",
+   "icon": "📦",
+   "topic": "parcel from home in India"
+  },
+  {
+   "id": "J-16",
+   "mode": "journey",
+   "n": 16,
+   "act": "Act 2 — Paperwork & Home (13–26)",
+   "place": "Pharmacy",
+   "icon": "💊",
+   "topic": "headache medicine, explaining symptoms"
+  },
+  {
+   "id": "J-17",
+   "mode": "journey",
+   "n": 17,
+   "act": "Act 2 — Paperwork & Home (13–26)",
+   "place": "Doctor",
+   "icon": "🩺",
+   "topic": "registering with Dr. Weber, first cold"
+  },
+  {
+   "id": "J-18",
+   "mode": "journey",
+   "n": 18,
+   "act": "Act 2 — Paperwork & Home (13–26)",
+   "place": "Library",
+   "icon": "📚",
+   "topic": "library card & finding books"
+  },
+  {
+   "id": "J-19",
+   "mode": "journey",
+   "n": 19,
+   "act": "Act 2 — Paperwork & Home (13–26)",
+   "place": "Volkshochschule",
+   "icon": "🗣️",
+   "topic": "German placement test, meeting Aylin"
+  },
+  {
+   "id": "J-20",
+   "mode": "journey",
+   "n": 20,
+   "act": "Act 2 — Paperwork & Home (13–26)",
+   "place": "Hairdresser",
+   "icon": "💇",
+   "topic": "first haircut in Germany"
+  },
+  {
+   "id": "J-21",
+   "mode": "journey",
+   "n": 21,
+   "act": "Act 2 — Paperwork & Home (13–26)",
+   "place": "Weekly Market",
+   "icon": "🧺",
+   "topic": "vegetables, quantities, small talk"
+  },
+  {
+   "id": "J-22",
+   "mode": "journey",
+   "n": 22,
+   "act": "Act 2 — Paperwork & Home (13–26)",
+   "place": "Bike Repair",
+   "icon": "🚲",
+   "topic": "buying/checking a used bike"
+  },
+  {
+   "id": "J-23",
+   "mode": "journey",
+   "n": 23,
+   "act": "Act 2 — Paperwork & Home (13–26)",
+   "place": "Gym",
+   "icon": "🏋️",
+   "topic": "trial training, calisthenics corner"
+  },
+  {
+   "id": "J-24",
+   "mode": "journey",
+   "n": 24,
+   "act": "Act 2 — Paperwork & Home (13–26)",
+   "place": "Restaurant",
+   "icon": "🍽️",
+   "topic": "first dinner out with flatmates"
+  },
+  {
+   "id": "J-25",
+   "mode": "journey",
+   "n": 25,
+   "act": "Act 2 — Paperwork & Home (13–26)",
+   "place": "Police",
+   "icon": "👮",
+   "topic": "handing in a found wallet"
+  },
+  {
+   "id": "J-26",
+   "mode": "journey",
+   "n": 26,
+   "act": "Act 2 — Paperwork & Home (13–26)",
+   "place": "University",
+   "icon": "🎓",
+   "topic": "semester ticket & Mensa card"
+  },
+  {
+   "id": "J-27",
+   "mode": "journey",
+   "n": 27,
+   "act": "Act 3 — Student Life (27–42)",
+   "place": "University",
+   "icon": "🎓",
+   "topic": "exam registration deadline"
+  },
+  {
+   "id": "J-28",
+   "mode": "journey",
+   "n": 28,
+   "act": "Act 3 — Student Life (27–42)",
+   "place": "Library",
+   "icon": "📚",
+   "topic": "quiet room before exams"
+  },
+  {
+   "id": "J-29",
+   "mode": "journey",
+   "n": 29,
+   "act": "Act 3 — Student Life (27–42)",
+   "place": "Café",
+   "icon": "☕",
+   "topic": "study group at Frau Yilmaz's"
+  },
+  {
+   "id": "J-30",
+   "mode": "journey",
+   "n": 30,
+   "act": "Act 3 — Student Life (27–42)",
+   "place": "Park",
+   "icon": "🌳",
+   "topic": "joining the running group"
+  },
+  {
+   "id": "J-31",
+   "mode": "journey",
+   "n": 31,
+   "act": "Act 3 — Student Life (27–42)",
+   "place": "Cinema",
+   "icon": "🎬",
+   "topic": "student film night"
+  },
+  {
+   "id": "J-32",
+   "mode": "journey",
+   "n": 32,
+   "act": "Act 3 — Student Life (27–42)",
+   "place": "Supermarket",
+   "icon": "🛒",
+   "topic": "cooking Indian food for six friends"
+  },
+  {
+   "id": "J-33",
+   "mode": "journey",
+   "n": 33,
+   "act": "Act 3 — Student Life (27–42)",
+   "place": "Restaurant",
+   "icon": "🍽️",
+   "topic": "nut allergy, explaining carefully"
+  },
+  {
+   "id": "J-34",
+   "mode": "journey",
+   "n": 34,
+   "act": "Act 3 — Student Life (27–42)",
+   "place": "Bus Stand",
+   "icon": "🚏",
+   "topic": "monthly ticket renewal"
+  },
+  {
+   "id": "J-35",
+   "mode": "journey",
+   "n": 35,
+   "act": "Act 3 — Student Life (27–42)",
+   "place": "Train Station",
+   "icon": "🚉",
+   "topic": "weekend trip to Berlin"
+  },
+  {
+   "id": "J-36",
+   "mode": "journey",
+   "n": 36,
+   "act": "Act 3 — Student Life (27–42)",
+   "place": "Bakery",
+   "icon": "🥖",
+   "topic": "birthday cake for Lena"
+  },
+  {
+   "id": "J-37",
+   "mode": "journey",
+   "n": 37,
+   "act": "Act 3 — Student Life (27–42)",
+   "place": "Mobile Shop",
+   "icon": "📱",
+   "topic": "better contract, student tariff"
+  },
+  {
+   "id": "J-38",
+   "mode": "journey",
+   "n": 38,
+   "act": "Act 3 — Student Life (27–42)",
+   "place": "Bank",
+   "icon": "🏦",
+   "topic": "sending money to India"
+  },
+  {
+   "id": "J-39",
+   "mode": "journey",
+   "n": 39,
+   "act": "Act 3 — Student Life (27–42)",
+   "place": "Krankenkasse",
+   "icon": "🪪",
+   "topic": "reimbursement claim"
+  },
+  {
+   "id": "J-40",
+   "mode": "journey",
+   "n": 40,
+   "act": "Act 3 — Student Life (27–42)",
+   "place": "University",
+   "icon": "🎓",
+   "topic": "Prof. Sommer's office hours"
+  },
+  {
+   "id": "J-41",
+   "mode": "journey",
+   "n": 41,
+   "act": "Act 3 — Student Life (27–42)",
+   "place": "Volkshochschule",
+   "icon": "🗣️",
+   "topic": "moving up a course level"
+  },
+  {
+   "id": "J-42",
+   "mode": "journey",
+   "n": 42,
+   "act": "Act 3 — Student Life (27–42)",
+   "place": "Weekly Market",
+   "icon": "🧺",
+   "topic": "flowers for Frau Yilmaz"
+  },
+  {
+   "id": "J-43",
+   "mode": "journey",
+   "n": 43,
+   "act": "Act 4 — Work, Money & Health (43–56)",
+   "place": "Workplace",
+   "icon": "💼",
+   "topic": "first rider shift, meeting Jonas"
+  },
+  {
+   "id": "J-44",
+   "mode": "journey",
+   "n": 44,
+   "act": "Act 4 — Work, Money & Health (43–56)",
+   "place": "Workplace",
+   "icon": "💼",
+   "topic": "swapping a shift for an exam"
+  },
+  {
+   "id": "J-45",
+   "mode": "journey",
+   "n": 45,
+   "act": "Act 4 — Work, Money & Health (43–56)",
+   "place": "Bike Repair",
+   "icon": "🚲",
+   "topic": "flat tyre before a shift"
+  },
+  {
+   "id": "J-46",
+   "mode": "journey",
+   "n": 46,
+   "act": "Act 4 — Work, Money & Health (43–56)",
+   "place": "Bus Stand",
+   "icon": "🚏",
+   "topic": "night bus after a late shift"
+  },
+  {
+   "id": "J-47",
+   "mode": "journey",
+   "n": 47,
+   "act": "Act 4 — Work, Money & Health (43–56)",
+   "place": "Hospital",
+   "icon": "🏥",
+   "topic": "emergency visit, describing pain"
+  },
+  {
+   "id": "J-48",
+   "mode": "journey",
+   "n": 48,
+   "act": "Act 4 — Work, Money & Health (43–56)",
+   "place": "Doctor",
+   "icon": "🩺",
+   "topic": "follow-up with Dr. Weber"
+  },
+  {
+   "id": "J-49",
+   "mode": "journey",
+   "n": 49,
+   "act": "Act 4 — Work, Money & Health (43–56)",
+   "place": "Pharmacy",
+   "icon": "💊",
+   "topic": "emergency pharmacy at night (Notdienst)"
+  },
+  {
+   "id": "J-50",
+   "mode": "journey",
+   "n": 50,
+   "act": "Act 4 — Work, Money & Health (43–56)",
+   "place": "Police",
+   "icon": "👮",
+   "topic": "reporting a stolen bike"
+  },
+  {
+   "id": "J-51",
+   "mode": "journey",
+   "n": 51,
+   "act": "Act 4 — Work, Money & Health (43–56)",
+   "place": "Post",
+   "icon": "📦",
+   "topic": "returning an online order"
+  },
+  {
+   "id": "J-52",
+   "mode": "journey",
+   "n": 52,
+   "act": "Act 4 — Work, Money & Health (43–56)",
+   "place": "Hairdresser",
+   "icon": "💇",
+   "topic": "haircut before an interview"
+  },
+  {
+   "id": "J-53",
+   "mode": "journey",
+   "n": 53,
+   "act": "Act 4 — Work, Money & Health (43–56)",
+   "place": "Gym",
+   "icon": "🏋️",
+   "topic": "pausing membership during exams"
+  },
+  {
+   "id": "J-54",
+   "mode": "journey",
+   "n": 54,
+   "act": "Act 4 — Work, Money & Health (43–56)",
+   "place": "Café",
+   "icon": "☕",
+   "topic": "you're a regular now; Frau Yilmaz knows your order"
+  },
+  {
+   "id": "J-55",
+   "mode": "journey",
+   "n": 55,
+   "act": "Act 4 — Work, Money & Health (43–56)",
+   "place": "Supermarket",
+   "icon": "🛒",
+   "topic": "home delivery in exam week"
+  },
+  {
+   "id": "J-56",
+   "mode": "journey",
+   "n": 56,
+   "act": "Act 4 — Work, Money & Health (43–56)",
+   "place": "Ausländerbehörde",
+   "icon": "🛂",
+   "topic": "permit extension & work hours"
+  },
+  {
+   "id": "J-57",
+   "mode": "journey",
+   "n": 57,
+   "act": "Act 5 — Belonging (57–70)",
+   "place": "University",
+   "icon": "🎓",
+   "topic": "project presentation in German"
+  },
+  {
+   "id": "J-58",
+   "mode": "journey",
+   "n": 58,
+   "act": "Act 5 — Belonging (57–70)",
+   "place": "Library",
+   "icon": "📚",
+   "topic": "lost book, sorting the fee"
+  },
+  {
+   "id": "J-59",
+   "mode": "journey",
+   "n": 59,
+   "act": "Act 5 — Belonging (57–70)",
+   "place": "Park",
+   "icon": "🌳",
+   "topic": "community garden plot"
+  },
+  {
+   "id": "J-60",
+   "mode": "journey",
+   "n": 60,
+   "act": "Act 5 — Belonging (57–70)",
+   "place": "Restaurant",
+   "icon": "🍽️",
+   "topic": "catering for a university event"
+  },
+  {
+   "id": "J-61",
+   "mode": "journey",
+   "n": 61,
+   "act": "Act 5 — Belonging (57–70)",
+   "place": "Cinema",
+   "icon": "🎬",
+   "topic": "group booking for friends"
+  },
+  {
+   "id": "J-62",
+   "mode": "journey",
+   "n": 62,
+   "act": "Act 5 — Belonging (57–70)",
+   "place": "Train Station",
+   "icon": "🚉",
+   "topic": "Hamburg trip, occupied seat"
+  },
+  {
+   "id": "J-63",
+   "mode": "journey",
+   "n": 63,
+   "act": "Act 5 — Belonging (57–70)",
+   "place": "Weekly Market",
+   "icon": "🧺",
+   "topic": "seasonal produce, sellers know you"
+  },
+  {
+   "id": "J-64",
+   "mode": "journey",
+   "n": 64,
+   "act": "Act 5 — Belonging (57–70)",
+   "place": "Bürgeramt",
+   "icon": "🏛️",
+   "topic": "change of address, new WG (alone this time)"
+  },
+  {
+   "id": "J-65",
+   "mode": "journey",
+   "n": 65,
+   "act": "Act 5 — Belonging (57–70)",
+   "place": "Landlord",
+   "icon": "🏠",
+   "topic": "moving-out inspection with Herr Berger"
+  },
+  {
+   "id": "J-66",
+   "mode": "journey",
+   "n": 66,
+   "act": "Act 5 — Belonging (57–70)",
+   "place": "Bank",
+   "icon": "🏦",
+   "topic": "account fees, switching tariff"
+  },
+  {
+   "id": "J-67",
+   "mode": "journey",
+   "n": 67,
+   "act": "Act 5 — Belonging (57–70)",
+   "place": "Krankenkasse",
+   "icon": "🪪",
+   "topic": "coverage for a trip to India"
+  },
+  {
+   "id": "J-68",
+   "mode": "journey",
+   "n": 68,
+   "act": "Act 5 — Belonging (57–70)",
+   "place": "Volkshochschule",
+   "icon": "🗣️",
+   "topic": "German exam day with Aylin"
+  },
+  {
+   "id": "J-69",
+   "mode": "journey",
+   "n": 69,
+   "act": "Act 5 — Belonging (57–70)",
+   "place": "Gym",
+   "icon": "🏋️",
+   "topic": "training partner, showing a newcomer the ropes"
+  },
+  {
+   "id": "J-70",
+   "mode": "journey",
+   "n": 70,
+   "act": "Act 5 — Belonging (57–70)",
+   "place": "Workplace",
+   "icon": "💼",
+   "topic": "handling a customer complaint in German"
+  },
+  {
+   "id": "J-71",
+   "mode": "journey",
+   "n": 71,
+   "act": "Finale (71–72)",
+   "place": "Train Station",
+   "icon": "🚉",
+   "topic": "welcoming Arjun, a new student from India (mirror of Ep. 1)"
+  },
+  {
+   "id": "J-72",
+   "mode": "journey",
+   "n": 72,
+   "act": "Finale (71–72)",
+   "place": "Restaurant",
+   "icon": "🍽️",
+   "topic": "celebration dinner with Lena, Jonas, Frau Yilmaz & friends"
+  }
+ ]
+}

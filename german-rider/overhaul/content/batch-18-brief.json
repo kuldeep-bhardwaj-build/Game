@@ -1,0 +1,202 @@
+[
+ {
+  "id": "P-cinema-theatre-w1",
+  "mode": "place",
+  "place": "Cinema / Theatre",
+  "icon": "🎬",
+  "placeIdx": 26,
+  "kind": "wild",
+  "idx": 0,
+  "topic": "sold out premiere, waitlist"
+ },
+ {
+  "id": "P-cinema-theatre-w2",
+  "mode": "place",
+  "place": "Cinema / Theatre",
+  "icon": "🎬",
+  "placeIdx": 26,
+  "kind": "wild",
+  "idx": 1,
+  "topic": "phone ringing during play, apologising"
+ },
+ {
+  "id": "P-airport-c1",
+  "mode": "place",
+  "place": "Airport",
+  "icon": "✈️",
+  "placeIdx": 27,
+  "kind": "core",
+  "idx": 0,
+  "topic": "check-in & baggage"
+ },
+ {
+  "id": "P-airport-c2",
+  "mode": "place",
+  "place": "Airport",
+  "icon": "✈️",
+  "placeIdx": 27,
+  "kind": "core",
+  "idx": 1,
+  "topic": "security questions"
+ },
+ {
+  "id": "P-airport-c3",
+  "mode": "place",
+  "place": "Airport",
+  "icon": "✈️",
+  "placeIdx": 27,
+  "kind": "core",
+  "idx": 2,
+  "topic": "gate change"
+ },
+ {
+  "id": "P-airport-c4",
+  "mode": "place",
+  "place": "Airport",
+  "icon": "✈️",
+  "placeIdx": 27,
+  "kind": "core",
+  "idx": 3,
+  "topic": "lost luggage report"
+ },
+ {
+  "id": "P-airport-c5",
+  "mode": "place",
+  "place": "Airport",
+  "icon": "✈️",
+  "placeIdx": 27,
+  "kind": "core",
+  "idx": 4,
+  "topic": "flight to India"
+ },
+ {
+  "id": "P-airport-n1",
+  "mode": "place",
+  "place": "Airport",
+  "icon": "✈️",
+  "placeIdx": 27,
+  "kind": "niche",
+  "idx": 0,
+  "topic": "excess baggage negotiation"
+ },
+ {
+  "id": "P-airport-n2",
+  "mode": "place",
+  "place": "Airport",
+  "icon": "✈️",
+  "placeIdx": 27,
+  "kind": "niche",
+  "idx": 1,
+  "topic": "visa/residence check at border"
+ },
+ {
+  "id": "P-airport-n3",
+  "mode": "place",
+  "place": "Airport",
+  "icon": "✈️",
+  "placeIdx": 27,
+  "kind": "niche",
+  "idx": 2,
+  "topic": "missed connection rebooking"
+ },
+ {
+  "id": "P-airport-w1",
+  "mode": "place",
+  "place": "Airport",
+  "icon": "✈️",
+  "placeIdx": 27,
+  "kind": "wild",
+  "idx": 0,
+  "topic": "passport lost before flight"
+ },
+ {
+  "id": "P-airport-w2",
+  "mode": "place",
+  "place": "Airport",
+  "icon": "✈️",
+  "placeIdx": 27,
+  "kind": "wild",
+  "idx": 1,
+  "topic": "customs opens suitcase of spices"
+ },
+ {
+  "id": "P-electronics-repair-c1",
+  "mode": "place",
+  "place": "Electronics Repair",
+  "icon": "🔌",
+  "placeIdx": 28,
+  "kind": "core",
+  "idx": 0,
+  "topic": "cracked phone screen"
+ },
+ {
+  "id": "P-electronics-repair-c2",
+  "mode": "place",
+  "place": "Electronics Repair",
+  "icon": "🔌",
+  "placeIdx": 28,
+  "kind": "core",
+  "idx": 1,
+  "topic": "laptop won't start"
+ },
+ {
+  "id": "P-electronics-repair-c3",
+  "mode": "place",
+  "place": "Electronics Repair",
+  "icon": "🔌",
+  "placeIdx": 28,
+  "kind": "core",
+  "idx": 2,
+  "topic": "battery replacement"
+ },
+ {
+  "id": "P-electronics-repair-c4",
+  "mode": "place",
+  "place": "Electronics Repair",
+  "icon": "🔌",
+  "placeIdx": 28,
+  "kind": "core",
+  "idx": 3,
+  "topic": "repair estimate & time"
+ },
+ {
+  "id": "P-electronics-repair-c5",
+  "mode": "place",
+  "place": "Electronics Repair",
+  "icon": "🔌",
+  "placeIdx": 28,
+  "kind": "core",
+  "idx": 4,
+  "topic": "warranty claim"
+ },
+ {
+  "id": "P-electronics-repair-n1",
+  "mode": "place",
+  "place": "Electronics Repair",
+  "icon": "🔌",
+  "placeIdx": 28,
+  "kind": "niche",
+  "idx": 0,
+  "topic": "water damage rescue"
+ },
+ {
+  "id": "P-electronics-repair-n2",
+  "mode": "place",
+  "place": "Electronics Repair",
+  "icon": "🔌",
+  "placeIdx": 28,
+  "kind": "niche",
+  "idx": 1,
+  "topic": "data recovery question"
+ },
+ {
+  "id": "P-electronics-repair-n3",
+  "mode": "place",
+  "place": "Electronics Repair",
+  "icon": "🔌",
+  "placeIdx": 28,
+  "kind": "niche",
+  "idx": 2,
+  "topic": "spare part ordering"
+ }
+]

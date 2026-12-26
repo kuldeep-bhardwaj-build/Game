@@ -1,0 +1,202 @@
+[
+ {
+  "id": "P-caf-w1",
+  "mode": "place",
+  "place": "Café",
+  "icon": "☕",
+  "placeIdx": 14,
+  "kind": "wild",
+  "idx": 0,
+  "topic": "spilled coffee on stranger's laptop"
+ },
+ {
+  "id": "P-caf-w2",
+  "mode": "place",
+  "place": "Café",
+  "icon": "☕",
+  "placeIdx": 14,
+  "kind": "wild",
+  "idx": 1,
+  "topic": "café closing, you're mid-exam-prep"
+ },
+ {
+  "id": "P-weekly-market-c1",
+  "mode": "place",
+  "place": "Weekly Market",
+  "icon": "🧺",
+  "placeIdx": 15,
+  "kind": "core",
+  "idx": 0,
+  "topic": "vegetables & quantities"
+ },
+ {
+  "id": "P-weekly-market-c2",
+  "mode": "place",
+  "place": "Weekly Market",
+  "icon": "🧺",
+  "placeIdx": 15,
+  "kind": "core",
+  "idx": 1,
+  "topic": "fruit tasting"
+ },
+ {
+  "id": "P-weekly-market-c3",
+  "mode": "place",
+  "place": "Weekly Market",
+  "icon": "🧺",
+  "placeIdx": 15,
+  "kind": "core",
+  "idx": 2,
+  "topic": "eggs & honey"
+ },
+ {
+  "id": "P-weekly-market-c4",
+  "mode": "place",
+  "place": "Weekly Market",
+  "icon": "🧺",
+  "placeIdx": 15,
+  "kind": "core",
+  "idx": 3,
+  "topic": "seasonal produce"
+ },
+ {
+  "id": "P-weekly-market-c5",
+  "mode": "place",
+  "place": "Weekly Market",
+  "icon": "🧺",
+  "placeIdx": 15,
+  "kind": "core",
+  "idx": 4,
+  "topic": "flowers as a gift"
+ },
+ {
+  "id": "P-weekly-market-n1",
+  "mode": "place",
+  "place": "Weekly Market",
+  "icon": "🧺",
+  "placeIdx": 15,
+  "kind": "niche",
+  "idx": 0,
+  "topic": "haggling politely"
+ },
+ {
+  "id": "P-weekly-market-n2",
+  "mode": "place",
+  "place": "Weekly Market",
+  "icon": "🧺",
+  "placeIdx": 15,
+  "kind": "niche",
+  "idx": 1,
+  "topic": "unknown vegetable, asking recipe"
+ },
+ {
+  "id": "P-weekly-market-n3",
+  "mode": "place",
+  "place": "Weekly Market",
+  "icon": "🧺",
+  "placeIdx": 15,
+  "kind": "niche",
+  "idx": 2,
+  "topic": "honey from local beekeeper"
+ },
+ {
+  "id": "P-weekly-market-w1",
+  "mode": "place",
+  "place": "Weekly Market",
+  "icon": "🧺",
+  "placeIdx": 15,
+  "kind": "wild",
+  "idx": 0,
+  "topic": "wallet stolen at market"
+ },
+ {
+  "id": "P-weekly-market-w2",
+  "mode": "place",
+  "place": "Weekly Market",
+  "icon": "🧺",
+  "placeIdx": 15,
+  "kind": "wild",
+  "idx": 1,
+  "topic": "sudden hail, helping pack stall"
+ },
+ {
+  "id": "P-post-paketshop-c1",
+  "mode": "place",
+  "place": "Post / Paketshop",
+  "icon": "📦",
+  "placeIdx": 16,
+  "kind": "core",
+  "idx": 0,
+  "topic": "parcel to India"
+ },
+ {
+  "id": "P-post-paketshop-c2",
+  "mode": "place",
+  "place": "Post / Paketshop",
+  "icon": "📦",
+  "placeIdx": 16,
+  "kind": "core",
+  "idx": 1,
+  "topic": "missed delivery pickup"
+ },
+ {
+  "id": "P-post-paketshop-c3",
+  "mode": "place",
+  "place": "Post / Paketshop",
+  "icon": "📦",
+  "placeIdx": 16,
+  "kind": "core",
+  "idx": 2,
+  "topic": "returning an online order"
+ },
+ {
+  "id": "P-post-paketshop-c4",
+  "mode": "place",
+  "place": "Post / Paketshop",
+  "icon": "📦",
+  "placeIdx": 16,
+  "kind": "core",
+  "idx": 3,
+  "topic": "letter & stamps"
+ },
+ {
+  "id": "P-post-paketshop-c5",
+  "mode": "place",
+  "place": "Post / Paketshop",
+  "icon": "📦",
+  "placeIdx": 16,
+  "kind": "core",
+  "idx": 4,
+  "topic": "wrong address label"
+ },
+ {
+  "id": "P-post-paketshop-n1",
+  "mode": "place",
+  "place": "Post / Paketshop",
+  "icon": "📦",
+  "placeIdx": 16,
+  "kind": "niche",
+  "idx": 0,
+  "topic": "fragile parcel packing"
+ },
+ {
+  "id": "P-post-paketshop-n2",
+  "mode": "place",
+  "place": "Post / Paketshop",
+  "icon": "📦",
+  "placeIdx": 16,
+  "kind": "niche",
+  "idx": 1,
+  "topic": "pickup for flatmate with Vollmacht"
+ },
+ {
+  "id": "P-post-paketshop-n3",
+  "mode": "place",
+  "place": "Post / Paketshop",
+  "icon": "📦",
+  "placeIdx": 16,
+  "kind": "niche",
+  "idx": 2,
+  "topic": "poste restante"
+ }
+]

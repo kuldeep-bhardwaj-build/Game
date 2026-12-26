@@ -1,0 +1,202 @@
+[
+ {
+  "id": "P-indian-embassy-consulate-w1",
+  "mode": "place",
+  "place": "Indian Embassy / Consulate",
+  "icon": "🇮🇳",
+  "placeIdx": 38,
+  "kind": "wild",
+  "idx": 0,
+  "topic": "passport stolen before travel"
+ },
+ {
+  "id": "P-indian-embassy-consulate-w2",
+  "mode": "place",
+  "place": "Indian Embassy / Consulate",
+  "icon": "🇮🇳",
+  "placeIdx": 38,
+  "kind": "wild",
+  "idx": 1,
+  "topic": "documents lost in post"
+ },
+ {
+  "id": "P-driving-school-fahrschule-c1",
+  "mode": "place",
+  "place": "Driving School (Fahrschule)",
+  "icon": "🚘",
+  "placeIdx": 39,
+  "kind": "core",
+  "idx": 0,
+  "topic": "converting Indian licence"
+ },
+ {
+  "id": "P-driving-school-fahrschule-c2",
+  "mode": "place",
+  "place": "Driving School (Fahrschule)",
+  "icon": "🚘",
+  "placeIdx": 39,
+  "kind": "core",
+  "idx": 1,
+  "topic": "theory lessons"
+ },
+ {
+  "id": "P-driving-school-fahrschule-c3",
+  "mode": "place",
+  "place": "Driving School (Fahrschule)",
+  "icon": "🚘",
+  "placeIdx": 39,
+  "kind": "core",
+  "idx": 2,
+  "topic": "practical lesson booking"
+ },
+ {
+  "id": "P-driving-school-fahrschule-c4",
+  "mode": "place",
+  "place": "Driving School (Fahrschule)",
+  "icon": "🚘",
+  "placeIdx": 39,
+  "kind": "core",
+  "idx": 3,
+  "topic": "exam date"
+ },
+ {
+  "id": "P-driving-school-fahrschule-c5",
+  "mode": "place",
+  "place": "Driving School (Fahrschule)",
+  "icon": "🚘",
+  "placeIdx": 39,
+  "kind": "core",
+  "idx": 4,
+  "topic": "costs & packages"
+ },
+ {
+  "id": "P-driving-school-fahrschule-n1",
+  "mode": "place",
+  "place": "Driving School (Fahrschule)",
+  "icon": "🚘",
+  "placeIdx": 39,
+  "kind": "niche",
+  "idx": 0,
+  "topic": "first-aid course"
+ },
+ {
+  "id": "P-driving-school-fahrschule-n2",
+  "mode": "place",
+  "place": "Driving School (Fahrschule)",
+  "icon": "🚘",
+  "placeIdx": 39,
+  "kind": "niche",
+  "idx": 1,
+  "topic": "eye test certificate"
+ },
+ {
+  "id": "P-driving-school-fahrschule-n3",
+  "mode": "place",
+  "place": "Driving School (Fahrschule)",
+  "icon": "🚘",
+  "placeIdx": 39,
+  "kind": "niche",
+  "idx": 2,
+  "topic": "automatic vs manual"
+ },
+ {
+  "id": "P-driving-school-fahrschule-w1",
+  "mode": "place",
+  "place": "Driving School (Fahrschule)",
+  "icon": "🚘",
+  "placeIdx": 39,
+  "kind": "wild",
+  "idx": 0,
+  "topic": "failing theory exam"
+ },
+ {
+  "id": "P-driving-school-fahrschule-w2",
+  "mode": "place",
+  "place": "Driving School (Fahrschule)",
+  "icon": "🚘",
+  "placeIdx": 39,
+  "kind": "wild",
+  "idx": 1,
+  "topic": "instructor says you're not ready"
+ },
+ {
+  "id": "P-hotel-c1",
+  "mode": "place",
+  "place": "Hotel",
+  "icon": "🏨",
+  "placeIdx": 40,
+  "kind": "core",
+  "idx": 0,
+  "topic": "booking a room for parents"
+ },
+ {
+  "id": "P-hotel-c2",
+  "mode": "place",
+  "place": "Hotel",
+  "icon": "🏨",
+  "placeIdx": 40,
+  "kind": "core",
+  "idx": 1,
+  "topic": "check-in late at night"
+ },
+ {
+  "id": "P-hotel-c3",
+  "mode": "place",
+  "place": "Hotel",
+  "icon": "🏨",
+  "placeIdx": 40,
+  "kind": "core",
+  "idx": 2,
+  "topic": "breakfast & parking"
+ },
+ {
+  "id": "P-hotel-c4",
+  "mode": "place",
+  "place": "Hotel",
+  "icon": "🏨",
+  "placeIdx": 40,
+  "kind": "core",
+  "idx": 3,
+  "topic": "room problem (noise/heating)"
+ },
+ {
+  "id": "P-hotel-c5",
+  "mode": "place",
+  "place": "Hotel",
+  "icon": "🏨",
+  "placeIdx": 40,
+  "kind": "core",
+  "idx": 4,
+  "topic": "checkout & invoice"
+ },
+ {
+  "id": "P-hotel-n1",
+  "mode": "place",
+  "place": "Hotel",
+  "icon": "🏨",
+  "placeIdx": 40,
+  "kind": "niche",
+  "idx": 0,
+  "topic": "extending stay"
+ },
+ {
+  "id": "P-hotel-n2",
+  "mode": "place",
+  "place": "Hotel",
+  "icon": "🏨",
+  "placeIdx": 40,
+  "kind": "niche",
+  "idx": 1,
+  "topic": "lost item in room"
+ },
+ {
+  "id": "P-hotel-n3",
+  "mode": "place",
+  "place": "Hotel",
+  "icon": "🏨",
+  "placeIdx": 40,
+  "kind": "niche",
+  "idx": 2,
+  "topic": "group booking"
+ }
+]

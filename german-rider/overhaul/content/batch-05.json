@@ -1,0 +1,1082 @@
+[
+ {
+  "id": "P-supermarket-w1",
+  "npc": "Cashier",
+  "avatar": "🧑‍💼",
+  "thing": "die Einkäufe",
+  "time": "um achtzehn Uhr",
+  "price": "zweiunddreißig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Ihre Karte wurde leider abgelehnt, und hinter Ihnen warten schon viele Leute an der Kasse.",
+    "npcEn": "Your card was unfortunately declined, and many people are already waiting behind you at the checkout.",
+    "playerDe": "Oh nein, das ist mir peinlich, aber ich habe noch eine zweite Karte in meiner Tasche.",
+    "playerEn": "Oh no, that's embarrassing, but I have a second card in my bag.",
+    "task": "Say it's embarrassing but you have a second card."
+   },
+   {
+    "npcDe": "Versuchen wir es noch einmal?",
+    "npcEn": "Shall we try again?",
+    "playerDe": "Ja, bitte, einen Moment noch.",
+    "playerEn": "Yes please, just a moment.",
+    "task": "Ask for a moment."
+   },
+   {
+    "npcDe": "Die zweite Karte funktioniert auch nicht, deshalb müssen wir eine andere Lösung für Ihre Einkäufe finden.",
+    "npcEn": "The second card doesn't work either, so we need to find another solution for your shopping.",
+    "playerDe": "Kann ich schnell Bargeld am Automaten holen, weil ich meine Einkäufe wirklich brauche?",
+    "playerEn": "Can I quickly get cash from the machine because I really need my shopping?",
+    "task": "Ask to get cash quickly."
+   },
+   {
+    "npcDe": "Der Automat ist draußen links.",
+    "npcEn": "The machine is outside on the left.",
+    "playerDe": "Ich lasse meine Tasche hier, damit Sie sehen, dass ich gleich zurückkomme.",
+    "playerEn": "I'll leave my bag here so you can see that I'll be right back.",
+    "task": "Say you'll leave your bag and return."
+   },
+   {
+    "npcDe": "Gut, ich lege Ihre Einkäufe an die Seite, aber bitte beeilen Sie sich, weil die Schlange immer länger wird.",
+    "npcEn": "Good, I'll put your shopping aside, but please hurry because the queue keeps getting longer.",
+    "playerDe": "Ich bin in zwei Minuten zurück!",
+    "playerEn": "I'll be back in two minutes!",
+    "task": "Promise to be back in two minutes."
+   },
+   {
+    "npcDe": "Alles klar, bis gleich!",
+    "npcEn": "All right, see you in a moment!",
+    "playerDe": "Vielen Dank für Ihre Geduld, das hilft mir sehr.",
+    "playerEn": "Thank you for your patience, that helps me a lot.",
+    "task": "Thank her for her patience."
+   }
+  ]
+ },
+ {
+  "id": "P-supermarket-w2",
+  "npc": "Shop assistant",
+  "avatar": "🧑‍💼",
+  "thing": "das Kind",
+  "time": "um sechzehn Uhr",
+  "price": "zehn Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Entschuldigung, haben Sie ein kleines Mädchen mit einer roten Jacke hier im Supermarkt gesehen?",
+    "npcEn": "Excuse me, have you seen a little girl with a red jacket here in the supermarket?",
+    "playerDe": "Ja, ich habe ein weinendes Kind beim Brot gesehen, aber ich wusste nicht, dass es allein ist.",
+    "playerEn": "Yes, I saw a crying child by the bread, but I didn't know she was alone.",
+    "task": "Say you saw a crying child by the bread."
+   },
+   {
+    "npcDe": "Wo genau war das bitte?",
+    "npcEn": "Where exactly was that, please?",
+    "playerDe": "Hinten links, bei den Brötchen.",
+    "playerEn": "At the back left, by the rolls.",
+    "task": "Say where exactly."
+   },
+   {
+    "npcDe": "Die Mutter sucht sie schon überall und ist sehr nervös, deshalb brauchen wir Ihre Hilfe jetzt sofort.",
+    "npcEn": "The mother is already looking for her everywhere and is very nervous, so we need your help right now.",
+    "playerDe": "Natürlich helfe ich, und ich zeige Ihnen schnell den Weg zu den Brötchen.",
+    "playerEn": "Of course I'll help, and I'll quickly show you the way to the rolls.",
+    "task": "Offer to show the way."
+   },
+   {
+    "npcDe": "Kommen Sie bitte mit mir?",
+    "npcEn": "Will you come with me, please?",
+    "playerDe": "Ja, weil das Kind vielleicht noch dort wartet und große Angst hat.",
+    "playerEn": "Yes, because the child may still be waiting there and be very scared.",
+    "task": "Say yes, the child may be scared."
+   },
+   {
+    "npcDe": "Da ist sie! Die Mutter ist schon auf dem Weg hierher, und wir bleiben bei dem Kind, bis sie kommt.",
+    "npcEn": "There she is! The mother is already on her way here, and we'll stay with the child until she comes.",
+    "playerDe": "Gut, ich bleibe auch hier.",
+    "playerEn": "Good, I'll stay here too.",
+    "task": "Say you'll stay too."
+   },
+   {
+    "npcDe": "Vielen Dank für Ihre Hilfe!",
+    "npcEn": "Thank you very much for your help!",
+    "playerDe": "Gern geschehen, ich bin froh, dass alles gut ist.",
+    "playerEn": "You're welcome, I'm glad everything is fine.",
+    "task": "Say you're glad everything is fine."
+   }
+  ]
+ },
+ {
+  "id": "P-bus-stand-c1",
+  "npc": "Bus driver",
+  "avatar": "🧑‍✈️",
+  "thing": "eine Fahrkarte",
+  "time": "um neun Uhr",
+  "price": "drei Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag und willkommen in Potsdam! Wenn Sie eine Fahrkarte brauchen, können Sie sie direkt bei mir kaufen.",
+    "npcEn": "Hello and welcome to Potsdam! If you need a ticket, you can buy it directly from me.",
+    "playerDe": "Guten Tag, ich brauche eine Fahrkarte zum Hauptbahnhof, weil ich dort einen Zug nehmen muss.",
+    "playerEn": "Hello, I need a ticket to the main station because I have to catch a train there.",
+    "task": "Ask for a ticket to the main station."
+   },
+   {
+    "npcDe": "Einzelfahrt oder Tageskarte?",
+    "npcEn": "Single ticket or day ticket?",
+    "playerDe": "Eine Einzelfahrt, bitte.",
+    "playerEn": "A single ticket, please.",
+    "task": "Choose a single ticket."
+   },
+   {
+    "npcDe": "Der Bus fährt heute eine andere Strecke, aber wir kommen trotzdem in zwanzig Minuten am Hauptbahnhof an.",
+    "npcEn": "The bus is taking a different route today, but we'll still arrive at the main station in twenty minutes.",
+    "playerDe": "Ist das früh genug, weil mein Zug um zehn Uhr abfährt und ich nicht zu spät kommen darf?",
+    "playerEn": "Is that early enough, because my train leaves at ten and I must not be late?",
+    "task": "Ask if you'll arrive in time."
+   },
+   {
+    "npcDe": "Ja, das schaffen wir leicht.",
+    "npcEn": "Yes, we'll easily manage that.",
+    "playerDe": "Dann kaufe ich die Fahrkarte jetzt, damit ich im Bus entspannt sitzen kann.",
+    "playerEn": "Then I'll buy the ticket now so I can sit relaxed on the bus.",
+    "task": "Say you'll buy it now."
+   },
+   {
+    "npcDe": "Hier ist Ihre Fahrkarte. Steigen Sie bitte hinten ein und zeigen Sie sie mir nur, wenn ich danach frage.",
+    "npcEn": "Here is your ticket. Please get on at the back and only show it to me if I ask for it.",
+    "playerDe": "Verstanden, vielen Dank!",
+    "playerEn": "Understood, thank you very much!",
+    "task": "Say you understand."
+   },
+   {
+    "npcDe": "Gute Fahrt zum Hauptbahnhof!",
+    "npcEn": "Have a good trip to the main station!",
+    "playerDe": "Danke, und einen schönen Tag für Sie!",
+    "playerEn": "Thanks, and have a nice day!",
+    "task": "Wish him a nice day."
+   }
+  ]
+ },
+ {
+  "id": "P-bus-stand-c2",
+  "npc": "Ticket office clerk",
+  "avatar": "🧑‍💼",
+  "thing": "die Monatskarte",
+  "time": "um acht Uhr",
+  "price": "neunundvierzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Morgen! Ihre Monatskarte läuft am Sonntag ab, aber Sie können sie hier bei mir sofort verlängern.",
+    "npcEn": "Good morning! Your monthly ticket expires on Sunday, but you can renew it here with me right away.",
+    "playerDe": "Das ist gut, weil ich jeden Tag mit dem Bus zur Universität fahre und die Karte brauche.",
+    "playerEn": "That's good, because I take the bus to university every day and need the ticket.",
+    "task": "Say you need it daily for university."
+   },
+   {
+    "npcDe": "Für einen Monat wieder?",
+    "npcEn": "For one month again?",
+    "playerDe": "Ja, für den nächsten Monat.",
+    "playerEn": "Yes, for next month.",
+    "task": "Confirm one month."
+   },
+   {
+    "npcDe": "Der Preis ist diesen Monat etwas höher, aber als Student bekommen Sie weiterhin einen guten Rabatt von uns.",
+    "npcEn": "The price is a bit higher this month, but as a student you still get a good discount from us.",
+    "playerDe": "Wie viel kostet sie jetzt, weil ich nur ein kleines Budget für den Monat habe?",
+    "playerEn": "How much does it cost now, because I only have a small budget for the month?",
+    "task": "Ask the new price."
+   },
+   {
+    "npcDe": "Neunundvierzig Euro, bitte.",
+    "npcEn": "Forty-nine euros, please.",
+    "playerDe": "Das geht noch, weil ich damit jeden Tag fahren kann und kein Auto brauche.",
+    "playerEn": "That's still okay, because I can travel every day with it and don't need a car.",
+    "task": "Say the price is acceptable."
+   },
+   {
+    "npcDe": "Ihre neue Monatskarte ist ab Montag gültig, und die alte Karte können Sie bis Sonntag noch normal benutzen.",
+    "npcEn": "Your new monthly ticket is valid from Monday, and you can still use the old ticket normally until Sunday.",
+    "playerDe": "Perfekt, dann passt alles.",
+    "playerEn": "Perfect, then everything fits.",
+    "task": "Say everything fits."
+   },
+   {
+    "npcDe": "Brauchen Sie noch etwas?",
+    "npcEn": "Do you need anything else?",
+    "playerDe": "Nein danke, das war alles für heute.",
+    "playerEn": "No thanks, that was all for today.",
+    "task": "Say that was all."
+   }
+  ]
+ },
+ {
+  "id": "P-bus-stand-c3",
+  "npc": "Bus driver",
+  "avatar": "🧑‍✈️",
+  "thing": "den Regenschirm",
+  "time": "um siebzehn Uhr",
+  "price": "fünf Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, kann ich Ihnen helfen? Sie sehen aus, als hätten Sie etwas Wichtiges im Bus vergessen.",
+    "npcEn": "Hello, can I help you? You look as if you've forgotten something important on the bus.",
+    "playerDe": "Ja, ich habe gestern meinen schwarzen Regenschirm im Bus vergessen, und es regnet heute stark.",
+    "playerEn": "Yes, I forgot my black umbrella on the bus yesterday, and it's raining heavily today.",
+    "task": "Say you forgot your umbrella yesterday."
+   },
+   {
+    "npcDe": "Welche Linie war das?",
+    "npcEn": "Which line was that?",
+    "playerDe": "Die Linie sechshundertneun, glaube ich.",
+    "playerEn": "Line 609, I think.",
+    "task": "Say which line."
+   },
+   {
+    "npcDe": "Gefundene Sachen bringen wir immer ins Fundbüro am Hauptbahnhof, aber manchmal bleiben sie einen Tag im Bus.",
+    "npcEn": "We always take found items to the lost property office at the main station, but sometimes they stay on the bus for a day.",
+    "playerDe": "Kann ich dort anrufen, weil ich den Regenschirm für meine Arbeit heute Abend brauche?",
+    "playerEn": "Can I call there, because I need the umbrella for my work this evening?",
+    "task": "Ask about calling the office."
+   },
+   {
+    "npcDe": "Die Nummer steht hier auf dem Schild.",
+    "npcEn": "The number is here on the sign.",
+    "playerDe": "Ich rufe gleich an, damit ich weiß, ob mein Regenschirm noch da ist.",
+    "playerEn": "I'll call right away so I know whether my umbrella is still there.",
+    "task": "Say you'll call right away."
+   },
+   {
+    "npcDe": "Beschreiben Sie den Regenschirm genau am Telefon, dann finden die Kollegen ihn viel schneller für Sie wieder.",
+    "npcEn": "Describe the umbrella exactly on the phone, then the colleagues will find it for you much faster.",
+    "playerDe": "Schwarz, groß und mit Holzgriff.",
+    "playerEn": "Black, big and with a wooden handle.",
+    "task": "Describe the umbrella briefly."
+   },
+   {
+    "npcDe": "Viel Glück bei der Suche!",
+    "npcEn": "Good luck with the search!",
+    "playerDe": "Danke, hoffentlich ist er noch da.",
+    "playerEn": "Thanks, hopefully it's still there.",
+    "task": "Say you hope it's still there."
+   }
+  ]
+ },
+ {
+  "id": "P-bus-stand-c4",
+  "npc": "Bus driver",
+  "avatar": "🧑‍✈️",
+  "thing": "den Nachtbus",
+  "time": "um ein Uhr",
+  "price": "drei Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Abend! Der Nachtbus fährt heute alle dreißig Minuten, auch wenn es schon nach Mitternacht ist.",
+    "npcEn": "Good evening! The night bus runs every thirty minutes today, even though it's already after midnight.",
+    "playerDe": "Das ist gut, weil meine Schicht gerade erst zu Ende ist und ich müde nach Hause möchte.",
+    "playerEn": "That's good, because my shift has just ended and I want to go home tired.",
+    "task": "Say your shift just ended."
+   },
+   {
+    "npcDe": "Wohin fahren Sie denn?",
+    "npcEn": "Where are you travelling to?",
+    "playerDe": "Nach Griebnitzsee, bitte.",
+    "playerEn": "To Griebnitzsee, please.",
+    "task": "Say your destination."
+   },
+   {
+    "npcDe": "An der nächsten Haltestelle müssen Sie leider umsteigen, weil diese Linie heute Nacht nicht weiterfährt.",
+    "npcEn": "At the next stop you'll unfortunately have to change, because this line doesn't go any further tonight.",
+    "playerDe": "Wie lange muss ich dort warten, weil es kalt ist und ich keine warme Jacke dabeihabe?",
+    "playerEn": "How long do I have to wait there, because it's cold and I don't have a warm jacket with me?",
+    "task": "Ask about the wait in the cold."
+   },
+   {
+    "npcDe": "Nur fünf Minuten, keine Sorge.",
+    "npcEn": "Only five minutes, don't worry.",
+    "playerDe": "Gut, dann steige ich um, wenn Sie mir die Haltestelle rechtzeitig sagen.",
+    "playerEn": "Good, then I'll change if you tell me the stop in time.",
+    "task": "Ask him to tell you the stop."
+   },
+   {
+    "npcDe": "Ich sage Ihnen Bescheid, und der andere Bus wartet meistens, wenn unser Bus ein paar Minuten Verspätung hat.",
+    "npcEn": "I'll let you know, and the other bus usually waits if our bus is a few minutes late.",
+    "playerDe": "Das beruhigt mich sehr.",
+    "playerEn": "That reassures me a lot.",
+    "task": "Say that reassures you."
+   },
+   {
+    "npcDe": "Steigen Sie ein, wir fahren los!",
+    "npcEn": "Get on, we're leaving!",
+    "playerDe": "Danke, endlich geht es nach Hause.",
+    "playerEn": "Thanks, finally I'm going home.",
+    "task": "Say you're finally going home."
+   }
+  ]
+ },
+ {
+  "id": "P-bus-stand-c5",
+  "npc": "Ticket inspector",
+  "avatar": "🧑‍✈️",
+  "thing": "die Fahrkarte",
+  "time": "um zwölf Uhr",
+  "price": "sechzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, Fahrscheinkontrolle! Zeigen Sie mir bitte Ihre Fahrkarte oder Ihr Ticket in der App.",
+    "npcEn": "Hello, ticket inspection! Please show me your ticket or your ticket in the app.",
+    "playerDe": "Einen Moment bitte, meine App lädt gerade sehr langsam, aber mein Ticket ist wirklich da.",
+    "playerEn": "One moment please, my app is loading very slowly right now, but my ticket really is there.",
+    "task": "Explain the app is loading slowly."
+   },
+   {
+    "npcDe": "Haben Sie auch eine Plastikkarte?",
+    "npcEn": "Do you also have a plastic card?",
+    "playerDe": "Ja, hier ist meine Monatskarte.",
+    "playerEn": "Yes, here is my monthly ticket.",
+    "task": "Show your monthly ticket."
+   },
+   {
+    "npcDe": "Alles in Ordnung mit der Karte, aber Achtung: Wegen einer Baustelle fährt der Bus heute eine Umleitung.",
+    "npcEn": "Everything is fine with the card, but careful: because of roadworks the bus is taking a diversion today.",
+    "playerDe": "Kommt der Bus dann später an, weil ich um zwölf Uhr einen wichtigen Termin an der Universität habe?",
+    "playerEn": "Will the bus arrive later then, because I have an important appointment at university at twelve?",
+    "task": "Ask about arriving late."
+   },
+   {
+    "npcDe": "Etwa zehn Minuten später, leider.",
+    "npcEn": "About ten minutes later, unfortunately.",
+    "playerDe": "Dann steige ich früher aus und laufe, damit ich meinen Termin noch schaffe.",
+    "playerEn": "Then I'll get off earlier and walk so I still make my appointment.",
+    "task": "Say you'll walk the last part."
+   },
+   {
+    "npcDe": "Das ist eine gute Idee. Steigen Sie an der Brücke aus, von dort sind es nur fünf Minuten zu Fuß.",
+    "npcEn": "That's a good idea. Get off at the bridge, from there it's only five minutes on foot.",
+    "playerDe": "Danke für den Tipp!",
+    "playerEn": "Thanks for the tip!",
+    "task": "Thank him for the tip."
+   },
+   {
+    "npcDe": "Gern geschehen, viel Erfolg!",
+    "npcEn": "You're welcome, good luck!",
+    "playerDe": "Danke, ich beeile mich jetzt.",
+    "playerEn": "Thanks, I'll hurry now.",
+    "task": "Say you'll hurry."
+   }
+  ]
+ },
+ {
+  "id": "P-bus-stand-n1",
+  "npc": "Fellow passenger",
+  "avatar": "🧍",
+  "thing": "eine Alternative",
+  "time": "um sieben Uhr",
+  "price": "fünfzehn Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Heute streiken die Busfahrer, deshalb fährt bis zum Mittag leider kein einziger Bus in Potsdam.",
+    "npcEn": "The bus drivers are on strike today, so unfortunately not a single bus is running in Potsdam until midday.",
+    "playerDe": "Oh nein, ich muss zur Universität, weil ich heute eine wichtige Prüfung um neun Uhr habe.",
+    "playerEn": "Oh no, I have to get to university because I have an important exam at nine today.",
+    "task": "Explain you have an exam."
+   },
+   {
+    "npcDe": "Fahren Sie sonst mit dem Fahrrad?",
+    "npcEn": "Do you usually cycle?",
+    "playerDe": "Nein, mein Fahrrad ist kaputt.",
+    "playerEn": "No, my bike is broken.",
+    "task": "Say your bike is broken."
+   },
+   {
+    "npcDe": "Die S-Bahn fährt zum Glück normal, aber der Bahnhof ist von hier etwa zwanzig Minuten zu Fuß entfernt.",
+    "npcEn": "Luckily the S-Bahn is running normally, but the station is about twenty minutes' walk from here.",
+    "playerDe": "Dann laufe ich jetzt los, weil ich die Prüfung auf keinen Fall verpassen darf.",
+    "playerEn": "Then I'll start walking now, because I must not miss the exam under any circumstances.",
+    "task": "Say you'll walk to the station."
+   },
+   {
+    "npcDe": "Soll ich Ihnen den Weg zeigen?",
+    "npcEn": "Shall I show you the way?",
+    "playerDe": "Ja bitte, weil ich mich hier noch nicht gut auskenne und keine Zeit verlieren darf.",
+    "playerEn": "Yes please, because I don't know my way around here well yet and mustn't lose time.",
+    "task": "Ask her to show the way."
+   },
+   {
+    "npcDe": "Gehen Sie immer geradeaus bis zur Brücke, dann sehen Sie den Bahnhof schon auf der linken Seite.",
+    "npcEn": "Keep going straight to the bridge, then you'll already see the station on the left-hand side.",
+    "playerDe": "Geradeaus bis zur Brücke, verstanden.",
+    "playerEn": "Straight to the bridge, understood.",
+    "task": "Repeat the direction."
+   },
+   {
+    "npcDe": "Viel Glück bei der Prüfung!",
+    "npcEn": "Good luck in the exam!",
+    "playerDe": "Danke, das kann ich heute brauchen!",
+    "playerEn": "Thanks, I can use that today!",
+    "task": "Thank her for the luck."
+   }
+  ]
+ },
+ {
+  "id": "P-bus-stand-n2",
+  "npc": "Woman with a pram",
+  "avatar": "🧍‍♀️",
+  "thing": "den Kinderwagen",
+  "time": "um zehn Uhr",
+  "price": "drei Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Entschuldigung, könnten Sie mir bitte helfen, den Kinderwagen in den Bus zu heben? Er ist ziemlich schwer.",
+    "npcEn": "Excuse me, could you please help me lift the pram onto the bus? It's quite heavy.",
+    "playerDe": "Natürlich, ich helfe Ihnen gern, weil der Bus gleich abfährt und wir uns beeilen müssen.",
+    "playerEn": "Of course, I'll gladly help you because the bus is leaving soon and we need to hurry.",
+    "task": "Offer to help quickly."
+   },
+   {
+    "npcDe": "Vorne oder hinten einsteigen?",
+    "npcEn": "Get on at the front or back?",
+    "playerDe": "Hinten ist mehr Platz.",
+    "playerEn": "There's more space at the back.",
+    "task": "Suggest the back."
+   },
+   {
+    "npcDe": "Der Fahrer wartet zum Glück noch, aber wir müssen den Kinderwagen gut festhalten, damit er nicht rollt.",
+    "npcEn": "Luckily the driver is still waiting, but we have to hold the pram firmly so it doesn't roll.",
+    "playerDe": "Ich halte ihn fest, während Sie Ihr Ticket zeigen und sich einen Platz suchen.",
+    "playerEn": "I'll hold it firmly while you show your ticket and find a seat.",
+    "task": "Say you'll hold the pram."
+   },
+   {
+    "npcDe": "Ist hier noch ein Platz frei?",
+    "npcEn": "Is there still a free seat here?",
+    "playerDe": "Ja, setzen Sie sich hierher, weil Sie dann nah bei Ihrem Kind sitzen können.",
+    "playerEn": "Yes, sit here, because then you can sit close to your child.",
+    "task": "Offer her the seat."
+   },
+   {
+    "npcDe": "Sie sind sehr freundlich. Viele Leute schauen einfach weg, aber Sie haben sofort Ihre Hilfe angeboten.",
+    "npcEn": "You're very kind. Many people just look away, but you offered your help immediately.",
+    "playerDe": "Das ist doch selbstverständlich.",
+    "playerEn": "That's only natural.",
+    "task": "Say it's only natural."
+   },
+   {
+    "npcDe": "Nochmals vielen Dank Ihnen!",
+    "npcEn": "Thank you again!",
+    "playerDe": "Gern geschehen, gute Fahrt Ihnen beiden!",
+    "playerEn": "You're welcome, have a good trip, both of you!",
+    "task": "Wish them a good trip."
+   }
+  ]
+ },
+ {
+  "id": "P-bus-stand-n3",
+  "npc": "Bus driver",
+  "avatar": "🧑‍✈️",
+  "thing": "die Haltestelle",
+  "time": "um vierzehn Uhr",
+  "price": "drei Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag! Diese Linie fährt nach Babelsberg, aber Sie schauen so unsicher auf den Fahrplan.",
+    "npcEn": "Hello! This line goes to Babelsberg, but you're looking at the timetable so uncertainly.",
+    "playerDe": "Ich glaube, ich bin im falschen Bus, weil ich eigentlich zur Universität in Griebnitzsee muss.",
+    "playerEn": "I think I'm on the wrong bus, because I actually need to go to the university in Griebnitzsee.",
+    "task": "Say you took the wrong bus."
+   },
+   {
+    "npcDe": "Wo sind Sie eingestiegen?",
+    "npcEn": "Where did you get on?",
+    "playerDe": "Am Hauptbahnhof, vor zehn Minuten.",
+    "playerEn": "At the main station, ten minutes ago.",
+    "task": "Say where you got on."
+   },
+   {
+    "npcDe": "Kein Problem, steigen Sie an der nächsten Haltestelle aus und nehmen Sie dort die Linie in die andere Richtung.",
+    "npcEn": "No problem, get off at the next stop and take the line in the other direction there.",
+    "playerDe": "Muss ich ein neues Ticket kaufen, weil mein Ticket nur für eine Fahrt gültig ist?",
+    "playerEn": "Do I have to buy a new ticket, because my ticket is only valid for one trip?",
+    "task": "Ask about a new ticket."
+   },
+   {
+    "npcDe": "Nein, Ihr Ticket gilt weiter.",
+    "npcEn": "No, your ticket is still valid.",
+    "playerDe": "Das ist gut, weil ich sonst doppelt zahlen müsste und mein Budget klein ist.",
+    "playerEn": "That's good, because otherwise I'd have to pay twice and my budget is small.",
+    "task": "Say you're glad not to pay twice."
+   },
+   {
+    "npcDe": "Die nächste Haltestelle kommt in zwei Minuten, und der andere Bus fährt dort alle zehn Minuten ab.",
+    "npcEn": "The next stop is in two minutes, and the other bus leaves there every ten minutes.",
+    "playerDe": "Dann warte ich dort einfach.",
+    "playerEn": "Then I'll simply wait there.",
+    "task": "Say you'll wait there."
+   },
+   {
+    "npcDe": "Viel Erfolg an der Universität!",
+    "npcEn": "Good luck at university!",
+    "playerDe": "Danke für Ihre Hilfe, auf Wiedersehen!",
+    "playerEn": "Thanks for your help, goodbye!",
+    "task": "Thank him and say goodbye."
+   }
+  ]
+ },
+ {
+  "id": "P-bus-stand-w1",
+  "npc": "Bus driver",
+  "avatar": "🧑‍✈️",
+  "thing": "den Ersatzbus",
+  "time": "um zwei Uhr",
+  "price": "drei Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Bitte bleiben Sie alle ruhig sitzen! Der Bus hat einen Motorschaden und kann heute Nacht nicht weiterfahren.",
+    "npcEn": "Please everyone stay calmly seated! The bus has engine damage and cannot go any further tonight.",
+    "playerDe": "Oh nein, wie kommen wir jetzt nach Hause, weil es zwei Uhr nachts ist und sehr kalt draußen ist?",
+    "playerEn": "Oh no, how do we get home now, because it's two in the morning and very cold outside?",
+    "task": "Ask how you'll get home."
+   },
+   {
+    "npcDe": "Ein Ersatzbus kommt bald.",
+    "npcEn": "A replacement bus is coming soon.",
+    "playerDe": "Wie lange dauert das ungefähr?",
+    "playerEn": "How long will that take, roughly?",
+    "task": "Ask how long."
+   },
+   {
+    "npcDe": "Die Zentrale sagt zwanzig Minuten, aber ich bleibe bei Ihnen, bis der andere Bus wirklich hier ist.",
+    "npcEn": "Head office says twenty minutes, but I'll stay with you until the other bus is really here.",
+    "playerDe": "Können wir im Bus warten, weil es draußen regnet und wir alle sehr müde sind?",
+    "playerEn": "Can we wait on the bus, because it's raining outside and we're all very tired?",
+    "task": "Ask to wait on the bus."
+   },
+   {
+    "npcDe": "Ja, die Türen bleiben offen.",
+    "npcEn": "Yes, the doors will stay open.",
+    "playerDe": "Gut, dann bleibe ich sitzen, damit ich nicht nass werde und mich ausruhen kann.",
+    "playerEn": "Good, then I'll stay seated so I don't get wet and can rest.",
+    "task": "Say you'll stay seated."
+   },
+   {
+    "npcDe": "Der Ersatzbus ist gerade um die Ecke gekommen, steigen Sie bitte langsam und ohne Drängeln um.",
+    "npcEn": "The replacement bus has just come around the corner, please change slowly and without pushing.",
+    "playerDe": "Endlich, ich steige vorsichtig um.",
+    "playerEn": "Finally, I'll change carefully.",
+    "task": "Say you'll change carefully."
+   },
+   {
+    "npcDe": "Entschuldigung für die Panne!",
+    "npcEn": "Sorry about the breakdown!",
+    "playerDe": "Kein Problem, danke für Ihre Ruhe.",
+    "playerEn": "No problem, thanks for staying calm.",
+    "task": "Thank him for his calm."
+   }
+  ]
+ },
+ {
+  "id": "P-bus-stand-w2",
+  "npc": "Bus driver",
+  "avatar": "🧑‍✈️",
+  "thing": "die Tasche",
+  "time": "um neunzehn Uhr",
+  "price": "zwanzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Halt, warten Sie! Sie sind gerade ausgestiegen, aber Ihre Tasche steht noch auf dem Sitz im Bus.",
+    "npcEn": "Stop, wait! You've just got off, but your bag is still on the seat on the bus.",
+    "playerDe": "Oh Gott, danke! In der Tasche sind mein Pass und mein Geld für die ganze Woche.",
+    "playerEn": "Oh God, thank you! My passport and my money for the whole week are in the bag.",
+    "task": "Say your passport is in the bag."
+   },
+   {
+    "npcDe": "Ist das Ihre schwarze Tasche?",
+    "npcEn": "Is that your black bag?",
+    "playerDe": "Ja, genau diese Tasche dort.",
+    "playerEn": "Yes, exactly that bag there.",
+    "task": "Confirm it's your bag."
+   },
+   {
+    "npcDe": "Ich gebe sie Ihnen durch die Tür, aber passen Sie beim nächsten Mal besser auf Ihre Sachen auf.",
+    "npcEn": "I'll pass it to you through the door, but take better care of your things next time.",
+    "playerDe": "Sie haben mein Leben gerettet, weil ohne Pass alles hier sehr schwierig wäre.",
+    "playerEn": "You've saved my life, because without a passport everything here would be very difficult.",
+    "task": "Say he saved you."
+   },
+   {
+    "npcDe": "Prüfen Sie bitte alles kurz.",
+    "npcEn": "Please check everything briefly.",
+    "playerDe": "Pass, Geld, Handy — alles ist noch da, zum Glück.",
+    "playerEn": "Passport, money, phone — everything is still there, luckily.",
+    "task": "Confirm everything is there."
+   },
+   {
+    "npcDe": "Dann ist ja alles gut gegangen. Fahren Sie vorsichtig nach Hause und schlafen Sie sich gut aus.",
+    "npcEn": "Then everything turned out well. Travel home carefully and sleep well.",
+    "playerDe": "Das mache ich, versprochen.",
+    "playerEn": "I will, I promise.",
+    "task": "Promise to rest."
+   },
+   {
+    "npcDe": "Auf Wiedersehen und alles Gute!",
+    "npcEn": "Goodbye and all the best!",
+    "playerDe": "Auf Wiedersehen, Sie sind mein Held heute!",
+    "playerEn": "Goodbye, you're my hero today!",
+    "task": "Call him your hero today."
+   }
+  ]
+ },
+ {
+  "id": "P-train-station-c1",
+  "npc": "Ticket office clerk",
+  "avatar": "🧑‍💼",
+  "thing": "ein Ticket",
+  "time": "um elf Uhr",
+  "price": "neun Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag! Nach Berlin fahren die Züge heute jede halbe Stunde, und die Fahrt dauert nur vierzig Minuten.",
+    "npcEn": "Hello! Trains to Berlin run every half hour today, and the journey takes only forty minutes.",
+    "playerDe": "Ich möchte am Samstag nach Berlin fahren, weil ich dort Freunde besuchen und die Stadt sehen will.",
+    "playerEn": "I'd like to travel to Berlin on Saturday because I want to visit friends there and see the city.",
+    "task": "Say you want to visit friends in Berlin."
+   },
+   {
+    "npcDe": "Hin und zurück oder einfach?",
+    "npcEn": "Return or single?",
+    "playerDe": "Hin und zurück, bitte.",
+    "playerEn": "Return, please.",
+    "task": "Choose a return ticket."
+   },
+   {
+    "npcDe": "Am Wochenende ist es im Zug oft voll, deshalb empfehle ich Ihnen eine Sitzplatzreservierung für die Rückfahrt.",
+    "npcEn": "At the weekend the train is often full, so I recommend a seat reservation for the return journey.",
+    "playerDe": "Was kostet die Reservierung, weil ich als Student auf mein Geld achten muss?",
+    "playerEn": "What does the reservation cost, because as a student I have to watch my money?",
+    "task": "Ask the reservation price."
+   },
+   {
+    "npcDe": "Nur vier Euro extra.",
+    "npcEn": "Only four euros extra.",
+    "playerDe": "Dann nehme ich sie, damit ich abends nicht im Zug stehen muss.",
+    "playerEn": "Then I'll take it so I don't have to stand on the train in the evening.",
+    "task": "Say you'll take the reservation."
+   },
+   {
+    "npcDe": "Ihr Zug fährt am Samstag um elf Uhr von Gleis drei, und Sie sollten zehn Minuten früher da sein.",
+    "npcEn": "Your train leaves on Saturday at eleven from platform three, and you should be there ten minutes early.",
+    "playerDe": "Gleis drei um elf, notiert.",
+    "playerEn": "Platform three at eleven, noted.",
+    "task": "Repeat platform and time."
+   },
+   {
+    "npcDe": "Viel Spaß in Berlin!",
+    "npcEn": "Have fun in Berlin!",
+    "playerDe": "Danke, ich freue mich schon sehr darauf!",
+    "playerEn": "Thanks, I'm already really looking forward to it!",
+    "task": "Say you're looking forward to it."
+   }
+  ]
+ },
+ {
+  "id": "P-train-station-c2",
+  "npc": "Information desk clerk",
+  "avatar": "🧑‍💼",
+  "thing": "den Anschlusszug",
+  "time": "um achtzehn Uhr",
+  "price": "zwölf Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Ihr Zug aus Berlin hatte Verspätung, deshalb haben Sie Ihren Anschlusszug nach Potsdam leider verpasst.",
+    "npcEn": "Your train from Berlin was delayed, so you unfortunately missed your connecting train to Potsdam.",
+    "playerDe": "Oh nein, wann fährt der nächste Zug, weil ich heute Abend noch arbeiten muss?",
+    "playerEn": "Oh no, when does the next train leave, because I still have to work this evening?",
+    "task": "Ask for the next train."
+   },
+   {
+    "npcDe": "In dreißig Minuten, Gleis fünf.",
+    "npcEn": "In thirty minutes, platform five.",
+    "playerDe": "Dreißig Minuten sind okay.",
+    "playerEn": "Thirty minutes is okay.",
+    "task": "Say thirty minutes is okay."
+   },
+   {
+    "npcDe": "Ihr Ticket bleibt für den nächsten Zug gültig, weil die Verspätung nicht Ihre Schuld war.",
+    "npcEn": "Your ticket remains valid for the next train because the delay wasn't your fault.",
+    "playerDe": "Muss ich das irgendwo bestätigen lassen, damit der Schaffner mir später glaubt?",
+    "playerEn": "Do I need to have that confirmed somewhere so the conductor believes me later?",
+    "task": "Ask about confirmation."
+   },
+   {
+    "npcDe": "Nein, das steht im System.",
+    "npcEn": "No, that's in the system.",
+    "playerDe": "Gut, dann warte ich am Gleis, weil ich den nächsten Zug auf keinen Fall verpassen will.",
+    "playerEn": "Good, then I'll wait on the platform because I definitely don't want to miss the next train.",
+    "task": "Say you'll wait on the platform."
+   },
+   {
+    "npcDe": "Am Gleis gibt es einen warmen Warteraum, und dort können Sie auch Ihr Handy kostenlos aufladen.",
+    "npcEn": "On the platform there's a warm waiting room, and there you can also charge your phone for free.",
+    "playerDe": "Das ist sehr praktisch, danke.",
+    "playerEn": "That's very practical, thanks.",
+    "task": "Say that's practical."
+   },
+   {
+    "npcDe": "Gute Weiterfahrt nach Potsdam!",
+    "npcEn": "Have a good onward journey to Potsdam!",
+    "playerDe": "Danke, hoffentlich ohne Verspätung diesmal.",
+    "playerEn": "Thanks, hopefully without delay this time.",
+    "task": "Hope for no delay this time."
+   }
+  ]
+ },
+ {
+  "id": "P-train-station-c3",
+  "npc": "Ticket office clerk",
+  "avatar": "🧑‍💼",
+  "thing": "das Gruppenticket",
+  "time": "um zehn Uhr",
+  "price": "vierzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Für fünf Personen ist das Gruppenticket am günstigsten, aber für Fahrräder brauchen Sie extra Tickets.",
+    "npcEn": "For five people the group ticket is cheapest, but for bicycles you need extra tickets.",
+    "playerDe": "Wir sind fünf Freunde mit zwei Fahrrädern und wollen am Sonntag an einen See fahren.",
+    "playerEn": "We are five friends with two bicycles and want to go to a lake on Sunday.",
+    "task": "Explain your group and bikes."
+   },
+   {
+    "npcDe": "Fahren alle zusammen zurück?",
+    "npcEn": "Is everyone travelling back together?",
+    "playerDe": "Ja, alle zusammen am Abend.",
+    "playerEn": "Yes, all together in the evening.",
+    "task": "Confirm travelling back together."
+   },
+   {
+    "npcDe": "Dann gilt das Gruppenticket den ganzen Tag, aber die Fahrräder müssen im Fahrradabteil stehen bleiben.",
+    "npcEn": "Then the group ticket is valid all day, but the bicycles must stay in the bicycle compartment.",
+    "playerDe": "Ist im Zug genug Platz, weil am Sonntag viele Leute mit Fahrrädern unterwegs sind?",
+    "playerEn": "Is there enough space on the train, because on Sunday many people travel with bicycles?",
+    "task": "Ask about bicycle space."
+   },
+   {
+    "npcDe": "Morgens ja, abends wird es voll.",
+    "npcEn": "In the morning yes, in the evening it gets full.",
+    "playerDe": "Dann fahren wir morgens früh los, damit wir sicher Platz für die Fahrräder haben.",
+    "playerEn": "Then we'll leave early in the morning so we definitely have space for the bicycles.",
+    "task": "Say you'll leave early."
+   },
+   {
+    "npcDe": "Kaufen Sie die Fahrradtickets am besten gleich mit, dann müssen Sie am Sonntag nicht am Automaten warten.",
+    "npcEn": "It's best to buy the bicycle tickets right away, then you won't have to wait at the machine on Sunday.",
+    "playerDe": "Ja, ich kaufe alles zusammen jetzt.",
+    "playerEn": "Yes, I'll buy everything together now.",
+    "task": "Say you'll buy everything now."
+   },
+   {
+    "npcDe": "Viel Spaß am See!",
+    "npcEn": "Have fun at the lake!",
+    "playerDe": "Danke, wir freuen uns auf Sonntag!",
+    "playerEn": "Thanks, we're looking forward to Sunday!",
+    "task": "Say you're looking forward to Sunday."
+   }
+  ]
+ },
+ {
+  "id": "P-train-station-c4",
+  "npc": "Conductor",
+  "avatar": "🧑‍✈️",
+  "thing": "meinen Sitzplatz",
+  "time": "um neun Uhr",
+  "price": "neununddreißig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Morgen, kann ich helfen? Sie stehen im Gang und schauen auf Ihre Reservierung und die Sitznummern.",
+    "npcEn": "Good morning, can I help? You're standing in the aisle looking at your reservation and the seat numbers.",
+    "playerDe": "Ja bitte, mein reservierter Sitzplatz ist besetzt, aber ich möchte keinen Streit mit dem Mann.",
+    "playerEn": "Yes please, my reserved seat is occupied, but I don't want an argument with the man.",
+    "task": "Explain your seat is occupied."
+   },
+   {
+    "npcDe": "Welche Sitznummer haben Sie?",
+    "npcEn": "Which seat number do you have?",
+    "playerDe": "Wagen sieben, Platz zweiundvierzig.",
+    "playerEn": "Carriage seven, seat forty-two.",
+    "task": "Say your seat number."
+   },
+   {
+    "npcDe": "Ich spreche freundlich mit dem Fahrgast, weil er vielleicht nur die falsche Sitznummer gelesen hat.",
+    "npcEn": "I'll speak kindly to the passenger because he may simply have read the wrong seat number.",
+    "playerDe": "Das wäre nett, weil ich die lange Fahrt nach Hamburg gern im Sitzen machen möchte.",
+    "playerEn": "That would be nice, because I'd like to do the long journey to Hamburg sitting down.",
+    "task": "Say you'd like to sit for the journey."
+   },
+   {
+    "npcDe": "Einen Moment, ich kläre das.",
+    "npcEn": "One moment, I'll sort that out.",
+    "playerDe": "Ich warte hier, damit der Gang für andere Leute frei bleibt.",
+    "playerEn": "I'll wait here so the aisle stays free for other people.",
+    "task": "Say you'll wait in the aisle."
+   },
+   {
+    "npcDe": "Der Herr sitzt jetzt auf seinem eigenen Platz, und Ihr Sitz am Fenster ist nun für Sie frei.",
+    "npcEn": "The gentleman is now sitting in his own seat, and your window seat is now free for you.",
+    "playerDe": "Wunderbar, jetzt kann die Fahrt beginnen.",
+    "playerEn": "Wonderful, now the journey can begin.",
+    "task": "Say the journey can begin."
+   },
+   {
+    "npcDe": "Gute Fahrt nach Hamburg!",
+    "npcEn": "Have a good trip to Hamburg!",
+    "playerDe": "Danke für Ihre freundliche Hilfe!",
+    "playerEn": "Thanks for your friendly help!",
+    "task": "Thank him for his help."
+   }
+  ]
+ },
+ {
+  "id": "P-train-station-c5",
+  "npc": "Service desk clerk",
+  "avatar": "🧑‍💼",
+  "thing": "die Erstattung",
+  "time": "um zwanzig Uhr",
+  "price": "achtzehn Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Ihr Zug hatte heute über eine Stunde Verspätung, deshalb können Sie einen Teil des Ticketpreises zurückbekommen.",
+    "npcEn": "Your train was over an hour late today, so you can get part of the ticket price back.",
+    "playerDe": "Wie beantrage ich die Erstattung, weil ich so ein Formular noch nie ausgefüllt habe?",
+    "playerEn": "How do I apply for the refund, because I've never filled in such a form before?",
+    "task": "Ask how to apply."
+   },
+   {
+    "npcDe": "Haben Sie Ihr Ticket noch?",
+    "npcEn": "Do you still have your ticket?",
+    "playerDe": "Ja, hier ist es in meiner Tasche.",
+    "playerEn": "Yes, here it is in my bag.",
+    "task": "Say you still have the ticket."
+   },
+   {
+    "npcDe": "Füllen Sie dieses Formular aus, und das Geld kommt in zwei Wochen auf Ihr Konto zurück.",
+    "npcEn": "Fill in this form, and the money will come back into your account in two weeks.",
+    "playerDe": "Und wo kann ich meinen Koffer lassen, weil ich noch zwei Stunden in der Stadt bleiben möchte?",
+    "playerEn": "And where can I leave my suitcase, because I want to stay in the city for two more hours?",
+    "task": "Ask about luggage lockers."
+   },
+   {
+    "npcDe": "Die Schließfächer sind unten links.",
+    "npcEn": "The lockers are downstairs on the left.",
+    "playerDe": "Gut, dann stelle ich den Koffer dorthin, damit ich ohne Gepäck durch die Stadt laufen kann.",
+    "playerEn": "Good, then I'll put the suitcase there so I can walk through the city without luggage.",
+    "task": "Say you'll use a locker."
+   },
+   {
+    "npcDe": "Ein Schließfach kostet fünf Euro für den ganzen Tag, und Sie bekommen einen Code für die Tür.",
+    "npcEn": "A locker costs five euros for the whole day, and you get a code for the door.",
+    "playerDe": "Fünf Euro sind in Ordnung.",
+    "playerEn": "Five euros is fine.",
+    "task": "Accept the locker price."
+   },
+   {
+    "npcDe": "Viel Spaß in der Stadt!",
+    "npcEn": "Have fun in the city!",
+    "playerDe": "Danke, jetzt bin ich viel entspannter.",
+    "playerEn": "Thanks, now I'm much more relaxed.",
+    "task": "Say you're more relaxed now."
+   }
+  ]
+ },
+ {
+  "id": "P-train-station-n1",
+  "npc": "Fellow passenger",
+  "avatar": "🧍",
+  "thing": "die Reservierung",
+  "time": "um dreizehn Uhr",
+  "price": "vier Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Entschuldigung, dieser Platz ist meiner Meinung nach für mich reserviert, aber Ihre Karte zeigt dieselbe Nummer.",
+    "npcEn": "Excuse me, in my opinion this seat is reserved for me, but your ticket shows the same number.",
+    "playerDe": "Das ist seltsam, weil ich meine Reservierung gestern online gekauft und bezahlt habe.",
+    "playerEn": "That's strange, because I bought and paid for my reservation online yesterday.",
+    "task": "Say you booked online yesterday."
+   },
+   {
+    "npcDe": "Zeigen wir beide Karten dem Schaffner?",
+    "npcEn": "Shall we show both tickets to the conductor?",
+    "playerDe": "Ja, das ist die beste Idee.",
+    "playerEn": "Yes, that's the best idea.",
+    "task": "Agree to ask the conductor."
+   },
+   {
+    "npcDe": "Der Schaffner sagt, das System hat einen Fehler gemacht, und einer von uns bekommt einen anderen Platz.",
+    "npcEn": "The conductor says the system made a mistake, and one of us will get a different seat.",
+    "playerDe": "Ich nehme gern den anderen Platz, wenn er auch am Fenster ist und nicht weit weg liegt.",
+    "playerEn": "I'll gladly take the other seat if it's also by the window and not far away.",
+    "task": "Offer to take the other seat."
+   },
+   {
+    "npcDe": "Ist der Platz im selben Wagen?",
+    "npcEn": "Is the seat in the same carriage?",
+    "playerDe": "Ja, nur zwei Reihen weiter vorne, deshalb ist das für mich überhaupt kein Problem.",
+    "playerEn": "Yes, only two rows further forward, so that's no problem at all for me.",
+    "task": "Say the new seat is fine."
+   },
+   {
+    "npcDe": "Sie sind sehr entspannt, danke. Viele Leute werden bei so etwas sofort laut und unfreundlich.",
+    "npcEn": "You're very relaxed, thank you. Many people immediately get loud and unfriendly about something like this.",
+    "playerDe": "Streit hilft niemandem im Zug.",
+    "playerEn": "Arguing doesn't help anyone on a train.",
+    "task": "Say arguing helps nobody."
+   },
+   {
+    "npcDe": "Gute Fahrt Ihnen beiden!",
+    "npcEn": "Have a good trip, both of you!",
+    "playerDe": "Ihnen auch eine ruhige Fahrt!",
+    "playerEn": "A peaceful trip to you too!",
+    "task": "Wish her a peaceful trip."
+   }
+  ]
+ },
+ {
+  "id": "P-train-station-n2",
+  "npc": "Conductor",
+  "avatar": "🧑‍✈️",
+  "thing": "das Fahrrad",
+  "time": "um sechzehn Uhr",
+  "price": "sechs Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Das Fahrradabteil ist leider schon komplett voll, deshalb dürfen keine weiteren Fahrräder in diesen Zug.",
+    "npcEn": "The bicycle compartment is unfortunately already completely full, so no more bicycles are allowed on this train.",
+    "playerDe": "Oh nein, ich muss aber nach Hause, weil ich morgen früh eine Prüfung an der Universität habe.",
+    "playerEn": "Oh no, but I have to get home because I have an exam at university tomorrow morning.",
+    "task": "Explain you must get home."
+   },
+   {
+    "npcDe": "Wann fährt der nächste Zug?",
+    "npcEn": "When does the next train leave?",
+    "playerDe": "In einer Stunde, glaube ich.",
+    "playerEn": "In an hour, I think.",
+    "task": "Say when the next train leaves."
+   },
+   {
+    "npcDe": "Der nächste Zug hat ein größeres Fahrradabteil, aber am Wochenende ist auch dieser Zug oft sehr voll.",
+    "npcEn": "The next train has a bigger bicycle compartment, but at the weekend this train is often very full too.",
+    "playerDe": "Kann ich mein Fahrrad hier abschließen, weil ich sonst meine Prüfung morgen verpasse?",
+    "playerEn": "Can I lock my bike here, because otherwise I'll miss my exam tomorrow?",
+    "task": "Ask about locking the bike."
+   },
+   {
+    "npcDe": "Ja, am Bahnhof gibt es Fahrradboxen.",
+    "npcEn": "Yes, there are bicycle boxes at the station.",
+    "playerDe": "Dann schließe ich es dort ein und hole es morgen nach der Prüfung wieder ab.",
+    "playerEn": "Then I'll lock it there and pick it up tomorrow after the exam.",
+    "task": "Say you'll collect it tomorrow."
+   },
+   {
+    "npcDe": "Die Boxen kosten zwei Euro pro Tag, und Ihr Fahrradticket bleibt für die Rückfahrt morgen gültig.",
+    "npcEn": "The boxes cost two euros per day, and your bicycle ticket remains valid for the return trip tomorrow.",
+    "playerDe": "Zwei Euro bezahle ich gern.",
+    "playerEn": "I'll gladly pay two euros.",
+    "task": "Accept the box price."
+   },
+   {
+    "npcDe": "Viel Erfolg bei der Prüfung!",
+    "npcEn": "Good luck in the exam!",
+    "playerDe": "Danke, jetzt schaffe ich es rechtzeitig.",
+    "playerEn": "Thanks, now I'll make it in time.",
+    "task": "Say you'll make it in time."
+   }
+  ]
+ },
+ {
+  "id": "P-train-station-n3",
+  "npc": "Information desk clerk",
+  "avatar": "🧑‍💼",
+  "thing": "die Gruppe",
+  "time": "um neunzehn Uhr",
+  "price": "vierzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Ihre Gruppe ist leider getrennt worden, weil drei Freunde in den früheren Zug eingestiegen sind.",
+    "npcEn": "Your group has unfortunately been split up because three friends got on the earlier train.",
+    "playerDe": "Oh nein, wir wollten alle zusammen fahren, weil wir nur ein Gruppenticket für fünf Personen haben.",
+    "playerEn": "Oh no, we wanted to travel all together because we only have one group ticket for five people.",
+    "task": "Explain the group ticket problem."
+   },
+   {
+    "npcDe": "Wo sind die anderen jetzt?",
+    "npcEn": "Where are the others now?",
+    "playerDe": "Sie warten am nächsten Bahnhof.",
+    "playerEn": "They're waiting at the next station.",
+    "task": "Say where the others are."
+   },
+   {
+    "npcDe": "Das Gruppenticket gilt nur zusammen, aber wegen der Verspätung machen wir heute eine Ausnahme für Sie.",
+    "npcEn": "The group ticket is only valid together, but because of the delay we're making an exception for you today.",
+    "playerDe": "Können Sie das bitte aufschreiben, damit der Schaffner im Zug mir später glaubt?",
+    "playerEn": "Can you please write that down so the conductor on the train believes me later?",
+    "task": "Ask for written confirmation."
+   },
+   {
+    "npcDe": "Ja, ich stemple Ihr Ticket ab.",
+    "npcEn": "Yes, I'll stamp your ticket.",
+    "playerDe": "Vielen Dank, weil ich sonst Angst hätte, eine Strafe im Zug zu bekommen.",
+    "playerEn": "Thank you very much, because otherwise I'd be afraid of getting a fine on the train.",
+    "task": "Thank her for the stamp."
+   },
+   {
+    "npcDe": "Fahren Sie mit dem nächsten Zug, und Ihre Freunde steigen dann einfach zu Ihnen in denselben Wagen ein.",
+    "npcEn": "Take the next train, and your friends will simply join you in the same carriage.",
+    "playerDe": "Dann sind wir wieder alle zusammen.",
+    "playerEn": "Then we'll all be together again.",
+    "task": "Say you'll be together again."
+   },
+   {
+    "npcDe": "Gute Fahrt der ganzen Gruppe!",
+    "npcEn": "Have a good trip, whole group!",
+    "playerDe": "Danke, das rettet unseren Ausflug!",
+    "playerEn": "Thanks, that saves our trip!",
+    "task": "Say it saves your trip."
+   }
+  ]
+ }
+]

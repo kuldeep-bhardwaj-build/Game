@@ -1,0 +1,1082 @@
+[
+ {
+  "id": "P-pharmacy-w1",
+  "npc": "Pharmacist",
+  "avatar": "🧑‍⚕️",
+  "thing": "das richtige Medikament",
+  "time": "um neun Uhr",
+  "price": "acht Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, wie kann ich Ihnen heute helfen, und haben Sie Ihr Rezept dabei?",
+    "npcEn": "Hello, how can I help you today, and do you have your prescription with you?",
+    "playerDe": "Ich glaube, ich habe gestern das falsche Medikament bekommen, weil der Name anders ist.",
+    "playerEn": "I think I received the wrong medicine yesterday because the name is different.",
+    "task": "Say you may have received the wrong medicine."
+   },
+   {
+    "npcDe": "Oh nein, zeigen Sie es mir.",
+    "npcEn": "Oh no, show it to me.",
+    "playerDe": "Hier ist die Packung.",
+    "playerEn": "Here is the pack.",
+    "task": "Hand over the pack briefly."
+   },
+   {
+    "npcDe": "Sie haben recht, das ist nicht Ihr Medikament, und wir müssen das sofort prüfen.",
+    "npcEn": "You are right, that is not your medicine, and we must check that immediately.",
+    "playerDe": "Ich habe noch keine Tablette genommen, weil ich zuerst sicher sein wollte.",
+    "playerEn": "I have not taken a tablet yet because I wanted to be sure first.",
+    "task": "Say you have not taken any yet."
+   },
+   {
+    "npcDe": "Gut, dass Sie gekommen sind.",
+    "npcEn": "Good that you came.",
+    "playerDe": "Was passiert jetzt mit dieser Packung, und bekomme ich Ersatz?",
+    "playerEn": "What happens to this pack now, and do I get a replacement?",
+    "task": "Ask what happens now."
+   },
+   {
+    "npcDe": "Wir nehmen die falsche Packung zurück und geben Ihnen das richtige Medikament ohne extra Kosten.",
+    "npcEn": "We take the wrong pack back and give you the correct medicine at no extra cost.",
+    "playerDe": "Vielen Dank, das beruhigt mich.",
+    "playerEn": "Thank you, that reassures me.",
+    "task": "Thank them briefly."
+   },
+   {
+    "npcDe": "Entschuldigung für den Fehler.",
+    "npcEn": "Sorry for the mistake.",
+    "playerDe": "Kein Problem, auf Wiedersehen.",
+    "playerEn": "No problem, goodbye.",
+    "task": "Accept the apology and say goodbye."
+   }
+  ]
+ },
+ {
+  "id": "P-pharmacy-w2",
+  "npc": "Pharmacist",
+  "avatar": "🧑‍⚕️",
+  "thing": "ein Antihistaminikum",
+  "time": "sofort",
+  "price": "zwölf Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, Sie sehen besorgt aus. Was ist passiert, und brauchen Sie schnell Hilfe?",
+    "npcEn": "Hello, you look worried. What happened, and do you need help quickly?",
+    "playerDe": "Eine Biene hat mich gerade gestochen, und meine Hand wird schnell dick.",
+    "playerEn": "A bee just stung me, and my hand is swelling quickly.",
+    "task": "Explain the bee sting urgently."
+   },
+   {
+    "npcDe": "Haben Sie eine Allergie?",
+    "npcEn": "Do you have an allergy?",
+    "playerDe": "Ich weiß es nicht genau.",
+    "playerEn": "I don't know exactly.",
+    "task": "Say you are not sure."
+   },
+   {
+    "npcDe": "Dann setzen Sie sich bitte hier hin, und ich hole sofort ein Antihistaminikum für Sie.",
+    "npcEn": "Then please sit down here, and I will get an antihistamine for you immediately.",
+    "playerDe": "Mein Hals fühlt sich normal an, aber die Hand tut weh.",
+    "playerEn": "My throat feels normal, but my hand hurts.",
+    "task": "Describe your symptoms."
+   },
+   {
+    "npcDe": "Können Sie gut atmen?",
+    "npcEn": "Can you breathe well?",
+    "playerDe": "Ja, ich kann gut atmen, aber ich bin nervös.",
+    "playerEn": "Yes, I can breathe well, but I am nervous.",
+    "task": "Confirm breathing and nerves."
+   },
+   {
+    "npcDe": "Nehmen Sie diese Tablette jetzt mit Wasser, und bleiben Sie noch zehn Minuten hier.",
+    "npcEn": "Take this tablet now with water, and stay here for another ten minutes.",
+    "playerDe": "Okay, ich bleibe hier sitzen.",
+    "playerEn": "Okay, I will stay sitting here.",
+    "task": "Agree briefly."
+   },
+   {
+    "npcDe": "Geht es Ihnen besser?",
+    "npcEn": "Are you feeling better?",
+    "playerDe": "Ja, vielen Dank für die schnelle Hilfe.",
+    "playerEn": "Yes, thank you for the quick help.",
+    "task": "Say you feel better and thank them."
+   }
+  ]
+ },
+ {
+  "id": "P-park-c1",
+  "npc": "Woman on a bench",
+  "avatar": "🧍‍♀️",
+  "thing": "eine Decke",
+  "time": "um zwölf Uhr",
+  "price": "fünf Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Hallo, das ist ein schöner Platz für ein Picknick, aber der Rasen ist hier noch feucht.",
+    "npcEn": "Hello, this is a nice place for a picnic, but the grass is still damp here.",
+    "playerDe": "Wir suchen einen trockenen Platz, weil wir gleich mit Freunden essen möchten.",
+    "playerEn": "We are looking for a dry place because we want to eat with friends soon.",
+    "task": "Say you need a dry picnic spot."
+   },
+   {
+    "npcDe": "Dort drüben ist es trocken.",
+    "npcEn": "It is dry over there.",
+    "playerDe": "Perfekt, dann gehen wir dorthin.",
+    "playerEn": "Perfect, then we'll go there.",
+    "task": "Accept the suggestion."
+   },
+   {
+    "npcDe": "Unter den großen Bäumen gibt es Schatten, und in der Nähe ist auch ein Mülleimer.",
+    "npcEn": "Under the big trees there is shade, and there is also a bin nearby.",
+    "playerDe": "Das ist praktisch, weil wir unseren Müll später wegwerfen möchten.",
+    "playerEn": "That is practical because we want to throw our rubbish away later.",
+    "task": "Say why the spot is practical."
+   },
+   {
+    "npcDe": "Haben Sie alles dabei?",
+    "npcEn": "Do you have everything with you?",
+    "playerDe": "Ja, wir haben Brot, Käse, Obst und Wasser für alle dabei.",
+    "playerEn": "Yes, we have bread, cheese, fruit and water for everyone.",
+    "task": "List what you brought."
+   },
+   {
+    "npcDe": "Dann wünsche ich Ihnen ein schönes Picknick und einen entspannten Nachmittag im Park.",
+    "npcEn": "Then I wish you a lovely picnic and a relaxed afternoon in the park.",
+    "playerDe": "Vielen Dank, Ihnen auch.",
+    "playerEn": "Thank you, you too.",
+    "task": "Thank her briefly."
+   },
+   {
+    "npcDe": "Genießen Sie das Wetter!",
+    "npcEn": "Enjoy the weather!",
+    "playerDe": "Das machen wir, auf Wiedersehen.",
+    "playerEn": "We will, goodbye.",
+    "task": "Reply and say goodbye."
+   }
+  ]
+ },
+ {
+  "id": "P-park-c2",
+  "npc": "Running group leader",
+  "avatar": "🏃",
+  "thing": "die Laufgruppe",
+  "time": "um achtzehn Uhr",
+  "price": "kostenlos",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Hallo, wir laufen jeden Dienstag und Donnerstag zusammen, und neue Leute sind immer willkommen.",
+    "npcEn": "Hello, we run together every Tuesday and Thursday, and new people are always welcome.",
+    "playerDe": "Ich möchte gern mitlaufen, weil ich in Potsdam neue Leute kennenlernen möchte.",
+    "playerEn": "I would like to join because I want to meet new people in Potsdam.",
+    "task": "Say you want to join the group."
+   },
+   {
+    "npcDe": "Wie schnell laufen Sie?",
+    "npcEn": "How fast do you run?",
+    "playerDe": "Nicht sehr schnell, eher langsam.",
+    "playerEn": "Not very fast, rather slowly.",
+    "task": "Describe your pace briefly."
+   },
+   {
+    "npcDe": "Kein Problem, wir haben eine langsame Gruppe, und niemand bleibt allein zurück.",
+    "npcEn": "No problem, we have a slow group, and nobody is left behind alone.",
+    "playerDe": "Das ist gut, weil ich seit zwei Monaten nicht gelaufen bin.",
+    "playerEn": "That is good because I have not run for two months.",
+    "task": "Explain why the slow group suits you."
+   },
+   {
+    "npcDe": "Haben Sie Laufschuhe dabei?",
+    "npcEn": "Do you have running shoes with you?",
+    "playerDe": "Ja, und auch eine Flasche Wasser für nach dem Lauf.",
+    "playerEn": "Yes, and also a bottle of water for after the run.",
+    "task": "Confirm shoes and water."
+   },
+   {
+    "npcDe": "Wir starten um achtzehn Uhr am Eingang und laufen ungefähr fünf Kilometer durch den Park.",
+    "npcEn": "We start at six at the entrance and run about five kilometres through the park.",
+    "playerDe": "Gut, ich bin pünktlich da.",
+    "playerEn": "Good, I will be there on time.",
+    "task": "Confirm briefly."
+   },
+   {
+    "npcDe": "Dann bis Dienstag!",
+    "npcEn": "See you on Tuesday then!",
+    "playerDe": "Bis Dienstag, ich freue mich.",
+    "playerEn": "See you Tuesday, I'm looking forward to it.",
+    "task": "Say goodbye."
+   }
+  ]
+ },
+ {
+  "id": "P-park-c3",
+  "npc": "Gardener",
+  "avatar": "🧑‍🌾",
+  "thing": "ein kleines Beet",
+  "time": "am Samstag",
+  "price": "zwanzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Hallo, in unserem Gemeinschaftsgarten arbeiten viele Nachbarn zusammen und teilen Wasser und Werkzeuge.",
+    "npcEn": "Hello, in our community garden many neighbours work together and share water and tools.",
+    "playerDe": "Ich interessiere mich für ein kleines Beet, weil ich gern eigenes Gemüse anbauen möchte.",
+    "playerEn": "I am interested in a small bed because I would like to grow my own vegetables.",
+    "task": "Say you want a garden bed."
+   },
+   {
+    "npcDe": "Haben Sie Erfahrung damit?",
+    "npcEn": "Do you have experience with that?",
+    "playerDe": "Ein bisschen, aus Indien.",
+    "playerEn": "A little, from India.",
+    "task": "Answer briefly."
+   },
+   {
+    "npcDe": "Am Anfang helfen wir Ihnen, und Sie können zuerst Tomaten oder Kräuter pflanzen.",
+    "npcEn": "At the beginning we help you, and you can plant tomatoes or herbs first.",
+    "playerDe": "Tomaten sind gut, weil ich oft mit Tomaten koche.",
+    "playerEn": "Tomatoes are good because I often cook with tomatoes.",
+    "task": "Choose tomatoes and explain."
+   },
+   {
+    "npcDe": "Können Sie samstags kommen?",
+    "npcEn": "Can you come on Saturdays?",
+    "playerDe": "Ja, samstags habe ich Zeit, weil ich dann keine Vorlesungen habe.",
+    "playerEn": "Yes, I have time on Saturdays because I have no lectures then.",
+    "task": "Confirm Saturday availability."
+   },
+   {
+    "npcDe": "Dann kommen Sie am Samstag um zehn Uhr, und wir zeigen Ihnen alles im Garten.",
+    "npcEn": "Then come on Saturday at ten, and we will show you everything in the garden.",
+    "playerDe": "Gern, ich bringe Handschuhe mit.",
+    "playerEn": "Gladly, I'll bring gloves.",
+    "task": "Confirm briefly."
+   },
+   {
+    "npcDe": "Wir freuen uns auf Sie!",
+    "npcEn": "We look forward to seeing you!",
+    "playerDe": "Ich mich auch, bis Samstag.",
+    "playerEn": "Me too, see you Saturday.",
+    "task": "Say goodbye."
+   }
+  ]
+ },
+ {
+  "id": "P-park-c4",
+  "npc": "Ticket seller",
+  "avatar": "🎟️",
+  "thing": "eine Führung",
+  "time": "um elf Uhr",
+  "price": "sechs Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, die nächste Führung durch das Schloss beginnt in zwanzig Minuten am Haupteingang.",
+    "npcEn": "Hello, the next tour of the palace begins in twenty minutes at the main entrance.",
+    "playerDe": "Ich möchte gern teilnehmen, weil ich das Schloss noch nie von innen gesehen habe.",
+    "playerEn": "I would like to join because I have never seen the palace from inside.",
+    "task": "Say you want to join the tour."
+   },
+   {
+    "npcDe": "Sind Sie Student?",
+    "npcEn": "Are you a student?",
+    "playerDe": "Ja, an der Universität Potsdam.",
+    "playerEn": "Yes, at the University of Potsdam.",
+    "task": "Confirm briefly."
+   },
+   {
+    "npcDe": "Mit Ihrem Studentenausweis kostet die Führung nur sechs Euro statt zwölf Euro.",
+    "npcEn": "With your student ID the tour costs only six euros instead of twelve euros.",
+    "playerDe": "Hier ist mein Ausweis, ich habe ihn immer dabei.",
+    "playerEn": "Here is my ID, I always have it with me.",
+    "task": "Show your student ID."
+   },
+   {
+    "npcDe": "Möchten Sie Deutsch oder Englisch?",
+    "npcEn": "Would you like German or English?",
+    "playerDe": "Deutsch, bitte, weil ich mein Deutsch jeden Tag üben möchte.",
+    "playerEn": "German, please, because I want to practise my German.",
+    "task": "Choose German and explain."
+   },
+   {
+    "npcDe": "Die deutsche Führung dauert ungefähr eine Stunde, und Fotos sind ohne Blitz erlaubt.",
+    "npcEn": "The German tour lasts about an hour, and photos are allowed without flash.",
+    "playerDe": "Perfekt, vielen Dank.",
+    "playerEn": "Perfect, thank you very much.",
+    "task": "Thank them briefly."
+   },
+   {
+    "npcDe": "Viel Spaß bei der Führung!",
+    "npcEn": "Enjoy the tour!",
+    "playerDe": "Vielen Dank, auf Wiedersehen.",
+    "playerEn": "Thank you, goodbye.",
+    "task": "Reply and say goodbye."
+   }
+  ]
+ },
+ {
+  "id": "P-park-c5",
+  "npc": "Man with umbrella",
+  "avatar": "🧍‍♂️",
+  "thing": "einen Kaffee",
+  "time": "jetzt gleich",
+  "price": "drei Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Oh, der Regen wird stärker, aber unter diesem Dach können wir beide trocken warten.",
+    "npcEn": "Oh, the rain is getting stronger, but under this roof we can both wait dry.",
+    "playerDe": "Vielen Dank, ich habe leider keinen Regenschirm bei mir dabei.",
+    "playerEn": "Thank you, unfortunately I don't have an umbrella with me.",
+    "task": "Thank him, no umbrella."
+   },
+   {
+    "npcDe": "Wohnen Sie hier in der Nähe?",
+    "npcEn": "Do you live near here?",
+    "playerDe": "Ja, nur zehn Minuten zu Fuß.",
+    "playerEn": "Yes, only ten minutes on foot.",
+    "task": "Answer briefly."
+   },
+   {
+    "npcDe": "Gleich dort drüben ist ein kleines Café, und der Kaffee dort ist wirklich gut.",
+    "npcEn": "Just over there is a small café, and the coffee there is really good.",
+    "playerDe": "Möchten Sie mitkommen? Ich lade Sie auf einen Kaffee ein.",
+    "playerEn": "Would you like to come? I'll invite you for a coffee.",
+    "task": "Invite him for coffee."
+   },
+   {
+    "npcDe": "Das ist sehr nett von Ihnen.",
+    "npcEn": "That is very kind of you.",
+    "playerDe": "Sie haben mir geholfen, also ist das mein Dankeschön.",
+    "playerEn": "You helped me, so this is my thank-you.",
+    "task": "Explain the invitation."
+   },
+   {
+    "npcDe": "Gern, dann warten wir dort, bis der Regen aufhört und die Sonne wieder scheint.",
+    "npcEn": "Gladly, then we'll wait there until the rain stops and the sun shines again.",
+    "playerDe": "Gute Idee, gehen wir.",
+    "playerEn": "Good idea, let's go.",
+    "task": "Agree briefly."
+   },
+   {
+    "npcDe": "Nach Ihnen, bitte.",
+    "npcEn": "After you, please.",
+    "playerDe": "Danke schön.",
+    "playerEn": "Thank you very much.",
+    "task": "Thank him."
+   }
+  ]
+ },
+ {
+  "id": "P-park-n1",
+  "npc": "Dog owner",
+  "avatar": "🧍‍♀️",
+  "thing": "einen kleinen Hund",
+  "time": "vor zehn Minuten",
+  "price": "kostenlos",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Entschuldigung, ich suche meinen kleinen braunen Hund, und ich mache mir große Sorgen.",
+    "npcEn": "Excuse me, I am looking for my small brown dog, and I am very worried.",
+    "playerDe": "Ich helfe Ihnen gern. Wie sieht Ihr Hund genau aus?",
+    "playerEn": "I'll gladly help you. What exactly does your dog look like?",
+    "task": "Offer help and ask description."
+   },
+   {
+    "npcDe": "Er ist klein und braun.",
+    "npcEn": "He is small and brown.",
+    "playerDe": "Trägt er ein Halsband?",
+    "playerEn": "Is he wearing a collar?",
+    "task": "Ask about a collar."
+   },
+   {
+    "npcDe": "Ja, ein rotes Halsband, und er ist vor zehn Minuten in Richtung See gelaufen.",
+    "npcEn": "Yes, a red collar, and he ran towards the lake ten minutes ago.",
+    "playerDe": "Dann suchen wir dort, weil viele Hunde gern ans Wasser gehen.",
+    "playerEn": "Then let's search there because many dogs like going to the water.",
+    "task": "Suggest searching by the lake."
+   },
+   {
+    "npcDe": "Wie heißt Ihr Hund?",
+    "npcEn": "What is your dog's name?",
+    "playerDe": "Ich rufe Milo laut, weil er dann vielleicht zu uns kommt.",
+    "playerEn": "I'll call Milo loudly because then he might come to us.",
+    "task": "Say you'll call Milo loudly."
+   },
+   {
+    "npcDe": "Rufen Sie bitte laut seinen Namen, und ich schaue hinter den Büschen und Bänken.",
+    "npcEn": "Please call his name loudly, and I will look behind the bushes and benches.",
+    "playerDe": "Gute Idee, ich rufe jetzt.",
+    "playerEn": "Good idea, I'll call now.",
+    "task": "Agree briefly."
+   },
+   {
+    "npcDe": "Da ist er, vielen Dank!",
+    "npcEn": "There he is, thank you!",
+    "playerDe": "Zum Glück ist er gesund.",
+    "playerEn": "Luckily he is healthy.",
+    "task": "React with relief."
+   }
+  ]
+ },
+ {
+  "id": "P-park-n2",
+  "npc": "Park ranger",
+  "avatar": "🧑‍🌾",
+  "thing": "einen Grillplatz",
+  "time": "am Sonntag",
+  "price": "kostenlos",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, Grillen ist in diesem Park nur auf den markierten Plätzen am See erlaubt.",
+    "npcEn": "Hello, barbecuing in this park is only allowed in the marked areas by the lake.",
+    "playerDe": "Wir möchten am Sonntag grillen, weil meine Freunde Geburtstag feiern.",
+    "playerEn": "We would like to barbecue on Sunday because my friends are celebrating a birthday.",
+    "task": "Say you want to barbecue Sunday."
+   },
+   {
+    "npcDe": "Wie viele Leute kommen?",
+    "npcEn": "How many people are coming?",
+    "playerDe": "Ungefähr acht Leute.",
+    "playerEn": "About eight people.",
+    "task": "Answer briefly."
+   },
+   {
+    "npcDe": "Dann reservieren Sie den Platz am besten online, weil es sonntags oft sehr voll ist.",
+    "npcEn": "Then it is best to reserve the spot online because it is often very full on Sundays.",
+    "playerDe": "Müssen wir unseren eigenen Grill und auch Kohle mitbringen?",
+    "playerEn": "Do we have to bring our own grill?",
+    "task": "Ask about bringing a grill."
+   },
+   {
+    "npcDe": "Ja, und Kohle auch.",
+    "npcEn": "Yes, and charcoal too.",
+    "playerDe": "Okay, und wohin kommt die heiße Asche nach dem Grillen?",
+    "playerEn": "Okay, and where does the hot ash go after barbecuing?",
+    "task": "Ask about ash disposal."
+   },
+   {
+    "npcDe": "Für die Asche gibt es spezielle Metallboxen, und bitte lassen Sie den Platz sauber zurück.",
+    "npcEn": "There are special metal boxes for the ash, and please leave the spot clean.",
+    "playerDe": "Natürlich, wir nehmen alles mit.",
+    "playerEn": "Of course, we'll take everything with us.",
+    "task": "Promise briefly."
+   },
+   {
+    "npcDe": "Dann viel Spaß am Sonntag!",
+    "npcEn": "Have fun on Sunday then!",
+    "playerDe": "Vielen Dank für die Hilfe.",
+    "playerEn": "Thank you for the help.",
+    "task": "Thank them."
+   }
+  ]
+ },
+ {
+  "id": "P-park-n3",
+  "npc": "Yoga teacher",
+  "avatar": "🧘",
+  "thing": "eine Yogamatte",
+  "time": "um sieben Uhr",
+  "price": "fünf Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Hallo, wir machen jeden Morgen Yoga auf dieser Wiese, und Anfänger sind herzlich willkommen.",
+    "npcEn": "Hello, we do yoga on this lawn every morning, and beginners are very welcome.",
+    "playerDe": "Ich möchte gern mitmachen, weil ich morgens oft Rückenschmerzen habe.",
+    "playerEn": "I would like to join because I often have back pain in the mornings.",
+    "task": "Say you want to join yoga."
+   },
+   {
+    "npcDe": "Haben Sie eine Matte?",
+    "npcEn": "Do you have a mat?",
+    "playerDe": "Noch nicht, leider.",
+    "playerEn": "Not yet, unfortunately.",
+    "task": "Answer briefly."
+   },
+   {
+    "npcDe": "Kein Problem, ich habe immer eine extra Matte dabei, die Sie benutzen können.",
+    "npcEn": "No problem, I always have an extra mat with me that you can use.",
+    "playerDe": "Das ist nett, weil ich erst testen möchte, ob Yoga mir gefällt.",
+    "playerEn": "That is kind because I first want to test whether I like yoga.",
+    "task": "Explain you want to try first."
+   },
+   {
+    "npcDe": "Kommen Sie morgen früh?",
+    "npcEn": "Are you coming tomorrow morning?",
+    "playerDe": "Ja, um sieben Uhr bin ich hier, weil ich danach zur Uni muss.",
+    "playerEn": "Yes, I'll be here at seven because I have to go to university after.",
+    "task": "Confirm tomorrow 7am."
+   },
+   {
+    "npcDe": "Bringen Sie Wasser mit und tragen Sie bequeme Kleidung, dann wird es ein guter Start.",
+    "npcEn": "Bring water and wear comfortable clothes, then it will be a good start.",
+    "playerDe": "Alles klar, bis morgen.",
+    "playerEn": "All right, see you tomorrow.",
+    "task": "Confirm briefly."
+   },
+   {
+    "npcDe": "Bis morgen früh!",
+    "npcEn": "See you tomorrow morning!",
+    "playerDe": "Bis morgen, vielen Dank.",
+    "playerEn": "See you tomorrow, thank you.",
+    "task": "Say goodbye."
+   }
+  ]
+ },
+ {
+  "id": "P-park-w1",
+  "npc": "Stranger under shelter",
+  "avatar": "🧍",
+  "thing": "einen trockenen Platz",
+  "time": "jetzt sofort",
+  "price": "kostenlos",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Schnell, kommen Sie hier unter das Dach, das Gewitter wird gleich richtig stark werden!",
+    "npcEn": "Quick, come under this roof here, the thunderstorm is about to get really strong!",
+    "playerDe": "Vielen Dank, der Blitz war gerade sehr nah und laut.",
+    "playerEn": "Thank you, the lightning was just very close and loud.",
+    "task": "Thank them, mention lightning."
+   },
+   {
+    "npcDe": "Sind Sie verletzt?",
+    "npcEn": "Are you injured?",
+    "playerDe": "Nein, nur nass und kalt.",
+    "playerEn": "No, just wet and cold.",
+    "task": "Answer briefly."
+   },
+   {
+    "npcDe": "Bleiben Sie weg von den Bäumen, weil Blitze dort besonders gefährlich sein können.",
+    "npcEn": "Stay away from the trees because lightning can be especially dangerous there.",
+    "playerDe": "Mein Fahrrad steht noch draußen, aber ich warte lieber hier.",
+    "playerEn": "My bike is still outside, but I prefer to wait here.",
+    "task": "Say you'll wait, bike outside."
+   },
+   {
+    "npcDe": "Haben Sie ein Handy dabei?",
+    "npcEn": "Do you have a phone with you?",
+    "playerDe": "Ja, ich schreibe meinen Freunden, dass ich später nach Hause komme.",
+    "playerEn": "Yes, I'm texting my friends that I'll come home later.",
+    "task": "Say you're messaging friends."
+   },
+   {
+    "npcDe": "Das Gewitter zieht langsam weiter, und in zehn Minuten können wir sicher gehen.",
+    "npcEn": "The thunderstorm is slowly moving on, and in ten minutes we can go safely.",
+    "playerDe": "Gut, ich warte noch kurz.",
+    "playerEn": "Good, I'll wait a little longer.",
+    "task": "Agree briefly."
+   },
+   {
+    "npcDe": "Passen Sie auf sich auf!",
+    "npcEn": "Take care of yourself!",
+    "playerDe": "Sie auch, vielen Dank.",
+    "playerEn": "You too, thank you very much.",
+    "task": "Say goodbye."
+   }
+  ]
+ },
+ {
+  "id": "P-park-w2",
+  "npc": "Injured jogger",
+  "avatar": "🏃‍♀️",
+  "thing": "einen Krankenwagen",
+  "time": "sofort",
+  "price": "kostenlos",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Hilfe, ich bin gefallen und mein Knöchel tut sehr weh, ich kann nicht aufstehen.",
+    "npcEn": "Help, I fell and my ankle hurts a lot, I cannot get up.",
+    "playerDe": "Bleiben Sie ruhig sitzen, ich rufe sofort einen Krankenwagen für Sie.",
+    "playerEn": "Stay sitting calmly, I will call an ambulance for you immediately.",
+    "task": "Reassure and call ambulance."
+   },
+   {
+    "npcDe": "Danke, es tut wirklich weh.",
+    "npcEn": "Thank you, it really hurts.",
+    "playerDe": "Wo genau tut es weh?",
+    "playerEn": "Where exactly does it hurt?",
+    "task": "Ask where it hurts."
+   },
+   {
+    "npcDe": "Am rechten Knöchel, und er wird schon dick, vielleicht ist etwas gebrochen.",
+    "npcEn": "On my right ankle, and it is already swelling, maybe something is broken.",
+    "playerDe": "Bewegen Sie den Fuß nicht, weil das die Verletzung schlimmer machen kann.",
+    "playerEn": "Don't move your foot because that can make the injury worse.",
+    "task": "Tell her not to move foot."
+   },
+   {
+    "npcDe": "Können Sie Wasser holen?",
+    "npcEn": "Can you get water?",
+    "playerDe": "Ja, meine Flasche ist hier, trinken Sie langsam kleine Schlucke.",
+    "playerEn": "Yes, my bottle is here, drink small sips slowly.",
+    "task": "Offer water."
+   },
+   {
+    "npcDe": "Der Krankenwagen ist in fünf Minuten hier, und ich bleibe bei Ihnen, bis er kommt.",
+    "npcEn": "The ambulance will be here in five minutes, and I will stay with you until it comes.",
+    "playerDe": "Ich bleibe auch hier.",
+    "playerEn": "I'll stay here too.",
+    "task": "Promise to stay."
+   },
+   {
+    "npcDe": "Vielen Dank für Ihre Hilfe.",
+    "npcEn": "Thank you for your help.",
+    "playerDe": "Gute Besserung, passen Sie auf sich auf.",
+    "playerEn": "Get well soon, take care.",
+    "task": "Wish recovery."
+   }
+  ]
+ },
+ {
+  "id": "P-restaurant-c1",
+  "npc": "Waiter",
+  "avatar": "🧑‍🍳",
+  "thing": "einen Tisch",
+  "time": "um neunzehn Uhr",
+  "price": "kostenlos",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Abend und willkommen bei uns. Haben Sie schon einen Tisch reserviert?",
+    "npcEn": "Good evening and welcome. Have you already reserved a table?",
+    "playerDe": "Noch nicht, aber ich möchte für heute Abend einen Tisch reservieren.",
+    "playerEn": "Not yet, but I would like to reserve a table for this evening.",
+    "task": "Ask to reserve a table."
+   },
+   {
+    "npcDe": "Für wie viele Personen?",
+    "npcEn": "For how many people?",
+    "playerDe": "Für vier Personen, bitte.",
+    "playerEn": "For four people, please.",
+    "task": "Answer briefly."
+   },
+   {
+    "npcDe": "Um neunzehn Uhr haben wir noch einen freien Tisch am Fenster für Sie.",
+    "npcEn": "At seven o'clock we still have a free table by the window for you.",
+    "playerDe": "Am Fenster ist perfekt, weil meine Eltern Potsdam sehen möchten.",
+    "playerEn": "By the window is perfect because my parents want to see Potsdam.",
+    "task": "Accept window table."
+   },
+   {
+    "npcDe": "Auf welchen Namen, bitte?",
+    "npcEn": "Under what name, please?",
+    "playerDe": "Auf den Namen Kuldeep, und meine Nummer gebe ich Ihnen auch.",
+    "playerEn": "Under the name Kuldeep, and I'll give you my number too.",
+    "task": "Give name and number."
+   },
+   {
+    "npcDe": "Alles klar, Ihr Tisch ist reserviert, und wir halten ihn fünfzehn Minuten frei.",
+    "npcEn": "All right, your table is reserved, and we will hold it for fifteen minutes.",
+    "playerDe": "Vielen Dank, bis heute Abend.",
+    "playerEn": "Thank you, see you this evening.",
+    "task": "Thank them briefly."
+   },
+   {
+    "npcDe": "Bis heute Abend!",
+    "npcEn": "See you this evening!",
+    "playerDe": "Auf Wiedersehen.",
+    "playerEn": "Goodbye.",
+    "task": "Say goodbye."
+   }
+  ]
+ },
+ {
+  "id": "P-restaurant-c2",
+  "npc": "Waiter",
+  "avatar": "🧑‍🍳",
+  "thing": "ein Gericht ohne Nüsse",
+  "time": "um zwanzig Uhr",
+  "price": "achtzehn Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Abend, hier ist unsere Speisekarte, und heute empfehlen wir besonders die Pasta.",
+    "npcEn": "Good evening, here is our menu, and today we especially recommend the pasta.",
+    "playerDe": "Ich habe eine Nussallergie, deshalb muss mein Essen ganz ohne Nüsse sein.",
+    "playerEn": "I have a nut allergy, so my food must be completely without nuts.",
+    "task": "Explain nut allergy."
+   },
+   {
+    "npcDe": "Das ist wichtig, danke.",
+    "npcEn": "That is important, thank you.",
+    "playerDe": "Auch kein Nussöl, bitte.",
+    "playerEn": "No nut oil either, please.",
+    "task": "Add no nut oil."
+   },
+   {
+    "npcDe": "Ich frage in der Küche nach, welche Gerichte für Sie sicher und ohne Nüsse sind.",
+    "npcEn": "I will ask in the kitchen which dishes are safe for you and without nuts.",
+    "playerDe": "Das wäre sehr nett, weil ich sonst nichts bestellen kann.",
+    "playerEn": "That would be very kind because otherwise I cannot order anything.",
+    "task": "Thank and explain."
+   },
+   {
+    "npcDe": "Mögen Sie Pasta mit Tomaten?",
+    "npcEn": "Do you like pasta with tomatoes?",
+    "playerDe": "Ja, Pasta mit Tomatensauce und Gemüse esse ich sehr gern.",
+    "playerEn": "Yes, I really like pasta with tomato sauce and vegetables.",
+    "task": "Confirm pasta choice."
+   },
+   {
+    "npcDe": "Die Küche bestätigt, dass diese Pasta sicher ist und getrennt zubereitet wird.",
+    "npcEn": "The kitchen confirms that this pasta is safe and prepared separately.",
+    "playerDe": "Perfekt, dann nehme ich sie.",
+    "playerEn": "Perfect, then I'll take it.",
+    "task": "Order briefly."
+   },
+   {
+    "npcDe": "Guten Appetit!",
+    "npcEn": "Enjoy your meal!",
+    "playerDe": "Vielen Dank.",
+    "playerEn": "Thank you very much.",
+    "task": "Thank them."
+   }
+  ]
+ },
+ {
+  "id": "P-restaurant-c3",
+  "npc": "Restaurant manager",
+  "avatar": "🧑‍💼",
+  "thing": "ein Catering",
+  "time": "am Freitag",
+  "price": "dreihundert Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, für Veranstaltungen bieten wir Catering mit warmen und kalten Speisen an.",
+    "npcEn": "Hello, for events we offer catering with hot and cold dishes.",
+    "playerDe": "Wir brauchen Catering für ein Uni-Event, weil ungefähr vierzig Studenten kommen.",
+    "playerEn": "We need catering for a university event because about forty students are coming.",
+    "task": "Explain catering need."
+   },
+   {
+    "npcDe": "Wann ist die Veranstaltung?",
+    "npcEn": "When is the event?",
+    "playerDe": "Am Freitag um achtzehn Uhr.",
+    "playerEn": "On Friday at six o'clock.",
+    "task": "Answer briefly."
+   },
+   {
+    "npcDe": "Für vierzig Personen empfehlen wir ein Buffet, damit jeder etwas Passendes findet.",
+    "npcEn": "For forty people we recommend a buffet so that everyone finds something suitable.",
+    "playerDe": "Einige Studenten essen vegetarisch, und ich habe eine Nussallergie.",
+    "playerEn": "Some students eat vegetarian, and I have a nut allergy.",
+    "task": "Mention vegetarian and allergy."
+   },
+   {
+    "npcDe": "Brauchen Sie auch Getränke?",
+    "npcEn": "Do you also need drinks?",
+    "playerDe": "Ja, Wasser und Saft, aber bitte keinen Alkohol für die Studenten.",
+    "playerEn": "Yes, water and juice, but please no alcohol for the students.",
+    "task": "Order drinks, no alcohol."
+   },
+   {
+    "npcDe": "Wir liefern alles zur Universität und holen die leeren Behälter am nächsten Tag ab.",
+    "npcEn": "We deliver everything to the university and collect the empty containers the next day.",
+    "playerDe": "Das ist sehr praktisch.",
+    "playerEn": "That is very practical.",
+    "task": "React briefly."
+   },
+   {
+    "npcDe": "Dann schicke ich das Angebot.",
+    "npcEn": "Then I'll send the quote.",
+    "playerDe": "Danke für das Angebot, auf Wiedersehen.",
+    "playerEn": "Thank you, goodbye.",
+    "task": "Thank and say goodbye."
+   }
+  ]
+ },
+ {
+  "id": "P-restaurant-c4",
+  "npc": "Waiter",
+  "avatar": "🧑‍🍳",
+  "thing": "die Rechnung",
+  "time": "jetzt gleich",
+  "price": "sechzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Hat es Ihnen geschmeckt? Ich hoffe, der Geburtstag war schön für Ihre Freundin.",
+    "npcEn": "Did you enjoy it? I hope the birthday was lovely for your friend.",
+    "playerDe": "Es war sehr lecker, und jetzt möchten wir bitte die Rechnung haben.",
+    "playerEn": "It was very tasty, and now we would like the bill, please.",
+    "task": "Ask for the bill."
+   },
+   {
+    "npcDe": "Zusammen oder getrennt?",
+    "npcEn": "Together or separately?",
+    "playerDe": "Getrennt, bitte.",
+    "playerEn": "Separately, please.",
+    "task": "Answer briefly."
+   },
+   {
+    "npcDe": "Kein Problem, ich teile die Rechnung so, dass jede Person nur ihr Essen bezahlt.",
+    "npcEn": "No problem, I will split the bill so that each person only pays for their food.",
+    "playerDe": "Das Geburtstagskind bezahlt nicht, weil wir sie einladen möchten.",
+    "playerEn": "The birthday girl does not pay because we want to invite her.",
+    "task": "Explain birthday guest free."
+   },
+   {
+    "npcDe": "Wer bezahlt die Getränke?",
+    "npcEn": "Who pays for the drinks?",
+    "playerDe": "Die Getränke teilen wir alle zusammen, das ist am einfachsten.",
+    "playerEn": "We all share the drinks together, that is easiest.",
+    "task": "Explain sharing drinks."
+   },
+   {
+    "npcDe": "Hier sind die einzelnen Rechnungen, und Sie können bar oder mit Karte zahlen.",
+    "npcEn": "Here are the individual bills, and you can pay in cash or by card.",
+    "playerDe": "Ich zahle mit Karte.",
+    "playerEn": "I'll pay by card.",
+    "task": "Choose card briefly."
+   },
+   {
+    "npcDe": "Vielen Dank und alles Gute!",
+    "npcEn": "Thank you and all the best!",
+    "playerDe": "Danke, auf Wiedersehen.",
+    "playerEn": "Thanks, goodbye.",
+    "task": "Say goodbye."
+   }
+  ]
+ },
+ {
+  "id": "P-restaurant-c5",
+  "npc": "Waiter",
+  "avatar": "🧑‍🍳",
+  "thing": "das richtige Gericht",
+  "time": "sofort",
+  "price": "vierzehn Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Appetit, hier ist Ihr Gericht, und ich hoffe, es schmeckt Ihnen gut.",
+    "npcEn": "Enjoy your meal, here is your dish, and I hope you like it.",
+    "playerDe": "Entschuldigung, das ist nicht mein Gericht, weil ich Pasta bestellt habe.",
+    "playerEn": "Excuse me, this is not my dish because I ordered pasta.",
+    "task": "Say wrong dish served."
+   },
+   {
+    "npcDe": "Oh, das tut mir leid.",
+    "npcEn": "Oh, I'm sorry about that.",
+    "playerDe": "Hier ist Hühnchen auf dem Teller.",
+    "playerEn": "There is chicken on the plate.",
+    "task": "Point out the chicken."
+   },
+   {
+    "npcDe": "Sie haben recht, das gehört an einen anderen Tisch, und ich bringe sofort Ihre Pasta.",
+    "npcEn": "You are right, that belongs to another table, and I will bring your pasta immediately.",
+    "playerDe": "Bitte ganz ohne Nüsse, weil ich eine starke Nussallergie habe.",
+    "playerEn": "Please without nuts because I have a nut allergy.",
+    "task": "Remind about nut allergy."
+   },
+   {
+    "npcDe": "Natürlich, ich sage es der Küche.",
+    "npcEn": "Of course, I'll tell the kitchen.",
+    "playerDe": "Wie lange dauert es ungefähr, bis meine Pasta fertig ist?",
+    "playerEn": "How long will it take approximately?",
+    "task": "Ask how long."
+   },
+   {
+    "npcDe": "Nur fünf Minuten, und als Entschuldigung bekommen Sie ein Getränk von uns.",
+    "npcEn": "Only five minutes, and as an apology you get a drink from us.",
+    "playerDe": "Das ist nett, danke.",
+    "playerEn": "That is kind, thank you.",
+    "task": "Thank briefly."
+   },
+   {
+    "npcDe": "Hier ist Ihre Pasta.",
+    "npcEn": "Here is your pasta.",
+    "playerDe": "Genau richtig, vielen Dank.",
+    "playerEn": "Perfect, thank you very much.",
+    "task": "Thank them."
+   }
+  ]
+ },
+ {
+  "id": "P-restaurant-n1",
+  "npc": "Waiter",
+  "avatar": "🧑‍🍳",
+  "thing": "ein veganes Menü",
+  "time": "um neunzehn Uhr",
+  "price": "fünfundzwanzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Abend, unser veganes Menü hat fünf Gänge mit saisonalem Gemüse aus der Region.",
+    "npcEn": "Good evening, our vegan menu has five courses with seasonal vegetables from the region.",
+    "playerDe": "Das klingt interessant, weil ich neue vegane Gerichte probieren möchte.",
+    "playerEn": "That sounds interesting because I want to try new vegan dishes.",
+    "task": "Say menu sounds interesting."
+   },
+   {
+    "npcDe": "Essen Sie immer vegan?",
+    "npcEn": "Do you always eat vegan?",
+    "playerDe": "Nicht immer, aber oft.",
+    "playerEn": "Not always, but often.",
+    "task": "Answer briefly."
+   },
+   {
+    "npcDe": "Heute gibt es Suppe, Salat, ein Hauptgericht mit Pilzen und ein Dessert mit Beeren.",
+    "npcEn": "Today there is soup, salad, a main course with mushrooms and a dessert with berries.",
+    "playerDe": "Bitte keine Nüsse im Dessert, weil ich eine Nussallergie habe.",
+    "playerEn": "Please no nuts in the dessert because I have a nut allergy.",
+    "task": "Warn about nuts in dessert."
+   },
+   {
+    "npcDe": "Möchten Sie Wein dazu?",
+    "npcEn": "Would you like wine with it?",
+    "playerDe": "Nein, danke, ich trinke lieber Wasser und einen frischen Saft.",
+    "playerEn": "No thank you, I prefer water and a fresh juice.",
+    "task": "Decline wine, choose juice."
+   },
+   {
+    "npcDe": "Sehr gern, ich bringe zuerst die Suppe und erkläre Ihnen jeden Gang kurz.",
+    "npcEn": "With pleasure, I will bring the soup first and briefly explain each course to you.",
+    "playerDe": "Ich freue mich darauf.",
+    "playerEn": "I'm looking forward to it.",
+    "task": "React briefly."
+   },
+   {
+    "npcDe": "Guten Appetit!",
+    "npcEn": "Enjoy your meal!",
+    "playerDe": "Danke, ich bin gespannt.",
+    "playerEn": "Thank you very much.",
+    "task": "Thank them."
+   }
+  ]
+ },
+ {
+  "id": "P-restaurant-n2",
+  "npc": "Waiter",
+  "avatar": "🧑‍🍳",
+  "thing": "unser Essen",
+  "time": "seit vierzig Minuten",
+  "price": "dreißig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Abend, es tut mir leid, aber in der Küche ist es heute sehr voll.",
+    "npcEn": "Good evening, I'm sorry, but the kitchen is very busy today.",
+    "playerDe": "Wir warten schon vierzig Minuten, und meine Freunde müssen bald zum Zug.",
+    "playerEn": "We have been waiting forty minutes, and my friends have to catch a train soon.",
+    "task": "Complain politely about wait."
+   },
+   {
+    "npcDe": "Ich frage sofort nach.",
+    "npcEn": "I'll ask immediately.",
+    "playerDe": "Vielen Dank für Ihre Hilfe.",
+    "playerEn": "Thank you for your help.",
+    "task": "Thank briefly."
+   },
+   {
+    "npcDe": "Ihr Essen ist fast fertig, und die Küche entschuldigt sich für die lange Wartezeit.",
+    "npcEn": "Your food is almost ready, and the kitchen apologises for the long waiting time.",
+    "playerDe": "Können wir die Rechnung gleich bekommen, damit wir schnell bezahlen können?",
+    "playerEn": "Can we get the bill right away so that we can pay quickly?",
+    "task": "Ask for bill early."
+   },
+   {
+    "npcDe": "Natürlich, ich bringe sie sofort.",
+    "npcEn": "Of course, I'll bring it immediately.",
+    "playerDe": "Und bitte ohne Nüsse in meinem Gericht, wie bestellt.",
+    "playerEn": "And please without nuts in my dish, as ordered.",
+    "task": "Remind no nuts."
+   },
+   {
+    "npcDe": "Hier ist Ihr Essen und die Rechnung, und die Getränke gehen heute auf uns.",
+    "npcEn": "Here is your food and the bill, and the drinks are on us today.",
+    "playerDe": "Das ist fair, danke.",
+    "playerEn": "That is fair, thank you.",
+    "task": "Accept briefly."
+   },
+   {
+    "npcDe": "Entschuldigung noch einmal.",
+    "npcEn": "Sorry once again.",
+    "playerDe": "Alles gut, auf Wiedersehen.",
+    "playerEn": "No problem, goodbye.",
+    "task": "Accept apology."
+   }
+  ]
+ },
+ {
+  "id": "P-restaurant-n3",
+  "npc": "Chef",
+  "avatar": "🧑‍🍳",
+  "thing": "das Rezept",
+  "time": "nach dem Essen",
+  "price": "kostenlos",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Abend, ich bin der Koch und freue mich, dass Ihnen das Essen geschmeckt hat.",
+    "npcEn": "Good evening, I am the chef and I'm pleased that you enjoyed the food.",
+    "playerDe": "Die Sauce war wunderbar, und ich möchte sie gern zu Hause kochen.",
+    "playerEn": "The sauce was wonderful, and I would like to cook it at home.",
+    "task": "Praise sauce, want recipe."
+   },
+   {
+    "npcDe": "Kochen Sie oft zu Hause?",
+    "npcEn": "Do you cook at home often?",
+    "playerDe": "Ja, fast jeden Abend.",
+    "playerEn": "Yes, almost every evening.",
+    "task": "Answer briefly."
+   },
+   {
+    "npcDe": "Das Geheimnis ist frischer Knoblauch, gute Tomaten und ein bisschen geräuchertes Paprikapulver.",
+    "npcEn": "The secret is fresh garlic, good tomatoes and a little smoked paprika powder.",
+    "playerDe": "Kann ich das Rezept aufschreiben, weil ich sonst alles vergesse?",
+    "playerEn": "Can I write down the recipe because otherwise I'll forget everything?",
+    "task": "Ask to write recipe."
+   },
+   {
+    "npcDe": "Natürlich, ich diktiere langsam.",
+    "npcEn": "Of course, I'll dictate slowly.",
+    "playerDe": "Bitte auch die Mengen, damit die Sauce nicht zu scharf wird.",
+    "playerEn": "Please also the quantities so that the sauce doesn't get too spicy.",
+    "task": "Ask for quantities."
+   },
+   {
+    "npcDe": "Für vier Personen nehmen Sie zwei Dosen Tomaten und einen Teelöffel Paprikapulver.",
+    "npcEn": "For four people take two tins of tomatoes and one teaspoon of paprika powder.",
+    "playerDe": "Perfekt, ich habe alles notiert.",
+    "playerEn": "Perfect, I've noted everything.",
+    "task": "Confirm briefly."
+   },
+   {
+    "npcDe": "Viel Spaß beim Kochen!",
+    "npcEn": "Have fun cooking!",
+    "playerDe": "Danke für das Rezept, auf Wiedersehen.",
+    "playerEn": "Thank you, goodbye.",
+    "task": "Thank and say goodbye."
+   }
+  ]
+ }
+]

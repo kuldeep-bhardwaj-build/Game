@@ -1,0 +1,202 @@
+[
+ {
+  "id": "P-bike-repair-w1",
+  "mode": "place",
+  "place": "Bike Repair",
+  "icon": "🚲",
+  "placeIdx": 18,
+  "kind": "wild",
+  "idx": 0,
+  "topic": "chain breaks on tour"
+ },
+ {
+  "id": "P-bike-repair-w2",
+  "mode": "place",
+  "place": "Bike Repair",
+  "icon": "🚲",
+  "placeIdx": 18,
+  "kind": "wild",
+  "idx": 1,
+  "topic": "bike towed/removed by city"
+ },
+ {
+  "id": "P-mobile-shop-c1",
+  "mode": "place",
+  "place": "Mobile Shop",
+  "icon": "📱",
+  "placeIdx": 19,
+  "kind": "core",
+  "idx": 0,
+  "topic": "SIM card & prepaid"
+ },
+ {
+  "id": "P-mobile-shop-c2",
+  "mode": "place",
+  "place": "Mobile Shop",
+  "icon": "📱",
+  "placeIdx": 19,
+  "kind": "core",
+  "idx": 1,
+  "topic": "student contract"
+ },
+ {
+  "id": "P-mobile-shop-c3",
+  "mode": "place",
+  "place": "Mobile Shop",
+  "icon": "📱",
+  "placeIdx": 19,
+  "kind": "core",
+  "idx": 2,
+  "topic": "broken screen"
+ },
+ {
+  "id": "P-mobile-shop-c4",
+  "mode": "place",
+  "place": "Mobile Shop",
+  "icon": "📱",
+  "placeIdx": 19,
+  "kind": "core",
+  "idx": 3,
+  "topic": "keeping my number"
+ },
+ {
+  "id": "P-mobile-shop-c5",
+  "mode": "place",
+  "place": "Mobile Shop",
+  "icon": "📱",
+  "placeIdx": 19,
+  "kind": "core",
+  "idx": 4,
+  "topic": "roaming in India"
+ },
+ {
+  "id": "P-mobile-shop-n1",
+  "mode": "place",
+  "place": "Mobile Shop",
+  "icon": "📱",
+  "placeIdx": 19,
+  "kind": "niche",
+  "idx": 0,
+  "topic": "eSIM setup"
+ },
+ {
+  "id": "P-mobile-shop-n2",
+  "mode": "place",
+  "place": "Mobile Shop",
+  "icon": "📱",
+  "placeIdx": 19,
+  "kind": "niche",
+  "idx": 1,
+  "topic": "contract cancellation letter"
+ },
+ {
+  "id": "P-mobile-shop-n3",
+  "mode": "place",
+  "place": "Mobile Shop",
+  "icon": "📱",
+  "placeIdx": 19,
+  "kind": "niche",
+  "idx": 2,
+  "topic": "trade-in old phone"
+ },
+ {
+  "id": "P-mobile-shop-w1",
+  "mode": "place",
+  "place": "Mobile Shop",
+  "icon": "📱",
+  "placeIdx": 19,
+  "kind": "wild",
+  "idx": 0,
+  "topic": "phone stolen, SIM block"
+ },
+ {
+  "id": "P-mobile-shop-w2",
+  "mode": "place",
+  "place": "Mobile Shop",
+  "icon": "📱",
+  "placeIdx": 19,
+  "kind": "wild",
+  "idx": 1,
+  "topic": "huge roaming bill dispute"
+ },
+ {
+  "id": "P-library-c1",
+  "mode": "place",
+  "place": "Library",
+  "icon": "📚",
+  "placeIdx": 20,
+  "kind": "core",
+  "idx": 0,
+  "topic": "library card"
+ },
+ {
+  "id": "P-library-c2",
+  "mode": "place",
+  "place": "Library",
+  "icon": "📚",
+  "placeIdx": 20,
+  "kind": "core",
+  "idx": 1,
+  "topic": "borrowing & extending"
+ },
+ {
+  "id": "P-library-c3",
+  "mode": "place",
+  "place": "Library",
+  "icon": "📚",
+  "placeIdx": 20,
+  "kind": "core",
+  "idx": 2,
+  "topic": "printing & scanning"
+ },
+ {
+  "id": "P-library-c4",
+  "mode": "place",
+  "place": "Library",
+  "icon": "📚",
+  "placeIdx": 20,
+  "kind": "core",
+  "idx": 3,
+  "topic": "quiet room reservation"
+ },
+ {
+  "id": "P-library-c5",
+  "mode": "place",
+  "place": "Library",
+  "icon": "📚",
+  "placeIdx": 20,
+  "kind": "core",
+  "idx": 4,
+  "topic": "lost book fee"
+ },
+ {
+  "id": "P-library-n1",
+  "mode": "place",
+  "place": "Library",
+  "icon": "📚",
+  "placeIdx": 20,
+  "kind": "niche",
+  "idx": 0,
+  "topic": "interlibrary loan"
+ },
+ {
+  "id": "P-library-n2",
+  "mode": "place",
+  "place": "Library",
+  "icon": "📚",
+  "placeIdx": 20,
+  "kind": "niche",
+  "idx": 1,
+  "topic": "group study room booking"
+ },
+ {
+  "id": "P-library-n3",
+  "mode": "place",
+  "place": "Library",
+  "icon": "📚",
+  "placeIdx": 20,
+  "kind": "niche",
+  "idx": 2,
+  "topic": "archive access"
+ }
+]

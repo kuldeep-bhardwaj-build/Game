@@ -1,0 +1,202 @@
+[
+ {
+  "id": "P-locksmith-schluesseldienst-w1",
+  "mode": "place",
+  "place": "Locksmith (Schlüsseldienst)",
+  "icon": "🔑",
+  "placeIdx": 32,
+  "kind": "wild",
+  "idx": 0,
+  "topic": "locked out at 2 a.m. in winter"
+ },
+ {
+  "id": "P-locksmith-schluesseldienst-w2",
+  "mode": "place",
+  "place": "Locksmith (Schlüsseldienst)",
+  "icon": "🔑",
+  "placeIdx": 32,
+  "kind": "wild",
+  "idx": 1,
+  "topic": "cat locked inside, stove on"
+ },
+ {
+  "id": "P-handwerker-plumber-electrician-c1",
+  "mode": "place",
+  "place": "Handwerker (Plumber / Electrician)",
+  "icon": "🛠️",
+  "placeIdx": 33,
+  "kind": "core",
+  "idx": 0,
+  "topic": "leaking tap appointment"
+ },
+ {
+  "id": "P-handwerker-plumber-electrician-c2",
+  "mode": "place",
+  "place": "Handwerker (Plumber / Electrician)",
+  "icon": "🛠️",
+  "placeIdx": 33,
+  "kind": "core",
+  "idx": 1,
+  "topic": "no hot water"
+ },
+ {
+  "id": "P-handwerker-plumber-electrician-c3",
+  "mode": "place",
+  "place": "Handwerker (Plumber / Electrician)",
+  "icon": "🛠️",
+  "placeIdx": 33,
+  "kind": "core",
+  "idx": 2,
+  "topic": "power socket repair"
+ },
+ {
+  "id": "P-handwerker-plumber-electrician-c4",
+  "mode": "place",
+  "place": "Handwerker (Plumber / Electrician)",
+  "icon": "🛠️",
+  "placeIdx": 33,
+  "kind": "core",
+  "idx": 3,
+  "topic": "cost estimate"
+ },
+ {
+  "id": "P-handwerker-plumber-electrician-c5",
+  "mode": "place",
+  "place": "Handwerker (Plumber / Electrician)",
+  "icon": "🛠️",
+  "placeIdx": 33,
+  "kind": "core",
+  "idx": 4,
+  "topic": "warranty on work"
+ },
+ {
+  "id": "P-handwerker-plumber-electrician-n1",
+  "mode": "place",
+  "place": "Handwerker (Plumber / Electrician)",
+  "icon": "🛠️",
+  "placeIdx": 33,
+  "kind": "niche",
+  "idx": 0,
+  "topic": "mould in bathroom"
+ },
+ {
+  "id": "P-handwerker-plumber-electrician-n2",
+  "mode": "place",
+  "place": "Handwerker (Plumber / Electrician)",
+  "icon": "🛠️",
+  "placeIdx": 33,
+  "kind": "niche",
+  "idx": 1,
+  "topic": "radiator bleeding (entlüften)"
+ },
+ {
+  "id": "P-handwerker-plumber-electrician-n3",
+  "mode": "place",
+  "place": "Handwerker (Plumber / Electrician)",
+  "icon": "🛠️",
+  "placeIdx": 33,
+  "kind": "niche",
+  "idx": 2,
+  "topic": "Schornsteinfeger visit"
+ },
+ {
+  "id": "P-handwerker-plumber-electrician-w1",
+  "mode": "place",
+  "place": "Handwerker (Plumber / Electrician)",
+  "icon": "🛠️",
+  "placeIdx": 33,
+  "kind": "wild",
+  "idx": 0,
+  "topic": "burst pipe flooding neighbour"
+ },
+ {
+  "id": "P-handwerker-plumber-electrician-w2",
+  "mode": "place",
+  "place": "Handwerker (Plumber / Electrician)",
+  "icon": "🛠️",
+  "placeIdx": 33,
+  "kind": "wild",
+  "idx": 1,
+  "topic": "total power outage at night"
+ },
+ {
+  "id": "P-furniture-store-c1",
+  "mode": "place",
+  "place": "Furniture Store",
+  "icon": "🛋️",
+  "placeIdx": 34,
+  "kind": "core",
+  "idx": 0,
+  "topic": "desk & chair for studying"
+ },
+ {
+  "id": "P-furniture-store-c2",
+  "mode": "place",
+  "place": "Furniture Store",
+  "icon": "🛋️",
+  "placeIdx": 34,
+  "kind": "core",
+  "idx": 1,
+  "topic": "delivery & assembly"
+ },
+ {
+  "id": "P-furniture-store-c3",
+  "mode": "place",
+  "place": "Furniture Store",
+  "icon": "🛋️",
+  "placeIdx": 34,
+  "kind": "core",
+  "idx": 2,
+  "topic": "mattress advice"
+ },
+ {
+  "id": "P-furniture-store-c4",
+  "mode": "place",
+  "place": "Furniture Store",
+  "icon": "🛋️",
+  "placeIdx": 34,
+  "kind": "core",
+  "idx": 3,
+  "topic": "return/exchange"
+ },
+ {
+  "id": "P-furniture-store-c5",
+  "mode": "place",
+  "place": "Furniture Store",
+  "icon": "🛋️",
+  "placeIdx": 34,
+  "kind": "core",
+  "idx": 4,
+  "topic": "student discount"
+ },
+ {
+  "id": "P-furniture-store-n1",
+  "mode": "place",
+  "place": "Furniture Store",
+  "icon": "🛋️",
+  "placeIdx": 34,
+  "kind": "niche",
+  "idx": 0,
+  "topic": "second-hand section"
+ },
+ {
+  "id": "P-furniture-store-n2",
+  "mode": "place",
+  "place": "Furniture Store",
+  "icon": "🛋️",
+  "placeIdx": 34,
+  "kind": "niche",
+  "idx": 1,
+  "topic": "measuring a small room"
+ },
+ {
+  "id": "P-furniture-store-n3",
+  "mode": "place",
+  "place": "Furniture Store",
+  "icon": "🛋️",
+  "placeIdx": 34,
+  "kind": "niche",
+  "idx": 2,
+  "topic": "payment in instalments"
+ }
+]

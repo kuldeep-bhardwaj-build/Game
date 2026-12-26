@@ -1,0 +1,1082 @@
+[
+ {
+  "id": "P-locksmith-schluesseldienst-w1",
+  "npc": "Locksmith",
+  "avatar": "🔑",
+  "thing": "die Tür",
+  "time": "um zwei Uhr nachts",
+  "price": "neunzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Abend, hier ist der Schlüsseldienst. Wo genau stehen Sie gerade und was ist passiert?",
+    "npcEn": "Good evening, this is the locksmith service. Where exactly are you standing and what happened?",
+    "playerDe": "Ich stehe vor meiner Wohnung in Potsdam und habe meinen Schlüssel drinnen vergessen.",
+    "playerEn": "I'm standing in front of my flat in Potsdam and left my key inside.",
+    "task": "Say where you are and that your key is inside."
+   },
+   {
+    "npcDe": "Ist die Tür nur zugefallen?",
+    "npcEn": "Did the door just fall shut?",
+    "playerDe": "Ja, sie ist nicht abgeschlossen.",
+    "playerEn": "Yes, it isn't locked.",
+    "task": "Confirm the door only fell shut."
+   },
+   {
+    "npcDe": "Dann öffnen wir sie ohne Schaden, aber nachts kostet der Einsatz leider etwas mehr.",
+    "npcEn": "Then we'll open it without damage, but at night the call-out unfortunately costs a bit more.",
+    "playerDe": "Bitte kommen Sie schnell, weil es hier draußen sehr kalt ist und ich keine Jacke habe.",
+    "playerEn": "Please come quickly, because it's very cold out here and I don't have a jacket.",
+    "task": "Ask him to hurry because it's cold and you have no jacket."
+   },
+   {
+    "npcDe": "Wie ist Ihre genaue Adresse?",
+    "npcEn": "What is your exact address?",
+    "playerDe": "Ich wohne in der Lindenstraße zwölf und warte unten vor dem Hauseingang auf Sie.",
+    "playerEn": "I live at Lindenstraße 12 and I'm waiting downstairs by the entrance for you.",
+    "task": "Give your address and say where you'll wait."
+   },
+   {
+    "npcDe": "Ich bin in ungefähr zwanzig Minuten da. Bleiben Sie bitte in der Nähe der Tür.",
+    "npcEn": "I'll be there in about twenty minutes. Please stay near the door.",
+    "playerDe": "Alles klar, ich warte hier.",
+    "playerEn": "All right, I'll wait here.",
+    "task": "Say you'll wait there."
+   },
+   {
+    "npcDe": "Bis gleich, ich fahre los.",
+    "npcEn": "See you soon, I'm setting off.",
+    "playerDe": "Vielen Dank, bis gleich!",
+    "playerEn": "Thank you very much, see you soon!",
+    "task": "Thank him and say see you soon."
+   }
+  ]
+ },
+ {
+  "id": "P-locksmith-schluesseldienst-w2",
+  "npc": "Locksmith",
+  "avatar": "🔑",
+  "thing": "die Tür",
+  "time": "um achtzehn Uhr",
+  "price": "siebzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, hier ist der Notdienst. Was genau ist bei Ihnen zu Hause passiert?",
+    "npcEn": "Hello, this is the emergency service. What exactly happened at your home?",
+    "playerDe": "Meine Katze ist allein in der Wohnung und der Herd ist noch eingeschaltet.",
+    "playerEn": "My cat is alone in the flat and the stove is still on.",
+    "task": "Explain the cat is inside and the stove is on."
+   },
+   {
+    "npcDe": "Riechen Sie schon Rauch?",
+    "npcEn": "Can you smell smoke yet?",
+    "playerDe": "Nein, noch rieche ich nichts.",
+    "playerEn": "No, I don't smell anything yet.",
+    "task": "Say you don't smell anything yet."
+   },
+   {
+    "npcDe": "Bleiben Sie ruhig und rufen Sie bitte auch die Feuerwehr, falls es nach Rauch riecht.",
+    "npcEn": "Stay calm and please also call the fire brigade if it smells of smoke.",
+    "playerDe": "Ich rufe sofort an, aber bitte kommen Sie auch so schnell wie möglich hierher.",
+    "playerEn": "I'll call immediately, but please also come here as quickly as possible.",
+    "task": "Say you'll call, but ask him to come fast too."
+   },
+   {
+    "npcDe": "Ist ein Fenster offen?",
+    "npcEn": "Is a window open?",
+    "playerDe": "Das Küchenfenster ist gekippt, aber ich komme von außen nicht an den Herd.",
+    "playerEn": "The kitchen window is tilted open, but I can't reach the stove from outside.",
+    "task": "Explain the window is tilted but you can't reach the stove."
+   },
+   {
+    "npcDe": "Gut, dann öffnen wir die Tür vorsichtig und schalten zuerst den Herd aus.",
+    "npcEn": "Good, then we'll open the door carefully and switch the stove off first.",
+    "playerDe": "Bitte beeilen Sie sich!",
+    "playerEn": "Please hurry!",
+    "task": "Ask him to hurry."
+   },
+   {
+    "npcDe": "Ich bin schon unterwegs.",
+    "npcEn": "I'm already on my way.",
+    "playerDe": "Danke, ich warte vor der Tür.",
+    "playerEn": "Thanks, I'm waiting in front of the door.",
+    "task": "Thank him and say where you wait."
+   }
+  ]
+ },
+ {
+  "id": "P-handwerker-plumber-electrician-c1",
+  "npc": "Plumber",
+  "avatar": "🛠️",
+  "thing": "den Wasserhahn",
+  "time": "um zehn Uhr",
+  "price": "achtzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, hier ist die Firma Sanitär Müller. Was genau ist bei Ihnen in der Küche kaputt?",
+    "npcEn": "Hello, this is Sanitär Müller. What exactly is broken in your kitchen?",
+    "playerDe": "Mein Wasserhahn tropft seit gestern und das Wasser läuft langsam in die Spüle.",
+    "playerEn": "My tap has been dripping since yesterday and the water runs slowly into the sink.",
+    "task": "Say the tap drips into the sink."
+   },
+   {
+    "npcDe": "Tropft es stark oder wenig?",
+    "npcEn": "Is it dripping a lot or a little?",
+    "playerDe": "Es tropft ziemlich stark.",
+    "playerEn": "It's dripping quite a lot.",
+    "task": "Say it drips quite a lot."
+   },
+   {
+    "npcDe": "Dann sollte ein Monteur das Ventil prüfen und wahrscheinlich eine neue Dichtung einbauen.",
+    "npcEn": "Then a fitter should check the valve and probably fit a new seal.",
+    "playerDe": "Können Sie diese Woche kommen, weil ich morgens Vorlesungen an der Universität habe?",
+    "playerEn": "Can you come this week, because I have lectures at the university in the mornings?",
+    "task": "Ask if they can come this week; mention morning lectures."
+   },
+   {
+    "npcDe": "Passt Ihnen Donnerstagvormittag?",
+    "npcEn": "Does Thursday morning suit you?",
+    "playerDe": "Donnerstag passt mir gut, weil ich erst am Nachmittag zur Arbeit muss.",
+    "playerEn": "Thursday suits me well, because I only have to go to work in the afternoon.",
+    "task": "Accept Thursday; work is only in the afternoon."
+   },
+   {
+    "npcDe": "Unser Monteur kommt am Donnerstag zwischen neun und elf Uhr zu Ihnen nach Hause.",
+    "npcEn": "Our fitter will come to your home on Thursday between nine and eleven.",
+    "playerDe": "Perfekt, ich bin zu Hause.",
+    "playerEn": "Perfect, I'll be at home.",
+    "task": "Say you'll be home."
+   },
+   {
+    "npcDe": "Dann bis Donnerstag!",
+    "npcEn": "See you on Thursday then!",
+    "playerDe": "Vielen Dank, auf Wiederhören!",
+    "playerEn": "Thank you very much, goodbye!",
+    "task": "Thank them and say goodbye."
+   }
+  ]
+ },
+ {
+  "id": "P-handwerker-plumber-electrician-c2",
+  "npc": "Plumber",
+  "avatar": "🛠️",
+  "thing": "den Boiler",
+  "time": "um sechzehn Uhr",
+  "price": "sechzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Morgen, hier ist Ihr Hausmeister-Service. Seit wann haben Sie kein warmes Wasser mehr?",
+    "npcEn": "Good morning, this is your caretaker service. Since when have you had no hot water?",
+    "playerDe": "Seit heute Morgen kommt nur kaltes Wasser aus der Dusche und aus dem Hahn.",
+    "playerEn": "Since this morning only cold water comes out of the shower and the tap.",
+    "task": "Say only cold water since this morning."
+   },
+   {
+    "npcDe": "Geht die Heizung noch?",
+    "npcEn": "Is the heating still working?",
+    "playerDe": "Ja, die Heizung ist warm.",
+    "playerEn": "Yes, the heating is warm.",
+    "task": "Confirm the heating is warm."
+   },
+   {
+    "npcDe": "Dann liegt es vielleicht am Boiler. Ein Techniker muss sich das Gerät genau ansehen.",
+    "npcEn": "Then it may be the boiler. A technician needs to look at the device closely.",
+    "playerDe": "Bitte schicken Sie jemanden heute, weil ich nach meiner Schicht unbedingt duschen muss.",
+    "playerEn": "Please send someone today, because I really need to shower after my shift.",
+    "task": "Ask for someone today; you must shower after your shift."
+   },
+   {
+    "npcDe": "Sind Sie heute Nachmittag zu Hause?",
+    "npcEn": "Are you at home this afternoon?",
+    "playerDe": "Ich bin ab sechzehn Uhr zu Hause und kann dem Techniker die Tür öffnen.",
+    "playerEn": "I'll be home from four o'clock and can open the door for the technician.",
+    "task": "Say you'll be home from four."
+   },
+   {
+    "npcDe": "Der Techniker meldet sich eine halbe Stunde vorher telefonisch bei Ihnen an.",
+    "npcEn": "The technician will phone you half an hour beforehand.",
+    "playerDe": "Gut, ich warte auf den Anruf.",
+    "playerEn": "Good, I'll wait for the call.",
+    "task": "Say you'll wait for the call."
+   },
+   {
+    "npcDe": "Wir melden uns bald.",
+    "npcEn": "We'll be in touch soon.",
+    "playerDe": "Danke für Ihre Hilfe!",
+    "playerEn": "Thanks for your help!",
+    "task": "Thank them for their help."
+   }
+  ]
+ },
+ {
+  "id": "P-handwerker-plumber-electrician-c3",
+  "npc": "Electrician",
+  "avatar": "🛠️",
+  "thing": "die Steckdose",
+  "time": "um zehn Uhr",
+  "price": "fünfzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, hier ist Elektro Schmidt. Welche Steckdose funktioniert bei Ihnen nicht mehr richtig?",
+    "npcEn": "Hello, this is Elektro Schmidt. Which socket no longer works properly at your place?",
+    "playerDe": "Die Steckdose neben meinem Schreibtisch geht nicht mehr und mein Laptop lädt nicht.",
+    "playerEn": "The socket next to my desk no longer works and my laptop won't charge.",
+    "task": "Say the desk socket is broken and the laptop won't charge."
+   },
+   {
+    "npcDe": "Gibt es Funken oder Geräusche?",
+    "npcEn": "Are there sparks or noises?",
+    "playerDe": "Nein, aber sie ist locker.",
+    "playerEn": "No, but it's loose.",
+    "task": "Say no, but it's loose."
+   },
+   {
+    "npcDe": "Bitte benutzen Sie die Steckdose nicht mehr, bis unser Elektriker sie geprüft hat.",
+    "npcEn": "Please don't use the socket any more until our electrician has checked it.",
+    "playerDe": "Ich benutze sie nicht mehr und lade meinen Laptop jetzt in der Küche.",
+    "playerEn": "I won't use it any more and I'm charging my laptop in the kitchen now.",
+    "task": "Say you'll charge the laptop in the kitchen."
+   },
+   {
+    "npcDe": "Haben Sie morgen Zeit?",
+    "npcEn": "Do you have time tomorrow?",
+    "playerDe": "Morgen habe ich Zeit, weil meine Vorlesung erst am Nachmittag beginnt.",
+    "playerEn": "I have time tomorrow, because my lecture only starts in the afternoon.",
+    "task": "Accept tomorrow; lecture is in the afternoon."
+   },
+   {
+    "npcDe": "Unser Elektriker kommt morgen um zehn Uhr und bringt neue Steckdosen mit.",
+    "npcEn": "Our electrician is coming tomorrow at ten and bringing new sockets.",
+    "playerDe": "Um zehn Uhr passt mir.",
+    "playerEn": "Ten o'clock suits me.",
+    "task": "Confirm ten o'clock suits you."
+   },
+   {
+    "npcDe": "Dann sehen wir uns morgen.",
+    "npcEn": "See you tomorrow then.",
+    "playerDe": "Alles klar, vielen Dank!",
+    "playerEn": "All right, thank you very much!",
+    "task": "Confirm and thank them."
+   }
+  ]
+ },
+ {
+  "id": "P-handwerker-plumber-electrician-c4",
+  "npc": "Plumber",
+  "avatar": "🛠️",
+  "thing": "den Kostenvoranschlag",
+  "time": "um elf Uhr",
+  "price": "zweihundert Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, wir haben uns die Dusche angesehen. Möchten Sie den Kostenvoranschlag per E-Mail?",
+    "npcEn": "Hello, we've looked at the shower. Would you like the cost estimate by email?",
+    "playerDe": "Ja, bitte schicken Sie mir den Kostenvoranschlag, damit ich die Kosten vorher genau kenne.",
+    "playerEn": "Yes, please send me the cost estimate so I know the costs exactly beforehand.",
+    "task": "Ask for the estimate so you know the costs."
+   },
+   {
+    "npcDe": "Soll die Armatur neu sein?",
+    "npcEn": "Should the fitting be new?",
+    "playerDe": "Ja, bitte eine einfache Armatur.",
+    "playerEn": "Yes, a simple fitting please.",
+    "task": "Ask for a simple fitting."
+   },
+   {
+    "npcDe": "Mit Material und Arbeit kostet die Reparatur ungefähr zweihundert Euro plus Mehrwertsteuer.",
+    "npcEn": "With materials and labour the repair costs about two hundred euros plus VAT.",
+    "playerDe": "Das ist viel Geld für mich, weil ich Student bin und nur Teilzeit arbeite.",
+    "playerEn": "That's a lot of money for me, because I'm a student and only work part-time.",
+    "task": "Say it's a lot; you're a part-time-working student."
+   },
+   {
+    "npcDe": "Brauchen Sie Bedenkzeit?",
+    "npcEn": "Do you need time to think?",
+    "playerDe": "Ich muss zuerst mit meinem Vermieter sprechen, weil er vielleicht einen Teil bezahlt.",
+    "playerEn": "I first have to talk to my landlord, because he might pay part of it.",
+    "task": "Say you must ask your landlord first."
+   },
+   {
+    "npcDe": "Kein Problem, der Kostenvoranschlag bleibt vier Wochen gültig und wir reservieren keinen Termin.",
+    "npcEn": "No problem, the estimate stays valid for four weeks and we won't reserve an appointment.",
+    "playerDe": "Gut, ich melde mich bald.",
+    "playerEn": "Good, I'll be in touch soon.",
+    "task": "Say you'll be in touch soon."
+   },
+   {
+    "npcDe": "Rufen Sie einfach an.",
+    "npcEn": "Just give us a call.",
+    "playerDe": "Mache ich, vielen Dank!",
+    "playerEn": "I will, thank you very much!",
+    "task": "Say you will and thank them."
+   }
+  ]
+ },
+ {
+  "id": "P-handwerker-plumber-electrician-c5",
+  "npc": "Plumber",
+  "avatar": "🛠️",
+  "thing": "die Reparatur",
+  "time": "um neun Uhr",
+  "price": "null Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, hier ist die Firma Sanitär Müller. Was funktioniert nach der Reparatur wieder nicht?",
+    "npcEn": "Hello, this is Sanitär Müller. What isn't working again after the repair?",
+    "playerDe": "Der Wasserhahn tropft wieder, obwohl Ihr Monteur ihn erst letzte Woche repariert hat.",
+    "playerEn": "The tap is dripping again, although your fitter only repaired it last week.",
+    "task": "Say the tap drips again after last week's repair."
+   },
+   {
+    "npcDe": "Haben Sie die Rechnung noch?",
+    "npcEn": "Do you still have the invoice?",
+    "playerDe": "Ja, ich habe sie hier.",
+    "playerEn": "Yes, I have it here.",
+    "task": "Confirm you have the invoice."
+   },
+   {
+    "npcDe": "Dann kommen wir kostenlos vorbei, weil auf unsere Arbeit zwei Jahre Garantie gilt.",
+    "npcEn": "Then we'll come by free of charge, because our work has a two-year warranty.",
+    "playerDe": "Das freut mich, weil ich für dieselbe Reparatur nicht noch einmal bezahlen möchte.",
+    "playerEn": "That pleases me, because I don't want to pay again for the same repair.",
+    "task": "Say you're pleased not to pay again."
+   },
+   {
+    "npcDe": "Passt Ihnen Freitagmorgen?",
+    "npcEn": "Does Friday morning suit you?",
+    "playerDe": "Freitagmorgen passt mir gut, weil ich dann keine Vorlesungen an der Universität habe.",
+    "playerEn": "Friday morning suits me well, because I have no lectures at the university then.",
+    "task": "Accept Friday morning; no lectures then."
+   },
+   {
+    "npcDe": "Der Monteur kommt am Freitag um neun Uhr und prüft die Dichtung noch einmal.",
+    "npcEn": "The fitter is coming on Friday at nine and will check the seal again.",
+    "playerDe": "Neun Uhr ist perfekt.",
+    "playerEn": "Nine o'clock is perfect.",
+    "task": "Confirm nine is perfect."
+   },
+   {
+    "npcDe": "Entschuldigung für die Umstände.",
+    "npcEn": "Sorry for the inconvenience.",
+    "playerDe": "Kein Problem, bis Freitag!",
+    "playerEn": "No problem, see you Friday!",
+    "task": "Say no problem, see you Friday."
+   }
+  ]
+ },
+ {
+  "id": "P-handwerker-plumber-electrician-n1",
+  "npc": "Caretaker",
+  "avatar": "🛠️",
+  "thing": "den Schimmel",
+  "time": "um zwölf Uhr",
+  "price": "vierzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, hier ist Ihr Hausmeister. Wo genau sehen Sie den Schimmel im Badezimmer?",
+    "npcEn": "Hello, this is your caretaker. Where exactly do you see the mould in the bathroom?",
+    "playerDe": "An der Wand über der Dusche sind schwarze Flecken und es riecht muffig.",
+    "playerEn": "There are black spots on the wall above the shower and it smells musty.",
+    "task": "Describe black spots above the shower and the musty smell."
+   },
+   {
+    "npcDe": "Lüften Sie nach dem Duschen?",
+    "npcEn": "Do you air the room after showering?",
+    "playerDe": "Ja, aber nur kurz.",
+    "playerEn": "Yes, but only briefly.",
+    "task": "Say yes, but only briefly."
+   },
+   {
+    "npcDe": "Das Fenster sollte nach dem Duschen mindestens zehn Minuten ganz offen bleiben.",
+    "npcEn": "The window should stay fully open for at least ten minutes after showering.",
+    "playerDe": "Ich lüfte ab jetzt länger, aber die Flecken werden trotzdem immer größer.",
+    "playerEn": "I'll air it longer from now on, but the spots still keep getting bigger.",
+    "task": "Promise longer airing, but spots keep growing."
+   },
+   {
+    "npcDe": "Ist die Wand feucht?",
+    "npcEn": "Is the wall damp?",
+    "playerDe": "Die Wand fühlt sich kalt und feucht an, besonders in der oberen Ecke.",
+    "playerEn": "The wall feels cold and damp, especially in the upper corner.",
+    "task": "Say the wall feels cold and damp in the corner."
+   },
+   {
+    "npcDe": "Ich schicke einen Maler vorbei, der die Wand prüft und den Schimmel fachgerecht entfernt.",
+    "npcEn": "I'll send a painter who will check the wall and remove the mould professionally.",
+    "playerDe": "Das wäre sehr gut.",
+    "playerEn": "That would be very good.",
+    "task": "Say that would be very good."
+   },
+   {
+    "npcDe": "Er meldet sich morgen.",
+    "npcEn": "He'll be in touch tomorrow.",
+    "playerDe": "Vielen Dank für die Hilfe!",
+    "playerEn": "Thank you very much for the help!",
+    "task": "Thank him for the help."
+   }
+  ]
+ },
+ {
+  "id": "P-handwerker-plumber-electrician-n2",
+  "npc": "Heating technician",
+  "avatar": "🛠️",
+  "thing": "den Heizkörper",
+  "time": "um elf Uhr",
+  "price": "dreißig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, hier ist der Heizungsservice. Welcher Heizkörper wird bei Ihnen nicht richtig warm?",
+    "npcEn": "Hello, this is the heating service. Which radiator doesn't get properly warm at your place?",
+    "playerDe": "Der Heizkörper im Wohnzimmer bleibt oben kalt und macht manchmal komische Geräusche.",
+    "playerEn": "The radiator in the living room stays cold at the top and sometimes makes strange noises.",
+    "task": "Describe the cold top and strange noises."
+   },
+   {
+    "npcDe": "Gluckert es im Heizkörper?",
+    "npcEn": "Does it gurgle in the radiator?",
+    "playerDe": "Ja, es gluckert oft.",
+    "playerEn": "Yes, it gurgles often.",
+    "task": "Confirm it gurgles often."
+   },
+   {
+    "npcDe": "Dann ist wahrscheinlich Luft im System und wir müssen den Heizkörper entlüften.",
+    "npcEn": "Then there's probably air in the system and we need to bleed the radiator.",
+    "playerDe": "Können Sie mir zeigen, wie ich das beim nächsten Mal selbst machen kann?",
+    "playerEn": "Can you show me how I can do that myself next time?",
+    "task": "Ask to be shown how to do it yourself."
+   },
+   {
+    "npcDe": "Haben Sie einen Entlüftungsschlüssel?",
+    "npcEn": "Do you have a bleeding key?",
+    "playerDe": "Nein, ich habe keinen Schlüssel, weil ich so etwas noch nie gemacht habe.",
+    "playerEn": "No, I don't have a key, because I've never done anything like that.",
+    "task": "Say you have no key and never did it."
+   },
+   {
+    "npcDe": "Unser Techniker bringt einen Schlüssel mit und erklärt Ihnen jeden Schritt ganz genau.",
+    "npcEn": "Our technician will bring a key and explain every step to you exactly.",
+    "playerDe": "Das hilft mir sehr.",
+    "playerEn": "That helps me a lot.",
+    "task": "Say that helps you a lot."
+   },
+   {
+    "npcDe": "Bis morgen um elf!",
+    "npcEn": "See you tomorrow at eleven!",
+    "playerDe": "Bis morgen, danke schön!",
+    "playerEn": "See you tomorrow, thank you!",
+    "task": "Say see you tomorrow and thanks."
+   }
+  ]
+ },
+ {
+  "id": "P-handwerker-plumber-electrician-n3",
+  "npc": "Chimney sweep",
+  "avatar": "🛠️",
+  "thing": "den Schornstein",
+  "time": "um neun Uhr",
+  "price": "fünfundvierzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, hier ist der Schornsteinfeger. Ich muss nächste Woche Ihre Heizung und den Schornstein prüfen.",
+    "npcEn": "Hello, this is the chimney sweep. I need to check your heating and chimney next week.",
+    "playerDe": "Guten Tag, ich habe Ihren Brief bekommen und möchte einen Termin vereinbaren.",
+    "playerEn": "Hello, I received your letter and would like to arrange an appointment.",
+    "task": "Say you got the letter and want an appointment."
+   },
+   {
+    "npcDe": "Sind Sie Dienstag zu Hause?",
+    "npcEn": "Are you at home on Tuesday?",
+    "playerDe": "Dienstag bin ich zu Hause.",
+    "playerEn": "I'll be at home on Tuesday.",
+    "task": "Confirm you'll be home Tuesday."
+   },
+   {
+    "npcDe": "Die Prüfung dauert ungefähr dreißig Minuten und Sie müssen mir den Heizungsraum öffnen.",
+    "npcEn": "The inspection takes about thirty minutes and you need to open the boiler room for me.",
+    "playerDe": "Kein Problem, ich zeige Ihnen den Heizungsraum und bleibe während der Prüfung zu Hause.",
+    "playerEn": "No problem, I'll show you the boiler room and stay home during the inspection.",
+    "task": "Say you'll show the room and stay home."
+   },
+   {
+    "npcDe": "Ist die Heizung gut erreichbar?",
+    "npcEn": "Is the heating easily accessible?",
+    "playerDe": "Ja, aber vor der Heizung stehen noch ein paar Kisten von mir.",
+    "playerEn": "Yes, but there are still a few of my boxes in front of the heating.",
+    "task": "Mention boxes in front of the heating."
+   },
+   {
+    "npcDe": "Bitte räumen Sie die Kisten weg, damit ich sicher an alle Rohre komme.",
+    "npcEn": "Please move the boxes away so I can reach all the pipes safely.",
+    "playerDe": "Ich räume sie heute Abend weg.",
+    "playerEn": "I'll move them away this evening.",
+    "task": "Say you'll move them this evening."
+   },
+   {
+    "npcDe": "Dann bis Dienstag!",
+    "npcEn": "See you on Tuesday then!",
+    "playerDe": "Bis Dienstag, auf Wiederhören!",
+    "playerEn": "See you Tuesday, goodbye!",
+    "task": "Say see you Tuesday, goodbye."
+   }
+  ]
+ },
+ {
+  "id": "P-handwerker-plumber-electrician-w1",
+  "npc": "Plumber",
+  "avatar": "🛠️",
+  "thing": "das Rohr",
+  "time": "um einundzwanzig Uhr",
+  "price": "dreihundert Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Notdienst, guten Abend. Wo genau läuft das Wasser und haben Sie den Haupthahn geschlossen?",
+    "npcEn": "Emergency service, good evening. Where exactly is the water running and have you closed the main tap?",
+    "playerDe": "Ein Rohr ist geplatzt und das Wasser läuft schon in die Wohnung unter mir.",
+    "playerEn": "A pipe has burst and the water is already running into the flat below me.",
+    "task": "Say a pipe burst and water reaches the flat below."
+   },
+   {
+    "npcDe": "Ist der Haupthahn zu?",
+    "npcEn": "Is the main tap closed?",
+    "playerDe": "Ich finde ihn nicht!",
+    "playerEn": "I can't find it!",
+    "task": "Say you can't find it."
+   },
+   {
+    "npcDe": "Der Haupthahn ist meist im Keller oder im Badezimmer hinter einer kleinen Klappe.",
+    "npcEn": "The main tap is usually in the cellar or in the bathroom behind a small flap.",
+    "playerDe": "Ich schaue sofort im Badezimmer nach und rufe meinen Nachbarn laut um Hilfe.",
+    "playerEn": "I'll look in the bathroom immediately and shout to my neighbour for help.",
+    "task": "Say you'll check the bathroom and call the neighbour."
+   },
+   {
+    "npcDe": "Steht Wasser auf dem Boden?",
+    "npcEn": "Is there water on the floor?",
+    "playerDe": "Ja, der ganze Flur ist nass und mein Nachbar klopft schon an die Decke.",
+    "playerEn": "Yes, the whole hallway is wet and my neighbour is already knocking on the ceiling.",
+    "task": "Say the hallway is wet and the neighbour is knocking."
+   },
+   {
+    "npcDe": "Schalten Sie den Strom im Flur aus und öffnen Sie dem Notdienst bitte sofort die Tür.",
+    "npcEn": "Switch off the power in the hallway and please open the door for the emergency service immediately.",
+    "playerDe": "Ich mache alles sofort.",
+    "playerEn": "I'll do everything immediately.",
+    "task": "Say you'll do everything at once."
+   },
+   {
+    "npcDe": "Wir sind in zehn Minuten da.",
+    "npcEn": "We'll be there in ten minutes.",
+    "playerDe": "Bitte beeilen Sie sich sehr!",
+    "playerEn": "Please hurry a lot!",
+    "task": "Urge them to hurry."
+   }
+  ]
+ },
+ {
+  "id": "P-handwerker-plumber-electrician-w2",
+  "npc": "Electrician",
+  "avatar": "🛠️",
+  "thing": "den Sicherungskasten",
+  "time": "um dreiundzwanzig Uhr",
+  "price": "einhundert Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Abend, hier ist der Elektro-Notdienst. Ist nur Ihre Wohnung ohne Strom oder das ganze Haus?",
+    "npcEn": "Good evening, this is the electrical emergency service. Is only your flat without power or the whole house?",
+    "playerDe": "Seit einer Stunde ist meine ganze Wohnung dunkel und auch der Flur hat kein Licht.",
+    "playerEn": "For an hour my whole flat has been dark and the hallway has no light either.",
+    "task": "Say the flat and hallway have been dark for an hour."
+   },
+   {
+    "npcDe": "Haben die Nachbarn Strom?",
+    "npcEn": "Do the neighbours have power?",
+    "playerDe": "Nein, alles ist dunkel.",
+    "playerEn": "No, everything is dark.",
+    "task": "Say everything is dark."
+   },
+   {
+    "npcDe": "Dann ist es wahrscheinlich ein Problem im Hausanschluss und wir prüfen den Sicherungskasten.",
+    "npcEn": "Then it's probably a problem with the house connection and we'll check the fuse box.",
+    "playerDe": "Bitte kommen Sie schnell, weil mein Handy fast leer ist und es kalt wird.",
+    "playerEn": "Please come quickly, because my phone is almost empty and it's getting cold.",
+    "task": "Ask them to hurry; phone nearly empty, getting cold."
+   },
+   {
+    "npcDe": "Riecht es nach verbranntem Plastik?",
+    "npcEn": "Does it smell of burnt plastic?",
+    "playerDe": "Nein, aber im Sicherungskasten hat es vorhin laut geklickt und gebrummt.",
+    "playerEn": "No, but the fuse box clicked and hummed loudly earlier.",
+    "task": "Say it clicked and hummed earlier."
+   },
+   {
+    "npcDe": "Fassen Sie den Sicherungskasten nicht an. Unser Techniker ist in ungefähr dreißig Minuten bei Ihnen.",
+    "npcEn": "Don't touch the fuse box. Our technician will be with you in about thirty minutes.",
+    "playerDe": "Ich warte mit einer Taschenlampe.",
+    "playerEn": "I'll wait with a torch.",
+    "task": "Say you'll wait with a torch."
+   },
+   {
+    "npcDe": "Bleiben Sie bitte ruhig.",
+    "npcEn": "Please stay calm.",
+    "playerDe": "Danke, ich warte im Flur.",
+    "playerEn": "Thanks, I'll wait in the hallway.",
+    "task": "Thank them; you'll wait in the hallway."
+   }
+  ]
+ },
+ {
+  "id": "P-furniture-store-c1",
+  "npc": "Sales assistant",
+  "avatar": "🛋️",
+  "thing": "einen Schreibtisch",
+  "time": "um elf Uhr",
+  "price": "einhundertzwanzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag und willkommen in unserem Möbelhaus. Was genau suchen Sie für Ihre Wohnung?",
+    "npcEn": "Hello and welcome to our furniture store. What exactly are you looking for for your flat?",
+    "playerDe": "Ich suche einen Schreibtisch und einen bequemen Stuhl, weil ich viel zu Hause lerne.",
+    "playerEn": "I'm looking for a desk and a comfortable chair, because I study a lot at home.",
+    "task": "Say you need a desk and comfortable chair for studying."
+   },
+   {
+    "npcDe": "Wie groß ist Ihr Zimmer?",
+    "npcEn": "How big is your room?",
+    "playerDe": "Mein Zimmer ist ziemlich klein.",
+    "playerEn": "My room is quite small.",
+    "task": "Say your room is quite small."
+   },
+   {
+    "npcDe": "Dieser Schreibtisch ist nur einen Meter breit und passt gut in kleine Studentenzimmer.",
+    "npcEn": "This desk is only one metre wide and fits well in small student rooms.",
+    "playerDe": "Der Tisch gefällt mir, aber ich brauche auch Platz für meinen Laptop und Bücher.",
+    "playerEn": "I like the desk, but I also need space for my laptop and books.",
+    "task": "Say you like it but need space for laptop and books."
+   },
+   {
+    "npcDe": "Möchten Sie den Stuhl testen?",
+    "npcEn": "Would you like to test the chair?",
+    "playerDe": "Ja, ich sitze oft lange am Tisch und mein Rücken tut schnell weh.",
+    "playerEn": "Yes, I often sit at the desk for a long time and my back hurts quickly.",
+    "task": "Accept; you sit long and your back hurts."
+   },
+   {
+    "npcDe": "Dieser Stuhl hat eine verstellbare Lehne und ist gerade für Studenten im Angebot.",
+    "npcEn": "This chair has an adjustable backrest and is currently on offer for students.",
+    "playerDe": "Der Stuhl ist wirklich bequem.",
+    "playerEn": "The chair is really comfortable.",
+    "task": "Say the chair is really comfortable."
+   },
+   {
+    "npcDe": "Nehmen Sie beides mit?",
+    "npcEn": "Will you take both?",
+    "playerDe": "Ja, ich nehme Tisch und Stuhl.",
+    "playerEn": "Yes, I'll take the desk and chair.",
+    "task": "Say you'll take both."
+   }
+  ]
+ },
+ {
+  "id": "P-furniture-store-c2",
+  "npc": "Delivery coordinator",
+  "avatar": "🛋️",
+  "thing": "die Lieferung",
+  "time": "um zehn Uhr",
+  "price": "fünfzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, hier ist die Lieferabteilung. Wann dürfen wir Ihre Möbel zu Ihnen bringen?",
+    "npcEn": "Hello, this is the delivery department. When may we bring your furniture to you?",
+    "playerDe": "Ich hätte die Lieferung gern am Samstag, weil ich unter der Woche Vorlesungen habe.",
+    "playerEn": "I'd like the delivery on Saturday, because I have lectures during the week.",
+    "task": "Ask for Saturday; lectures during the week."
+   },
+   {
+    "npcDe": "Gibt es einen Aufzug?",
+    "npcEn": "Is there a lift?",
+    "playerDe": "Nein, nur eine Treppe.",
+    "playerEn": "No, only stairs.",
+    "task": "Say there's only stairs."
+   },
+   {
+    "npcDe": "Dann bringen zwei Kollegen die Möbel in den dritten Stock und bauen alles auf.",
+    "npcEn": "Then two colleagues will bring the furniture to the third floor and assemble everything.",
+    "playerDe": "Das ist gut, weil ich den Schrank allein auf keinen Fall tragen kann.",
+    "playerEn": "That's good, because I definitely can't carry the wardrobe alone.",
+    "task": "Say you can't carry the wardrobe alone."
+   },
+   {
+    "npcDe": "Passt Samstag zwischen zehn und zwölf?",
+    "npcEn": "Does Saturday between ten and twelve suit you?",
+    "playerDe": "Samstagvormittag passt mir perfekt, weil ich am Nachmittag eine Schicht als Fahrer habe.",
+    "playerEn": "Saturday morning suits me perfectly, because I have a shift as a rider in the afternoon.",
+    "task": "Accept Saturday morning; afternoon shift."
+   },
+   {
+    "npcDe": "Die Kollegen rufen eine halbe Stunde vorher an, damit Sie zu Hause sind.",
+    "npcEn": "The colleagues will call half an hour beforehand so you're at home.",
+    "playerDe": "Ich bin dann zu Hause.",
+    "playerEn": "I'll be at home then.",
+    "task": "Say you'll be home then."
+   },
+   {
+    "npcDe": "Dann bis Samstag!",
+    "npcEn": "See you on Saturday then!",
+    "playerDe": "Bis Samstag, vielen Dank!",
+    "playerEn": "See you Saturday, thank you very much!",
+    "task": "Say see you Saturday and thanks."
+   }
+  ]
+ },
+ {
+  "id": "P-furniture-store-c3",
+  "npc": "Sales assistant",
+  "avatar": "🛋️",
+  "thing": "eine Matratze",
+  "time": "um zwölf Uhr",
+  "price": "zweihundert Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, Sie schauen sich unsere Matratzen an. Schlafen Sie lieber weich oder hart?",
+    "npcEn": "Hello, you're looking at our mattresses. Do you prefer sleeping soft or firm?",
+    "playerDe": "Ich brauche eine neue Matratze, weil ich morgens oft Rückenschmerzen habe.",
+    "playerEn": "I need a new mattress, because I often have back pain in the morning.",
+    "task": "Say you need a mattress due to back pain."
+   },
+   {
+    "npcDe": "Wie groß ist Ihr Bett?",
+    "npcEn": "How big is your bed?",
+    "playerDe": "Es ist neunzig mal zweihundert.",
+    "playerEn": "It's ninety by two hundred.",
+    "task": "Give the bed size."
+   },
+   {
+    "npcDe": "Diese Matratze ist mittelfest und für viele Studenten eine gute und günstige Wahl.",
+    "npcEn": "This mattress is medium-firm and a good, affordable choice for many students.",
+    "playerDe": "Kann ich die Matratze testen, weil ich nicht sicher bin, ob sie zu hart ist?",
+    "playerEn": "Can I test the mattress, because I'm not sure if it's too firm?",
+    "task": "Ask to test it; unsure about firmness."
+   },
+   {
+    "npcDe": "Liegen Sie ruhig Probe.",
+    "npcEn": "Go ahead and lie on it to try.",
+    "playerDe": "Sie fühlt sich gut an, aber der Preis ist für mich ziemlich hoch.",
+    "playerEn": "It feels good, but the price is quite high for me.",
+    "task": "Say it feels good but price is high."
+   },
+   {
+    "npcDe": "Sie können die Matratze dreißig Nächte testen und bei Problemen kostenlos zurückgeben.",
+    "npcEn": "You can test the mattress for thirty nights and return it free if there are problems.",
+    "playerDe": "Das klingt sehr fair.",
+    "playerEn": "That sounds very fair.",
+    "task": "Say that sounds fair."
+   },
+   {
+    "npcDe": "Nehmen Sie sie mit?",
+    "npcEn": "Will you take it?",
+    "playerDe": "Ja, ich nehme diese Matratze.",
+    "playerEn": "Yes, I'll take this mattress.",
+    "task": "Say you'll take this mattress."
+   }
+  ]
+ },
+ {
+  "id": "P-furniture-store-c4",
+  "npc": "Sales assistant",
+  "avatar": "🛋️",
+  "thing": "den Stuhl",
+  "time": "um dreizehn Uhr",
+  "price": "siebzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, Sie möchten etwas zurückgeben. Was genau stimmt mit dem Stuhl nicht?",
+    "npcEn": "Hello, you'd like to return something. What exactly is wrong with the chair?",
+    "playerDe": "Der Stuhl wackelt stark und eine Schraube lässt sich leider nicht richtig festziehen.",
+    "playerEn": "The chair wobbles a lot and one screw unfortunately can't be tightened properly.",
+    "task": "Explain the wobble and loose screw."
+   },
+   {
+    "npcDe": "Haben Sie den Kassenbon?",
+    "npcEn": "Do you have the receipt?",
+    "playerDe": "Ja, hier ist er.",
+    "playerEn": "Yes, here it is.",
+    "task": "Confirm you have the receipt."
+   },
+   {
+    "npcDe": "Dann können Sie den Stuhl umtauschen oder Ihr Geld innerhalb von dreißig Tagen zurückbekommen.",
+    "npcEn": "Then you can exchange the chair or get your money back within thirty days.",
+    "playerDe": "Ich möchte lieber einen neuen Stuhl, weil ich ihn jeden Tag zum Lernen brauche.",
+    "playerEn": "I'd prefer a new chair, because I need it every day for studying.",
+    "task": "Ask for a new chair for daily studying."
+   },
+   {
+    "npcDe": "Ist die Verpackung noch da?",
+    "npcEn": "Is the packaging still there?",
+    "playerDe": "Die Verpackung habe ich noch, aber sie ist leider schon etwas kaputt.",
+    "playerEn": "I still have the packaging, but it's unfortunately already a bit damaged.",
+    "task": "Say packaging is there but damaged."
+   },
+   {
+    "npcDe": "Das ist kein Problem. Wir holen einen neuen Stuhl aus dem Lager für Sie.",
+    "npcEn": "That's no problem. We'll fetch a new chair from the warehouse for you.",
+    "playerDe": "Das ist sehr nett von Ihnen.",
+    "playerEn": "That's very kind of you.",
+    "task": "Say that's very kind."
+   },
+   {
+    "npcDe": "Einen Moment, bitte.",
+    "npcEn": "One moment, please.",
+    "playerDe": "Ich warte hier vorne.",
+    "playerEn": "I'll wait here at the front.",
+    "task": "Say you'll wait at the front."
+   }
+  ]
+ },
+ {
+  "id": "P-furniture-store-c5",
+  "npc": "Cashier",
+  "avatar": "🛋️",
+  "thing": "den Rabatt",
+  "time": "um vierzehn Uhr",
+  "price": "neunzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, an der Kasse haben Sie nach einem Rabatt gefragt. Sind Sie Student?",
+    "npcEn": "Hello, at the till you asked about a discount. Are you a student?",
+    "playerDe": "Ja, ich studiere an der Universität Potsdam und habe meinen Studentenausweis dabei.",
+    "playerEn": "Yes, I study at the University of Potsdam and have my student ID with me.",
+    "task": "Confirm you're a Potsdam student with ID."
+   },
+   {
+    "npcDe": "Darf ich den Ausweis sehen?",
+    "npcEn": "May I see the ID?",
+    "playerDe": "Natürlich, hier ist er.",
+    "playerEn": "Of course, here it is.",
+    "task": "Hand over the ID."
+   },
+   {
+    "npcDe": "Mit dem Ausweis bekommen Sie zehn Prozent Rabatt auf alle Möbel im Geschäft.",
+    "npcEn": "With the ID you get ten percent discount on all furniture in the store.",
+    "playerDe": "Das hilft mir sehr, weil mein Budget als Student leider ziemlich klein ist.",
+    "playerEn": "That helps me a lot, because my budget as a student is unfortunately quite small.",
+    "task": "Say it helps; student budget is small."
+   },
+   {
+    "npcDe": "Gilt auch für die Lampe?",
+    "npcEn": "Does it also apply to the lamp?",
+    "playerDe": "Die Lampe nehme ich auch, weil mein Zimmer abends sehr dunkel ist.",
+    "playerEn": "I'll take the lamp too, because my room is very dark in the evening.",
+    "task": "Say you'll take the lamp; room is dark."
+   },
+   {
+    "npcDe": "Dann ziehe ich den Rabatt ab und der neue Gesamtpreis steht auf dem Bon.",
+    "npcEn": "Then I'll deduct the discount and the new total price is on the receipt.",
+    "playerDe": "Perfekt, ich zahle mit Karte.",
+    "playerEn": "Perfect, I'll pay by card.",
+    "task": "Say you'll pay by card."
+   },
+   {
+    "npcDe": "Viel Erfolg im Studium!",
+    "npcEn": "Good luck with your studies!",
+    "playerDe": "Vielen Dank, auf Wiedersehen!",
+    "playerEn": "Thank you very much, goodbye!",
+    "task": "Thank them and say goodbye."
+   }
+  ]
+ },
+ {
+  "id": "P-furniture-store-n1",
+  "npc": "Sales assistant",
+  "avatar": "🛋️",
+  "thing": "ein Regal",
+  "time": "um fünfzehn Uhr",
+  "price": "vierzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, unsere Second-Hand-Abteilung ist hinten links. Was genau suchen Sie dort heute?",
+    "npcEn": "Hello, our second-hand section is at the back left. What exactly are you looking for there today?",
+    "playerDe": "Ich suche ein günstiges Regal, weil neue Möbel für mich im Moment zu teuer sind.",
+    "playerEn": "I'm looking for an affordable shelf, because new furniture is too expensive for me at the moment.",
+    "task": "Say you want an affordable shelf."
+   },
+   {
+    "npcDe": "Möchten Sie Holz oder Metall?",
+    "npcEn": "Would you like wood or metal?",
+    "playerDe": "Holz gefällt mir besser.",
+    "playerEn": "I prefer wood.",
+    "task": "Say you prefer wood."
+   },
+   {
+    "npcDe": "Dieses Regal ist gebraucht, aber stabil und kostet nur die Hälfte vom Neupreis.",
+    "npcEn": "This shelf is used but sturdy and costs only half the new price.",
+    "playerDe": "Das Regal sieht gut aus, aber ich muss zuerst die Maße prüfen.",
+    "playerEn": "The shelf looks good, but I first need to check the measurements.",
+    "task": "Say it looks good but check measurements first."
+   },
+   {
+    "npcDe": "Haben Sie ein Maßband?",
+    "npcEn": "Do you have a tape measure?",
+    "playerDe": "Nein, aber mein Handy hat eine Maß-App und damit geht es auch.",
+    "playerEn": "No, but my phone has a measuring app and that works too.",
+    "task": "Mention the phone measuring app."
+   },
+   {
+    "npcDe": "Wir können das Regal drei Tage für Sie reservieren, ganz ohne Anzahlung.",
+    "npcEn": "We can reserve the shelf for you for three days, with no deposit.",
+    "playerDe": "Bitte reservieren Sie es.",
+    "playerEn": "Please reserve it.",
+    "task": "Ask them to reserve it."
+   },
+   {
+    "npcDe": "Auf welchen Namen?",
+    "npcEn": "Under what name?",
+    "playerDe": "Auf den Namen Kuldeep.",
+    "playerEn": "Under the name Kuldeep.",
+    "task": "Give your name."
+   }
+  ]
+ },
+ {
+  "id": "P-furniture-store-n2",
+  "npc": "Sales assistant",
+  "avatar": "🛋️",
+  "thing": "den Kleiderschrank",
+  "time": "um sechzehn Uhr",
+  "price": "einhundertfünfzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, Sie haben die Maße Ihres Zimmers dabei. Wo soll das Bett stehen?",
+    "npcEn": "Hello, you have your room measurements with you. Where should the bed go?",
+    "playerDe": "Mein Zimmer ist nur zwölf Quadratmeter groß und ich muss jeden Platz gut nutzen.",
+    "playerEn": "My room is only twelve square metres and I have to use every space well.",
+    "task": "Say the room is only twelve square metres."
+   },
+   {
+    "npcDe": "Wo ist das Fenster?",
+    "npcEn": "Where is the window?",
+    "playerDe": "Das Fenster ist links.",
+    "playerEn": "The window is on the left.",
+    "task": "Say the window is on the left."
+   },
+   {
+    "npcDe": "Dann stellen wir das Bett an die rechte Wand und den Schreibtisch ans Fenster.",
+    "npcEn": "Then we'll put the bed against the right wall and the desk by the window.",
+    "playerDe": "Das klingt gut, weil ich beim Lernen gern Tageslicht von links habe.",
+    "playerEn": "That sounds good, because I like daylight from the left when studying.",
+    "task": "Agree; you like daylight from the left."
+   },
+   {
+    "npcDe": "Brauchen Sie einen Kleiderschrank?",
+    "npcEn": "Do you need a wardrobe?",
+    "playerDe": "Ja, aber er darf nicht zu breit sein, weil sonst die Tür nicht aufgeht.",
+    "playerEn": "Yes, but it mustn't be too wide, because otherwise the door won't open.",
+    "task": "Say yes, but not too wide for the door."
+   },
+   {
+    "npcDe": "Dieser schmale Schrank passt genau zwischen Tür und Bett und hat viel Stauraum.",
+    "npcEn": "This narrow wardrobe fits exactly between the door and bed and has lots of storage.",
+    "playerDe": "Der Schrank passt perfekt.",
+    "playerEn": "The wardrobe fits perfectly.",
+    "task": "Say the wardrobe fits perfectly."
+   },
+   {
+    "npcDe": "Soll ich alles aufzeichnen?",
+    "npcEn": "Shall I draw it all out?",
+    "playerDe": "Ja, bitte zeichnen Sie es.",
+    "playerEn": "Yes, please draw it.",
+    "task": "Ask them to draw it."
+   }
+  ]
+ },
+ {
+  "id": "P-furniture-store-n3",
+  "npc": "Sales assistant",
+  "avatar": "🛋️",
+  "thing": "die Ratenzahlung",
+  "time": "um siebzehn Uhr",
+  "price": "fünfundzwanzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, Sie möchten die Möbel in Raten bezahlen. Wie viele Monate wünschen Sie?",
+    "npcEn": "Hello, you'd like to pay for the furniture in instalments. How many months would you like?",
+    "playerDe": "Ich möchte in zwölf Monaten bezahlen, weil ich als Student nicht alles sofort zahlen kann.",
+    "playerEn": "I'd like to pay over twelve months, because as a student I can't pay everything at once.",
+    "task": "Ask for twelve months; can't pay at once."
+   },
+   {
+    "npcDe": "Haben Sie einen Ausweis dabei?",
+    "npcEn": "Do you have ID with you?",
+    "playerDe": "Ja, und meine Bankkarte auch.",
+    "playerEn": "Yes, and my bank card too.",
+    "task": "Confirm ID and bank card."
+   },
+   {
+    "npcDe": "Die monatliche Rate liegt bei fünfundzwanzig Euro und es fallen keine Zinsen an.",
+    "npcEn": "The monthly instalment is twenty-five euros and there is no interest.",
+    "playerDe": "Fünfundzwanzig Euro im Monat schaffe ich gut, weil ich neben dem Studium arbeite.",
+    "playerEn": "Twenty-five euros a month is fine for me, because I work alongside my studies.",
+    "task": "Say the instalment is manageable due to work."
+   },
+   {
+    "npcDe": "Verstehen Sie den Vertrag?",
+    "npcEn": "Do you understand the contract?",
+    "playerDe": "Fast alles, aber dieses Wort hier verstehe ich leider noch nicht ganz.",
+    "playerEn": "Almost everything, but I unfortunately don't quite understand this word here yet.",
+    "task": "Say one word is unclear."
+   },
+   {
+    "npcDe": "Das bedeutet, dass Sie bei Problemen einfach anrufen und wir eine Lösung finden.",
+    "npcEn": "That means that if there are problems you simply call and we'll find a solution.",
+    "playerDe": "Jetzt verstehe ich alles.",
+    "playerEn": "Now I understand everything.",
+    "task": "Say you understand everything now."
+   },
+   {
+    "npcDe": "Dann unterschreiben Sie hier.",
+    "npcEn": "Then sign here.",
+    "playerDe": "Gern, hier ist meine Unterschrift.",
+    "playerEn": "Gladly, here is my signature.",
+    "task": "Say here's your signature."
+   }
+  ]
+ }
+]

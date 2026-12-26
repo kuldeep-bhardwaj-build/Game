@@ -1,0 +1,190 @@
+[
+ {
+  "id": "J-61",
+  "mode": "journey",
+  "n": 61,
+  "act": "Act 5 — Belonging (57–70)",
+  "place": "Cinema",
+  "icon": "🎬",
+  "topic": "group booking for friends"
+ },
+ {
+  "id": "J-62",
+  "mode": "journey",
+  "n": 62,
+  "act": "Act 5 — Belonging (57–70)",
+  "place": "Train Station",
+  "icon": "🚉",
+  "topic": "Hamburg trip, occupied seat"
+ },
+ {
+  "id": "J-63",
+  "mode": "journey",
+  "n": 63,
+  "act": "Act 5 — Belonging (57–70)",
+  "place": "Weekly Market",
+  "icon": "🧺",
+  "topic": "seasonal produce, sellers know you"
+ },
+ {
+  "id": "J-64",
+  "mode": "journey",
+  "n": 64,
+  "act": "Act 5 — Belonging (57–70)",
+  "place": "Bürgeramt",
+  "icon": "🏛️",
+  "topic": "change of address, new WG (alone this time)"
+ },
+ {
+  "id": "J-65",
+  "mode": "journey",
+  "n": 65,
+  "act": "Act 5 — Belonging (57–70)",
+  "place": "Landlord",
+  "icon": "🏠",
+  "topic": "moving-out inspection with Herr Berger"
+ },
+ {
+  "id": "J-66",
+  "mode": "journey",
+  "n": 66,
+  "act": "Act 5 — Belonging (57–70)",
+  "place": "Bank",
+  "icon": "🏦",
+  "topic": "account fees, switching tariff"
+ },
+ {
+  "id": "J-67",
+  "mode": "journey",
+  "n": 67,
+  "act": "Act 5 — Belonging (57–70)",
+  "place": "Krankenkasse",
+  "icon": "🪪",
+  "topic": "coverage for a trip to India"
+ },
+ {
+  "id": "J-68",
+  "mode": "journey",
+  "n": 68,
+  "act": "Act 5 — Belonging (57–70)",
+  "place": "Volkshochschule",
+  "icon": "🗣️",
+  "topic": "German exam day with Aylin"
+ },
+ {
+  "id": "J-69",
+  "mode": "journey",
+  "n": 69,
+  "act": "Act 5 — Belonging (57–70)",
+  "place": "Gym",
+  "icon": "🏋️",
+  "topic": "training partner, showing a newcomer the ropes"
+ },
+ {
+  "id": "J-70",
+  "mode": "journey",
+  "n": 70,
+  "act": "Act 5 — Belonging (57–70)",
+  "place": "Workplace",
+  "icon": "💼",
+  "topic": "handling a customer complaint in German"
+ },
+ {
+  "id": "J-71",
+  "mode": "journey",
+  "n": 71,
+  "act": "Finale (71–72)",
+  "place": "Train Station",
+  "icon": "🚉",
+  "topic": "welcoming Arjun, a new student from India (mirror of Ep. 1)"
+ },
+ {
+  "id": "J-72",
+  "mode": "journey",
+  "n": 72,
+  "act": "Finale (71–72)",
+  "place": "Restaurant",
+  "icon": "🍽️",
+  "topic": "celebration dinner with Lena, Jonas, Frau Yilmaz & friends"
+ },
+ {
+  "id": "P-supermarket-c1",
+  "mode": "place",
+  "place": "Supermarket",
+  "icon": "🛒",
+  "placeIdx": 0,
+  "kind": "core",
+  "idx": 0,
+  "topic": "weekly shopping list"
+ },
+ {
+  "id": "P-supermarket-c2",
+  "mode": "place",
+  "place": "Supermarket",
+  "icon": "🛒",
+  "placeIdx": 0,
+  "kind": "core",
+  "idx": 1,
+  "topic": "returning spoiled milk"
+ },
+ {
+  "id": "P-supermarket-c3",
+  "mode": "place",
+  "place": "Supermarket",
+  "icon": "🛒",
+  "placeIdx": 0,
+  "kind": "core",
+  "idx": 2,
+  "topic": "cooking for six friends"
+ },
+ {
+  "id": "P-supermarket-c4",
+  "mode": "place",
+  "place": "Supermarket",
+  "icon": "🛒",
+  "placeIdx": 0,
+  "kind": "core",
+  "idx": 3,
+  "topic": "home delivery"
+ },
+ {
+  "id": "P-supermarket-c5",
+  "mode": "place",
+  "place": "Supermarket",
+  "icon": "🛒",
+  "placeIdx": 0,
+  "kind": "core",
+  "idx": 4,
+  "topic": "Pfand & loyalty card"
+ },
+ {
+  "id": "P-supermarket-n1",
+  "mode": "place",
+  "place": "Supermarket",
+  "icon": "🛒",
+  "placeIdx": 0,
+  "kind": "niche",
+  "idx": 0,
+  "topic": "spice aisle hunt"
+ },
+ {
+  "id": "P-supermarket-n2",
+  "mode": "place",
+  "place": "Supermarket",
+  "icon": "🛒",
+  "placeIdx": 0,
+  "kind": "niche",
+  "idx": 1,
+  "topic": "deposit machine rejects bottles"
+ },
+ {
+  "id": "P-supermarket-n3",
+  "mode": "place",
+  "place": "Supermarket",
+  "icon": "🛒",
+  "placeIdx": 0,
+  "kind": "niche",
+  "idx": 2,
+  "topic": "asking for Indian ingredients"
+ }
+]

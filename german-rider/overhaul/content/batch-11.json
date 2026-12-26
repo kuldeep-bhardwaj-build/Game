@@ -1,0 +1,1082 @@
+[
+ {
+  "id": "P-krankenkasse-w1",
+  "npc": "Insurance clerk",
+  "avatar": "🧑‍💼",
+  "thing": "die Rechnung",
+  "time": "um zehn Uhr",
+  "price": "zweihundert Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, Sie sehen besorgt aus. Setzen Sie sich bitte und zeigen Sie mir den Brief.",
+    "npcEn": "Hello, you look worried. Please sit down and show me the letter.",
+    "playerDe": "Guten Tag, ich habe eine Rechnung bekommen, aber die Krankenkasse möchte sie nicht bezahlen.",
+    "playerEn": "Hello, I received a bill, but the health insurer does not want to pay it.",
+    "task": "Explain you received a bill the insurer will not pay."
+   },
+   {
+    "npcDe": "Wie hoch ist die Rechnung?",
+    "npcEn": "How high is the bill?",
+    "playerDe": "Zweihundert Euro, das ist viel.",
+    "playerEn": "Two hundred euros, that is a lot.",
+    "task": "Say it is two hundred euros."
+   },
+   {
+    "npcDe": "Ich prüfe das sofort im Computer, weil solche Ablehnungen manchmal nur ein Fehler im System sind.",
+    "npcEn": "I will check that in the computer right away, because such refusals are sometimes just a system error.",
+    "playerDe": "Das hoffe ich, weil ich als Student nicht so viel Geld bezahlen kann.",
+    "playerEn": "I hope so, because as a student I cannot pay that much money.",
+    "task": "Say you hope so because you cannot pay that much."
+   },
+   {
+    "npcDe": "Haben Sie die Überweisung dabei?",
+    "npcEn": "Do you have the referral with you?",
+    "playerDe": "Ja, hier ist die Überweisung vom Arzt, und ich habe auch alle anderen Papiere mitgebracht.",
+    "playerEn": "Yes, here is the referral from the doctor, and I have brought all the other papers too.",
+    "task": "Say yes and that you brought all the papers."
+   },
+   {
+    "npcDe": "Tatsächlich, die Überweisung fehlt bei uns im System, deshalb wurde die Rechnung automatisch abgelehnt.",
+    "npcEn": "Indeed, the referral is missing in our system, so the bill was automatically refused.",
+    "playerDe": "Verstehe, danke.",
+    "playerEn": "I understand, thank you.",
+    "task": "Say briefly that you understand."
+   },
+   {
+    "npcDe": "Wir korrigieren das heute.",
+    "npcEn": "We will correct that today.",
+    "playerDe": "Vielen Dank, jetzt bin ich wirklich erleichtert und kann wieder ruhig schlafen.",
+    "playerEn": "Thank you very much, now I am really relieved and can sleep peacefully again.",
+    "task": "Thank them and say you are relieved."
+   }
+  ]
+ },
+ {
+  "id": "P-krankenkasse-w2",
+  "npc": "Insurance clerk",
+  "avatar": "🧑‍💼",
+  "thing": "den Notfall im Ausland",
+  "time": "um neun Uhr",
+  "price": "fünfhundert Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, Sie waren im Ausland krank. Erzählen Sie mir bitte genau, was dort passiert ist.",
+    "npcEn": "Hello, you were ill abroad. Please tell me exactly what happened there.",
+    "playerDe": "Guten Tag, ich war in Indien und musste wegen einer schweren Infektion ins Krankenhaus gehen.",
+    "playerEn": "Hello, I was in India and had to go to hospital because of a serious infection.",
+    "task": "Explain you were in India and had to go to hospital."
+   },
+   {
+    "npcDe": "Haben Sie alle Rechnungen?",
+    "npcEn": "Do you have all the bills?",
+    "playerDe": "Ja, hier sind alle Rechnungen.",
+    "playerEn": "Yes, here are all the bills.",
+    "task": "Say yes, here they are."
+   },
+   {
+    "npcDe": "Für Notfälle im Ausland zahlen wir oft einen Teil, aber wir brauchen die Berichte auf Englisch oder Deutsch.",
+    "npcEn": "For emergencies abroad we often pay part of it, but we need the reports in English or German.",
+    "playerDe": "Die Berichte sind auf Englisch, weil das Krankenhaus in Indien sie so geschrieben hat.",
+    "playerEn": "The reports are in English, because the hospital in India wrote them that way.",
+    "task": "Say the reports are in English."
+   },
+   {
+    "npcDe": "Wie viel haben Sie bezahlt?",
+    "npcEn": "How much did you pay?",
+    "playerDe": "Ich habe fünfhundert Euro bezahlt, und meine Familie hat mir dabei finanziell geholfen.",
+    "playerEn": "I paid five hundred euros, and my family helped me financially with it.",
+    "task": "Say you paid five hundred euros with family help."
+   },
+   {
+    "npcDe": "Gut, dann füllen wir jetzt gemeinsam das Formular aus und schicken alles an unsere Abteilung.",
+    "npcEn": "Good, then we will now fill in the form together and send everything to our department.",
+    "playerDe": "Perfekt, vielen Dank.",
+    "playerEn": "Perfect, thank you very much.",
+    "task": "Thank them briefly."
+   },
+   {
+    "npcDe": "Sie bekommen bald eine Antwort.",
+    "npcEn": "You will get an answer soon.",
+    "playerDe": "Das ist gut, weil ich das Geld meiner Familie bald zurückgeben möchte.",
+    "playerEn": "That is good, because I want to give the money back to my family soon.",
+    "task": "Say you want to repay your family soon."
+   }
+  ]
+ },
+ {
+  "id": "P-bakery-c1",
+  "npc": "Baker",
+  "avatar": "🧑‍🍳",
+  "thing": "vier Brötchen",
+  "time": "um acht Uhr",
+  "price": "zwei Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Morgen und willkommen in unserer Bäckerei. Die Brötchen sind heute besonders frisch und noch warm.",
+    "npcEn": "Good morning and welcome to our bakery. The rolls are especially fresh today and still warm.",
+    "playerDe": "Guten Morgen, ich hätte gern vier Brötchen, weil meine Mitbewohner heute mit mir frühstücken.",
+    "playerEn": "Good morning, I would like four rolls, because my flatmates are having breakfast with me today.",
+    "task": "Ask for four rolls for breakfast with flatmates."
+   },
+   {
+    "npcDe": "Möchten Sie auch Croissants?",
+    "npcEn": "Would you like croissants too?",
+    "playerDe": "Nein, nur die Brötchen, bitte.",
+    "playerEn": "No, only the rolls, please.",
+    "task": "Say only the rolls."
+   },
+   {
+    "npcDe": "Gern, ich packe sie in eine Papiertüte, damit sie bis zu Hause schön knusprig bleiben.",
+    "npcEn": "Gladly, I will pack them in a paper bag so they stay nice and crispy until home.",
+    "playerDe": "Das ist nett, weil ich noch zehn Minuten mit dem Fahrrad nach Hause fahre.",
+    "playerEn": "That is kind, because I still have a ten-minute bike ride home.",
+    "task": "Say that is kind because of your bike ride."
+   },
+   {
+    "npcDe": "Zahlen Sie bar oder mit Karte?",
+    "npcEn": "Are you paying in cash or by card?",
+    "playerDe": "Ich zahle bar, weil ich heute Morgen extra Kleingeld aus meiner Tasche genommen habe.",
+    "playerEn": "I will pay in cash, because this morning I specially took small change from my bag.",
+    "task": "Say you will pay in cash."
+   },
+   {
+    "npcDe": "Das macht zwei Euro. Kommen Sie gern morgen wieder, dann gibt es auch Vollkornbrötchen im Angebot.",
+    "npcEn": "That is two euros. Do come again tomorrow, then wholegrain rolls will also be on offer.",
+    "playerDe": "Gern, bis morgen!",
+    "playerEn": "Gladly, see you tomorrow!",
+    "task": "Say gladly, see you tomorrow."
+   },
+   {
+    "npcDe": "Einen schönen Tag noch!",
+    "npcEn": "Have a nice day!",
+    "playerDe": "Danke, Ihnen auch einen schönen Tag und viel Erfolg heute.",
+    "playerEn": "Thank you, have a nice day too and good luck today.",
+    "task": "Wish them a nice day too."
+   }
+  ]
+ },
+ {
+  "id": "P-bakery-c2",
+  "npc": "Baker",
+  "avatar": "🧑‍🍳",
+  "thing": "das Roggenbrot",
+  "time": "um elf Uhr",
+  "price": "vier Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, unser Roggenbrot ist heute Morgen frisch gebacken und schmeckt sehr gut mit Käse.",
+    "npcEn": "Hello, our rye bread was freshly baked this morning and tastes very good with cheese.",
+    "playerDe": "Guten Tag, ich nehme ein Roggenbrot und zwei Brezeln, weil ich heute Gäste zum Abendessen habe.",
+    "playerEn": "Hello, I will take a rye bread and two pretzels, because I have guests for dinner today.",
+    "task": "Order rye bread and two pretzels for guests."
+   },
+   {
+    "npcDe": "Soll ich das Brot schneiden?",
+    "npcEn": "Shall I slice the bread?",
+    "playerDe": "Ja, bitte geschnitten, danke.",
+    "playerEn": "Yes, sliced please, thank you.",
+    "task": "Say yes, sliced please."
+   },
+   {
+    "npcDe": "Natürlich, ich schneide es in dünne Scheiben, damit Sie es später auch gut toasten können.",
+    "npcEn": "Of course, I will cut it into thin slices so you can toast it well later too.",
+    "playerDe": "Perfekt, weil ich morgens am liebsten getoastetes Brot mit Marmelade esse.",
+    "playerEn": "Perfect, because in the morning I most like eating toasted bread with jam.",
+    "task": "Say perfect because you like toast with jam."
+   },
+   {
+    "npcDe": "Möchten Sie Salz auf den Brezeln?",
+    "npcEn": "Would you like salt on the pretzels?",
+    "playerDe": "Nur auf einer Brezel, weil mein Freund nicht so viel Salz essen darf.",
+    "playerEn": "Only on one pretzel, because my friend must not eat so much salt.",
+    "task": "Say only on one pretzel."
+   },
+   {
+    "npcDe": "Alles klar, hier ist Ihre Tüte. Das Brot bleibt zwei Tage frisch, wenn Sie es gut einpacken.",
+    "npcEn": "All right, here is your bag. The bread stays fresh for two days if you wrap it well.",
+    "playerDe": "Vielen Dank für den Tipp.",
+    "playerEn": "Thank you very much for the tip.",
+    "task": "Thank them for the tip."
+   },
+   {
+    "npcDe": "Gern geschehen, auf Wiedersehen!",
+    "npcEn": "You are welcome, goodbye!",
+    "playerDe": "Auf Wiedersehen und bis zum nächsten Mal hier in der Bäckerei.",
+    "playerEn": "Goodbye and until next time here at the bakery.",
+    "task": "Say goodbye until next time."
+   }
+  ]
+ },
+ {
+  "id": "P-bakery-c3",
+  "npc": "Baker",
+  "avatar": "🧑‍🍳",
+  "thing": "die Geburtstagstorte",
+  "time": "um sechzehn Uhr",
+  "price": "dreißig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, Sie möchten eine Torte bestellen. Für wie viele Personen soll die Torte sein?",
+    "npcEn": "Hello, you would like to order a cake. For how many people should the cake be?",
+    "playerDe": "Guten Tag, ich brauche eine Geburtstagstorte für zehn Personen, weil meine Mitbewohnerin am Samstag Geburtstag hat.",
+    "playerEn": "Hello, I need a birthday cake for ten people, because my flatmate has her birthday on Saturday.",
+    "task": "Order a birthday cake for ten people."
+   },
+   {
+    "npcDe": "Welche Geschmacksrichtung möchten Sie?",
+    "npcEn": "Which flavour would you like?",
+    "playerDe": "Schokolade, bitte, ohne Nüsse.",
+    "playerEn": "Chocolate, please, without nuts.",
+    "task": "Say chocolate without nuts."
+   },
+   {
+    "npcDe": "Schokolade geht gut, und wir schreiben den Namen mit weißer Creme schön oben auf die Torte.",
+    "npcEn": "Chocolate works well, and we will write the name nicely on top of the cake with white cream.",
+    "playerDe": "Das freut mich, weil sie sich über eine persönliche Torte bestimmt sehr freuen wird.",
+    "playerEn": "That makes me happy, because she will certainly be very pleased about a personal cake.",
+    "task": "Say she will be pleased about a personal cake."
+   },
+   {
+    "npcDe": "Wann holen Sie sie ab?",
+    "npcEn": "When will you pick it up?",
+    "playerDe": "Ich hole sie am Samstag um sechzehn Uhr ab, weil die Party um achtzehn Uhr beginnt.",
+    "playerEn": "I will pick it up on Saturday at four o'clock, because the party starts at six.",
+    "task": "Say Saturday at four because the party starts at six."
+   },
+   {
+    "npcDe": "Gut, die Torte kostet dreißig Euro und steht dann am Samstag pünktlich für Sie bereit.",
+    "npcEn": "Good, the cake costs thirty euros and will be ready for you on time on Saturday.",
+    "playerDe": "Alles klar, danke schön.",
+    "playerEn": "All right, thank you very much.",
+    "task": "Say all right, thank you."
+   },
+   {
+    "npcDe": "Bis Samstag dann!",
+    "npcEn": "See you on Saturday then!",
+    "playerDe": "Bis Samstag, ich freue mich schon auf die Torte und die Party.",
+    "playerEn": "See you on Saturday, I am already looking forward to the cake and the party.",
+    "task": "Say you look forward to cake and party."
+   }
+  ]
+ },
+ {
+  "id": "P-bakery-c4",
+  "npc": "Baker",
+  "avatar": "🧑‍🍳",
+  "thing": "die Zutatenliste",
+  "time": "um zehn Uhr",
+  "price": "drei Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, Sie schauen sich unsere Kuchen an. Kann ich Ihnen bei der Auswahl helfen?",
+    "npcEn": "Hello, you are looking at our cakes. Can I help you choose?",
+    "playerDe": "Guten Tag, ich habe eine Nussallergie und muss genau wissen, welche Zutaten in den Kuchen sind.",
+    "playerEn": "Hello, I have a nut allergy and must know exactly which ingredients are in the cakes.",
+    "task": "Explain your nut allergy and need to know ingredients."
+   },
+   {
+    "npcDe": "Das ist wichtig zu wissen.",
+    "npcEn": "That is important to know.",
+    "playerDe": "Ja, Nüsse sind gefährlich für mich.",
+    "playerEn": "Yes, nuts are dangerous for me.",
+    "task": "Say nuts are dangerous for you."
+   },
+   {
+    "npcDe": "Hier ist unsere Zutatenliste, und dieser Apfelkuchen wird ganz ohne Nüsse in unserer Küche gebacken.",
+    "npcEn": "Here is our ingredients list, and this apple cake is baked completely without nuts in our kitchen.",
+    "playerDe": "Das klingt gut, weil ich Apfelkuchen sehr mag und ihn sicher essen kann.",
+    "playerEn": "That sounds good, because I like apple cake very much and can eat it safely.",
+    "task": "Say you like apple cake and can eat it safely."
+   },
+   {
+    "npcDe": "Möchten Sie ein Stück probieren?",
+    "npcEn": "Would you like to try a piece?",
+    "playerDe": "Gern, aber bitte nur von dem Apfelkuchen, weil ich bei anderen Kuchen vorsichtig sein muss.",
+    "playerEn": "Gladly, but only of the apple cake, because I must be careful with other cakes.",
+    "task": "Say only apple cake because you must be careful."
+   },
+   {
+    "npcDe": "Natürlich, ich gebe Ihnen ein frisches Stück und schreibe die Zutaten auch auf die Tüte.",
+    "npcEn": "Of course, I will give you a fresh piece and also write the ingredients on the bag.",
+    "playerDe": "Vielen Dank, das hilft mir.",
+    "playerEn": "Thank you very much, that helps me.",
+    "task": "Thank them, that helps."
+   },
+   {
+    "npcDe": "Passen Sie gut auf sich auf!",
+    "npcEn": "Take good care of yourself!",
+    "playerDe": "Danke, das mache ich, und ich komme gern wieder für den Apfelkuchen.",
+    "playerEn": "Thank you, I will, and I will gladly come back for the apple cake.",
+    "task": "Say you will come back for apple cake."
+   }
+  ]
+ },
+ {
+  "id": "P-bakery-c5",
+  "npc": "Baker",
+  "avatar": "🧑‍🍳",
+  "thing": "die Sonntagsbrötchen",
+  "time": "um neun Uhr",
+  "price": "fünf Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, am Sonntag haben wir nur bis elf Uhr geöffnet, deshalb bestellen viele Kunden vorher.",
+    "npcEn": "Hello, on Sunday we are only open until eleven, so many customers order in advance.",
+    "playerDe": "Guten Tag, dann möchte ich für Sonntag sechs Brötchen und ein Croissant vorbestellen.",
+    "playerEn": "Hello, then I would like to pre-order six rolls and a croissant for Sunday.",
+    "task": "Pre-order six rolls and a croissant for Sunday."
+   },
+   {
+    "npcDe": "Um wie viel Uhr kommen Sie?",
+    "npcEn": "At what time will you come?",
+    "playerDe": "Um neun Uhr, bitte.",
+    "playerEn": "At nine o'clock, please.",
+    "task": "Say at nine o'clock."
+   },
+   {
+    "npcDe": "Gut, ich schreibe Ihren Namen auf die Tüte, damit wir Ihre Bestellung am Sonntag schnell finden.",
+    "npcEn": "Good, I will write your name on the bag so we find your order quickly on Sunday.",
+    "playerDe": "Mein Name ist Kuldeep, und ich wohne nur fünf Minuten von hier entfernt.",
+    "playerEn": "My name is Kuldeep, and I live only five minutes from here.",
+    "task": "Give your name and say you live nearby."
+   },
+   {
+    "npcDe": "Möchten Sie gleich bezahlen?",
+    "npcEn": "Would you like to pay now?",
+    "playerDe": "Ja, ich bezahle gleich, weil ich am Sonntagmorgen kein Geld mitnehmen möchte.",
+    "playerEn": "Yes, I will pay now, because on Sunday morning I do not want to take money with me.",
+    "task": "Say you will pay now."
+   },
+   {
+    "npcDe": "Perfekt, Ihre Bestellung liegt am Sonntag ab neun Uhr hier an der Theke für Sie bereit.",
+    "npcEn": "Perfect, your order will be ready here at the counter from nine on Sunday.",
+    "playerDe": "Wunderbar, vielen Dank.",
+    "playerEn": "Wonderful, thank you very much.",
+    "task": "Say wonderful, thank you."
+   },
+   {
+    "npcDe": "Dann bis Sonntag!",
+    "npcEn": "See you on Sunday then!",
+    "playerDe": "Bis Sonntag, ich freue mich schon auf das frische Frühstück zu Hause.",
+    "playerEn": "See you on Sunday, I am already looking forward to the fresh breakfast at home.",
+    "task": "Say you look forward to Sunday breakfast."
+   }
+  ]
+ },
+ {
+  "id": "P-bakery-n1",
+  "npc": "Baker",
+  "avatar": "🧑‍🍳",
+  "thing": "das glutenfreie Brot",
+  "time": "um zwölf Uhr",
+  "price": "sechs Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, unsere glutenfreien Produkte stehen in einem eigenen Regal, damit sie sicher getrennt bleiben.",
+    "npcEn": "Hello, our gluten-free products are on their own shelf so they stay safely separate.",
+    "playerDe": "Guten Tag, meine Freundin darf kein Gluten essen, deshalb suche ich glutenfreies Brot für sie.",
+    "playerEn": "Hello, my friend must not eat gluten, so I am looking for gluten-free bread for her.",
+    "task": "Explain your friend cannot eat gluten."
+   },
+   {
+    "npcDe": "Möchten Sie Brot oder Brötchen?",
+    "npcEn": "Would you like bread or rolls?",
+    "playerDe": "Ein Brot, bitte, und zwei Brötchen.",
+    "playerEn": "A loaf, please, and two rolls.",
+    "task": "Order a loaf and two rolls."
+   },
+   {
+    "npcDe": "Dieses Brot ist mit Reis- und Maismehl gebacken und schmeckt auch getoastet wirklich sehr gut.",
+    "npcEn": "This bread is baked with rice and corn flour and tastes really good toasted too.",
+    "playerDe": "Das ist gut zu wissen, weil sie Brot am liebsten warm und knusprig isst.",
+    "playerEn": "That is good to know, because she most likes eating bread warm and crispy.",
+    "task": "Say she likes bread warm and crispy."
+   },
+   {
+    "npcDe": "Brauchen Sie auch Kuchen dazu?",
+    "npcEn": "Do you also need cake with it?",
+    "playerDe": "Nein danke, aber ich nehme noch glutenfreie Kekse, weil wir heute Nachmittag Kaffee trinken.",
+    "playerEn": "No thank you, but I will take gluten-free biscuits too, because we are drinking coffee this afternoon.",
+    "task": "Add gluten-free biscuits for afternoon coffee."
+   },
+   {
+    "npcDe": "Gern, ich packe alles getrennt ein, damit es unterwegs nicht mit anderem Gebäck in Kontakt kommt.",
+    "npcEn": "Gladly, I will pack everything separately so it does not touch other pastries on the way.",
+    "playerDe": "Vielen Dank für Ihre Sorgfalt.",
+    "playerEn": "Thank you very much for your care.",
+    "task": "Thank them for their care."
+   },
+   {
+    "npcDe": "Gern geschehen!",
+    "npcEn": "You are welcome!",
+    "playerDe": "Auf Wiedersehen, ich erzähle meiner Freundin von Ihrem guten Angebot hier.",
+    "playerEn": "Goodbye, I will tell my friend about your good selection here.",
+    "task": "Say you will tell your friend."
+   }
+  ]
+ },
+ {
+  "id": "P-bakery-n2",
+  "npc": "Baker",
+  "avatar": "🧑‍🍳",
+  "thing": "die Bestellung für die Feier",
+  "time": "um acht Uhr",
+  "price": "sechzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, eine große Bestellung für eine Feier planen wir am besten zusammen Schritt für Schritt.",
+    "npcEn": "Hello, a large order for a party is best planned together step by step.",
+    "playerDe": "Guten Tag, wir haben eine Feier im Büro und brauchen Brötchen und Kuchen für dreißig Personen.",
+    "playerEn": "Hello, we have a party at the office and need rolls and cake for thirty people.",
+    "task": "Explain you need rolls and cake for thirty people."
+   },
+   {
+    "npcDe": "Wann ist die Feier?",
+    "npcEn": "When is the party?",
+    "playerDe": "Am Freitag um zehn Uhr.",
+    "playerEn": "On Friday at ten o'clock.",
+    "task": "Say Friday at ten."
+   },
+   {
+    "npcDe": "Für dreißig Personen empfehle ich sechzig Brötchen, zwei Kuchen und eine große Platte mit Brezeln.",
+    "npcEn": "For thirty people I recommend sixty rolls, two cakes and a large platter of pretzels.",
+    "playerDe": "Das klingt gut, aber bitte ohne Nüsse, weil einige Kollegen eine Nussallergie haben.",
+    "playerEn": "That sounds good, but without nuts please, because some colleagues have a nut allergy.",
+    "task": "Agree but ask for no nuts due to allergy."
+   },
+   {
+    "npcDe": "Sollen wir liefern?",
+    "npcEn": "Shall we deliver?",
+    "playerDe": "Ja, bitte liefern Sie ins Büro, weil ich mit dem Fahrrad nicht alles transportieren kann.",
+    "playerEn": "Yes, please deliver to the office, because I cannot transport everything by bike.",
+    "task": "Ask for delivery to the office."
+   },
+   {
+    "npcDe": "Die Lieferung kostet fünf Euro, und wir bringen alles am Freitag pünktlich um halb zehn vorbei.",
+    "npcEn": "Delivery costs five euros, and we will bring everything on Friday punctually at half past nine.",
+    "playerDe": "Perfekt, das passt gut.",
+    "playerEn": "Perfect, that fits well.",
+    "task": "Say perfect, that fits."
+   },
+   {
+    "npcDe": "Dann bis Freitag!",
+    "npcEn": "See you on Friday then!",
+    "playerDe": "Bis Freitag und vielen Dank für Ihre Hilfe bei der Planung heute.",
+    "playerEn": "See you on Friday and thank you for your help with planning today.",
+    "task": "Thank them for planning help."
+   }
+  ]
+ },
+ {
+  "id": "P-bakery-n3",
+  "npc": "Baker",
+  "avatar": "🧑‍🍳",
+  "thing": "das Brot von gestern",
+  "time": "um achtzehn Uhr",
+  "price": "einen Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Abend, kurz vor Ladenschluss haben wir noch Brot von gestern zu einem günstigeren Preis.",
+    "npcEn": "Good evening, shortly before closing we still have yesterday's bread at a cheaper price.",
+    "playerDe": "Guten Abend, das ist interessant, weil ich als Student gern Geld spare und Brot oft toaste.",
+    "playerEn": "Good evening, that is interesting, because as a student I like saving money and often toast bread.",
+    "task": "Say you like saving money and toast bread."
+   },
+   {
+    "npcDe": "Möchten Sie ein ganzes Brot?",
+    "npcEn": "Would you like a whole loaf?",
+    "playerDe": "Ja, ein Roggenbrot, bitte.",
+    "playerEn": "Yes, a rye loaf, please.",
+    "task": "Say a rye loaf."
+   },
+   {
+    "npcDe": "Es kostet nur einen Euro, und wenn Sie es toasten, schmeckt es fast wie frisch gebacken.",
+    "npcEn": "It costs only one euro, and if you toast it, it tastes almost freshly baked.",
+    "playerDe": "Das mache ich, weil ich morgen früh ein großes Frühstück mit Eiern plane.",
+    "playerEn": "I will do that, because tomorrow morning I am planning a big breakfast with eggs.",
+    "task": "Say you plan a big breakfast tomorrow."
+   },
+   {
+    "npcDe": "Nehmen Sie auch Brötchen mit?",
+    "npcEn": "Will you take rolls too?",
+    "playerDe": "Ja, vier Brötchen von gestern, weil ich sie morgen im Ofen aufbacken kann.",
+    "playerEn": "Yes, four of yesterday's rolls, because I can bake them up in the oven tomorrow.",
+    "task": "Take four rolls to bake up tomorrow."
+   },
+   {
+    "npcDe": "Sehr gut, so werfen wir weniger weg, und Sie bekommen trotzdem ein leckeres Frühstück zu Hause.",
+    "npcEn": "Very good, this way we throw less away, and you still get a tasty breakfast at home.",
+    "playerDe": "Genau, das finde ich gut.",
+    "playerEn": "Exactly, I think that is good.",
+    "task": "Agree briefly."
+   },
+   {
+    "npcDe": "Einen schönen Abend noch!",
+    "npcEn": "Have a nice evening!",
+    "playerDe": "Danke, Ihnen auch, und ich komme abends gern wieder hierher.",
+    "playerEn": "Thank you, you too, and I will gladly come here again in the evening.",
+    "task": "Say you will come again in the evening."
+   }
+  ]
+ },
+ {
+  "id": "P-bakery-w1",
+  "npc": "Baker",
+  "avatar": "🧑‍🍳",
+  "thing": "die Wespe",
+  "time": "um fünfzehn Uhr",
+  "price": "drei Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Oh nein, eine Wespe ist im Laden und fliegt direkt über den Kuchen an der Theke!",
+    "npcEn": "Oh no, a wasp is in the shop and is flying right over the cakes at the counter!",
+    "playerDe": "Keine Panik, ich öffne schnell die Tür, damit die Wespe wieder nach draußen fliegen kann.",
+    "playerEn": "Do not panic, I will quickly open the door so the wasp can fly back outside.",
+    "task": "Calm them and say you will open the door."
+   },
+   {
+    "npcDe": "Bitte seien Sie vorsichtig!",
+    "npcEn": "Please be careful!",
+    "playerDe": "Ich bleibe ganz ruhig, versprochen.",
+    "playerEn": "I will stay very calm, I promise.",
+    "task": "Promise to stay calm."
+   },
+   {
+    "npcDe": "Die Kunden haben Angst, weil eine Wespe letzte Woche hier jemanden in die Hand gestochen hat.",
+    "npcEn": "The customers are afraid, because last week a wasp stung someone in the hand here.",
+    "playerDe": "Verstehe, aber ich habe eine Nussallergie und weiß, wie wichtig Ruhe bei Insekten ist.",
+    "playerEn": "I understand, but I have a nut allergy and know how important calm is with insects.",
+    "task": "Say you understand calm is important."
+   },
+   {
+    "npcDe": "Sie fliegt zum Fenster!",
+    "npcEn": "It is flying to the window!",
+    "playerDe": "Gut, ich mache das Fenster weit auf, dann findet sie den Weg nach draußen allein.",
+    "playerEn": "Good, I will open the window wide, then it will find its way outside alone.",
+    "task": "Say you will open the window wide."
+   },
+   {
+    "npcDe": "Geschafft, sie ist draußen! Vielen Dank für Ihre ruhige Hilfe, das war wirklich sehr nett von Ihnen.",
+    "npcEn": "Done, it is outside! Thank you for your calm help, that was really very kind of you.",
+    "playerDe": "Gern geschehen, alles gut.",
+    "playerEn": "You are welcome, all good.",
+    "task": "Say you are welcome, all good."
+   },
+   {
+    "npcDe": "Ihr Kuchen geht aufs Haus!",
+    "npcEn": "Your cake is on the house!",
+    "playerDe": "Oh, vielen Dank, das ist eine schöne Überraschung nach diesem kleinen Schreck.",
+    "playerEn": "Oh, thank you very much, that is a nice surprise after this little fright.",
+    "task": "Thank them for the surprise."
+   }
+  ]
+ },
+ {
+  "id": "P-bakery-w2",
+  "npc": "Baker",
+  "avatar": "🧑‍🍳",
+  "thing": "den Hundert-Euro-Schein",
+  "time": "um acht Uhr",
+  "price": "drei Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Morgen, oh, ein Hundert-Euro-Schein am frühen Morgen ist für unsere kleine Kasse schwierig.",
+    "npcEn": "Good morning, oh, a hundred-euro note early in the morning is difficult for our small till.",
+    "playerDe": "Guten Morgen, es tut mir leid, aber ich habe nur diesen großen Schein in meiner Tasche.",
+    "playerEn": "Good morning, I am sorry, but I only have this large note in my bag.",
+    "task": "Apologise, you only have the large note."
+   },
+   {
+    "npcDe": "Haben Sie keine Karte?",
+    "npcEn": "Do you not have a card?",
+    "playerDe": "Nein, meine Karte ist zu Hause.",
+    "playerEn": "No, my card is at home.",
+    "task": "Say your card is at home."
+   },
+   {
+    "npcDe": "Ich schaue im Hinterzimmer nach Wechselgeld, weil unsere Kasse gerade erst geöffnet wurde.",
+    "npcEn": "I will look in the back room for change, because our till has only just been opened.",
+    "playerDe": "Vielen Dank, ich warte gern hier, weil ich heute keine Eile habe.",
+    "playerEn": "Thank you very much, I will gladly wait here, because I am in no hurry today.",
+    "task": "Say you will wait, no hurry."
+   },
+   {
+    "npcDe": "Können Sie kurz warten?",
+    "npcEn": "Can you wait briefly?",
+    "playerDe": "Natürlich, nehmen Sie sich Zeit, ich schaue mir inzwischen die Kuchen im Fenster an.",
+    "playerEn": "Of course, take your time, meanwhile I will look at the cakes in the window.",
+    "task": "Say take your time."
+   },
+   {
+    "npcDe": "Gefunden! Hier ist Ihr Wechselgeld, und die Brötchen packe ich Ihnen auch gleich frisch ein.",
+    "npcEn": "Found it! Here is your change, and I will pack your rolls fresh for you right away.",
+    "playerDe": "Wunderbar, danke fürs Suchen.",
+    "playerEn": "Wonderful, thank you for looking.",
+    "task": "Thank them for looking."
+   },
+   {
+    "npcDe": "Bis zum nächsten Mal!",
+    "npcEn": "Until next time!",
+    "playerDe": "Bis bald, nächstes Mal bringe ich bestimmt Kleingeld oder meine Karte mit.",
+    "playerEn": "See you soon, next time I will definitely bring small change or my card.",
+    "task": "Promise small change or card next time."
+   }
+  ]
+ },
+ {
+  "id": "P-caf-c1",
+  "npc": "Waiter",
+  "avatar": "🧑‍🍳",
+  "thing": "den Cappuccino",
+  "time": "um zehn Uhr",
+  "price": "vier Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Morgen und willkommen in unserem Café. Setzen Sie sich gern ans Fenster, dort ist es hell.",
+    "npcEn": "Good morning and welcome to our café. Please sit by the window, it is bright there.",
+    "playerDe": "Guten Morgen, ich hätte gern einen Cappuccino, weil ich heute Morgen schon früh lernen muss.",
+    "playerEn": "Good morning, I would like a cappuccino, because I have to study early this morning.",
+    "task": "Order a cappuccino because you must study."
+   },
+   {
+    "npcDe": "Mit normaler Milch?",
+    "npcEn": "With normal milk?",
+    "playerDe": "Ja, mit normaler Milch, bitte.",
+    "playerEn": "Yes, with normal milk, please.",
+    "task": "Say normal milk."
+   },
+   {
+    "npcDe": "Gern, ich bringe den Cappuccino gleich und lege auch ein kleines Glas Wasser dazu.",
+    "npcEn": "Gladly, I will bring the cappuccino right away and add a small glass of water.",
+    "playerDe": "Das ist nett, weil ich nach dem Kaffee immer gern Wasser trinke.",
+    "playerEn": "That is kind, because after coffee I always like drinking water.",
+    "task": "Say you like water after coffee."
+   },
+   {
+    "npcDe": "Möchten Sie Zucker dazu?",
+    "npcEn": "Would you like sugar with it?",
+    "playerDe": "Nur ein bisschen Zucker, weil ich den Kaffee nicht zu süß mag.",
+    "playerEn": "Only a little sugar, because I do not like coffee too sweet.",
+    "task": "Ask for only a little sugar."
+   },
+   {
+    "npcDe": "Hier ist Ihr Cappuccino, schön heiß und mit viel Milchschaum, wie es sich gehört.",
+    "npcEn": "Here is your cappuccino, nice and hot with lots of milk foam, as it should be.",
+    "playerDe": "Er sieht wunderbar aus, danke.",
+    "playerEn": "It looks wonderful, thank you.",
+    "task": "Say it looks wonderful."
+   },
+   {
+    "npcDe": "Genießen Sie Ihren Morgen!",
+    "npcEn": "Enjoy your morning!",
+    "playerDe": "Danke, mit diesem Kaffee kann ich jetzt gut für meine Prüfung lernen.",
+    "playerEn": "Thank you, with this coffee I can now study well for my exam.",
+    "task": "Say you can study well now."
+   }
+  ]
+ },
+ {
+  "id": "P-caf-c2",
+  "npc": "Waiter",
+  "avatar": "🧑‍🍳",
+  "thing": "das WLAN-Passwort",
+  "time": "um elf Uhr",
+  "price": "fünf Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, viele Studenten arbeiten hier mit dem Laptop, deshalb haben wir schnelles WLAN im Café.",
+    "npcEn": "Hello, many students work here with laptops, so we have fast wifi in the café.",
+    "playerDe": "Guten Tag, darf ich hier mit meinem Laptop arbeiten und können Sie mir das WLAN-Passwort geben?",
+    "playerEn": "Hello, may I work here with my laptop and can you give me the wifi password?",
+    "task": "Ask to work and for the wifi password."
+   },
+   {
+    "npcDe": "Natürlich, gern geschehen.",
+    "npcEn": "Of course, you are welcome.",
+    "playerDe": "Vielen Dank, das hilft mir sehr.",
+    "playerEn": "Thank you very much, that helps me a lot.",
+    "task": "Thank them, it helps."
+   },
+   {
+    "npcDe": "Das Passwort steht auf der Karte, und Steckdosen finden Sie an der Wand hinter Ihrem Tisch.",
+    "npcEn": "The password is on the menu, and you will find sockets on the wall behind your table.",
+    "playerDe": "Perfekt, weil mein Laptop-Akku fast leer ist und ich lange arbeiten muss.",
+    "playerEn": "Perfect, because my laptop battery is almost empty and I must work for a long time.",
+    "task": "Say your battery is almost empty."
+   },
+   {
+    "npcDe": "Was möchten Sie trinken?",
+    "npcEn": "What would you like to drink?",
+    "playerDe": "Einen Tee, bitte, weil ich heute schon zwei Kaffees getrunken habe.",
+    "playerEn": "A tea, please, because I have already drunk two coffees today.",
+    "task": "Order tea because you had two coffees."
+   },
+   {
+    "npcDe": "Gern, der Tee kommt gleich, und bleiben Sie ruhig so lange hier, wie Sie arbeiten müssen.",
+    "npcEn": "Gladly, the tea is coming right away, and stay here as long as you need to work.",
+    "playerDe": "Das ist sehr freundlich, danke.",
+    "playerEn": "That is very friendly, thank you.",
+    "task": "Say that is very friendly."
+   },
+   {
+    "npcDe": "Viel Erfolg beim Arbeiten!",
+    "npcEn": "Good luck with your work!",
+    "playerDe": "Danke, ich hoffe, ich schaffe heute meine ganze Präsentation für die Universität.",
+    "playerEn": "Thank you, I hope I finish my whole presentation for university today.",
+    "task": "Say you hope to finish your presentation."
+   }
+  ]
+ },
+ {
+  "id": "P-caf-c3",
+  "npc": "Waiter",
+  "avatar": "🧑‍🍳",
+  "thing": "die getrennten Rechnungen",
+  "time": "um sechzehn Uhr",
+  "price": "zwölf Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, Sie waren zu dritt hier und hatten Kaffee und Kuchen. Wie möchten Sie bezahlen?",
+    "npcEn": "Hello, there were three of you here and you had coffee and cake. How would you like to pay?",
+    "playerDe": "Guten Tag, wir möchten bitte getrennt bezahlen, weil jeder nur seinen eigenen Teil zahlen soll.",
+    "playerEn": "Hello, we would like to pay separately please, because everyone should pay only their own part.",
+    "task": "Ask to pay separately."
+   },
+   {
+    "npcDe": "Kein Problem, gern.",
+    "npcEn": "No problem, gladly.",
+    "playerDe": "Vielen Dank, das ist praktisch.",
+    "playerEn": "Thank you very much, that is practical.",
+    "task": "Thank them, that is practical."
+   },
+   {
+    "npcDe": "Ich rechne es schnell aus: Ihr Cappuccino und Ihr Kuchen kosten zusammen zwölf Euro.",
+    "npcEn": "I will calculate it quickly: your cappuccino and your cake cost twelve euros together.",
+    "playerDe": "Alles klar, ich bezahle mit Karte, weil ich heute kein Bargeld dabei habe.",
+    "playerEn": "All right, I will pay by card, because I have no cash with me today.",
+    "task": "Say you will pay by card."
+   },
+   {
+    "npcDe": "Und Ihre Freunde?",
+    "npcEn": "And your friends?",
+    "playerDe": "Sie bezahlen bar, weil sie beide Kleingeld in ihren Taschen haben.",
+    "playerEn": "They will pay in cash, because they both have small change in their bags.",
+    "task": "Say they pay in cash."
+   },
+   {
+    "npcDe": "Perfekt, dann ist alles bezahlt und ich bringe Ihnen noch die Quittungen an den Tisch.",
+    "npcEn": "Perfect, then everything is paid and I will bring you the receipts to the table.",
+    "playerDe": "Danke, wir brauchen keine Quittung.",
+    "playerEn": "Thank you, we do not need a receipt.",
+    "task": "Say you do not need a receipt."
+   },
+   {
+    "npcDe": "Dann einen schönen Tag!",
+    "npcEn": "Have a nice day then!",
+    "playerDe": "Danke, Ihnen auch, wir kommen nächste Woche bestimmt wieder zusammen hierher.",
+    "playerEn": "Thank you, you too, we will definitely come here together again next week.",
+    "task": "Say you will come again next week."
+   }
+  ]
+ },
+ {
+  "id": "P-caf-c4",
+  "npc": "Waiter",
+  "avatar": "🧑‍🍳",
+  "thing": "den üblichen Kaffee",
+  "time": "um neun Uhr",
+  "price": "vier Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Morgen, schön Sie wiederzusehen! Sie kommen jetzt fast jeden Tag zu uns ins Café.",
+    "npcEn": "Good morning, nice to see you again! You now come to our café almost every day.",
+    "playerDe": "Guten Morgen, ja, ich lerne hier gern, weil es ruhig ist und der Kaffee sehr gut schmeckt.",
+    "playerEn": "Good morning, yes, I like studying here because it is quiet and the coffee tastes very good.",
+    "task": "Say you like studying here, quiet and good coffee."
+   },
+   {
+    "npcDe": "Wie immer einen Cappuccino?",
+    "npcEn": "A cappuccino as always?",
+    "playerDe": "Ja, wie immer, bitte.",
+    "playerEn": "Yes, as always, please.",
+    "task": "Say yes, as always."
+   },
+   {
+    "npcDe": "Und wie läuft Ihr Studium an der Universität? Die Prüfungen sind doch bald, oder?",
+    "npcEn": "And how is your study at university going? The exams are soon, right?",
+    "playerDe": "Es läuft gut, aber ich muss viel lernen, weil die Prüfungen nächste Woche beginnen.",
+    "playerEn": "It is going well, but I must study a lot because the exams start next week.",
+    "task": "Say exams start next week."
+   },
+   {
+    "npcDe": "Schaffen Sie das?",
+    "npcEn": "Will you manage it?",
+    "playerDe": "Ich hoffe ja, weil ich jeden Tag ein bisschen lerne und gut vorbereitet bin.",
+    "playerEn": "I hope so, because I study a little every day and am well prepared.",
+    "task": "Say you study daily and are prepared."
+   },
+   {
+    "npcDe": "Das klingt sehr gut. Hier ist Ihr Cappuccino, und der Keks dazu geht heute aufs Haus.",
+    "npcEn": "That sounds very good. Here is your cappuccino, and the biscuit with it is on the house today.",
+    "playerDe": "Oh, vielen Dank dafür.",
+    "playerEn": "Oh, thank you very much for that.",
+    "task": "Thank them for the biscuit."
+   },
+   {
+    "npcDe": "Viel Glück für die Prüfungen!",
+    "npcEn": "Good luck for the exams!",
+    "playerDe": "Danke, nach den Prüfungen komme ich wieder und erzähle Ihnen, wie es war.",
+    "playerEn": "Thank you, after the exams I will come back and tell you how it was.",
+    "task": "Promise to report back after exams."
+   }
+  ]
+ },
+ {
+  "id": "P-caf-c5",
+  "npc": "Waiter",
+  "avatar": "🧑‍🍳",
+  "thing": "die Kuchenempfehlung",
+  "time": "um fünfzehn Uhr",
+  "price": "fünf Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, unsere Kuchen stehen in der Vitrine. Der Käsekuchen ist heute besonders frisch und beliebt.",
+    "npcEn": "Hello, our cakes are in the display. The cheesecake is especially fresh and popular today.",
+    "playerDe": "Guten Tag, welchen Kuchen empfehlen Sie mir, wenn ich keine Nüsse essen darf?",
+    "playerEn": "Hello, which cake do you recommend for me if I must not eat nuts?",
+    "task": "Ask for a cake recommendation without nuts."
+   },
+   {
+    "npcDe": "Haben Sie eine Nussallergie?",
+    "npcEn": "Do you have a nut allergy?",
+    "playerDe": "Ja, leider eine starke Nussallergie.",
+    "playerEn": "Yes, unfortunately a strong nut allergy.",
+    "task": "Confirm your strong nut allergy."
+   },
+   {
+    "npcDe": "Dann empfehle ich den Käsekuchen oder den Apfelkuchen, beide sind ganz ohne Nüsse gebacken.",
+    "npcEn": "Then I recommend the cheesecake or the apple cake, both are baked completely without nuts.",
+    "playerDe": "Dann nehme ich den Käsekuchen, weil ich ihn hier noch nie probiert habe.",
+    "playerEn": "Then I will take the cheesecake, because I have never tried it here.",
+    "task": "Choose cheesecake, never tried it here."
+   },
+   {
+    "npcDe": "Mit Sahne dazu?",
+    "npcEn": "With cream with it?",
+    "playerDe": "Ja, gern mit Sahne, weil Käsekuchen mit Sahne besonders gut schmeckt.",
+    "playerEn": "Yes, gladly with cream, because cheesecake with cream tastes especially good.",
+    "task": "Say yes with cream."
+   },
+   {
+    "npcDe": "Gute Wahl! Ich bringe Ihnen ein großes Stück und dazu einen frischen Kaffee an den Tisch.",
+    "npcEn": "Good choice! I will bring you a large piece and a fresh coffee to the table.",
+    "playerDe": "Das klingt perfekt, danke.",
+    "playerEn": "That sounds perfect, thank you.",
+    "task": "Say that sounds perfect."
+   },
+   {
+    "npcDe": "Guten Appetit!",
+    "npcEn": "Enjoy your meal!",
+    "playerDe": "Danke, ich freue mich schon sehr auf den ersten Bissen von diesem Kuchen.",
+    "playerEn": "Thank you, I am already looking forward to the first bite of this cake.",
+    "task": "Say you look forward to the first bite."
+   }
+  ]
+ },
+ {
+  "id": "P-caf-n1",
+  "npc": "Waiter",
+  "avatar": "🧑‍🍳",
+  "thing": "die Reservierung für den Buchclub",
+  "time": "um achtzehn Uhr",
+  "price": "zwanzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, für Gruppen reservieren wir gern den großen Tisch hinten in der ruhigen Ecke.",
+    "npcEn": "Hello, for groups we gladly reserve the large table at the back in the quiet corner.",
+    "playerDe": "Guten Tag, ich möchte für unseren Buchclub einen Tisch für acht Personen reservieren.",
+    "playerEn": "Hello, I would like to reserve a table for eight people for our book club.",
+    "task": "Reserve a table for eight for book club."
+   },
+   {
+    "npcDe": "Für welchen Tag?",
+    "npcEn": "For which day?",
+    "playerDe": "Für Donnerstag um achtzehn Uhr.",
+    "playerEn": "For Thursday at six o'clock.",
+    "task": "Say Thursday at six."
+   },
+   {
+    "npcDe": "Donnerstag geht gut, und der große Tisch hinten ist dann frei und schön ruhig für Gespräche.",
+    "npcEn": "Thursday works well, and the large table at the back will be free and nice and quiet for conversations.",
+    "playerDe": "Perfekt, weil wir über ein Buch sprechen und uns gut hören müssen.",
+    "playerEn": "Perfect, because we will talk about a book and must hear each other well.",
+    "task": "Say you must hear each other well."
+   },
+   {
+    "npcDe": "Möchten Sie auch Kuchen bestellen?",
+    "npcEn": "Would you like to order cake too?",
+    "playerDe": "Ja, zwei Kuchen ohne Nüsse, weil ich eine Nussallergie habe und alle mitessen sollen.",
+    "playerEn": "Yes, two cakes without nuts, because I have a nut allergy and everyone should join in eating.",
+    "task": "Order two nut-free cakes."
+   },
+   {
+    "npcDe": "Alles klar, ich schreibe die Reservierung auf Ihren Namen und bereite alles am Donnerstag vor.",
+    "npcEn": "All right, I will write the reservation in your name and prepare everything on Thursday.",
+    "playerDe": "Vielen Dank, das freut uns.",
+    "playerEn": "Thank you very much, we are pleased.",
+    "task": "Thank them, you are pleased."
+   },
+   {
+    "npcDe": "Bis Donnerstag dann!",
+    "npcEn": "See you on Thursday then!",
+    "playerDe": "Bis Donnerstag, wir freuen uns schon auf den Abend in Ihrem Café.",
+    "playerEn": "See you on Thursday, we are already looking forward to the evening in your café.",
+    "task": "Say you look forward to Thursday evening."
+   }
+  ]
+ },
+ {
+  "id": "P-caf-n2",
+  "npc": "Waiter",
+  "avatar": "🧑‍🍳",
+  "thing": "das Ladekabel",
+  "time": "um vierzehn Uhr",
+  "price": "vier Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, Sie schauen besorgt auf Ihren Laptop. Ist der Akku schon wieder fast leer?",
+    "npcEn": "Hello, you are looking worriedly at your laptop. Is the battery almost empty again?",
+    "playerDe": "Guten Tag, ja, mein Ladekabel ist zu Hause und mein Akku hat nur noch fünf Prozent.",
+    "playerEn": "Hello, yes, my charger is at home and my battery has only five percent left.",
+    "task": "Explain charger at home, battery at five percent."
+   },
+   {
+    "npcDe": "Das ist ärgerlich.",
+    "npcEn": "That is annoying.",
+    "playerDe": "Ja, meine Arbeit ist nicht gespeichert.",
+    "playerEn": "Yes, my work is not saved.",
+    "task": "Say your work is not saved."
+   },
+   {
+    "npcDe": "Warten Sie, wir haben ein Ladekabel für Gäste hinter der Theke, das können Sie gern benutzen.",
+    "npcEn": "Wait, we have a charger for guests behind the counter, you are welcome to use it.",
+    "playerDe": "Wirklich? Das rettet mich, weil ich meine Präsentation heute noch abgeben muss.",
+    "playerEn": "Really? That saves me, because I must hand in my presentation today.",
+    "task": "Say that saves you, presentation due today."
+   },
+   {
+    "npcDe": "Passt der Stecker?",
+    "npcEn": "Does the plug fit?",
+    "playerDe": "Ja, er passt perfekt, weil es genau das gleiche Kabel wie meins ist.",
+    "playerEn": "Yes, it fits perfectly, because it is exactly the same cable as mine.",
+    "task": "Say it fits perfectly."
+   },
+   {
+    "npcDe": "Sehr gut, dann arbeiten Sie in Ruhe weiter und geben mir das Kabel später einfach zurück.",
+    "npcEn": "Very good, then keep working in peace and simply give me the cable back later.",
+    "playerDe": "Natürlich, vielen Dank.",
+    "playerEn": "Of course, thank you very much.",
+    "task": "Say of course, thank you."
+   },
+   {
+    "npcDe": "Gern geschehen!",
+    "npcEn": "You are welcome!",
+    "playerDe": "Sie haben mir wirklich geholfen, dafür bestelle ich noch einen zweiten Kaffee.",
+    "playerEn": "You really helped me, so I will order a second coffee.",
+    "task": "Say you will order a second coffee."
+   }
+  ]
+ },
+ {
+  "id": "P-caf-n3",
+  "npc": "Waiter",
+  "avatar": "🧑‍🍳",
+  "thing": "den koffeinfreien Kaffee",
+  "time": "um sechzehn Uhr",
+  "price": "vier Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, am Nachmittag trinken viele Gäste lieber koffeinfreien Kaffee, damit sie gut schlafen.",
+    "npcEn": "Hello, in the afternoon many guests prefer decaffeinated coffee so they sleep well.",
+    "playerDe": "Guten Tag, ich möchte einen koffeinfreien Kaffee, weil ich abends sonst nicht schlafen kann.",
+    "playerEn": "Hello, I would like a decaffeinated coffee, because otherwise I cannot sleep in the evening.",
+    "task": "Order decaf so you can sleep."
+   },
+   {
+    "npcDe": "Mit Hafermilch oder normaler Milch?",
+    "npcEn": "With oat milk or normal milk?",
+    "playerDe": "Mit Hafermilch, bitte, heute mal.",
+    "playerEn": "With oat milk, please, today for once.",
+    "task": "Choose oat milk today."
+   },
+   {
+    "npcDe": "Hafermilch schmeckt süßer und passt gut zum Kaffee, aber manche Gäste mögen normale Milch lieber.",
+    "npcEn": "Oat milk tastes sweeter and goes well with coffee, but some guests prefer normal milk.",
+    "playerDe": "Ich probiere sie gern, weil viele Freunde sagen, dass Hafermilch wirklich gut schmeckt.",
+    "playerEn": "I will gladly try it, because many friends say oat milk really tastes good.",
+    "task": "Say friends say oat milk tastes good."
+   },
+   {
+    "npcDe": "Und wenn es nicht schmeckt?",
+    "npcEn": "And if it does not taste good?",
+    "playerDe": "Dann bestelle ich nächstes Mal wieder normale Milch, weil ich dann den Unterschied kenne.",
+    "playerEn": "Then next time I will order normal milk again, because then I will know the difference.",
+    "task": "Say next time normal milk if needed."
+   },
+   {
+    "npcDe": "Gute Einstellung! Hier ist Ihr koffeinfreier Kaffee mit Hafermilch, schön heiß und frisch gemacht.",
+    "npcEn": "Good attitude! Here is your decaffeinated coffee with oat milk, nice and hot and freshly made.",
+    "playerDe": "Er riecht schon sehr gut.",
+    "playerEn": "It already smells very good.",
+    "task": "Say it smells very good."
+   },
+   {
+    "npcDe": "Und, wie schmeckt er?",
+    "npcEn": "So, how does it taste?",
+    "playerDe": "Überraschend gut, die Hafermilch macht den Kaffee wirklich ein bisschen süßer.",
+    "playerEn": "Surprisingly good, the oat milk really makes the coffee a bit sweeter.",
+    "task": "Say surprisingly good and sweeter."
+   }
+  ]
+ }
+]

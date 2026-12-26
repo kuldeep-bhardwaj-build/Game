@@ -1,0 +1,202 @@
+[
+ {
+  "id": "P-train-station-w1",
+  "mode": "place",
+  "place": "Train Station",
+  "icon": "🚉",
+  "placeIdx": 2,
+  "kind": "wild",
+  "idx": 0,
+  "topic": "train strike, stranded"
+ },
+ {
+  "id": "P-train-station-w2",
+  "mode": "place",
+  "place": "Train Station",
+  "icon": "🚉",
+  "placeIdx": 2,
+  "kind": "wild",
+  "idx": 1,
+  "topic": "wrong train to another city"
+ },
+ {
+  "id": "P-doctor-c1",
+  "mode": "place",
+  "place": "Doctor",
+  "icon": "🩺",
+  "placeIdx": 3,
+  "kind": "core",
+  "idx": 0,
+  "topic": "cold and fever"
+ },
+ {
+  "id": "P-doctor-c2",
+  "mode": "place",
+  "place": "Doctor",
+  "icon": "🩺",
+  "placeIdx": 3,
+  "kind": "core",
+  "idx": 1,
+  "topic": "allergy test"
+ },
+ {
+  "id": "P-doctor-c3",
+  "mode": "place",
+  "place": "Doctor",
+  "icon": "🩺",
+  "placeIdx": 3,
+  "kind": "core",
+  "idx": 2,
+  "topic": "blood results & vitamin D"
+ },
+ {
+  "id": "P-doctor-c4",
+  "mode": "place",
+  "place": "Doctor",
+  "icon": "🩺",
+  "placeIdx": 3,
+  "kind": "core",
+  "idx": 3,
+  "topic": "sleep & university stress"
+ },
+ {
+  "id": "P-doctor-c5",
+  "mode": "place",
+  "place": "Doctor",
+  "icon": "🩺",
+  "placeIdx": 3,
+  "kind": "core",
+  "idx": 4,
+  "topic": "vaccination for India trip"
+ },
+ {
+  "id": "P-doctor-n1",
+  "mode": "place",
+  "place": "Doctor",
+  "icon": "🩺",
+  "placeIdx": 3,
+  "kind": "niche",
+  "idx": 0,
+  "topic": "second opinion request"
+ },
+ {
+  "id": "P-doctor-n2",
+  "mode": "place",
+  "place": "Doctor",
+  "icon": "🩺",
+  "placeIdx": 3,
+  "kind": "niche",
+  "idx": 1,
+  "topic": "vaccination record from India"
+ },
+ {
+  "id": "P-doctor-n3",
+  "mode": "place",
+  "place": "Doctor",
+  "icon": "🩺",
+  "placeIdx": 3,
+  "kind": "niche",
+  "idx": 2,
+  "topic": "referral (Überweisung)"
+ },
+ {
+  "id": "P-doctor-w1",
+  "mode": "place",
+  "place": "Doctor",
+  "icon": "🩺",
+  "placeIdx": 3,
+  "kind": "wild",
+  "idx": 0,
+  "topic": "allergic reaction, urgent"
+ },
+ {
+  "id": "P-doctor-w2",
+  "mode": "place",
+  "place": "Doctor",
+  "icon": "🩺",
+  "placeIdx": 3,
+  "kind": "wild",
+  "idx": 1,
+  "topic": "fainting in waiting room"
+ },
+ {
+  "id": "P-pharmacy-c1",
+  "mode": "place",
+  "place": "Pharmacy",
+  "icon": "💊",
+  "placeIdx": 4,
+  "kind": "core",
+  "idx": 0,
+  "topic": "prescription pickup"
+ },
+ {
+  "id": "P-pharmacy-c2",
+  "mode": "place",
+  "place": "Pharmacy",
+  "icon": "💊",
+  "placeIdx": 4,
+  "kind": "core",
+  "idx": 1,
+  "topic": "travel medicine kit"
+ },
+ {
+  "id": "P-pharmacy-c3",
+  "mode": "place",
+  "place": "Pharmacy",
+  "icon": "💊",
+  "placeIdx": 4,
+  "kind": "core",
+  "idx": 2,
+  "topic": "blood pressure & generic medicine"
+ },
+ {
+  "id": "P-pharmacy-c4",
+  "mode": "place",
+  "place": "Pharmacy",
+  "icon": "💊",
+  "placeIdx": 4,
+  "kind": "core",
+  "idx": 3,
+  "topic": "expired prescription"
+ },
+ {
+  "id": "P-pharmacy-c5",
+  "mode": "place",
+  "place": "Pharmacy",
+  "icon": "💊",
+  "placeIdx": 4,
+  "kind": "core",
+  "idx": 4,
+  "topic": "emergency pharmacy (Notdienst)"
+ },
+ {
+  "id": "P-pharmacy-n1",
+  "mode": "place",
+  "place": "Pharmacy",
+  "icon": "💊",
+  "placeIdx": 4,
+  "kind": "niche",
+  "idx": 0,
+  "topic": "medicine interaction question"
+ },
+ {
+  "id": "P-pharmacy-n2",
+  "mode": "place",
+  "place": "Pharmacy",
+  "icon": "💊",
+  "placeIdx": 4,
+  "kind": "niche",
+  "idx": 1,
+  "topic": "thermometer & fever advice"
+ },
+ {
+  "id": "P-pharmacy-n3",
+  "mode": "place",
+  "place": "Pharmacy",
+  "icon": "💊",
+  "placeIdx": 4,
+  "kind": "niche",
+  "idx": 2,
+  "topic": "travel first-aid list"
+ }
+]

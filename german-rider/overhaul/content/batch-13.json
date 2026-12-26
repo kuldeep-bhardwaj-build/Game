@@ -1,0 +1,1082 @@
+[
+ {
+  "id": "P-post-paketshop-w1",
+  "npc": "Parcel shop assistant",
+  "avatar": "🧑‍💼",
+  "thing": "das Paket",
+  "time": "um zehn Uhr",
+  "price": "zwanzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, wie kann ich Ihnen helfen? Haben Sie eine Sendungsnummer oder einen Abholschein für mich?",
+    "npcEn": "Hello, how can I help you? Do you have a tracking number or a collection slip for me?",
+    "playerDe": "Guten Tag, mein Paket wurde leider an ein falsches Haus geliefert, obwohl meine Adresse richtig ist.",
+    "playerEn": "Hello, my parcel was unfortunately delivered to a wrong house, although my address is correct.",
+    "task": "Explain the parcel went to a wrong house although your address is correct."
+   },
+   {
+    "npcDe": "Welche Hausnummer steht online?",
+    "npcEn": "Which house number is shown online?",
+    "playerDe": "Online steht Hausnummer zwölf.",
+    "playerEn": "Online it shows house number twelve.",
+    "task": "Say house number twelve is shown online."
+   },
+   {
+    "npcDe": "Das ist merkwürdig, weil auf dem Etikett Ihre richtige Adresse steht und der Fahrer den Fehler gemacht hat.",
+    "npcEn": "That is strange, because your correct address is on the label and the driver made the mistake.",
+    "playerDe": "Können Sie den Fahrer bitte kontaktieren, damit er das Paket heute noch bei mir abgibt?",
+    "playerEn": "Can you please contact the driver so that he still delivers the parcel to me today?",
+    "task": "Ask them to contact the driver so he delivers it today."
+   },
+   {
+    "npcDe": "Ist das Paket wichtig?",
+    "npcEn": "Is the parcel important?",
+    "playerDe": "Ja, darin sind Dokumente für die Universität, die ich bis morgen unbedingt brauche.",
+    "playerEn": "Yes, inside are documents for the university that I absolutely need by tomorrow.",
+    "task": "Say it contains university documents you need by tomorrow."
+   },
+   {
+    "npcDe": "Ich rufe jetzt den Fahrer an und schreibe Ihnen eine Nachricht, sobald ich eine Antwort von ihm habe.",
+    "npcEn": "I will call the driver now and write you a message as soon as I have an answer from him.",
+    "playerDe": "Vielen Dank für Ihre Hilfe!",
+    "playerEn": "Thank you very much for your help!",
+    "task": "Thank them briefly."
+   },
+   {
+    "npcDe": "Gern geschehen. Bis später!",
+    "npcEn": "You're welcome. See you later!",
+    "playerDe": "Auf Wiedersehen und einen schönen Tag!",
+    "playerEn": "Goodbye and have a nice day!",
+    "task": "Say goodbye."
+   }
+  ]
+ },
+ {
+  "id": "P-post-paketshop-w2",
+  "npc": "Parcel shop assistant",
+  "avatar": "🧑‍💼",
+  "thing": "das Zollformular",
+  "time": "um elf Uhr",
+  "price": "fünfzehn Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, Ihr Paket nach Indien kann leider nicht losfahren, weil auf dem Zollformular wichtige Angaben fehlen.",
+    "npcEn": "Hello, your parcel to India unfortunately cannot leave because important details are missing on the customs form.",
+    "playerDe": "Oh nein, ich habe das Formular gestern schnell ausgefüllt und wahrscheinlich mehrere Fehler gemacht.",
+    "playerEn": "Oh no, I filled in the form quickly yesterday and probably made several mistakes.",
+    "task": "Admit you filled it in quickly and probably made mistakes."
+   },
+   {
+    "npcDe": "Was ist im Paket?",
+    "npcEn": "What is in the parcel?",
+    "playerDe": "Bücher und eine Jacke.",
+    "playerEn": "Books and a jacket.",
+    "task": "Say books and a jacket."
+   },
+   {
+    "npcDe": "Sie müssen jeden Gegenstand einzeln aufschreiben und auch den Wert und das Gewicht genau angeben.",
+    "npcEn": "You must write down every item separately and also state the value and weight exactly.",
+    "playerDe": "Können Sie mir bitte zeigen, wo ich den Wert und das Gewicht eintragen muss?",
+    "playerEn": "Can you please show me where I must enter the value and the weight?",
+    "task": "Ask where to enter value and weight."
+   },
+   {
+    "npcDe": "Haben Sie einen Stift?",
+    "npcEn": "Do you have a pen?",
+    "playerDe": "Ja, aber ich brauche auch ein neues Formular, weil das alte Formular komplett falsch ist.",
+    "playerEn": "Yes, but I also need a new form because the old form is completely wrong.",
+    "task": "Say you need a new form because the old one is completely wrong."
+   },
+   {
+    "npcDe": "Hier ist ein neues Formular. Füllen Sie es bitte in Ruhe aus, dann prüfe ich alles noch einmal.",
+    "npcEn": "Here is a new form. Please fill it in calmly, then I will check everything once more.",
+    "playerDe": "Alles klar, ich mache das jetzt.",
+    "playerEn": "All right, I'll do that now.",
+    "task": "Confirm briefly."
+   },
+   {
+    "npcDe": "Dann geht es morgen los.",
+    "npcEn": "Then it leaves tomorrow.",
+    "playerDe": "Perfekt, vielen Dank für Ihre Geduld!",
+    "playerEn": "Perfect, thank you very much for your patience!",
+    "task": "Thank them for their patience."
+   }
+  ]
+ },
+ {
+  "id": "P-hairdresser-c1",
+  "npc": "Hairdresser",
+  "avatar": "💇",
+  "thing": "einen Termin",
+  "time": "um zehn Uhr",
+  "price": "fünfundzwanzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag und herzlich willkommen in unserem Salon. Möchten Sie einen Termin machen oder nur eine Beratung?",
+    "npcEn": "Hello and welcome to our salon. Would you like to make an appointment or just have a consultation?",
+    "playerDe": "Guten Tag, ich möchte gern einen Termin für einen Haarschnitt machen, am besten diese Woche.",
+    "playerEn": "Hello, I would like to make an appointment for a haircut, preferably this week.",
+    "task": "Say you want a haircut appointment this week."
+   },
+   {
+    "npcDe": "Geht es am Freitag?",
+    "npcEn": "Does Friday work?",
+    "playerDe": "Ja, Freitag passt mir gut.",
+    "playerEn": "Yes, Friday suits me well.",
+    "task": "Confirm Friday suits you."
+   },
+   {
+    "npcDe": "Am Freitag haben wir um zehn Uhr oder um sechzehn Uhr noch einen freien Termin für Sie.",
+    "npcEn": "On Friday we still have a free appointment for you at ten o'clock or at four o'clock.",
+    "playerDe": "Ich nehme den Termin um zehn Uhr, weil ich nachmittags an der Universität sein muss.",
+    "playerEn": "I'll take the appointment at ten o'clock because I have to be at the university in the afternoon.",
+    "task": "Choose ten o'clock because of university in the afternoon."
+   },
+   {
+    "npcDe": "Wie ist Ihr Name?",
+    "npcEn": "What is your name?",
+    "playerDe": "Mein Name ist Kuldeep, und meine Handynummer steht auf diesem Zettel für Sie.",
+    "playerEn": "My name is Kuldeep, and my mobile number is on this note for you.",
+    "task": "Give your name and point to your number on the note."
+   },
+   {
+    "npcDe": "Perfekt, ich habe Sie für Freitag um zehn Uhr eingetragen und schicke Ihnen noch eine Erinnerung per SMS.",
+    "npcEn": "Perfect, I have booked you in for Friday at ten o'clock and will send you a reminder by text message.",
+    "playerDe": "Super, vielen Dank!",
+    "playerEn": "Great, thank you very much!",
+    "task": "Thank them briefly."
+   },
+   {
+    "npcDe": "Bis Freitag dann!",
+    "npcEn": "See you on Friday then!",
+    "playerDe": "Ja, bis Freitag. Auf Wiedersehen!",
+    "playerEn": "Yes, see you on Friday. Goodbye!",
+    "task": "Say goodbye until Friday."
+   }
+  ]
+ },
+ {
+  "id": "P-hairdresser-c2",
+  "npc": "Hairdresser",
+  "avatar": "💇",
+  "thing": "den Haarschnitt",
+  "time": "um zehn Uhr",
+  "price": "fünfundzwanzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "So, jetzt setzen Sie sich bitte hierher und erzählen mir genau, wie Ihre Haare heute werden sollen.",
+    "npcEn": "So, now please sit here and tell me exactly how your hair should be today.",
+    "playerDe": "Ich möchte die Seiten kurz und oben etwas länger, aber bitte nicht zu kurz insgesamt.",
+    "playerEn": "I want the sides short and the top a bit longer, but please not too short overall.",
+    "task": "Describe sides short, top longer, not too short overall."
+   },
+   {
+    "npcDe": "Wie kurz an den Seiten?",
+    "npcEn": "How short at the sides?",
+    "playerDe": "Ungefähr einen Zentimeter, bitte.",
+    "playerEn": "About one centimetre, please.",
+    "task": "Say about one centimetre."
+   },
+   {
+    "npcDe": "Alles klar. Oben lasse ich genug Länge, damit Sie die Haare morgens leicht stylen können.",
+    "npcEn": "All right. On top I'll leave enough length so that you can style your hair easily in the morning.",
+    "playerDe": "Genau, ich möchte morgens nicht viel Zeit für meine Haare brauchen.",
+    "playerEn": "Exactly, I don't want to need much time for my hair in the morning.",
+    "task": "Agree you don't want to spend much time in the morning."
+   },
+   {
+    "npcDe": "Soll der Bart bleiben?",
+    "npcEn": "Should the beard stay?",
+    "playerDe": "Ja, der Bart bleibt, aber die Kanten dürfen Sie gern sauber und gerade machen.",
+    "playerEn": "Yes, the beard stays, but you may gladly make the edges clean and straight.",
+    "task": "Say the beard stays but edges should be clean and straight."
+   },
+   {
+    "npcDe": "Gut, dann fange ich jetzt an. Sagen Sie mir bitte sofort Bescheid, wenn etwas nicht angenehm ist.",
+    "npcEn": "Good, then I'll start now. Please tell me immediately if anything is not comfortable.",
+    "playerDe": "Alles klar, danke.",
+    "playerEn": "All right, thank you.",
+    "task": "Confirm briefly."
+   },
+   {
+    "npcDe": "Fertig! Gefällt es Ihnen?",
+    "npcEn": "Finished! Do you like it?",
+    "playerDe": "Ja, das sieht sehr gut aus, vielen Dank!",
+    "playerEn": "Yes, that looks very good, thank you very much!",
+    "task": "Say it looks very good."
+   }
+  ]
+ },
+ {
+  "id": "P-hairdresser-c3",
+  "npc": "Hairdresser",
+  "avatar": "💇",
+  "thing": "die Haarwäsche",
+  "time": "um elf Uhr",
+  "price": "dreißig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Bevor wir schneiden, wasche ich Ihre Haare mit einem milden Shampoo, das gut für trockene Kopfhaut ist.",
+    "npcEn": "Before we cut, I'll wash your hair with a mild shampoo that is good for a dry scalp.",
+    "playerDe": "Das klingt gut, weil meine Kopfhaut im Winter oft trocken und empfindlich ist.",
+    "playerEn": "That sounds good because my scalp is often dry and sensitive in winter.",
+    "task": "Agree because your scalp is dry and sensitive in winter."
+   },
+   {
+    "npcDe": "Ist das Wasser angenehm?",
+    "npcEn": "Is the water comfortable?",
+    "playerDe": "Ja, die Temperatur ist perfekt.",
+    "playerEn": "Yes, the temperature is perfect.",
+    "task": "Say the temperature is perfect."
+   },
+   {
+    "npcDe": "Nach dem Schneiden föhne ich die Haare und zeige Ihnen, wie Sie sie zu Hause einfach stylen können.",
+    "npcEn": "After cutting, I'll blow-dry your hair and show you how you can style it easily at home.",
+    "playerDe": "Gern, ich benutze zu Hause nur ein bisschen Wachs und sonst keine Produkte.",
+    "playerEn": "Gladly, at home I only use a bit of wax and otherwise no products.",
+    "task": "Say you only use a bit of wax at home."
+   },
+   {
+    "npcDe": "Möchten Sie einen Kaffee?",
+    "npcEn": "Would you like a coffee?",
+    "playerDe": "Ja, gern einen Kaffee ohne Zucker, weil ich heute schon genug Zucker hatte.",
+    "playerEn": "Yes, gladly a coffee without sugar, because I've already had enough sugar today.",
+    "task": "Ask for coffee without sugar."
+   },
+   {
+    "npcDe": "Hier ist Ihr Kaffee. Entspannen Sie sich, das Waschen und Styling dauern zusammen ungefähr zwanzig Minuten.",
+    "npcEn": "Here is your coffee. Relax, the washing and styling together take about twenty minutes.",
+    "playerDe": "Perfekt, ich habe genug Zeit.",
+    "playerEn": "Perfect, I have enough time.",
+    "task": "Say you have enough time."
+   },
+   {
+    "npcDe": "So, fertig gestylt!",
+    "npcEn": "So, styling finished!",
+    "playerDe": "Vielen Dank, die Haare fühlen sich toll an!",
+    "playerEn": "Thank you very much, my hair feels great!",
+    "task": "Say your hair feels great."
+   }
+  ]
+ },
+ {
+  "id": "P-hairdresser-c4",
+  "npc": "Hairdresser",
+  "avatar": "💇",
+  "thing": "den Haarschnitt",
+  "time": "um zwölf Uhr",
+  "price": "achtundzwanzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "So, wir sind fertig. Der Haarschnitt mit Waschen kostet heute achtundzwanzig Euro, und Sie können bar oder mit Karte zahlen.",
+    "npcEn": "So, we're finished. The haircut with washing costs twenty-eight euros today, and you can pay in cash or by card.",
+    "playerDe": "Ich zahle mit Karte und möchte gern drei Euro Trinkgeld für Ihre gute Arbeit geben.",
+    "playerEn": "I'll pay by card and would like to give three euros tip for your good work.",
+    "task": "Say you'll pay by card and add a three-euro tip."
+   },
+   {
+    "npcDe": "Mit Karte ist kein Problem.",
+    "npcEn": "By card is no problem.",
+    "playerDe": "Hier ist meine Karte, bitte.",
+    "playerEn": "Here is my card, please.",
+    "task": "Hand over your card."
+   },
+   {
+    "npcDe": "Vielen Dank für das Trinkgeld, das freut mich sehr. Brauchen Sie noch eine Quittung für Ihre Unterlagen?",
+    "npcEn": "Thank you very much for the tip, that makes me very happy. Do you still need a receipt for your records?",
+    "playerDe": "Nein, danke, eine Quittung brauche ich heute nicht, aber ich komme in vier Wochen wieder.",
+    "playerEn": "No, thank you, I don't need a receipt today, but I'll come again in four weeks.",
+    "task": "Decline the receipt and say you'll return in four weeks."
+   },
+   {
+    "npcDe": "Soll ich gleich buchen?",
+    "npcEn": "Shall I book right away?",
+    "playerDe": "Ja, gern wieder freitags um zehn Uhr, weil dieser Termin für mich am besten passt.",
+    "playerEn": "Yes, gladly again on Fridays at ten o'clock, because this appointment suits me best.",
+    "task": "Book Fridays at ten again."
+   },
+   {
+    "npcDe": "Alles klar, der nächste Termin ist eingetragen. Passen Sie gut auf sich auf und bis zum nächsten Mal.",
+    "npcEn": "All right, the next appointment is booked. Take good care of yourself and see you next time.",
+    "playerDe": "Vielen Dank, bis bald!",
+    "playerEn": "Thank you very much, see you soon!",
+    "task": "Thank them and say see you soon."
+   },
+   {
+    "npcDe": "Auf Wiedersehen!",
+    "npcEn": "Goodbye!",
+    "playerDe": "Tschüss und bis zum nächsten Termin!",
+    "playerEn": "Bye and see you at the next appointment!",
+    "task": "Say bye until the next appointment."
+   }
+  ]
+ },
+ {
+  "id": "P-hairdresser-c5",
+  "npc": "Hairdresser",
+  "avatar": "💇",
+  "thing": "die Korrektur",
+  "time": "um zehn Uhr",
+  "price": "zwanzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, Sie sehen nicht ganz zufrieden aus. Erzählen Sie mir bitte ehrlich, was mit dem Haarschnitt nicht stimmt.",
+    "npcEn": "Hello, you don't look completely satisfied. Please tell me honestly what is wrong with the haircut.",
+    "playerDe": "Die Haare sind oben viel zu kurz geworden, obwohl ich ausdrücklich etwas länger gesagt habe.",
+    "playerEn": "The hair on top has become much too short, although I expressly said a bit longer.",
+    "task": "Complain the top is much too short although you said longer."
+   },
+   {
+    "npcDe": "Das tut mir wirklich leid.",
+    "npcEn": "I'm really sorry about that.",
+    "playerDe": "Ich habe morgen Fotos an der Universität.",
+    "playerEn": "I have photos at the university tomorrow.",
+    "task": "Say you have university photos tomorrow."
+   },
+   {
+    "npcDe": "Verstehe. Ich kann die Seiten noch sauberer machen und mit Styling mehr Volumen oben erzeugen.",
+    "npcEn": "I understand. I can make the sides even cleaner and create more volume on top with styling.",
+    "playerDe": "Können Sie das bitte heute noch machen, damit es auf den Fotos besser aussieht?",
+    "playerEn": "Can you please do that today so that it looks better in the photos?",
+    "task": "Ask them to do it today for the photos."
+   },
+   {
+    "npcDe": "Natürlich, setzen Sie sich.",
+    "npcEn": "Of course, sit down.",
+    "playerDe": "Vielen Dank, und beim nächsten Mal zeige ich Ihnen vorher ein Foto als Beispiel.",
+    "playerEn": "Thank you very much, and next time I'll show you a photo as an example beforehand.",
+    "task": "Thank them and say next time you'll show a photo first."
+   },
+   {
+    "npcDe": "Für die Korrektur bezahlen Sie heute nichts, weil der Fehler eindeutig bei uns im Salon lag.",
+    "npcEn": "You pay nothing for the correction today because the mistake was clearly ours at the salon.",
+    "playerDe": "Das ist sehr fair, danke.",
+    "playerEn": "That is very fair, thank you.",
+    "task": "Say that is very fair."
+   },
+   {
+    "npcDe": "Jetzt sieht es besser aus.",
+    "npcEn": "Now it looks better.",
+    "playerDe": "Ja, viel besser. Vielen Dank für Ihre Hilfe!",
+    "playerEn": "Yes, much better. Thank you very much for your help!",
+    "task": "Agree it looks much better."
+   }
+  ]
+ },
+ {
+  "id": "P-hairdresser-n1",
+  "npc": "Hairdresser",
+  "avatar": "💇",
+  "thing": "die Haarfarbe",
+  "time": "um elf Uhr",
+  "price": "sechzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, Sie möchten eine Beratung zur Haarfarbe. Haben Sie schon eine bestimmte Farbe oder ein Foto dabei?",
+    "npcEn": "Hello, you would like advice on hair colour. Do you already have a specific colour or a photo with you?",
+    "playerDe": "Ich denke über dunkles Braun nach, aber die Farbe soll natürlich aussehen und nicht zu stark sein.",
+    "playerEn": "I'm thinking about dark brown, but the colour should look natural and not be too strong.",
+    "task": "Say dark brown, natural, not too strong."
+   },
+   {
+    "npcDe": "Haben Sie graue Haare?",
+    "npcEn": "Do you have grey hair?",
+    "playerDe": "Nur ein paar an den Seiten.",
+    "playerEn": "Only a few at the sides.",
+    "task": "Say only a few at the sides."
+   },
+   {
+    "npcDe": "Dann empfehle ich eine sanfte Tönung, die nach einigen Wochen langsam und natürlich wieder herauswächst.",
+    "npcEn": "Then I recommend a gentle tint that slowly and naturally grows out again after a few weeks.",
+    "playerDe": "Das klingt gut, weil ich nicht jeden Monat zum Nachfärben kommen möchte.",
+    "playerEn": "That sounds good because I don't want to come every month for recolouring.",
+    "task": "Agree because you don't want monthly recolouring."
+   },
+   {
+    "npcDe": "Sind Sie allergisch gegen etwas?",
+    "npcEn": "Are you allergic to anything?",
+    "playerDe": "Ich habe eine Nussallergie, aber bei Haarfarbe hatte ich bisher keine Probleme gehabt.",
+    "playerEn": "I have a nut allergy, but with hair dye I have had no problems so far.",
+    "task": "Mention nut allergy but no dye problems so far."
+   },
+   {
+    "npcDe": "Trotzdem machen wir zuerst einen kleinen Allergietest hinter dem Ohr, damit wir ganz sicher gehen können.",
+    "npcEn": "Nevertheless, we'll first do a small allergy test behind the ear so that we can be completely sure.",
+    "playerDe": "Ja, das ist eine gute Idee.",
+    "playerEn": "Yes, that is a good idea.",
+    "task": "Agree briefly."
+   },
+   {
+    "npcDe": "Dann bis zum Testtermin!",
+    "npcEn": "Then see you at the test appointment!",
+    "playerDe": "Vielen Dank für die Beratung!",
+    "playerEn": "Thank you very much for the advice!",
+    "task": "Thank them for the advice."
+   }
+  ]
+ },
+ {
+  "id": "P-hairdresser-n2",
+  "npc": "Hairdresser",
+  "avatar": "💇",
+  "thing": "den Bart",
+  "time": "um zehn Uhr",
+  "price": "fünfzehn Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, heute geht es nur um den Bart. Wie lang soll er bleiben und wie sauber sollen die Kanten werden?",
+    "npcEn": "Hello, today it's only about the beard. How long should it stay and how clean should the edges be?",
+    "playerDe": "Der Bart soll etwas kürzer werden, aber bitte nicht zu dünn und die Kanten schön gerade.",
+    "playerEn": "The beard should become a bit shorter, but please not too thin and the edges nice and straight.",
+    "task": "Describe beard a bit shorter, not too thin, straight edges."
+   },
+   {
+    "npcDe": "Mit Maschine oder Schere?",
+    "npcEn": "With clippers or scissors?",
+    "playerDe": "Mit der Maschine ist okay.",
+    "playerEn": "With clippers is okay.",
+    "task": "Say clippers are okay."
+   },
+   {
+    "npcDe": "Ich nehme eine längere Stufe, damit der Bart voll bleibt und trotzdem ordentlich und gepflegt aussieht.",
+    "npcEn": "I'll use a longer setting so that the beard stays full and still looks neat and well-groomed.",
+    "playerDe": "Genau so möchte ich es, weil ein voller Bart besser zu meinem Gesicht passt.",
+    "playerEn": "That's exactly how I want it, because a full beard suits my face better.",
+    "task": "Agree a full beard suits your face better."
+   },
+   {
+    "npcDe": "Soll ich Öl benutzen?",
+    "npcEn": "Shall I use oil?",
+    "playerDe": "Ja, gern ein bisschen Öl, weil meine Haut unter dem Bart oft trocken ist.",
+    "playerEn": "Yes, gladly a bit of oil, because my skin under the beard is often dry.",
+    "task": "Ask for a bit of oil because skin is dry."
+   },
+   {
+    "npcDe": "Fertig. Zu Hause sollten Sie den Bart zweimal pro Woche mit einem guten Öl pflegen und kämmen.",
+    "npcEn": "Finished. At home you should care for and comb the beard twice a week with a good oil.",
+    "playerDe": "Alles klar, das mache ich.",
+    "playerEn": "All right, I'll do that.",
+    "task": "Confirm briefly."
+   },
+   {
+    "npcDe": "Gefällt Ihnen das Ergebnis?",
+    "npcEn": "Do you like the result?",
+    "playerDe": "Ja, sehr gut. Vielen Dank!",
+    "playerEn": "Yes, very good. Thank you very much!",
+    "task": "Say you like it very much."
+   }
+  ]
+ },
+ {
+  "id": "P-hairdresser-n3",
+  "npc": "Hairdresser",
+  "avatar": "💇",
+  "thing": "die Probefrisur",
+  "time": "um vierzehn Uhr",
+  "price": "vierzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, Sie haben eine Probefrisur für eine Hochzeit gebucht. Erzählen Sie mir bitte, wie der große Tag aussieht.",
+    "npcEn": "Hello, you have booked a trial hairstyle for a wedding. Please tell me what the big day looks like.",
+    "playerDe": "Mein Freund heiratet in drei Wochen, und ich möchte als Trauzeuge ordentlich und elegant aussehen.",
+    "playerEn": "My friend is getting married in three weeks, and as best man I want to look neat and elegant.",
+    "task": "Explain your friend's wedding in three weeks and you're best man."
+   },
+   {
+    "npcDe": "Tragen Sie einen Anzug?",
+    "npcEn": "Will you wear a suit?",
+    "playerDe": "Ja, einen dunkelblauen Anzug.",
+    "playerEn": "Yes, a dark blue suit.",
+    "task": "Say a dark blue suit."
+   },
+   {
+    "npcDe": "Dann passt eine klassische Frisur mit Seitenscheitel sehr gut, weil sie auf Fotos zeitlos und ruhig wirkt.",
+    "npcEn": "Then a classic hairstyle with a side parting fits very well because it looks timeless and calm in photos.",
+    "playerDe": "Das gefällt mir, aber die Haare sollen nicht steif oder unnatürlich aussehen.",
+    "playerEn": "I like that, but the hair should not look stiff or unnatural.",
+    "task": "Agree but not stiff or unnatural."
+   },
+   {
+    "npcDe": "Wie lange ist die Feier?",
+    "npcEn": "How long is the celebration?",
+    "playerDe": "Die Feier dauert den ganzen Tag, deshalb muss die Frisur lange gut halten.",
+    "playerEn": "The celebration lasts all day, so the hairstyle must hold well for a long time.",
+    "task": "Say it lasts all day so the style must hold."
+   },
+   {
+    "npcDe": "Ich benutze ein leichtes Produkt mit starkem Halt und mache Fotos, damit wir am Hochzeitstag alles wiederholen können.",
+    "npcEn": "I'll use a light product with strong hold and take photos so that we can repeat everything on the wedding day.",
+    "playerDe": "Perfekt, das beruhigt mich.",
+    "playerEn": "Perfect, that reassures me.",
+    "task": "Say that reassures you."
+   },
+   {
+    "npcDe": "Dann sehen wir uns zur Hochzeit!",
+    "npcEn": "Then we'll see each other for the wedding!",
+    "playerDe": "Ja, ich freue mich schon. Vielen Dank!",
+    "playerEn": "Yes, I'm already looking forward to it. Thank you very much!",
+    "task": "Say you're looking forward to it."
+   }
+  ]
+ },
+ {
+  "id": "P-hairdresser-w1",
+  "npc": "Hairdresser",
+  "avatar": "💇",
+  "thing": "die Haarfarbe",
+  "time": "um elf Uhr",
+  "price": "sechzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Oh, Ihre Kopfhaut ist plötzlich rot und Sie kratzen sich ständig. Wir waschen die Farbe sofort komplett heraus.",
+    "npcEn": "Oh, your scalp is suddenly red and you keep scratching. We'll wash the dye out completely right away.",
+    "playerDe": "Es brennt stark und juckt überall, bitte waschen Sie alles schnell und gründlich heraus.",
+    "playerEn": "It burns strongly and itches everywhere, please wash everything out quickly and thoroughly.",
+    "task": "Say it burns and itches, wash it out quickly and thoroughly."
+   },
+   {
+    "npcDe": "Haben Sie Atemnot?",
+    "npcEn": "Do you have difficulty breathing?",
+    "playerDe": "Nein, aber mir ist schwindelig.",
+    "playerEn": "No, but I feel dizzy.",
+    "task": "Say no, but you feel dizzy."
+   },
+   {
+    "npcDe": "Setzen Sie sich bitte hin und trinken Sie Wasser. Wenn es schlimmer wird, rufen wir sofort einen Arzt.",
+    "npcEn": "Please sit down and drink water. If it gets worse, we'll call a doctor immediately.",
+    "playerDe": "Ich habe eine Nussallergie, aber von Haarfarbe wusste ich bisher gar nichts.",
+    "playerEn": "I have a nut allergy, but about hair dye I knew nothing so far.",
+    "task": "Mention nut allergy but you knew nothing about dye."
+   },
+   {
+    "npcDe": "Geht es langsam besser?",
+    "npcEn": "Is it slowly getting better?",
+    "playerDe": "Ja, das Brennen wird weniger, aber die Haut ist noch sehr rot und warm.",
+    "playerEn": "Yes, the burning is getting less, but the skin is still very red and warm.",
+    "task": "Say burning is less but skin still red and warm."
+   },
+   {
+    "npcDe": "Sie sollten heute noch zum Arzt gehen und in Zukunft immer zuerst einen Allergietest machen lassen.",
+    "npcEn": "You should still go to the doctor today and in future always have an allergy test done first.",
+    "playerDe": "Ja, das mache ich auf jeden Fall.",
+    "playerEn": "Yes, I'll definitely do that.",
+    "task": "Agree definitely."
+   },
+   {
+    "npcDe": "Passen Sie gut auf sich auf.",
+    "npcEn": "Take good care of yourself.",
+    "playerDe": "Vielen Dank für Ihre schnelle Hilfe!",
+    "playerEn": "Thank you very much for your quick help!",
+    "task": "Thank them for quick help."
+   }
+  ]
+ },
+ {
+  "id": "P-hairdresser-w2",
+  "npc": "Hairdresser",
+  "avatar": "💇",
+  "thing": "die Rettungsfrisur",
+  "time": "um neun Uhr",
+  "price": "dreißig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Morgen, Sie sehen gestresst aus. Was ist mit Ihren Haaren passiert und wie kann ich Ihnen helfen?",
+    "npcEn": "Good morning, you look stressed. What happened to your hair and how can I help you?",
+    "playerDe": "Ein anderer Salon hat gestern alles schief geschnitten, und heute habe ich wichtige Bewerbungsfotos.",
+    "playerEn": "Another salon cut everything crooked yesterday, and today I have important application photos.",
+    "task": "Explain another salon cut it crooked and you have application photos today."
+   },
+   {
+    "npcDe": "Wann sind die Fotos?",
+    "npcEn": "When are the photos?",
+    "playerDe": "Heute um zwölf Uhr, leider.",
+    "playerEn": "Today at twelve o'clock, unfortunately.",
+    "task": "Say today at twelve."
+   },
+   {
+    "npcDe": "Keine Panik. Ich gleiche die Seiten an und style oben so, dass die schiefe Linie kaum noch sichtbar ist.",
+    "npcEn": "Don't panic. I'll even out the sides and style the top so that the crooked line is hardly visible anymore.",
+    "playerDe": "Können Sie das wirklich schaffen, weil eine Seite deutlich kürzer ist als die andere?",
+    "playerEn": "Can you really manage that, because one side is clearly shorter than the other?",
+    "task": "Ask if they can really manage it given one side is shorter."
+   },
+   {
+    "npcDe": "Vertrauen Sie mir einfach.",
+    "npcEn": "Just trust me.",
+    "playerDe": "Alles klar, ich vertraue Ihnen und hoffe, dass die Fotos heute gut werden.",
+    "playerEn": "All right, I trust you and hope that the photos turn out well today.",
+    "task": "Say you trust them and hope photos go well."
+   },
+   {
+    "npcDe": "Sehen Sie, jetzt wirkt alles symmetrisch. Für die Rettung zahlen Sie nur den normalen Preis ohne Aufschlag.",
+    "npcEn": "Look, now everything looks symmetrical. For the rescue you only pay the normal price without a surcharge.",
+    "playerDe": "Das ist unglaublich, vielen Dank!",
+    "playerEn": "That is incredible, thank you very much!",
+    "task": "React with amazement and thanks."
+   },
+   {
+    "npcDe": "Viel Erfolg bei den Fotos!",
+    "npcEn": "Good luck with the photos!",
+    "playerDe": "Vielen Dank, Sie haben meinen Tag gerettet!",
+    "playerEn": "Thank you very much, you saved my day!",
+    "task": "Say they saved your day."
+   }
+  ]
+ },
+ {
+  "id": "P-bike-repair-c1",
+  "npc": "Bike mechanic",
+  "avatar": "🧑‍🔧",
+  "thing": "den Reifen",
+  "time": "um zehn Uhr",
+  "price": "zwanzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, Ihr Hinterreifen ist komplett platt. Sind Sie über Glas gefahren oder ist das Ventil kaputt?",
+    "npcEn": "Hello, your rear tyre is completely flat. Did you ride over glass or is the valve broken?",
+    "playerDe": "Ich glaube, ich bin gestern Abend über Glas gefahren, weil der Reifen heute Morgen leer war.",
+    "playerEn": "I think I rode over glass yesterday evening because the tyre was empty this morning.",
+    "task": "Say you probably rode over glass yesterday evening."
+   },
+   {
+    "npcDe": "Brauchen Sie das Rad heute?",
+    "npcEn": "Do you need the bike today?",
+    "playerDe": "Ja, für meine Schicht heute Abend.",
+    "playerEn": "Yes, for my shift this evening.",
+    "task": "Say yes, for your evening shift."
+   },
+   {
+    "npcDe": "Kein Problem, ich wechsle den Schlauch sofort und prüfe auch den Reifen von innen auf kleine Splitter.",
+    "npcEn": "No problem, I'll change the inner tube right away and also check the tyre from inside for small splinters.",
+    "playerDe": "Vielen Dank, ohne mein Fahrrad kann ich meine Lieferungen heute Abend nicht machen.",
+    "playerEn": "Thank you very much, without my bike I cannot do my deliveries this evening.",
+    "task": "Say without the bike you can't do deliveries."
+   },
+   {
+    "npcDe": "Fahren Sie oft nachts?",
+    "npcEn": "Do you often ride at night?",
+    "playerDe": "Ja, ich arbeite als Rider und fahre oft abends und manchmal auch nachts durch Potsdam.",
+    "playerEn": "Yes, I work as a rider and often ride in the evenings and sometimes at night through Potsdam.",
+    "task": "Explain you work as a rider, evenings and nights."
+   },
+   {
+    "npcDe": "Dann empfehle ich Ihnen einen pannensicheren Reifen, damit Sie in Zukunft seltener Probleme mit Glas haben.",
+    "npcEn": "Then I recommend a puncture-proof tyre so that you have problems with glass less often in future.",
+    "playerDe": "Gute Idee, das mache ich.",
+    "playerEn": "Good idea, I'll do that.",
+    "task": "Agree briefly."
+   },
+   {
+    "npcDe": "In dreißig Minuten fertig.",
+    "npcEn": "Ready in thirty minutes.",
+    "playerDe": "Perfekt, ich warte hier. Vielen Dank!",
+    "playerEn": "Perfect, I'll wait here. Thank you very much!",
+    "task": "Say you'll wait here."
+   }
+  ]
+ },
+ {
+  "id": "P-bike-repair-c2",
+  "npc": "Bike mechanic",
+  "avatar": "🧑‍🔧",
+  "thing": "die Bremsen",
+  "time": "um elf Uhr",
+  "price": "fünfunddreißig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, was ist mit Ihrem Fahrrad los? Die Bremsen fühlen sich sehr weich und unsicher an.",
+    "npcEn": "Hello, what is wrong with your bike? The brakes feel very soft and unsafe.",
+    "playerDe": "Die hintere Bremse funktioniert fast gar nicht mehr, und das ist im Verkehr wirklich gefährlich.",
+    "playerEn": "The rear brake hardly works anymore, and that is really dangerous in traffic.",
+    "task": "Say the rear brake hardly works and it's dangerous."
+   },
+   {
+    "npcDe": "Seit wann ist das so?",
+    "npcEn": "Since when has it been like that?",
+    "playerDe": "Seit ungefähr einer Woche.",
+    "playerEn": "For about a week.",
+    "task": "Say about a week."
+   },
+   {
+    "npcDe": "Die Bremsbeläge sind komplett abgenutzt. Ich tausche sie aus und stelle beide Bremsen neu und sicher ein.",
+    "npcEn": "The brake pads are completely worn out. I'll replace them and adjust both brakes again safely.",
+    "playerDe": "Bitte machen Sie das, weil ich jeden Tag mit dem Fahrrad zur Universität fahre.",
+    "playerEn": "Please do that, because I ride my bike to the university every day.",
+    "task": "Ask them to do it because you ride daily to university."
+   },
+   {
+    "npcDe": "Können Sie heute warten?",
+    "npcEn": "Can you wait today?",
+    "playerDe": "Ja, ich habe eine Stunde Zeit und kann in der Nähe einen Kaffee trinken gehen.",
+    "playerEn": "Yes, I have an hour and can go drink a coffee nearby.",
+    "task": "Say you have an hour and can get coffee nearby."
+   },
+   {
+    "npcDe": "Gut, in einer Stunde ist alles fertig und Sie können die Bremsen draußen vor der Tür testen.",
+    "npcEn": "Good, in an hour everything will be ready and you can test the brakes outside the door.",
+    "playerDe": "Das ist super, danke schön!",
+    "playerEn": "That is great, thank you!",
+    "task": "Thank them briefly."
+   },
+   {
+    "npcDe": "Fahren Sie vorsichtig!",
+    "npcEn": "Ride carefully!",
+    "playerDe": "Mache ich, auf Wiedersehen!",
+    "playerEn": "I will, goodbye!",
+    "task": "Say goodbye."
+   }
+  ]
+ },
+ {
+  "id": "P-bike-repair-c3",
+  "npc": "Bike mechanic",
+  "avatar": "🧑‍🔧",
+  "thing": "die Reparatur",
+  "time": "um zehn Uhr",
+  "price": "fünfzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, ich habe mir Ihr Fahrrad angesehen. Möchten Sie zuerst einen Kostenvoranschlag oder gleich die Reparatur?",
+    "npcEn": "Hello, I have looked at your bike. Would you like a cost estimate first or the repair right away?",
+    "playerDe": "Bitte zuerst einen Kostenvoranschlag, weil ich als Student genau auf mein Geld achten muss.",
+    "playerEn": "Please a cost estimate first, because as a student I must watch my money carefully.",
+    "task": "Ask for an estimate first because you're a student."
+   },
+   {
+    "npcDe": "Was soll ich prüfen?",
+    "npcEn": "What should I check?",
+    "playerDe": "Kette, Bremsen und beide Reifen.",
+    "playerEn": "Chain, brakes and both tyres.",
+    "task": "List chain, brakes and both tyres."
+   },
+   {
+    "npcDe": "Die Kette ist noch okay, aber die Bremsen und der Hinterreifen sollten bald neu gemacht werden.",
+    "npcEn": "The chain is still okay, but the brakes and the rear tyre should be renewed soon.",
+    "playerDe": "Was kostet das zusammen und wie lange dauert die Reparatur ungefähr insgesamt?",
+    "playerEn": "What does that cost together and how long does the repair take in total approximately?",
+    "task": "Ask total cost and duration."
+   },
+   {
+    "npcDe": "Ungefähr fünfzig Euro.",
+    "npcEn": "About fifty euros.",
+    "playerDe": "Das geht für mich, wenn das Fahrrad morgen Abend wieder fertig und sicher ist.",
+    "playerEn": "That works for me if the bike is ready and safe again tomorrow evening.",
+    "task": "Accept if ready tomorrow evening."
+   },
+   {
+    "npcDe": "Alles klar, ich schreibe Ihnen eine Nachricht, sobald Ihr Fahrrad fertig ist und abgeholt werden kann.",
+    "npcEn": "All right, I'll write you a message as soon as your bike is ready and can be collected.",
+    "playerDe": "Perfekt, vielen Dank!",
+    "playerEn": "Perfect, thank you very much!",
+    "task": "Thank them briefly."
+   },
+   {
+    "npcDe": "Bis morgen dann!",
+    "npcEn": "See you tomorrow then!",
+    "playerDe": "Ja, bis morgen. Auf Wiedersehen!",
+    "playerEn": "Yes, see you tomorrow. Goodbye!",
+    "task": "Say goodbye until tomorrow."
+   }
+  ]
+ },
+ {
+  "id": "P-bike-repair-c4",
+  "npc": "Bike mechanic",
+  "avatar": "🧑‍🔧",
+  "thing": "das Schloss",
+  "time": "um zwölf Uhr",
+  "price": "vierzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, Sie suchen ein Schloss und einen Helm. Fahren Sie eher in der Stadt oder auch längere Strecken?",
+    "npcEn": "Hello, you're looking for a lock and a helmet. Do you ride more in the city or also longer distances?",
+    "playerDe": "Ich fahre jeden Tag in Potsdam zur Arbeit und zur Universität, also brauche ich beides dringend.",
+    "playerEn": "I ride every day in Potsdam to work and university, so I urgently need both.",
+    "task": "Say you ride daily to work and university and need both."
+   },
+   {
+    "npcDe": "Wie teuer darf es sein?",
+    "npcEn": "How expensive may it be?",
+    "playerDe": "Zusammen höchstens sechzig Euro.",
+    "playerEn": "Together at most sixty euros.",
+    "task": "Say at most sixty euros together."
+   },
+   {
+    "npcDe": "Dieses Schloss ist sehr stabil und der Helm sitzt gut, ohne dass er am Kopf zu eng ist.",
+    "npcEn": "This lock is very sturdy and the helmet fits well without being too tight on your head.",
+    "playerDe": "Der Helm fühlt sich gut an, aber ist das Schloss auch für die Nacht sicher genug?",
+    "playerEn": "The helmet feels good, but is the lock safe enough for the night too?",
+    "task": "Ask if the lock is safe enough overnight."
+   },
+   {
+    "npcDe": "Steht das Rad draußen?",
+    "npcEn": "Is the bike outside?",
+    "playerDe": "Ja, mein Fahrrad steht nachts vor dem Haus, weil ich keinen Keller für es habe.",
+    "playerEn": "Yes, my bike stands outside the house at night because I have no cellar for it.",
+    "task": "Explain the bike is outside at night, no cellar."
+   },
+   {
+    "npcDe": "Dann nehmen Sie dieses stärkere Schloss. Es kostet etwas mehr, aber Ihr Fahrrad ist deutlich besser geschützt.",
+    "npcEn": "Then take this stronger lock. It costs a bit more, but your bike is clearly better protected.",
+    "playerDe": "Okay, Sicherheit ist mir wichtig.",
+    "playerEn": "Okay, safety is important to me.",
+    "task": "Agree safety matters."
+   },
+   {
+    "npcDe": "Gute Fahrt damit!",
+    "npcEn": "Have a good ride with it!",
+    "playerDe": "Vielen Dank für Ihre Beratung!",
+    "playerEn": "Thank you very much for your advice!",
+    "task": "Thank them for the advice."
+   }
+  ]
+ },
+ {
+  "id": "P-bike-repair-c5",
+  "npc": "Bike mechanic",
+  "avatar": "🧑‍🔧",
+  "thing": "die Inspektion",
+  "time": "um neun Uhr",
+  "price": "siebzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, zur jährlichen Inspektion prüfen wir Bremsen, Kette, Reifen, Licht und alle Schrauben an Ihrem Fahrrad.",
+    "npcEn": "Hello, for the annual check-up we inspect brakes, chain, tyres, lights and all screws on your bike.",
+    "playerDe": "Das klingt gut, weil ich das Fahrrad jeden Tag für Arbeit und Universität benutze.",
+    "playerEn": "That sounds good because I use the bike every day for work and university.",
+    "task": "Agree because you use it daily."
+   },
+   {
+    "npcDe": "Gibt es besondere Probleme?",
+    "npcEn": "Are there particular problems?",
+    "playerDe": "Die Kette macht manchmal Geräusche.",
+    "playerEn": "The chain sometimes makes noises.",
+    "task": "Say the chain sometimes makes noises."
+   },
+   {
+    "npcDe": "Ich reinige und öle die Kette und schaue, ob die Schaltung noch sauber und genau funktioniert.",
+    "npcEn": "I'll clean and oil the chain and check whether the gears still work cleanly and precisely.",
+    "playerDe": "Bitte prüfen Sie auch das Licht, weil ich oft abends und nachts unterwegs bin.",
+    "playerEn": "Please also check the lights because I'm often out in the evenings and at night.",
+    "task": "Ask to check lights because you're out at night."
+   },
+   {
+    "npcDe": "Wann brauchen Sie es zurück?",
+    "npcEn": "When do you need it back?",
+    "playerDe": "Morgen Abend wäre perfekt, weil ich dann wieder eine Schicht als Rider habe.",
+    "playerEn": "Tomorrow evening would be perfect because then I have another shift as a rider.",
+    "task": "Say tomorrow evening because of your shift."
+   },
+   {
+    "npcDe": "Das schaffen wir. Ich rufe Sie an, wenn wir bei der Inspektion etwas Teures oder Gefährliches finden.",
+    "npcEn": "We can manage that. I'll call you if we find anything expensive or dangerous during the check-up.",
+    "playerDe": "Ja, bitte rufen Sie mich an.",
+    "playerEn": "Yes, please call me.",
+    "task": "Ask them to call you."
+   },
+   {
+    "npcDe": "Bis morgen Abend!",
+    "npcEn": "See you tomorrow evening!",
+    "playerDe": "Vielen Dank, bis morgen!",
+    "playerEn": "Thank you very much, see you tomorrow!",
+    "task": "Thank them and say see you tomorrow."
+   }
+  ]
+ },
+ {
+  "id": "P-bike-repair-n1",
+  "npc": "Bike mechanic",
+  "avatar": "🧑‍🔧",
+  "thing": "den Akku",
+  "time": "um elf Uhr",
+  "price": "dreißig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, Sie möchten den Akku von Ihrem E-Bike prüfen lassen. Wie weit kommen Sie noch mit einer Ladung?",
+    "npcEn": "Hello, you would like your e-bike battery checked. How far do you still get on one charge?",
+    "playerDe": "Früher waren es sechzig Kilometer, aber jetzt sind es nur noch ungefähr fünfunddreißig Kilometer.",
+    "playerEn": "Before it was sixty kilometres, but now it's only about thirty-five kilometres.",
+    "task": "Compare sixty kilometres before, thirty-five now."
+   },
+   {
+    "npcDe": "Wie alt ist der Akku?",
+    "npcEn": "How old is the battery?",
+    "playerDe": "Ungefähr drei Jahre alt.",
+    "playerEn": "About three years old.",
+    "task": "Say about three years old."
+   },
+   {
+    "npcDe": "Ich mache einen Kapazitätstest und prüfe auch die Kontakte, weil dort oft Schmutz und Feuchtigkeit Probleme machen.",
+    "npcEn": "I'll do a capacity test and also check the contacts because dirt and moisture often cause problems there.",
+    "playerDe": "Bitte sagen Sie mir ehrlich, ob ein neuer Akku nötig ist oder der alte noch reicht.",
+    "playerEn": "Please tell me honestly whether a new battery is necessary or the old one still suffices.",
+    "task": "Ask for an honest answer about a new battery."
+   },
+   {
+    "npcDe": "Laden Sie immer voll?",
+    "npcEn": "Do you always charge fully?",
+    "playerDe": "Ja, ich lade den Akku jede Nacht komplett voll, weil ich morgens früh losfahre.",
+    "playerEn": "Yes, I charge the battery completely full every night because I leave early in the morning.",
+    "task": "Say you charge fully every night."
+   },
+   {
+    "npcDe": "Das ist okay, aber im Winter sollten Sie den Akku drinnen warm lagern und nicht draußen lassen.",
+    "npcEn": "That is okay, but in winter you should store the battery warm inside and not leave it outside.",
+    "playerDe": "Guter Tipp, vielen Dank.",
+    "playerEn": "Good tip, thank you very much.",
+    "task": "Thank them for the tip."
+   },
+   {
+    "npcDe": "Morgen ist der Test fertig.",
+    "npcEn": "The test will be ready tomorrow.",
+    "playerDe": "Perfekt, ich komme morgen wieder.",
+    "playerEn": "Perfect, I'll come again tomorrow.",
+    "task": "Say you'll come tomorrow."
+   }
+  ]
+ },
+ {
+  "id": "P-bike-repair-n2",
+  "npc": "Bike mechanic",
+  "avatar": "🧑‍🔧",
+  "thing": "die Winterreifen",
+  "time": "um zehn Uhr",
+  "price": "achtzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, der Winter kommt bald. Möchten Sie Winterreifen für Ihr Fahrrad oder nur mehr Profil für Regen?",
+    "npcEn": "Hello, winter is coming soon. Would you like winter tyres for your bike or just more tread for rain?",
+    "playerDe": "Ich fahre auch im Winter zur Arbeit, deshalb brauche ich Reifen mit gutem Halt auf Eis.",
+    "playerEn": "I also ride to work in winter, so I need tyres with good grip on ice.",
+    "task": "Say you ride in winter and need grip on ice."
+   },
+   {
+    "npcDe": "Fahren Sie bei Schnee?",
+    "npcEn": "Do you ride in snow?",
+    "playerDe": "Ja, leider auch bei Schnee.",
+    "playerEn": "Yes, unfortunately also in snow.",
+    "task": "Say yes, also in snow."
+   },
+   {
+    "npcDe": "Dann empfehle ich Reifen mit kleinen Spikes, damit Sie auf glatten Straßen deutlich sicherer unterwegs sind.",
+    "npcEn": "Then I recommend tyres with small spikes so that you are clearly safer on slippery roads.",
+    "playerDe": "Sind Spikes in der Stadt erlaubt und machen sie auf normalem Asphalt Probleme?",
+    "playerEn": "Are spikes allowed in the city and do they cause problems on normal asphalt?",
+    "task": "Ask if spikes are allowed and okay on asphalt."
+   },
+   {
+    "npcDe": "Wie breit sind Ihre Reifen?",
+    "npcEn": "How wide are your tyres?",
+    "playerDe": "Das weiß ich nicht genau, aber Sie können es hier am Fahrrad direkt messen.",
+    "playerEn": "I don't know exactly, but you can measure it here directly on the bike.",
+    "task": "Say you don't know, they can measure it."
+   },
+   {
+    "npcDe": "Ich messe kurz nach und bestelle die passende Größe, wenn wir sie nicht hier im Laden haben.",
+    "npcEn": "I'll measure quickly and order the right size if we don't have it here in the shop.",
+    "playerDe": "Alles klar, vielen Dank.",
+    "playerEn": "All right, thank you very much.",
+    "task": "Confirm briefly."
+   },
+   {
+    "npcDe": "In zwei Tagen sind sie da.",
+    "npcEn": "They'll be here in two days.",
+    "playerDe": "Super, dann komme ich wieder.",
+    "playerEn": "Great, then I'll come again.",
+    "task": "Say you'll come again."
+   }
+  ]
+ },
+ {
+  "id": "P-bike-repair-n3",
+  "npc": "Bike mechanic",
+  "avatar": "🧑‍🔧",
+  "thing": "die Versicherungsunterlagen",
+  "time": "um zwölf Uhr",
+  "price": "zwanzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, das tut mir leid mit Ihrem gestohlenen Fahrrad. Welche Papiere braucht Ihre Versicherung genau von uns?",
+    "npcEn": "Hello, I'm sorry about your stolen bike. Which papers does your insurance need exactly from us?",
+    "playerDe": "Die Versicherung braucht die Rechnung und die Rahmennummer, aber ich habe nur noch Fotos davon.",
+    "playerEn": "The insurance needs the invoice and the frame number, but I only have photos of them.",
+    "task": "Explain insurance needs invoice and frame number, you have photos."
+   },
+   {
+    "npcDe": "Haben Sie Anzeige erstattet?",
+    "npcEn": "Have you filed a report?",
+    "playerDe": "Ja, gestern bei der Polizei.",
+    "playerEn": "Yes, yesterday at the police.",
+    "task": "Say yes, yesterday at the police."
+   },
+   {
+    "npcDe": "Gut. Wir haben Ihr Fahrrad hier gewartet, deshalb steht die Rahmennummer auch in unserem System gespeichert.",
+    "npcEn": "Good. We serviced your bike here, so the frame number is also stored in our system.",
+    "playerDe": "Können Sie mir bitte eine Kopie ausdrucken, damit ich sie an die Versicherung schicken kann?",
+    "playerEn": "Can you please print me a copy so that I can send it to the insurance?",
+    "task": "Ask for a printed copy for insurance."
+   },
+   {
+    "npcDe": "Brauchen Sie ein neues Rad?",
+    "npcEn": "Do you need a new bike?",
+    "playerDe": "Ja, dringend für meine Arbeit, aber zuerst muss die Versicherung den Schaden bezahlen.",
+    "playerEn": "Yes, urgently for my work, but first the insurance must pay for the damage.",
+    "task": "Say urgently for work, but insurance must pay first."
+   },
+   {
+    "npcDe": "Ich drucke alles aus und schreibe auch den geschätzten Wert Ihres Fahrrads für die Versicherung dazu.",
+    "npcEn": "I'll print everything out and also add the estimated value of your bike for the insurance.",
+    "playerDe": "Das hilft mir sehr, danke.",
+    "playerEn": "That helps me a lot, thank you.",
+    "task": "Say that helps a lot."
+   },
+   {
+    "npcDe": "Viel Glück mit der Versicherung!",
+    "npcEn": "Good luck with the insurance!",
+    "playerDe": "Danke, Ihre Hilfe bedeutet mir viel!",
+    "playerEn": "Thank you, your help means a lot to me!",
+    "task": "Thank them warmly."
+   }
+  ]
+ }
+]

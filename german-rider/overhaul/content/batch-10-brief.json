@@ -1,0 +1,202 @@
+[
+ {
+  "id": "P-bank-w1",
+  "mode": "place",
+  "place": "Bank",
+  "icon": "🏦",
+  "placeIdx": 10,
+  "kind": "wild",
+  "idx": 0,
+  "topic": "card swallowed by ATM abroad"
+ },
+ {
+  "id": "P-bank-w2",
+  "mode": "place",
+  "place": "Bank",
+  "icon": "🏦",
+  "placeIdx": 10,
+  "kind": "wild",
+  "idx": 1,
+  "topic": "money sent to wrong person"
+ },
+ {
+  "id": "P-landlord-wg-c1",
+  "mode": "place",
+  "place": "Landlord / WG",
+  "icon": "🏠",
+  "placeIdx": 11,
+  "kind": "core",
+  "idx": 0,
+  "topic": "flat viewing"
+ },
+ {
+  "id": "P-landlord-wg-c2",
+  "mode": "place",
+  "place": "Landlord / WG",
+  "icon": "🏠",
+  "placeIdx": 11,
+  "kind": "core",
+  "idx": 1,
+  "topic": "contract & deposit"
+ },
+ {
+  "id": "P-landlord-wg-c3",
+  "mode": "place",
+  "place": "Landlord / WG",
+  "icon": "🏠",
+  "placeIdx": 11,
+  "kind": "core",
+  "idx": 2,
+  "topic": "heating broken"
+ },
+ {
+  "id": "P-landlord-wg-c4",
+  "mode": "place",
+  "place": "Landlord / WG",
+  "icon": "🏠",
+  "placeIdx": 11,
+  "kind": "core",
+  "idx": 3,
+  "topic": "flatmate chores & quiet hours"
+ },
+ {
+  "id": "P-landlord-wg-c5",
+  "mode": "place",
+  "place": "Landlord / WG",
+  "icon": "🏠",
+  "placeIdx": 11,
+  "kind": "core",
+  "idx": 4,
+  "topic": "moving-out inspection"
+ },
+ {
+  "id": "P-landlord-wg-n1",
+  "mode": "place",
+  "place": "Landlord / WG",
+  "icon": "🏠",
+  "placeIdx": 11,
+  "kind": "niche",
+  "idx": 0,
+  "topic": "WG casting interview"
+ },
+ {
+  "id": "P-landlord-wg-n2",
+  "mode": "place",
+  "place": "Landlord / WG",
+  "icon": "🏠",
+  "placeIdx": 11,
+  "kind": "niche",
+  "idx": 1,
+  "topic": "neighbour noise (Ruhezeit)"
+ },
+ {
+  "id": "P-landlord-wg-n3",
+  "mode": "place",
+  "place": "Landlord / WG",
+  "icon": "🏠",
+  "placeIdx": 11,
+  "kind": "niche",
+  "idx": 2,
+  "topic": "subletting for summer"
+ },
+ {
+  "id": "P-landlord-wg-w1",
+  "mode": "place",
+  "place": "Landlord / WG",
+  "icon": "🏠",
+  "placeIdx": 11,
+  "kind": "wild",
+  "idx": 0,
+  "topic": "landlord sells the flat"
+ },
+ {
+  "id": "P-landlord-wg-w2",
+  "mode": "place",
+  "place": "Landlord / WG",
+  "icon": "🏠",
+  "placeIdx": 11,
+  "kind": "wild",
+  "idx": 1,
+  "topic": "water damage from your bathroom"
+ },
+ {
+  "id": "P-krankenkasse-c1",
+  "mode": "place",
+  "place": "Krankenkasse",
+  "icon": "🪪",
+  "placeIdx": 12,
+  "kind": "core",
+  "idx": 0,
+  "topic": "signing up (student tariff)"
+ },
+ {
+  "id": "P-krankenkasse-c2",
+  "mode": "place",
+  "place": "Krankenkasse",
+  "icon": "🪪",
+  "placeIdx": 12,
+  "kind": "core",
+  "idx": 1,
+  "topic": "lost insurance card"
+ },
+ {
+  "id": "P-krankenkasse-c3",
+  "mode": "place",
+  "place": "Krankenkasse",
+  "icon": "🪪",
+  "placeIdx": 12,
+  "kind": "core",
+  "idx": 2,
+  "topic": "reimbursement claim"
+ },
+ {
+  "id": "P-krankenkasse-c4",
+  "mode": "place",
+  "place": "Krankenkasse",
+  "icon": "🪪",
+  "placeIdx": 12,
+  "kind": "core",
+  "idx": 3,
+  "topic": "coverage when travelling"
+ },
+ {
+  "id": "P-krankenkasse-c5",
+  "mode": "place",
+  "place": "Krankenkasse",
+  "icon": "🪪",
+  "placeIdx": 12,
+  "kind": "core",
+  "idx": 4,
+  "topic": "certificate for university"
+ },
+ {
+  "id": "P-krankenkasse-n1",
+  "mode": "place",
+  "place": "Krankenkasse",
+  "icon": "🪪",
+  "placeIdx": 12,
+  "kind": "niche",
+  "idx": 0,
+  "topic": "bonus programme points"
+ },
+ {
+  "id": "P-krankenkasse-n2",
+  "mode": "place",
+  "place": "Krankenkasse",
+  "icon": "🪪",
+  "placeIdx": 12,
+  "kind": "niche",
+  "idx": 1,
+  "topic": "dental costs coverage"
+ },
+ {
+  "id": "P-krankenkasse-n3",
+  "mode": "place",
+  "place": "Krankenkasse",
+  "icon": "🪪",
+  "placeIdx": 12,
+  "kind": "niche",
+  "idx": 2,
+  "topic": "therapy waiting list"
+ }
+]

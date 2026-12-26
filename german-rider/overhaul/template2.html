@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>German Rider — Journey & Place Mode</title>
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:linear-gradient(160deg,#123524,#1d5c3f 55%,#2a7a52);color:#fff;min-height:100vh}
+#app{max-width:560px;margin:0 auto;padding:14px 14px 40px}
+header{display:flex;align-items:center;justify-content:space-between;gap:8px}
+h1{font-size:24px;margin:6px 0 2px}h2{margin:10px 0 4px}
+.sub{opacity:.88;font-size:13.5px;margin:0 0 10px;line-height:1.45}
+.pill{background:rgba(255,255,255,.16);border:1.5px solid rgba(255,255,255,.45);border-radius:999px;padding:6px 12px;font-weight:800;font-size:14px;white-space:nowrap}
+.screen{display:none}.screen.active{display:block;animation:fade .3s ease}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+#mapwrap{border-radius:18px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+#mapwrap svg{display:block;width:100%;height:auto}
+.card{background:rgba(255,255,255,.13);border:1.5px solid rgba(255,255,255,.35);border-radius:16px;padding:14px;margin:12px 0}
+.modecard{width:100%;text-align:left;color:#fff;font-family:inherit;cursor:pointer;background:rgba(255,255,255,.14);border:2px solid rgba(255,255,255,.45);border-radius:18px;padding:16px;margin:10px 0}
+.modecard b{font-size:19px}.modecard small{display:block;opacity:.9;font-size:13.5px;margin-top:5px;line-height:1.45}
+.cycle{font-weight:800;margin:16px 0 8px;font-size:15px}
+.lvl{text-align:left;border:2px solid rgba(255,255,255,.4);background:rgba(255,255,255,.12);color:#fff;border-radius:14px;padding:10px 12px;font-family:inherit;cursor:pointer;width:100%}
+.lvl b{font-size:14.5px}.lvl small{display:block;opacity:.88;font-size:12px;margin-top:2px;line-height:1.35}
+.lvl.locked{opacity:.45}.lvl.next{border-color:#ffb703;background:rgba(255,183,3,.22)}
+.lvl .stars{color:#ffd60a;font-size:13px;letter-spacing:1px}
+.rowbtn{margin:8px 0}
+button.big{width:100%;padding:14px;border:none;border-radius:14px;background:#ffb703;color:#3a2a00;font-family:inherit;font-size:16px;font-weight:800;cursor:pointer;margin:8px 0}
+button.ghost{width:100%;padding:12px;border-radius:14px;background:transparent;color:#fff;border:2px solid rgba(255,255,255,.5);font-family:inherit;font-size:15px;font-weight:700;cursor:pointer;margin:6px 0}
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.chip{border:2px solid rgba(255,255,255,.5);background:transparent;color:#fff;border-radius:999px;padding:7px 12px;font-family:inherit;font-weight:700;font-size:13px;cursor:pointer}
+.chip.on{background:#ffb703;color:#3a2a00;border-color:#ffb703}
+input.search{width:100%;padding:12px 14px;border-radius:14px;border:2px solid rgba(255,255,255,.5);background:rgba(255,255,255,.14);color:#fff;font-family:inherit;font-size:15px}
+input.search::placeholder{color:rgba(255,255,255,.75)}
+.progress{height:10px;background:rgba(255,255,255,.25);border-radius:99px;overflow:hidden;margin:10px 0}
+.progress i{display:block;height:100%;background:#ffb703;width:0;transition:width .3s}
+.npc{display:flex;gap:10px;align-items:flex-start}
+.face{font-size:38px;background:rgba(255,255,255,.9);border-radius:50%;width:58px;height:58px;display:flex;align-items:center;justify-content:center;flex:0 0 auto}
+.bubble{background:#fff;color:#17301f;border-radius:16px;padding:12px 14px;flex:1}
+.bubble .who{font-size:12px;font-weight:800;color:#2a7a52;text-transform:uppercase;letter-spacing:.4px}
+.bubble .de{font-size:17px;line-height:1.45;margin:4px 0}
+.bubble .en{font-size:14px;color:#4a5d50;display:none}
+.task{font-size:15.5px;line-height:1.45;margin:12px 2px}
+.opt{display:block;width:100%;text-align:left;padding:13px 14px;margin:8px 0;border-radius:14px;border:2px solid rgba(255,255,255,.45);background:rgba(255,255,255,.12);color:#fff;font-family:inherit;font-size:16px;cursor:pointer;line-height:1.4}
+.opt small{display:none;opacity:.85;font-size:13px;margin-top:3px}
+.opt.right{background:#2e9e5b;border-color:#2e9e5b}.opt.wrong{background:#b23a48;border-color:#b23a48}
+.tiles{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.tile{padding:10px 13px;border-radius:12px;border:2px solid rgba(255,255,255,.5);background:rgba(255,255,255,.14);color:#fff;font-family:inherit;font-size:15.5px;cursor:pointer}
+.tile.used{opacity:.3;pointer-events:none}
+#built{min-height:52px;background:rgba(0,0,0,.22);border:1.5px dashed rgba(255,255,255,.5);border-radius:14px;padding:12px;font-size:16.5px;line-height:1.5}
+.row{display:flex;gap:8px}.row button{flex:1}
+.feedback{min-height:24px;font-size:15px;margin:10px 2px;line-height:1.45}
+.learn{background:rgba(255,183,3,.2);border:1.5px solid #ffb703;border-radius:14px;padding:12px 14px;display:none}
+.learn .de{font-size:17px;font-weight:700}.learn .en{opacity:.9;font-size:14px;margin-top:3px}
+.phrase{padding:9px 0;border-bottom:1px solid rgba(255,255,255,.18)}
+.phrase .de{font-weight:700;font-size:15.5px}.phrase .en{opacity:.85;font-size:13.5px}
+.phrase button{float:right;border:none;background:rgba(255,255,255,.2);color:#fff;border-radius:9px;padding:5px 9px;cursor:pointer;font-size:15px}
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%) translateY(80px);background:#10281a;color:#fff;padding:11px 18px;border-radius:999px;font-weight:700;transition:transform .3s;z-index:9;max-width:92vw;text-align:center}
+.toast.show{transform:translateX(-50%) translateY(0)}
+.bigstars{font-size:44px;text-align:center;letter-spacing:6px;margin:8px 0}
+.story{font-style:italic}
+</style></head><body>
+<div id="app">
+<header><div><h1>🚲 German Rider</h1>
+<p class="sub">Journey: One Year in Potsdam · Place Mode: 45 places, 450 scenarios</p></div>
+<div class="pill" id="totalstars">⭐ 0</div></header>
+
+<section id="home" class="screen active">
+<div id="mapwrap">__MAP_SVG__</div>
+<button class="modecard" id="journeybtn"><b>📖 Journey Mode — One Year in Potsdam</b><small id="journeysub"></small></button>
+<button class="modecard" id="placebtn"><b>📍 Place Mode — Pick a location, practise its conversations</b><small id="placesub"></small></button>
+<div class="row"><button class="ghost" id="phrasej">📖 Journey phrasebook</button>
+<button class="ghost" id="phrasep">📖 Place phrasebook</button></div>
+</section>
+
+<section id="journey" class="screen">
+<button class="ghost" data-home>← Home</button>
+<h2>📖 One Year in Potsdam</h2>
+<p class="sub">From arrival at Potsdam Hauptbahnhof to welcoming the next new student — 72 episodes, lengths cycle 7 → 12 → 18 → 24.</p>
+<div class="card" id="nextcard"></div><div id="episodes"></div>
+</section>
+
+<section id="places" class="screen">
+<button class="ghost" data-home>← Home</button>
+<h2>📍 Place Mode</h2>
+<p class="sub">Select a location and have a conversation of that type. Core scenarios are open; Niche opens after 3 Core cleared at that place, Wild/Edge after all 5 Core.</p>
+<input class="search" id="placesearch" placeholder="🔎 Search places or scenarios…">
+<div class="filters" id="kindfilters"></div>
+<button class="big" id="randombtn">🎲 Random scenario</button>
+<div id="placelist"></div>
+</section>
+
+<section id="placedetail" class="screen">
+<button class="ghost" id="detailback">← All places</button>
+<h2 id="detailtitle"></h2><p class="sub" id="detailsub"></p>
+<div id="scenariolist"></div>
+<h2>📖 Sentences from this place</h2><div id="detailphrases"></div>
+</section>
+
+<section id="level" class="screen">
+<button class="ghost" id="backbtn">← Back</button>
+<h2 id="lvtitle"></h2><p class="sub story" id="lvintro"></p><p class="sub" id="lvmission"></p>
+<div class="progress"><i id="bar"></i></div>
+<div class="npc"><div class="face" id="npcface">🧑</div>
+<div class="bubble"><div class="who" id="npcwho"></div><div class="de" id="npcde"></div><div class="en" id="npcen"></div></div></div>
+<div class="row" style="margin-top:10px"><button class="ghost" id="speakbtn">🔊 Listen</button>
+<button class="ghost" id="helpbtn">🇬🇧 English help (−1 ⭐)</button></div>
+<p class="task" id="task"></p><div id="choices"></div>
+<div id="tilearea" style="display:none"><div id="built">Tap the chunks in order…</div>
+<div class="tiles" id="tiles"></div>
+<div class="row"><button class="ghost" id="undobtn">↩ Undo</button>
+<button class="big" id="checkbtn" style="margin:6px 0">Check ✓</button></div></div>
+<p class="feedback" id="feedback"></p>
+<div class="learn" id="learn"><div class="de" id="learnde"></div><div class="en" id="learnen"></div></div>
+<button class="big" id="nextbtn" style="display:none">Next →</button>
+</section>
+
+<section id="clear" class="screen">
+<div class="card" style="text-align:center"><h2 id="cleartitle"></h2>
+<div class="bigstars" id="clearstars"></div><p id="clearline"></p>
+<p class="story" id="clearoutro"></p></div>
+<button class="big" id="clearnext"></button>
+<button class="ghost" id="clearback"></button>
+</section>
+
+<section id="phrasebook" class="screen">
+<button class="ghost" data-home>← Home</button>
+<h2 id="phrasetitle">📖 Phrasebook</h2><p class="sub" id="phrasesub"></p><div id="phrases"></div>
+</section>
+</div>
+<div class="toast" id="toast"></div>
+<script>
+const DATA = __DATA__;
+const KIND={core:["🟢 Core","First time → Mastery"],niche:["🟣 Niche","Specific & niche"],wild:["🔴 Wild / Edge","Edge cases"]};
+let state=JSON.parse(localStorage.getItem("germanRiderV3")||'{"journey":{},"place":{}}');
+let cur=null,curMode=null,stepIdx=0,mistakes=0,helpUsed=false,built=[],answered=false;
+let kindFilter="all",currentPlace=null;
+const $=id=>document.getElementById(id);
+function save(){localStorage.setItem("germanRiderV3",JSON.stringify(state));}
+function toast(m){const t=$("toast");t.textContent=m;t.classList.add("show");setTimeout(()=>t.classList.remove("show"),2600);}
+function speak(text){try{const u=new SpeechSynthesisUtterance(text);u.lang="de-DE";u.rate=.92;speechSynthesis.cancel();speechSynthesis.speak(u);}catch(e){}}
+function show(id){document.querySelectorAll(".screen").forEach(s=>s.classList.remove("active"));$(id).classList.add("active");window.scrollTo(0,0);}
+function starsOf(mode,id){return state[mode][id]||0;}
+function modeStars(mode){return Object.values(state[mode]).reduce((a,b)=>a+b,0);}
+function clearedCount(mode){return Object.keys(state[mode]).length;}
+function renderHome(){
+  $("totalstars").textContent="⭐ "+(modeStars("journey")+modeStars("place"));
+  const jn=DATA.journey.find(e=>!state.journey[e.id]);
+  $("journeysub").textContent=clearedCount("journey")+"/72 episodes cleared · "+modeStars("journey")+" stars"+(jn?" · Next: Episode "+jn.n+" — "+jn.topic:" · 🏆 Story complete!");
+  $("placesub").textContent=clearedCount("place")+"/450 scenarios cleared · "+modeStars("place")+" stars · Core open, Niche & Wild unlock by mastery";
+  show("home");
+}
+document.querySelectorAll("[data-home]").forEach(b=>b.onclick=renderHome);
+$("journeybtn").onclick=renderJourney;
+$("placebtn").onclick=renderPlaces;
+function renderJourney(){
+  const wrap=$("episodes");wrap.innerHTML="";
+  const next=DATA.journey.find(e=>!state.journey[e.id]);
+  $("nextcard").innerHTML=next?"🎯 <b>Next: Episode "+next.n+" — "+next.topic+"</b><br>"+next.icon+" "+next.place+" · "+next.steps.length+" exchanges":"🏆 <b>Journey complete!</b> One year in Potsdam, done. Replay episodes for 3 stars.";
+  let act=null;
+  for(const ep of DATA.journey){
+    if(ep.act!==act){act=ep.act;const h=document.createElement("div");h.className="cycle";h.textContent=act;wrap.appendChild(h);}
+    const open=ep.n===1||!!state.journey[DATA.journey[ep.n-2].id];
+    const st=starsOf("journey",ep.id);
+    const b=document.createElement("button");
+    b.className="lvl rowbtn"+(open?"":" locked")+(next&&ep.id===next.id?" next":"");
+    b.innerHTML="<b>"+(open?ep.icon:"🔒")+" Ep. "+ep.n+" · "+ep.topic+"</b><small>"+ep.place+" · "+ep.steps.length+" exchanges</small>"+(st?'<span class="stars">'+"★".repeat(st)+"☆".repeat(3-st)+"</span>":"");
+    b.onclick=()=>open?startConv(ep,"journey"):toast("🔒 Clear Episode "+(ep.n-1)+" first");
+    wrap.appendChild(b);
+  }
+  show("journey");
+}
+function placeCleared(place,kind){return place.scenarios.filter(s=>s.kind===kind&&state.place[s.id]).length;}
+function scenarioOpen(place,s){
+  if(s.kind==="core")return true;
+  if(s.kind==="niche")return placeCleared(place,"core")>=3;
+  return placeCleared(place,"core")>=5;
+}
+function renderPlaces(){
+  const kf=$("kindfilters");kf.innerHTML="";
+  for(const [k,label] of [["all","All"],["core","🟢 Core"],["niche","🟣 Niche"],["wild","🔴 Wild"],["practice","⭐ Needs practice"]]){
+    const c=document.createElement("button");c.className="chip"+(kindFilter===k?" on":"");
+    c.textContent=label;c.onclick=()=>{kindFilter=k;renderPlaces();};kf.appendChild(c);
+  }
+  const q=($("placesearch").value||"").toLowerCase();
+  const wrap=$("placelist");wrap.innerHTML="";
+  for(const place of DATA.places){
+    const match=!q||place.name.toLowerCase().includes(q)||place.scenarios.some(s=>s.topic.toLowerCase().includes(q));
+    if(!match)continue;
+    if(kindFilter==="practice"&&!place.scenarios.some(s=>state.place[s.id]&&state.place[s.id]<3))continue;
+    const core=placeCleared(place,"core"),total=place.scenarios.filter(s=>state.place[s.id]).length;
+    const badge=placeCleared(place,"wild")===2?" 🏅":"";
+    const b=document.createElement("button");b.className="lvl rowbtn";
+    b.innerHTML="<b>"+place.icon+" "+place.name+badge+"</b><small>"+total+"/10 scenarios · Core "+"●".repeat(core)+"○".repeat(5-core)+" · Niche "+placeCleared(place,"niche")+"/3 · Wild "+placeCleared(place,"wild")+"/2</small>";
+    b.onclick=()=>renderPlaceDetail(place);
+    wrap.appendChild(b);
+  }
+  show("places");
+}
+$("placesearch").oninput=renderPlaces;
+$("randombtn").onclick=()=>{
+  const open=[];
+  for(const p of DATA.places)for(const s of p.scenarios)
+    if(scenarioOpen(p,s)&&(kindFilter==="all"||kindFilter==="practice"||s.kind===kindFilter))open.push([p,s]);
+  if(!open.length)return toast("No open scenarios for this filter");
+  const [p,s]=open[Math.floor(Math.random()*open.length)];
+  currentPlace=p;startConv(s,"place");
+};
+function renderPlaceDetail(place){
+  currentPlace=place;
+  $("detailtitle").textContent=place.icon+" "+place.name;
+  $("detailsub").textContent="Select a conversation at this location. Core open · Niche after 3 Core · Wild after 5 Core.";
+  const wrap=$("scenariolist");wrap.innerHTML="";
+  for(const kind of ["core","niche","wild"]){
+    if(kindFilter!=="all"&&kindFilter!=="practice"&&kindFilter!==kind)continue;
+    const h=document.createElement("div");h.className="cycle";
+    h.textContent=KIND[kind][0]+" — "+KIND[kind][1];wrap.appendChild(h);
+    for(const s of place.scenarios.filter(x=>x.kind===kind)){
+      if(kindFilter==="practice"&&!(state.place[s.id]&&state.place[s.id]<3))continue;
+      const open=scenarioOpen(place,s),st=starsOf("place",s.id);
+      const b=document.createElement("button");
+      b.className="lvl rowbtn"+(open?"":" locked");
+      b.innerHTML="<b>"+(open?"":"🔒 ")+s.topic+"</b><small>"+s.steps.length+" exchanges</small>"+(st?'<span class="stars">'+"★".repeat(st)+"☆".repeat(3-st)+"</span>":"");
+      b.onclick=()=>open?startConv(s,"place"):toast(kind==="niche"?"🔒 Clear 3 Core scenarios here first":"🔒 Clear all 5 Core scenarios here first");
+      wrap.appendChild(b);
+    }
+  }
+  const seen=new Set(),rows=[];
+  for(const s of place.scenarios)if(state.place[s.id])
+    for(const st of s.steps)if(!seen.has(st.learn.de)){seen.add(st.learn.de);rows.push(st.learn);}
+  const pw=$("detailphrases");
+  pw.innerHTML=rows.length?"":"<p class='sub'>Clear a scenario here and its sentences appear.</p>";
+  for(const r of rows)pw.appendChild(phraseRow(r,""));
+  show("placedetail");
+}
+$("detailback").onclick=renderPlaces;
+function phraseRow(r,tag){
+  const d=document.createElement("div");d.className="phrase";
+  d.innerHTML="<button>🔊</button><div class='de'></div><div class='en'></div>";
+  d.querySelector(".de").textContent=r.de;
+  d.querySelector(".en").textContent=(tag?tag+" · ":"")+r.en;
+  d.querySelector("button").onclick=()=>speak(r.de);
+  return d;
+}
+function renderPhrasebook(mode){
+  const convs=mode==="journey"?DATA.journey:DATA.places.flatMap(p=>p.scenarios);
+  const seen=new Set(),rows=[];
+  for(const c of convs)if(state[mode][c.id])
+    for(const s of c.steps)if(!seen.has(s.learn.de)){seen.add(s.learn.de);rows.push({learn:s.learn,tag:c.place});}
+  $("phrasetitle").textContent=mode==="journey"?"📖 Journey phrasebook":"📖 Place phrasebook";
+  $("phrasesub").textContent=rows.length+" sentences from cleared "+(mode==="journey"?"episodes":"scenarios")+".";
+  const wrap=$("phrases");wrap.innerHTML=rows.length?"":"<p>Clear something first and sentences appear here.</p>";
+  for(const r of rows)wrap.appendChild(phraseRow(r.learn,r.tag));
+  show("phrasebook");
+}
+$("phrasej").onclick=()=>renderPhrasebook("journey");
+$("phrasep").onclick=()=>renderPhrasebook("place");
+function startConv(conv,mode){
+  cur=conv;curMode=mode;stepIdx=0;mistakes=0;helpUsed=false;
+  $("lvtitle").textContent=conv.icon+" "+(mode==="journey"?"Episode "+conv.n+" · ":"")+conv.topic;
+  $("lvintro").textContent=conv.intro||"";
+  $("lvmission").innerHTML="🎯 "+conv.place+" · "+conv.steps.length+" exchanges · short &amp; long sentences on both sides. English help costs a star ⭐";
+  show("level");renderStep();
+}
+$("backbtn").onclick=()=>curMode==="journey"?renderJourney():(currentPlace?renderPlaceDetail(currentPlace):renderPlaces());
+function renderStep(){
+  const s=cur.steps[stepIdx];answered=false;built=[];
+  $("bar").style.width=(stepIdx/cur.steps.length*100)+"%";
+  $("npcface").textContent=s.npc.avatar;
+  $("npcwho").textContent=s.npc.who+" · "+(stepIdx+1)+"/"+cur.steps.length;
+  $("npcde").textContent=s.npc.de;$("npcen").textContent=s.npc.en;
+  $("npcen").style.display=helpUsed?"block":"none";
+  $("task").textContent="🗣️ "+s.task;
+  $("feedback").textContent="";$("learn").style.display="none";$("nextbtn").style.display="none";
+  const ch=$("choices");ch.innerHTML="";
+  if(s.type==="choice"){
+    $("tilearea").style.display="none";ch.style.display="block";
+    s.options.forEach(o=>{
+      const b=document.createElement("button");b.className="opt";
+      b.innerHTML=o.de+"<small>"+o.en+"</small>";
+      b.querySelector("small").style.display=helpUsed?"block":"none";
+      b.onclick=()=>answerChoice(b,o);ch.appendChild(b);
+    });
+  }else{
+    ch.style.display="none";$("tilearea").style.display="block";
+    $("built").textContent="Tap the chunks in order…";
+    const tiles=$("tiles");tiles.innerHTML="";
+    shuffle(s.answer.slice(),hash(cur.id)+stepIdx).forEach(chunk=>{
+      const b=document.createElement("button");b.className="tile";b.textContent=chunk;
+      b.onclick=()=>{if(answered)return;built.push(chunk);b.classList.add("used");$("built").textContent=built.join(" ");};
+      tiles.appendChild(b);
+    });
+  }
+}
+function hash(str){let h=0;for(const c of str)h=(h*31+c.charCodeAt(0))%100000;return h;}
+function shuffle(a,seed){let x=seed||1;
+  for(let i=a.length-1;i>0;i--){x=(x*9301+49297)%233280;const j=Math.floor(x/233280*(i+1));[a[i],a[j]]=[a[j],a[i]];}
+  if(a.join(" ")===cur.steps[stepIdx].answer.join(" ")&&a.length>1)[a[0],a[1]]=[a[1],a[0]];
+  return a;}
+function showLearn(){const s=cur.steps[stepIdx];
+  $("learnde").textContent="💬 "+s.learn.de;$("learnen").textContent=s.learn.en;
+  $("learn").style.display="block";$("nextbtn").style.display="block";
+  $("nextbtn").textContent=stepIdx===cur.steps.length-1?"Finish 🏁":"Next →";
+  speak(s.learn.de);}
+function answerChoice(btn,opt){if(answered)return;
+  if(opt.right){answered=true;btn.classList.add("right");$("feedback").textContent="✅ Genau!";showLearn();}
+  else{mistakes++;btn.classList.add("wrong");btn.disabled=true;$("feedback").textContent=cur.steps[stepIdx].wrong;}}
+$("undobtn").onclick=()=>{if(answered||!built.length)return;
+  const last=built.pop();
+  document.querySelectorAll(".tile.used").forEach(t=>{if(t.textContent===last)t.classList.remove("used");});
+  $("built").textContent=built.length?built.join(" "):"Tap the chunks in order…";};
+$("checkbtn").onclick=()=>{if(answered)return;const s=cur.steps[stepIdx];
+  if(built.join(" ")===s.learn.de){answered=true;$("feedback").textContent="✅ Genau!";showLearn();}
+  else{mistakes++;$("feedback").textContent=s.wrong;}};
+$("nextbtn").onclick=()=>{stepIdx++;if(stepIdx<cur.steps.length)renderStep();else finishConv();};
+function finishConv(){
+  const stars=Math.max(1,3-(mistakes>0?1:0)-(helpUsed?1:0));
+  state[curMode][cur.id]=Math.max(state[curMode][cur.id]||0,stars);save();
+  $("cleartitle").textContent=cur.icon+" "+cur.topic+" — cleared!";
+  $("clearstars").textContent="★".repeat(stars)+"☆".repeat(3-stars);
+  $("clearline").innerHTML=cur.place+" · "+cur.steps.length+" exchanges. "+(mistakes?mistakes+" mistake(s). ":"No mistakes! ")+(helpUsed?"English help used.":"No English help!");
+  $("clearoutro").textContent=cur.outro||"";
+  if(curMode==="journey"){
+    const nx=DATA.journey[cur.n];
+    $("clearnext").textContent=nx?"▶ Episode "+nx.n+" — "+nx.topic:"🏆 Journey complete — back home";
+    $("clearnext").onclick=()=>nx?startConv(nx,"journey"):renderHome();
+    $("clearback").textContent="📖 All episodes";
+    $("clearback").onclick=renderJourney;
+  }else{
+    $("clearnext").textContent="🎲 Random scenario";
+    $("clearnext").onclick=()=>$("randombtn").click();
+    $("clearback").textContent="📍 Back to "+(currentPlace?currentPlace.name:"places");
+    $("clearback").onclick=()=>currentPlace?renderPlaceDetail(currentPlace):renderPlaces();
+  }
+  show("clear");
+}
+$("speakbtn").onclick=()=>speak(cur.steps[stepIdx].npc.de);
+$("helpbtn").onclick=()=>{helpUsed=true;$("npcen").style.display="block";
+  document.querySelectorAll(".opt small").forEach(s=>s.style.display="block");
+  toast("🇬🇧 English help on (−1 ⭐)");};
+renderHome();
+</script>
+</body></html>

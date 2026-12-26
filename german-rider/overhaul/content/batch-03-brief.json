@@ -1,0 +1,182 @@
+[
+ {
+  "id": "J-41",
+  "mode": "journey",
+  "n": 41,
+  "act": "Act 3 — Student Life (27–42)",
+  "place": "Volkshochschule",
+  "icon": "🗣️",
+  "topic": "moving up a course level"
+ },
+ {
+  "id": "J-42",
+  "mode": "journey",
+  "n": 42,
+  "act": "Act 3 — Student Life (27–42)",
+  "place": "Weekly Market",
+  "icon": "🧺",
+  "topic": "flowers for Frau Yilmaz"
+ },
+ {
+  "id": "J-43",
+  "mode": "journey",
+  "n": 43,
+  "act": "Act 4 — Work, Money & Health (43–56)",
+  "place": "Workplace",
+  "icon": "💼",
+  "topic": "first rider shift, meeting Jonas"
+ },
+ {
+  "id": "J-44",
+  "mode": "journey",
+  "n": 44,
+  "act": "Act 4 — Work, Money & Health (43–56)",
+  "place": "Workplace",
+  "icon": "💼",
+  "topic": "swapping a shift for an exam"
+ },
+ {
+  "id": "J-45",
+  "mode": "journey",
+  "n": 45,
+  "act": "Act 4 — Work, Money & Health (43–56)",
+  "place": "Bike Repair",
+  "icon": "🚲",
+  "topic": "flat tyre before a shift"
+ },
+ {
+  "id": "J-46",
+  "mode": "journey",
+  "n": 46,
+  "act": "Act 4 — Work, Money & Health (43–56)",
+  "place": "Bus Stand",
+  "icon": "🚏",
+  "topic": "night bus after a late shift"
+ },
+ {
+  "id": "J-47",
+  "mode": "journey",
+  "n": 47,
+  "act": "Act 4 — Work, Money & Health (43–56)",
+  "place": "Hospital",
+  "icon": "🏥",
+  "topic": "emergency visit, describing pain"
+ },
+ {
+  "id": "J-48",
+  "mode": "journey",
+  "n": 48,
+  "act": "Act 4 — Work, Money & Health (43–56)",
+  "place": "Doctor",
+  "icon": "🩺",
+  "topic": "follow-up with Dr. Weber"
+ },
+ {
+  "id": "J-49",
+  "mode": "journey",
+  "n": 49,
+  "act": "Act 4 — Work, Money & Health (43–56)",
+  "place": "Pharmacy",
+  "icon": "💊",
+  "topic": "emergency pharmacy at night (Notdienst)"
+ },
+ {
+  "id": "J-50",
+  "mode": "journey",
+  "n": 50,
+  "act": "Act 4 — Work, Money & Health (43–56)",
+  "place": "Police",
+  "icon": "👮",
+  "topic": "reporting a stolen bike"
+ },
+ {
+  "id": "J-51",
+  "mode": "journey",
+  "n": 51,
+  "act": "Act 4 — Work, Money & Health (43–56)",
+  "place": "Post",
+  "icon": "📦",
+  "topic": "returning an online order"
+ },
+ {
+  "id": "J-52",
+  "mode": "journey",
+  "n": 52,
+  "act": "Act 4 — Work, Money & Health (43–56)",
+  "place": "Hairdresser",
+  "icon": "💇",
+  "topic": "haircut before an interview"
+ },
+ {
+  "id": "J-53",
+  "mode": "journey",
+  "n": 53,
+  "act": "Act 4 — Work, Money & Health (43–56)",
+  "place": "Gym",
+  "icon": "🏋️",
+  "topic": "pausing membership during exams"
+ },
+ {
+  "id": "J-54",
+  "mode": "journey",
+  "n": 54,
+  "act": "Act 4 — Work, Money & Health (43–56)",
+  "place": "Café",
+  "icon": "☕",
+  "topic": "you're a regular now; Frau Yilmaz knows your order"
+ },
+ {
+  "id": "J-55",
+  "mode": "journey",
+  "n": 55,
+  "act": "Act 4 — Work, Money & Health (43–56)",
+  "place": "Supermarket",
+  "icon": "🛒",
+  "topic": "home delivery in exam week"
+ },
+ {
+  "id": "J-56",
+  "mode": "journey",
+  "n": 56,
+  "act": "Act 4 — Work, Money & Health (43–56)",
+  "place": "Ausländerbehörde",
+  "icon": "🛂",
+  "topic": "permit extension & work hours"
+ },
+ {
+  "id": "J-57",
+  "mode": "journey",
+  "n": 57,
+  "act": "Act 5 — Belonging (57–70)",
+  "place": "University",
+  "icon": "🎓",
+  "topic": "project presentation in German"
+ },
+ {
+  "id": "J-58",
+  "mode": "journey",
+  "n": 58,
+  "act": "Act 5 — Belonging (57–70)",
+  "place": "Library",
+  "icon": "📚",
+  "topic": "lost book, sorting the fee"
+ },
+ {
+  "id": "J-59",
+  "mode": "journey",
+  "n": 59,
+  "act": "Act 5 — Belonging (57–70)",
+  "place": "Park",
+  "icon": "🌳",
+  "topic": "community garden plot"
+ },
+ {
+  "id": "J-60",
+  "mode": "journey",
+  "n": 60,
+  "act": "Act 5 — Belonging (57–70)",
+  "place": "Restaurant",
+  "icon": "🍽️",
+  "topic": "catering for a university event"
+ }
+]

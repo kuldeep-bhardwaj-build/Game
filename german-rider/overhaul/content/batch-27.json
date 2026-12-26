@@ -1,0 +1,110 @@
+[
+ {
+  "id": "P-internet-utilities-provider-w1",
+  "npc": "Support agent",
+  "avatar": "🎧",
+  "thing": "eine Internetverbindung",
+  "time": "um zehn Uhr",
+  "price": "dreißig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, hier ist der technische Support. Ich sehe, dass Ihre Verbindung seit einer Stunde komplett unterbrochen ist.",
+    "npcEn": "Hello, this is technical support. I can see that your connection has been completely down for an hour.",
+    "playerDe": "Bitte helfen Sie mir schnell, weil ich in einer Stunde eine wichtige Online-Prüfung an der Universität habe.",
+    "playerEn": "Please help me quickly, because I have an important online exam at the university in an hour.",
+    "task": "Ask for quick help because your online exam is in an hour."
+   },
+   {
+    "npcDe": "Haben Sie den Router neu gestartet?",
+    "npcEn": "Have you restarted the router?",
+    "playerDe": "Ja, schon dreimal, ohne Erfolg.",
+    "playerEn": "Yes, three times already, without success.",
+    "task": "Say you already restarted it three times."
+   },
+   {
+    "npcDe": "In Ihrer Straße gibt es eine Störung, weil ein Kabel bei Bauarbeiten beschädigt wurde und repariert wird.",
+    "npcEn": "There is a fault in your street because a cable was damaged during construction work and is being repaired.",
+    "playerDe": "Können Sie mir bitte mobile Daten geben, damit ich die Prüfung über mein Handy machen kann?",
+    "playerEn": "Can you please give me mobile data so that I can take the exam on my phone?",
+    "task": "Ask for mobile data so you can take the exam by phone."
+   },
+   {
+    "npcDe": "Wie viel Datenvolumen brauchen Sie?",
+    "npcEn": "How much data volume do you need?",
+    "playerDe": "Ich brauche mindestens fünf Gigabyte, weil die Prüfung zwei Stunden dauert und die Kamera an sein muss.",
+    "playerEn": "I need at least five gigabytes, because the exam lasts two hours and the camera must be on.",
+    "task": "Say you need at least five gigabytes and explain why."
+   },
+   {
+    "npcDe": "Ich habe Ihnen zehn Gigabyte kostenlos gebucht. Sie bekommen gleich eine SMS mit allen wichtigen Informationen dazu.",
+    "npcEn": "I have booked ten gigabytes for you free of charge. You will shortly receive a text message with all the important information.",
+    "playerDe": "Vielen Dank, das rettet mich!",
+    "playerEn": "Thank you very much, that saves me!",
+    "task": "Thank them briefly."
+   },
+   {
+    "npcDe": "Viel Erfolg bei der Prüfung!",
+    "npcEn": "Good luck with the exam!",
+    "playerDe": "Danke schön, auf Wiederhören!",
+    "playerEn": "Thank you, goodbye!",
+    "task": "Say thank you and goodbye."
+   }
+  ]
+ },
+ {
+  "id": "P-internet-utilities-provider-w2",
+  "npc": "Billing agent",
+  "avatar": "💶",
+  "thing": "eine Rückzahlung",
+  "time": "um zehn Uhr",
+  "price": "dreißig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, ich habe Ihre Rechnung geöffnet und sehe zwei Abbuchungen für denselben Monat auf Ihrem Konto.",
+    "npcEn": "Hello, I have opened your bill and I see two debits for the same month on your account.",
+    "playerDe": "Genau, ich habe zweimal bezahlt, obwohl ich nur einen Internetvertrag habe und das Geld zurück möchte.",
+    "playerEn": "Exactly, I paid twice although I only have one internet contract, and I want the money back.",
+    "task": "Confirm you paid twice and want the money back."
+   },
+   {
+    "npcDe": "Wann war die zweite Abbuchung?",
+    "npcEn": "When was the second debit?",
+    "playerDe": "Am fünfzehnten Mai, dreißig Euro.",
+    "playerEn": "On the fifteenth of May, thirty euros.",
+    "task": "Give the date and amount briefly."
+   },
+   {
+    "npcDe": "Das war unser Fehler im System, weil Ihre Kundennummer zweimal angelegt wurde und beide Konten belastet wurden.",
+    "npcEn": "That was our error in the system, because your customer number was created twice and both accounts were charged.",
+    "playerDe": "Können Sie die doppelte Kundennummer löschen, damit dieser Fehler nächsten Monat nicht wieder passiert?",
+    "playerEn": "Can you delete the duplicate customer number so that this error does not happen again next month?",
+    "task": "Ask them to delete the duplicate customer number."
+   },
+   {
+    "npcDe": "Möchten Sie eine Gutschrift?",
+    "npcEn": "Would you like a credit note?",
+    "playerDe": "Nein, ich möchte das Geld auf mein Bankkonto zurück, weil ich als Student jeden Euro brauche.",
+    "playerEn": "No, I want the money back in my bank account, because as a student I need every euro.",
+    "task": "Refuse credit and ask for a refund to your bank account."
+   },
+   {
+    "npcDe": "Die Rückzahlung ist veranlasst und kommt innerhalb von fünf Werktagen auf Ihr Konto, versprochen.",
+    "npcEn": "The refund has been arranged and will arrive in your account within five working days, I promise.",
+    "playerDe": "Gut, ich prüfe mein Konto.",
+    "playerEn": "Good, I will check my account.",
+    "task": "Say briefly that you will check your account."
+   },
+   {
+    "npcDe": "Entschuldigung für den Fehler!",
+    "npcEn": "Sorry for the error!",
+    "playerDe": "Kein Problem, vielen Dank für die Hilfe!",
+    "playerEn": "No problem, thank you very much for your help!",
+    "task": "Accept the apology and thank them."
+   }
+  ]
+ }
+]

@@ -1,0 +1,182 @@
+[
+ {
+  "id": "J-01",
+  "mode": "journey",
+  "n": 1,
+  "act": "Act 1 — Arrival Week (Episodes 1–12)",
+  "place": "Train Station",
+  "icon": "🚉",
+  "topic": "arriving at Potsdam Hauptbahnhof, finding the exit & bus"
+ },
+ {
+  "id": "J-02",
+  "mode": "journey",
+  "n": 2,
+  "act": "Act 1 — Arrival Week (Episodes 1–12)",
+  "place": "Bus Stand",
+  "icon": "🚏",
+  "topic": "first bus ride, showing the address, asking where to get off"
+ },
+ {
+  "id": "J-03",
+  "mode": "journey",
+  "n": 3,
+  "act": "Act 1 — Arrival Week (Episodes 1–12)",
+  "place": "Landlord",
+  "icon": "🏠",
+  "topic": "getting the keys from Herr Berger, flat rules"
+ },
+ {
+  "id": "J-04",
+  "mode": "journey",
+  "n": 4,
+  "act": "Act 1 — Arrival Week (Episodes 1–12)",
+  "place": "Supermarket",
+  "icon": "🛒",
+  "topic": "first food shop with an empty kitchen"
+ },
+ {
+  "id": "J-05",
+  "mode": "journey",
+  "n": 5,
+  "act": "Act 1 — Arrival Week (Episodes 1–12)",
+  "place": "Bakery",
+  "icon": "🥖",
+  "topic": "first German morning, rolls & pretzels"
+ },
+ {
+  "id": "J-06",
+  "mode": "journey",
+  "n": 6,
+  "act": "Act 1 — Arrival Week (Episodes 1–12)",
+  "place": "Mobile Shop",
+  "icon": "📱",
+  "topic": "SIM card so you can call home"
+ },
+ {
+  "id": "J-07",
+  "mode": "journey",
+  "n": 7,
+  "act": "Act 1 — Arrival Week (Episodes 1–12)",
+  "place": "Café",
+  "icon": "☕",
+  "topic": "wifi, messaging family, meeting Frau Yilmaz"
+ },
+ {
+  "id": "J-08",
+  "mode": "journey",
+  "n": 8,
+  "act": "Act 1 — Arrival Week (Episodes 1–12)",
+  "place": "Bürgeramt",
+  "icon": "🏛️",
+  "topic": "Anmeldung with Lena's help"
+ },
+ {
+  "id": "J-09",
+  "mode": "journey",
+  "n": 9,
+  "act": "Act 1 — Arrival Week (Episodes 1–12)",
+  "place": "Bank",
+  "icon": "🏦",
+  "topic": "opening the student account"
+ },
+ {
+  "id": "J-10",
+  "mode": "journey",
+  "n": 10,
+  "act": "Act 1 — Arrival Week (Episodes 1–12)",
+  "place": "Krankenkasse",
+  "icon": "🪪",
+  "topic": "signing up for health insurance"
+ },
+ {
+  "id": "J-11",
+  "mode": "journey",
+  "n": 11,
+  "act": "Act 1 — Arrival Week (Episodes 1–12)",
+  "place": "University",
+  "icon": "🎓",
+  "topic": "enrolment at Griebnitzsee"
+ },
+ {
+  "id": "J-12",
+  "mode": "journey",
+  "n": 12,
+  "act": "Act 1 — Arrival Week (Episodes 1–12)",
+  "place": "Park",
+  "icon": "🌳",
+  "topic": "first walk in Sanssouci, meeting Lena's friends"
+ },
+ {
+  "id": "J-13",
+  "mode": "journey",
+  "n": 13,
+  "act": "Act 2 — Paperwork & Home (13–26)",
+  "place": "Ausländerbehörde",
+  "icon": "🛂",
+  "topic": "residence permit application"
+ },
+ {
+  "id": "J-14",
+  "mode": "journey",
+  "n": 14,
+  "act": "Act 2 — Paperwork & Home (13–26)",
+  "place": "Landlord",
+  "icon": "🏠",
+  "topic": "the heating doesn't work"
+ },
+ {
+  "id": "J-15",
+  "mode": "journey",
+  "n": 15,
+  "act": "Act 2 — Paperwork & Home (13–26)",
+  "place": "Post",
+  "icon": "📦",
+  "topic": "parcel from home in India"
+ },
+ {
+  "id": "J-16",
+  "mode": "journey",
+  "n": 16,
+  "act": "Act 2 — Paperwork & Home (13–26)",
+  "place": "Pharmacy",
+  "icon": "💊",
+  "topic": "headache medicine, explaining symptoms"
+ },
+ {
+  "id": "J-17",
+  "mode": "journey",
+  "n": 17,
+  "act": "Act 2 — Paperwork & Home (13–26)",
+  "place": "Doctor",
+  "icon": "🩺",
+  "topic": "registering with Dr. Weber, first cold"
+ },
+ {
+  "id": "J-18",
+  "mode": "journey",
+  "n": 18,
+  "act": "Act 2 — Paperwork & Home (13–26)",
+  "place": "Library",
+  "icon": "📚",
+  "topic": "library card & finding books"
+ },
+ {
+  "id": "J-19",
+  "mode": "journey",
+  "n": 19,
+  "act": "Act 2 — Paperwork & Home (13–26)",
+  "place": "Volkshochschule",
+  "icon": "🗣️",
+  "topic": "German placement test, meeting Aylin"
+ },
+ {
+  "id": "J-20",
+  "mode": "journey",
+  "n": 20,
+  "act": "Act 2 — Paperwork & Home (13–26)",
+  "place": "Hairdresser",
+  "icon": "💇",
+  "topic": "first haircut in Germany"
+ }
+]

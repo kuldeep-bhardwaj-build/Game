@@ -1,0 +1,202 @@
+[
+ {
+  "id": "P-pharmacy-w1",
+  "mode": "place",
+  "place": "Pharmacy",
+  "icon": "💊",
+  "placeIdx": 4,
+  "kind": "wild",
+  "idx": 0,
+  "topic": "wrong medicine dispensed"
+ },
+ {
+  "id": "P-pharmacy-w2",
+  "mode": "place",
+  "place": "Pharmacy",
+  "icon": "💊",
+  "placeIdx": 4,
+  "kind": "wild",
+  "idx": 1,
+  "topic": "bee sting, antihistamine rush"
+ },
+ {
+  "id": "P-park-c1",
+  "mode": "place",
+  "place": "Park",
+  "icon": "🌳",
+  "placeIdx": 5,
+  "kind": "core",
+  "idx": 0,
+  "topic": "picnic with friends"
+ },
+ {
+  "id": "P-park-c2",
+  "mode": "place",
+  "place": "Park",
+  "icon": "🌳",
+  "placeIdx": 5,
+  "kind": "core",
+  "idx": 1,
+  "topic": "joining a running group"
+ },
+ {
+  "id": "P-park-c3",
+  "mode": "place",
+  "place": "Park",
+  "icon": "🌳",
+  "placeIdx": 5,
+  "kind": "core",
+  "idx": 2,
+  "topic": "community garden"
+ },
+ {
+  "id": "P-park-c4",
+  "mode": "place",
+  "place": "Park",
+  "icon": "🌳",
+  "placeIdx": 5,
+  "kind": "core",
+  "idx": 3,
+  "topic": "palace tour & student discount"
+ },
+ {
+  "id": "P-park-c5",
+  "mode": "place",
+  "place": "Park",
+  "icon": "🌳",
+  "placeIdx": 5,
+  "kind": "core",
+  "idx": 4,
+  "topic": "rain shelter & coffee invitation"
+ },
+ {
+  "id": "P-park-n1",
+  "mode": "place",
+  "place": "Park",
+  "icon": "🌳",
+  "placeIdx": 5,
+  "kind": "niche",
+  "idx": 0,
+  "topic": "lost dog, helping owner"
+ },
+ {
+  "id": "P-park-n2",
+  "mode": "place",
+  "place": "Park",
+  "icon": "🌳",
+  "placeIdx": 5,
+  "kind": "niche",
+  "idx": 1,
+  "topic": "barbecue rules (Grillplatz)"
+ },
+ {
+  "id": "P-park-n3",
+  "mode": "place",
+  "place": "Park",
+  "icon": "🌳",
+  "placeIdx": 5,
+  "kind": "niche",
+  "idx": 2,
+  "topic": "yoga group joining"
+ },
+ {
+  "id": "P-park-w1",
+  "mode": "place",
+  "place": "Park",
+  "icon": "🌳",
+  "placeIdx": 5,
+  "kind": "wild",
+  "idx": 0,
+  "topic": "thunderstorm, shelter with strangers"
+ },
+ {
+  "id": "P-park-w2",
+  "mode": "place",
+  "place": "Park",
+  "icon": "🌳",
+  "placeIdx": 5,
+  "kind": "wild",
+  "idx": 1,
+  "topic": "injured jogger, first aid"
+ },
+ {
+  "id": "P-restaurant-c1",
+  "mode": "place",
+  "place": "Restaurant",
+  "icon": "🍽️",
+  "placeIdx": 6,
+  "kind": "core",
+  "idx": 0,
+  "topic": "table reservation"
+ },
+ {
+  "id": "P-restaurant-c2",
+  "mode": "place",
+  "place": "Restaurant",
+  "icon": "🍽️",
+  "placeIdx": 6,
+  "kind": "core",
+  "idx": 1,
+  "topic": "dinner with nut allergy"
+ },
+ {
+  "id": "P-restaurant-c3",
+  "mode": "place",
+  "place": "Restaurant",
+  "icon": "🍽️",
+  "placeIdx": 6,
+  "kind": "core",
+  "idx": 2,
+  "topic": "catering for university event"
+ },
+ {
+  "id": "P-restaurant-c4",
+  "mode": "place",
+  "place": "Restaurant",
+  "icon": "🍽️",
+  "placeIdx": 6,
+  "kind": "core",
+  "idx": 3,
+  "topic": "birthday dinner, splitting the bill"
+ },
+ {
+  "id": "P-restaurant-c5",
+  "mode": "place",
+  "place": "Restaurant",
+  "icon": "🍽️",
+  "placeIdx": 6,
+  "kind": "core",
+  "idx": 4,
+  "topic": "wrong dish served"
+ },
+ {
+  "id": "P-restaurant-n1",
+  "mode": "place",
+  "place": "Restaurant",
+  "icon": "🍽️",
+  "placeIdx": 6,
+  "kind": "niche",
+  "idx": 0,
+  "topic": "vegan tasting menu"
+ },
+ {
+  "id": "P-restaurant-n2",
+  "mode": "place",
+  "place": "Restaurant",
+  "icon": "🍽️",
+  "placeIdx": 6,
+  "kind": "niche",
+  "idx": 1,
+  "topic": "complaining politely about wait"
+ },
+ {
+  "id": "P-restaurant-n3",
+  "mode": "place",
+  "place": "Restaurant",
+  "icon": "🍽️",
+  "placeIdx": 6,
+  "kind": "niche",
+  "idx": 2,
+  "topic": "asking chef for recipe"
+ }
+]

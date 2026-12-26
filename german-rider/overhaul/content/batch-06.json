@@ -1,0 +1,1082 @@
+[
+ {
+  "avatar": "🧑‍💼",
+  "core": [
+   {
+    "npcDe": "Wegen des Streiks fahren heute leider keine Regionalzüge nach Berlin, und auch die S-Bahn ist stark betroffen.",
+    "npcEn": "Because of the strike, unfortunately no regional trains are running to Berlin today, and the S-Bahn is also badly affected.",
+    "playerDe": "Das ist ein Problem, weil ich heute Abend eine wichtige Prüfung an der Universität habe.",
+    "playerEn": "That is a problem, because I have an important exam at the university this evening.",
+    "task": "Explain why the strike is a problem for you."
+   },
+   {
+    "npcDe": "Wohin müssen Sie genau?",
+    "npcEn": "Where exactly do you need to go?",
+    "playerDe": "Nach Griebnitzsee, zum Campus.",
+    "playerEn": "To Griebnitzsee, to the campus.",
+    "task": "Say briefly where you need to go."
+   },
+   {
+    "npcDe": "Es gibt einen Ersatzbus ab dem Hauptbahnhof, aber er fährt nur einmal pro Stunde und ist schon sehr voll.",
+    "npcEn": "There is a replacement bus from the main station, but it only runs once an hour and is already very full.",
+    "playerDe": "Dann nehme ich den Bus, weil ich sonst meine Prüfung verpasse und das Semester wiederholen muss.",
+    "playerEn": "Then I will take the bus, because otherwise I will miss my exam and have to repeat the semester.",
+    "task": "Say you will take the bus and why."
+   },
+   {
+    "npcDe": "Haben Sie Ihr Ticket dabei?",
+    "npcEn": "Do you have your ticket with you?",
+    "playerDe": "Ja, hier ist mein Semesterticket, und ich hoffe, dass es auch im Ersatzbus gilt.",
+    "playerEn": "Yes, here is my semester ticket, and I hope that it is also valid on the replacement bus.",
+    "task": "Show your ticket and say what you hope."
+   },
+   {
+    "npcDe": "Ja, Ihr Ticket gilt im Ersatzbus. Der Bus hält draußen am Bussteig B und fährt in zehn Minuten ab.",
+    "npcEn": "Yes, your ticket is valid on the replacement bus. The bus stops outside at bus bay B and leaves in ten minutes.",
+    "playerDe": "Perfekt, ich laufe sofort los.",
+    "playerEn": "Perfect, I will run there right away.",
+    "task": "React briefly and say you will hurry."
+   },
+   {
+    "npcDe": "Viel Glück bei der Prüfung!",
+    "npcEn": "Good luck with the exam!",
+    "playerDe": "Vielen Dank für Ihre Hilfe!",
+    "playerEn": "Thank you very much for your help!",
+    "task": "Thank them briefly."
+   }
+  ],
+  "id": "P-train-station-w1",
+  "intro": "",
+  "npc": "Information desk",
+  "outro": "",
+  "price": "fünfundzwanzig Euro",
+  "thing": "einen Ersatzzug",
+  "time": "um achtzehn Uhr"
+ },
+ {
+  "avatar": "🧑‍✈️",
+  "core": [
+   {
+    "npcDe": "Entschuldigung, aber dieser Zug fährt nicht nach Potsdam, sondern nach Brandenburg an der Havel, also in die andere Richtung.",
+    "npcEn": "Excuse me, but this train is not going to Potsdam, but to Brandenburg an der Havel, so in the other direction.",
+    "playerDe": "Oh nein, ich bin in den falschen Zug eingestiegen, weil ich die Anzeige am Gleis falsch gelesen habe.",
+    "playerEn": "Oh no, I got on the wrong train, because I misread the display on the platform.",
+    "task": "Explain how you got on the wrong train."
+   },
+   {
+    "npcDe": "Wo wollten Sie aussteigen?",
+    "npcEn": "Where did you want to get off?",
+    "playerDe": "In Potsdam Hauptbahnhof.",
+    "playerEn": "At Potsdam main station.",
+    "task": "Say briefly where you wanted to go."
+   },
+   {
+    "npcDe": "Der nächste Halt ist Werder. Dort können Sie aussteigen und mit dem Zug zurück nach Potsdam fahren.",
+    "npcEn": "The next stop is Werder. There you can get off and take the train back to Potsdam.",
+    "playerDe": "Gut, dann steige ich in Werder aus, damit ich nicht noch weiter in die falsche Richtung fahre.",
+    "playerEn": "Good, then I will get off in Werder so that I do not travel even further in the wrong direction.",
+    "task": "Say you will get off in Werder and why."
+   },
+   {
+    "npcDe": "Brauchen Sie ein neues Ticket?",
+    "npcEn": "Do you need a new ticket?",
+    "playerDe": "Ich hoffe nicht, weil mein Semesterticket in der ganzen Region gültig ist, oder?",
+    "playerEn": "I hope not, because my semester ticket is valid in the whole region, isn't it?",
+    "task": "Ask whether your semester ticket covers this."
+   },
+   {
+    "npcDe": "Genau, mit dem Semesterticket brauchen Sie nichts extra zu zahlen. Der Rückzug fährt in Werder von Gleis zwei ab.",
+    "npcEn": "Exactly, with the semester ticket you do not need to pay anything extra. The return train leaves from platform two in Werder.",
+    "playerDe": "Das beruhigt mich sehr.",
+    "playerEn": "That reassures me a lot.",
+    "task": "React briefly with relief."
+   },
+   {
+    "npcDe": "Passiert vielen Leuten!",
+    "npcEn": "It happens to lots of people!",
+    "playerDe": "Nächstes Mal schaue ich zweimal hin.",
+    "playerEn": "Next time I will look twice.",
+    "task": "Say what you will do next time."
+   }
+  ],
+  "id": "P-train-station-w2",
+  "intro": "",
+  "npc": "Conductor",
+  "outro": "",
+  "price": "achtzehn Euro",
+  "thing": "ein neues Ticket",
+  "time": "um zwanzig Uhr"
+ },
+ {
+  "avatar": "🧑‍⚕️",
+  "core": [
+   {
+    "npcDe": "Guten Tag, setzen Sie sich bitte. Erzählen Sie mir genau, welche Beschwerden Sie haben und seit wann Sie krank sind.",
+    "npcEn": "Hello, please sit down. Tell me exactly what symptoms you have and since when you have been ill.",
+    "playerDe": "Ich habe seit gestern Fieber und Husten, und in der Nacht habe ich sehr schlecht geschlafen.",
+    "playerEn": "I have had a fever and a cough since yesterday, and I slept very badly during the night.",
+    "task": "Describe your symptoms and since when."
+   },
+   {
+    "npcDe": "Haben Sie auch Kopfschmerzen?",
+    "npcEn": "Do you also have a headache?",
+    "playerDe": "Ja, ein bisschen, seit heute Morgen.",
+    "playerEn": "Yes, a little, since this morning.",
+    "task": "Answer briefly about the headache."
+   },
+   {
+    "npcDe": "Das klingt nach einer Erkältung. Sie müssen sich ausruhen, viel trinken und das Medikament zweimal am Tag nehmen.",
+    "npcEn": "That sounds like a cold. You need to rest, drink a lot and take the medicine twice a day.",
+    "playerDe": "Brauche ich eine Krankschreibung, weil ich morgen zwei Vorlesungen an der Universität habe?",
+    "playerEn": "Do I need a sick note, because I have two lectures at the university tomorrow?",
+    "task": "Ask for a sick note and explain why."
+   },
+   {
+    "npcDe": "Natürlich, die bekommen Sie.",
+    "npcEn": "Of course, you will get one.",
+    "playerDe": "Soll ich wiederkommen, wenn es mir in drei Tagen nicht besser geht?",
+    "playerEn": "Should I come back if I am not better in three days?",
+    "task": "Ask when you should come back."
+   },
+   {
+    "npcDe": "Ja, bitte kommen Sie dann wieder. Wenn das Fieber über neununddreißig Grad steigt, rufen Sie uns sofort an.",
+    "npcEn": "Yes, please come back then. If the fever rises above thirty-nine degrees, call us immediately.",
+    "playerDe": "Verstanden, vielen Dank.",
+    "playerEn": "Understood, thank you very much.",
+    "task": "Confirm briefly that you understood."
+   },
+   {
+    "npcDe": "Gute Besserung!",
+    "npcEn": "Get well soon!",
+    "playerDe": "Vielen Dank, ich ruhe mich aus.",
+    "playerEn": "Thank you very much, I will rest.",
+    "task": "Thank them and say goodbye."
+   }
+  ],
+  "id": "P-doctor-c1",
+  "intro": "",
+  "npc": "Doctor",
+  "outro": "",
+  "price": "fünf Euro",
+  "thing": "ein Medikament gegen Fieber",
+  "time": "um zehn Uhr"
+ },
+ {
+  "avatar": "🧑‍⚕️",
+  "core": [
+   {
+    "npcDe": "Sie haben mir geschrieben, dass Sie im Frühling oft niesen und Ihre Augen jucken. Das könnte eine Pollenallergie sein.",
+    "npcEn": "You wrote to me that you often sneeze in spring and your eyes itch. That could be a pollen allergy.",
+    "playerDe": "Ja, besonders im Park ist es schlimm, weil dort viele Bäume und Blumen blühen.",
+    "playerEn": "Yes, it is especially bad in the park, because many trees and flowers bloom there.",
+    "task": "Confirm and say where it is worst."
+   },
+   {
+    "npcDe": "Haben Sie auch eine Nussallergie?",
+    "npcEn": "Do you also have a nut allergy?",
+    "playerDe": "Ja, gegen Haselnüsse, seit meiner Kindheit.",
+    "playerEn": "Yes, to hazelnuts, since my childhood.",
+    "task": "Answer briefly about your nut allergy."
+   },
+   {
+    "npcDe": "Dann machen wir einen Allergietest auf der Haut. Er dauert ungefähr zwanzig Minuten und tut nur ein bisschen weh.",
+    "npcEn": "Then we will do an allergy test on your skin. It takes about twenty minutes and only hurts a little.",
+    "playerDe": "Das ist gut, weil ich genau wissen möchte, wogegen ich allergisch bin und was ich vermeiden muss.",
+    "playerEn": "That is good, because I want to know exactly what I am allergic to and what I must avoid.",
+    "task": "Say why the test is good for you."
+   },
+   {
+    "npcDe": "Nehmen Sie Medikamente gegen Allergie?",
+    "npcEn": "Do you take medicine for allergies?",
+    "playerDe": "Manchmal nehme ich Tabletten, aber sie machen mich müde, wenn ich lernen muss.",
+    "playerEn": "Sometimes I take tablets, but they make me tired when I have to study.",
+    "task": "Explain your problem with the tablets."
+   },
+   {
+    "npcDe": "Vor dem Test dürfen Sie drei Tage keine Allergietabletten nehmen, sonst ist das Ergebnis nicht richtig und wir müssen alles wiederholen.",
+    "npcEn": "Before the test you must not take allergy tablets for three days, otherwise the result will not be correct and we will have to repeat everything.",
+    "playerDe": "Alles klar, ich merke es mir.",
+    "playerEn": "All right, I will remember that.",
+    "task": "Confirm briefly."
+   },
+   {
+    "npcDe": "Bis nächste Woche dann!",
+    "npcEn": "See you next week then!",
+    "playerDe": "Bis nächste Woche, danke schön!",
+    "playerEn": "See you next week, thank you!",
+    "task": "Say goodbye briefly."
+   }
+  ],
+  "id": "P-doctor-c2",
+  "intro": "",
+  "npc": "Doctor",
+  "outro": "",
+  "price": "zehn Euro",
+  "thing": "einen Allergietest",
+  "time": "um neun Uhr"
+ },
+ {
+  "avatar": "🧑‍⚕️",
+  "core": [
+   {
+    "npcDe": "Ihre Blutwerte sind insgesamt gut, aber Ihr Vitamin D ist zu niedrig, was im Winter in Deutschland oft passiert.",
+    "npcEn": "Your blood values are good overall, but your vitamin D is too low, which often happens in winter in Germany.",
+    "playerDe": "Das erklärt vielleicht, warum ich mich in den letzten Wochen oft müde und schwach gefühlt habe.",
+    "playerEn": "That perhaps explains why I have often felt tired and weak in the last few weeks.",
+    "task": "Connect the result to how you felt."
+   },
+   {
+    "npcDe": "Sind Sie viel draußen?",
+    "npcEn": "Are you outside a lot?",
+    "playerDe": "Im Winter leider nur selten.",
+    "playerEn": "In winter unfortunately only rarely.",
+    "task": "Answer briefly."
+   },
+   {
+    "npcDe": "Ich verschreibe Ihnen ein Vitamin-D-Präparat. Nehmen Sie es einmal am Tag zum Frühstück, am besten mit etwas Fett.",
+    "npcEn": "I will prescribe you a vitamin D supplement. Take it once a day with breakfast, ideally with some fat.",
+    "playerDe": "Wie lange soll ich es nehmen, damit der Wert wieder normal wird und stabil bleibt?",
+    "playerEn": "How long should I take it so that the value becomes normal again and stays stable?",
+    "task": "Ask how long to take it."
+   },
+   {
+    "npcDe": "Mindestens drei Monate, dann Kontrolle.",
+    "npcEn": "At least three months, then a check-up.",
+    "playerDe": "Gut, dann mache ich in drei Monaten einen neuen Termin für die Blutkontrolle bei Ihnen.",
+    "playerEn": "Good, then in three months I will make a new appointment with you for the blood check.",
+    "task": "Say what you will arrange."
+   },
+   {
+    "npcDe": "Genau. Gehen Sie außerdem jeden Tag ans Tageslicht, auch wenn es bewölkt ist, das hilft Ihrem Körper zusätzlich.",
+    "npcEn": "Exactly. Also go out into daylight every day, even if it is cloudy, that helps your body additionally.",
+    "playerDe": "Mache ich, versprochen.",
+    "playerEn": "I will, promise.",
+    "task": "Promise briefly."
+   },
+   {
+    "npcDe": "Haben Sie noch Fragen?",
+    "npcEn": "Do you have any more questions?",
+    "playerDe": "Nein, alles ist klar. Vielen Dank!",
+    "playerEn": "No, everything is clear. Thank you very much!",
+    "task": "Say everything is clear."
+   }
+  ],
+  "id": "P-doctor-c3",
+  "intro": "",
+  "npc": "Doctor",
+  "outro": "",
+  "price": "zwölf Euro",
+  "thing": "das Vitamin-D-Präparat",
+  "time": "um elf Uhr"
+ },
+ {
+  "avatar": "🧑‍⚕️",
+  "core": [
+   {
+    "npcDe": "Sie sehen müde aus. Erzählen Sie mir bitte, wie Sie schlafen und wie es Ihnen an der Universität geht.",
+    "npcEn": "You look tired. Please tell me how you sleep and how things are going for you at the university.",
+    "playerDe": "Ich schlafe schlecht, weil ich vor den Prüfungen viel Stress habe und nachts oft aufwache.",
+    "playerEn": "I sleep badly, because I have a lot of stress before the exams and often wake up at night.",
+    "task": "Explain your sleep problem."
+   },
+   {
+    "npcDe": "Wie viele Stunden schlafen Sie?",
+    "npcEn": "How many hours do you sleep?",
+    "playerDe": "Nur fünf oder sechs Stunden.",
+    "playerEn": "Only five or six hours.",
+    "task": "Answer briefly."
+   },
+   {
+    "npcDe": "Das ist zu wenig. Ihr Körper und Ihr Kopf brauchen mindestens sieben Stunden, sonst wird das Lernen immer schwerer.",
+    "npcEn": "That is too little. Your body and your head need at least seven hours, otherwise studying becomes harder and harder.",
+    "playerDe": "Ich weiß, aber abends arbeite ich als Fahrer, und danach lerne ich noch bis Mitternacht für die Uni.",
+    "playerEn": "I know, but in the evening I work as a rider, and after that I still study until midnight for university.",
+    "task": "Explain your evening routine."
+   },
+   {
+    "npcDe": "Machen Sie Sport?",
+    "npcEn": "Do you do sport?",
+    "playerDe": "Ja, ich mache dreimal in der Woche Calisthenics, weil mir das gegen den Stress hilft.",
+    "playerEn": "Yes, I do calisthenics three times a week, because it helps me against stress.",
+    "task": "Talk about your sport."
+   },
+   {
+    "npcDe": "Das ist sehr gut. Versuchen Sie trotzdem, eine Stunde vor dem Schlafen kein Handy mehr zu benutzen und früher ins Bett zu gehen.",
+    "npcEn": "That is very good. Still try not to use your phone for an hour before sleeping and to go to bed earlier.",
+    "playerDe": "Ich versuche es ab heute.",
+    "playerEn": "I will try from today.",
+    "task": "Say briefly you will try."
+   },
+   {
+    "npcDe": "Wir sehen uns in vier Wochen.",
+    "npcEn": "We will see each other in four weeks.",
+    "playerDe": "Bis dann, und vielen Dank!",
+    "playerEn": "See you then, and thank you very much!",
+    "task": "Say goodbye briefly."
+   }
+  ],
+  "id": "P-doctor-c4",
+  "intro": "",
+  "npc": "Doctor",
+  "outro": "",
+  "price": "zwanzig Euro",
+  "thing": "einen Folgetermin",
+  "time": "um sechzehn Uhr"
+ },
+ {
+  "avatar": "🧑‍⚕️",
+  "core": [
+   {
+    "npcDe": "Sie reisen bald nach Indien. Für die Reise empfehle ich Ihnen eine Impfung gegen Hepatitis A und eine Auffrischung gegen Tetanus.",
+    "npcEn": "You are travelling to India soon. For the trip I recommend a vaccination against hepatitis A and a tetanus booster.",
+    "playerDe": "Ja, ich besuche meine Familie in Nagpur, und ich möchte dort gesund bleiben und nichts riskieren.",
+    "playerEn": "Yes, I am visiting my family in Nagpur, and I want to stay healthy there and not risk anything.",
+    "task": "Talk about your trip home."
+   },
+   {
+    "npcDe": "Haben Sie Ihren Impfpass dabei?",
+    "npcEn": "Do you have your vaccination record with you?",
+    "playerDe": "Ja, hier ist er.",
+    "playerEn": "Yes, here it is.",
+    "task": "Answer briefly."
+   },
+   {
+    "npcDe": "Ihre letzte Tetanusimpfung war vor über zehn Jahren, deshalb brauchen Sie heute eine neue, sonst sind Sie nicht geschützt.",
+    "npcEn": "Your last tetanus vaccination was more than ten years ago, so you need a new one today, otherwise you are not protected.",
+    "playerDe": "Alles klar, dann machen wir beide Impfungen heute, damit ich vor der Reise sicher geschützt bin.",
+    "playerEn": "All right, then we will do both vaccinations today so that I am safely protected before the trip.",
+    "task": "Agree to both vaccinations."
+   },
+   {
+    "npcDe": "Haben Sie Angst vor Spritzen?",
+    "npcEn": "Are you afraid of injections?",
+    "playerDe": "Ein bisschen, aber es ist schnell vorbei, und danach fühle ich mich sicherer auf der Reise.",
+    "playerEn": "A little, but it is over quickly, and afterwards I feel safer on the trip.",
+    "task": "Answer honestly about injections."
+   },
+   {
+    "npcDe": "Nach der Impfung kann Ihr Arm einen Tag wehtun. Trinken Sie viel Wasser und machen Sie heute keinen Sport.",
+    "npcEn": "After the vaccination your arm may hurt for a day. Drink lots of water and do not do sport today.",
+    "playerDe": "Verstanden, heute ruhe ich mich aus.",
+    "playerEn": "Understood, today I will rest.",
+    "task": "Confirm briefly."
+   },
+   {
+    "npcDe": "Gute Reise nach Indien!",
+    "npcEn": "Have a good trip to India!",
+    "playerDe": "Danke, ich freue mich auf Indien!",
+    "playerEn": "Thank you, I am looking forward to India!",
+    "task": "Thank them briefly."
+   }
+  ],
+  "id": "P-doctor-c5",
+  "intro": "",
+  "npc": "Doctor",
+  "outro": "",
+  "price": "dreißig Euro",
+  "thing": "die Impfung",
+  "time": "um vierzehn Uhr"
+ },
+ {
+  "avatar": "🧑‍⚕️",
+  "core": [
+   {
+    "npcDe": "Sie waren schon bei einem anderen Arzt und möchten jetzt meine Meinung zu Ihrer Diagnose hören, ist das richtig?",
+    "npcEn": "You have already been to another doctor and now want to hear my opinion on your diagnosis, is that right?",
+    "playerDe": "Ja, ich bin unsicher, weil die Behandlung bisher nicht geholfen hat und die Schmerzen bleiben.",
+    "playerEn": "Yes, I am unsure, because the treatment has not helped so far and the pain remains.",
+    "task": "Explain why you want a second opinion."
+   },
+   {
+    "npcDe": "Haben Sie die Unterlagen dabei?",
+    "npcEn": "Do you have the documents with you?",
+    "playerDe": "Ja, alle Berichte sind hier.",
+    "playerEn": "Yes, all the reports are here.",
+    "task": "Answer briefly."
+   },
+   {
+    "npcDe": "Ich schaue mir alles in Ruhe an. Manchmal braucht der Körper einfach mehr Zeit, aber wir prüfen auch andere Ursachen.",
+    "npcEn": "I will look at everything calmly. Sometimes the body simply needs more time, but we will also check other causes.",
+    "playerDe": "Das beruhigt mich, weil ich Angst hatte, dass etwas Wichtiges übersehen wurde bei der ersten Untersuchung.",
+    "playerEn": "That reassures me, because I was afraid that something important was overlooked at the first examination.",
+    "task": "Say why you feel reassured."
+   },
+   {
+    "npcDe": "Seit wann haben Sie Schmerzen?",
+    "npcEn": "Since when have you had pain?",
+    "playerDe": "Seit zwei Monaten, und es wird schlimmer, wenn ich lange sitze und für Prüfungen lerne.",
+    "playerEn": "For two months, and it gets worse when I sit for a long time and study for exams.",
+    "task": "Describe the pain pattern."
+   },
+   {
+    "npcDe": "Wir machen eine neue Untersuchung und vergleichen die Ergebnisse. Danach entscheiden wir zusammen, wie die Behandlung weitergeht.",
+    "npcEn": "We will do a new examination and compare the results. After that we will decide together how the treatment continues.",
+    "playerDe": "Gut, so fühle ich mich sicherer.",
+    "playerEn": "Good, that way I feel safer.",
+    "task": "React briefly."
+   },
+   {
+    "npcDe": "Bis nächste Woche!",
+    "npcEn": "See you next week!",
+    "playerDe": "Bis dann, vielen Dank!",
+    "playerEn": "See you then, thank you very much!",
+    "task": "Say goodbye briefly."
+   }
+  ],
+  "id": "P-doctor-n1",
+  "intro": "",
+  "npc": "Doctor",
+  "outro": "",
+  "price": "vierzig Euro",
+  "thing": "eine zweite Meinung",
+  "time": "um zwölf Uhr"
+ },
+ {
+  "avatar": "🧑‍⚕️",
+  "core": [
+   {
+    "npcDe": "Ihr Impfpass aus Indien ist auf Englisch und Hindi. Ich trage die Impfungen in einen deutschen Impfpass ein, damit alles klar ist.",
+    "npcEn": "Your vaccination record from India is in English and Hindi. I will enter the vaccinations into a German vaccination record so that everything is clear.",
+    "playerDe": "Das wäre sehr hilfreich, weil ich die deutschen Namen der Impfungen oft nicht verstehe und verwechsle.",
+    "playerEn": "That would be very helpful, because I often do not understand the German names of the vaccinations and mix them up.",
+    "task": "Say why a German record helps."
+   },
+   {
+    "npcDe": "Ist das Ihre Kindheitsimpfung?",
+    "npcEn": "Is that your childhood vaccination?",
+    "playerDe": "Ja, von meiner Mutter aufbewahrt.",
+    "playerEn": "Yes, kept by my mother.",
+    "task": "Answer briefly."
+   },
+   {
+    "npcDe": "Einige Einträge sind schwer zu lesen. Für diese Impfungen machen wir einen Bluttest, dann wissen wir sicher, ob Sie geschützt sind.",
+    "npcEn": "Some entries are hard to read. For these vaccinations we will do a blood test, then we will know for sure whether you are protected.",
+    "playerDe": "Einverstanden, weil ich keine Impfung doppelt machen möchte, wenn sie gar nicht nötig ist.",
+    "playerEn": "Agreed, because I do not want to have any vaccination twice if it is not necessary at all.",
+    "task": "Agree and explain why."
+   },
+   {
+    "npcDe": "Brauchen Sie eine Kopie?",
+    "npcEn": "Do you need a copy?",
+    "playerDe": "Ja, bitte, weil die Universität eine Kopie für meine Unterlagen haben möchte.",
+    "playerEn": "Yes, please, because the university wants a copy for my records.",
+    "task": "Ask for a copy and say why."
+   },
+   {
+    "npcDe": "Die Kopie bekommen Sie am Empfang. Den neuen Impfpass nehmen Sie bitte immer mit, wenn Sie zum Arzt gehen.",
+    "npcEn": "You will get the copy at reception. Please always take the new vaccination record with you when you go to the doctor.",
+    "playerDe": "Ich trage ihn immer bei mir.",
+    "playerEn": "I always carry it with me.",
+    "task": "Confirm briefly."
+   },
+   {
+    "npcDe": "Auf Wiedersehen!",
+    "npcEn": "Goodbye!",
+    "playerDe": "Auf Wiedersehen und danke!",
+    "playerEn": "Goodbye and thank you!",
+    "task": "Say goodbye briefly."
+   }
+  ],
+  "id": "P-doctor-n2",
+  "intro": "",
+  "npc": "Doctor",
+  "outro": "",
+  "price": "fünfzehn Euro",
+  "thing": "den Impfpass",
+  "time": "um dreizehn Uhr"
+ },
+ {
+  "avatar": "🧑‍⚕️",
+  "core": [
+   {
+    "npcDe": "Ihre Knieschmerzen kommen wahrscheinlich vom Sport. Ich gebe Ihnen eine Überweisung zum Orthopäden, damit ein Spezialist das Knie untersucht.",
+    "npcEn": "Your knee pain probably comes from sport. I will give you a referral to the orthopaedist so that a specialist examines the knee.",
+    "playerDe": "Gut, weil ich beim Calisthenics-Training oft Schmerzen habe und Angst vor einer Verletzung habe.",
+    "playerEn": "Good, because I often have pain during calisthenics training and I am afraid of an injury.",
+    "task": "Explain your knee concern."
+   },
+   {
+    "npcDe": "Haben Sie eine Versichertenkarte?",
+    "npcEn": "Do you have an insurance card?",
+    "playerDe": "Ja, hier ist meine Karte.",
+    "playerEn": "Yes, here is my card.",
+    "task": "Answer briefly."
+   },
+   {
+    "npcDe": "Mit der Überweisung zahlen Sie beim Spezialisten nichts extra. Rufen Sie dort bald an, weil die Termine oft lange dauern.",
+    "npcEn": "With the referral you pay nothing extra at the specialist. Call there soon, because appointments often take a long time.",
+    "playerDe": "Ich rufe heute noch an, damit ich nicht wochenlang auf einen Termin warten muss.",
+    "playerEn": "I will call today so that I do not have to wait weeks for an appointment.",
+    "task": "Say you will call today."
+   },
+   {
+    "npcDe": "Machen Sie weiter Sport?",
+    "npcEn": "Will you keep doing sport?",
+    "playerDe": "Nur leichtes Training, bis der Spezialist mein Knie gesehen und mir alles erklärt hat.",
+    "playerEn": "Only light training, until the specialist has seen my knee and explained everything to me.",
+    "task": "Explain your training plan."
+   },
+   {
+    "npcDe": "Sehr vernünftig. Wenn das Knie stark anschwillt oder Sie nicht laufen können, kommen Sie sofort wieder zu uns.",
+    "npcEn": "Very sensible. If the knee swells badly or you cannot walk, come back to us immediately.",
+    "playerDe": "Verstanden, das mache ich.",
+    "playerEn": "Understood, I will do that.",
+    "task": "Confirm briefly."
+   },
+   {
+    "npcDe": "Gute Besserung!",
+    "npcEn": "Get well soon!",
+    "playerDe": "Vielen Dank für die Überweisung!",
+    "playerEn": "Thank you very much for the referral!",
+    "task": "Thank them for the referral."
+   }
+  ],
+  "id": "P-doctor-n3",
+  "intro": "",
+  "npc": "Doctor",
+  "outro": "",
+  "price": "zehn Euro",
+  "thing": "die Überweisung",
+  "time": "um fünfzehn Uhr"
+ },
+ {
+  "avatar": "🧑‍⚕️",
+  "core": [
+   {
+    "npcDe": "Setzen Sie sich schnell hin. Sie haben eine allergische Reaktion, Ihre Lippen sind geschwollen und Sie atmen schwer.",
+    "npcEn": "Sit down quickly. You are having an allergic reaction, your lips are swollen and you are breathing with difficulty.",
+    "playerDe": "Ich habe aus Versehen Nüsse gegessen, weil sie in einem Kuchen waren und ich es nicht wusste.",
+    "playerEn": "I accidentally ate nuts, because they were in a cake and I did not know it.",
+    "task": "Explain urgently what happened."
+   },
+   {
+    "npcDe": "Haben Sie Ihr Notfallmedikament?",
+    "npcEn": "Do you have your emergency medicine?",
+    "playerDe": "Nein, ich habe es vergessen.",
+    "playerEn": "No, I forgot it.",
+    "task": "Answer briefly and honestly."
+   },
+   {
+    "npcDe": "Wir geben Ihnen sofort ein Medikament und beobachten Sie eine Stunde. Wenn es schlimmer wird, rufen wir den Krankenwagen.",
+    "npcEn": "We will give you medicine immediately and observe you for an hour. If it gets worse, we will call the ambulance.",
+    "playerDe": "Bitte helfen Sie mir schnell, weil meine Zunge kribbelt und ich Angst habe, keine Luft zu bekommen.",
+    "playerEn": "Please help me quickly, because my tongue is tingling and I am afraid of not getting air.",
+    "task": "Ask for quick help and describe symptoms."
+   },
+   {
+    "npcDe": "Bleiben Sie ruhig sitzen.",
+    "npcEn": "Stay seated calmly.",
+    "playerDe": "Ich versuche es, aber mein Herz schlägt sehr schnell und mir ist schwindelig.",
+    "playerEn": "I am trying, but my heart is beating very fast and I feel dizzy.",
+    "task": "Describe how you feel."
+   },
+   {
+    "npcDe": "Das Medikament wirkt schon. Ihre Atmung wird ruhiger, aber Sie bleiben noch hier, bis wir sicher sind, dass alles gut ist.",
+    "npcEn": "The medicine is already working. Your breathing is becoming calmer, but you will stay here until we are sure everything is fine.",
+    "playerDe": "Danke, es geht schon besser.",
+    "playerEn": "Thank you, it is already better.",
+    "task": "Say briefly you feel better."
+   },
+   {
+    "npcDe": "Nehmen Sie es immer mit!",
+    "npcEn": "Always take it with you!",
+    "playerDe": "Ab heute trage ich es immer.",
+    "playerEn": "From today I will always carry it.",
+    "task": "Promise to carry your medicine."
+   }
+  ],
+  "id": "P-doctor-w1",
+  "intro": "",
+  "npc": "Doctor",
+  "outro": "",
+  "price": "acht Euro",
+  "thing": "das Notfallmedikament",
+  "time": "um neunzehn Uhr"
+ },
+ {
+  "avatar": "🧑‍💼",
+  "core": [
+   {
+    "npcDe": "Bleiben Sie liegen, bitte. Sie sind im Wartezimmer ohnmächtig geworden, aber der Arzt kommt sofort zu Ihnen.",
+    "npcEn": "Please stay lying down. You fainted in the waiting room, but the doctor is coming to you immediately.",
+    "playerDe": "Mir war plötzlich schwindelig, weil ich heute noch nichts gegessen und zu wenig getrunken habe.",
+    "playerEn": "I suddenly felt dizzy, because I have not eaten anything today and drank too little.",
+    "task": "Explain why you fainted."
+   },
+   {
+    "npcDe": "Haben Sie Schmerzen?",
+    "npcEn": "Are you in pain?",
+    "playerDe": "Nein, nur mein Kopf tut weh.",
+    "playerEn": "No, only my head hurts.",
+    "task": "Answer briefly."
+   },
+   {
+    "npcDe": "Wir messen jetzt Ihren Blutdruck und Ihren Zucker. Danach bekommen Sie Wasser und etwas Süßes, damit es Ihnen besser geht.",
+    "npcEn": "We will now measure your blood pressure and your sugar. After that you will get water and something sweet so that you feel better.",
+    "playerDe": "Vielen Dank, ich fühle mich schon etwas besser, aber meine Beine sind noch schwach und zittrig.",
+    "playerEn": "Thank you very much, I already feel a bit better, but my legs are still weak and shaky.",
+    "task": "Describe how you feel now."
+   },
+   {
+    "npcDe": "Können Sie langsam aufstehen?",
+    "npcEn": "Can you stand up slowly?",
+    "playerDe": "Ich versuche es langsam, aber bitte bleiben Sie in meiner Nähe, falls mir wieder schwindelig wird.",
+    "playerEn": "I will try slowly, but please stay near me in case I feel dizzy again.",
+    "task": "Ask them to stay near you."
+   },
+   {
+    "npcDe": "Natürlich, ich bleibe hier. Der Arzt untersucht Sie gleich, und Sie fahren heute nicht mit dem Fahrrad nach Hause.",
+    "npcEn": "Of course, I will stay here. The doctor will examine you in a moment, and you will not ride your bike home today.",
+    "playerDe": "Einverstanden, ich nehme den Bus.",
+    "playerEn": "Agreed, I will take the bus.",
+    "task": "Agree briefly."
+   },
+   {
+    "npcDe": "Passen Sie auf sich auf!",
+    "npcEn": "Take care of yourself!",
+    "playerDe": "Das mache ich, vielen Dank!",
+    "playerEn": "I will, thank you very much!",
+    "task": "Thank them briefly."
+   }
+  ],
+  "id": "P-doctor-w2",
+  "intro": "",
+  "npc": "Receptionist",
+  "outro": "",
+  "price": "fünf Euro",
+  "thing": "ein Glas Wasser",
+  "time": "um siebzehn Uhr"
+ },
+ {
+  "avatar": "🧑‍⚕️",
+  "core": [
+   {
+    "npcDe": "Guten Tag, geben Sie mir bitte Ihr Rezept und Ihre Versichertenkarte, dann hole ich Ihr Medikament aus dem Lager.",
+    "npcEn": "Hello, please give me your prescription and your insurance card, then I will get your medicine from the storeroom.",
+    "playerDe": "Hier ist mein Rezept vom Arzt, und hier ist auch meine Versichertenkarte für die Krankenkasse.",
+    "playerEn": "Here is my prescription from the doctor, and here is also my insurance card for the health insurer.",
+    "task": "Hand over your prescription and card."
+   },
+   {
+    "npcDe": "Kennen Sie das Medikament schon?",
+    "npcEn": "Do you already know this medicine?",
+    "playerDe": "Nein, es ist mein erstes Mal.",
+    "playerEn": "No, it is my first time.",
+    "task": "Answer briefly."
+   },
+   {
+    "npcDe": "Nehmen Sie eine Tablette morgens und eine abends, immer nach dem Essen, sonst kann Ihr Magen wehtun.",
+    "npcEn": "Take one tablet in the morning and one in the evening, always after food, otherwise your stomach may hurt.",
+    "playerDe": "Wie viele Tage soll ich die Tabletten nehmen, damit die Behandlung richtig wirkt und hilft?",
+    "playerEn": "How many days should I take the tablets so that the treatment works properly and helps?",
+    "task": "Ask how long to take them."
+   },
+   {
+    "npcDe": "Zehn Tage, ohne Pause.",
+    "npcEn": "Ten days, without a break.",
+    "playerDe": "Gut, ich stelle mir eine Erinnerung im Handy, damit ich keine Tablette vergesse.",
+    "playerEn": "Good, I will set a reminder on my phone so that I do not forget any tablet.",
+    "task": "Say how you will remember."
+   },
+   {
+    "npcDe": "Die Zuzahlung beträgt fünf Euro. Wenn Sie Nebenwirkungen bemerken, kommen Sie bitte wieder oder rufen Sie Ihren Arzt an.",
+    "npcEn": "The co-payment is five euros. If you notice side effects, please come back or call your doctor.",
+    "playerDe": "Hier sind fünf Euro, danke.",
+    "playerEn": "Here are five euros, thank you.",
+    "task": "Pay briefly."
+   },
+   {
+    "npcDe": "Gute Besserung!",
+    "npcEn": "Get well soon!",
+    "playerDe": "Vielen Dank, auf Wiedersehen!",
+    "playerEn": "Thank you very much, goodbye!",
+    "task": "Thank them briefly."
+   }
+  ],
+  "id": "P-pharmacy-c1",
+  "intro": "",
+  "npc": "Pharmacist",
+  "outro": "",
+  "price": "fünf Euro",
+  "thing": "das Rezept",
+  "time": "um zehn Uhr"
+ },
+ {
+  "avatar": "🧑‍⚕️",
+  "core": [
+   {
+    "npcDe": "Für eine Reise nach Indien empfehle ich Ihnen Mittel gegen Durchfall, Fieber, Schmerzen und ein gutes Mückenspray für die Haut.",
+    "npcEn": "For a trip to India I recommend remedies for diarrhoea, fever, pain and a good mosquito spray for your skin.",
+    "playerDe": "Ja, ich besuche meine Familie und möchte vorbereitet sein, falls ich unterwegs krank werde.",
+    "playerEn": "Yes, I am visiting my family and want to be prepared in case I get ill on the way.",
+    "task": "Explain why you want a travel kit."
+   },
+   {
+    "npcDe": "Haben Sie Allergien?",
+    "npcEn": "Do you have allergies?",
+    "playerDe": "Ja, eine Nussallergie, sehr wichtig.",
+    "playerEn": "Yes, a nut allergy, very important.",
+    "task": "Mention your allergy briefly."
+   },
+   {
+    "npcDe": "Dann nehmen Sie auch Ihr Notfallmedikament mit und packen Sie alles ins Handgepäck, nicht in den großen Koffer.",
+    "npcEn": "Then also take your emergency medicine with you and pack everything in your hand luggage, not in the big suitcase.",
+    "playerDe": "Gute Idee, weil mein Koffer einmal verloren gegangen ist und ich ohne Medikamente dastand.",
+    "playerEn": "Good idea, because my suitcase was lost once and I was left without medicines.",
+    "task": "Agree and explain why."
+   },
+   {
+    "npcDe": "Brauchen Sie auch Sonnencreme?",
+    "npcEn": "Do you also need sunscreen?",
+    "playerDe": "Ja, bitte eine starke, weil die Sonne in Indien viel stärker ist als hier in Potsdam.",
+    "playerEn": "Yes, please a strong one, because the sun in India is much stronger than here in Potsdam.",
+    "task": "Ask for sunscreen and say why."
+   },
+   {
+    "npcDe": "Hier ist alles zusammen in einer Tasche. Die Anleitung liegt oben, damit Sie im Notfall schnell das Richtige finden.",
+    "npcEn": "Here is everything together in one bag. The instructions are on top so that in an emergency you quickly find the right thing.",
+    "playerDe": "Perfekt, das ist sehr praktisch.",
+    "playerEn": "Perfect, that is very practical.",
+    "task": "React briefly."
+   },
+   {
+    "npcDe": "Gute Reise!",
+    "npcEn": "Have a good trip!",
+    "playerDe": "Vielen Dank für Ihre Beratung!",
+    "playerEn": "Thank you very much for your advice!",
+    "task": "Thank them for the advice."
+   }
+  ],
+  "id": "P-pharmacy-c2",
+  "intro": "",
+  "npc": "Pharmacist",
+  "outro": "",
+  "price": "fünfundzwanzig Euro",
+  "thing": "die Reiseapotheke",
+  "time": "um elf Uhr"
+ },
+ {
+  "avatar": "🧑‍⚕️",
+  "core": [
+   {
+    "npcDe": "Wir messen zuerst Ihren Blutdruck. Setzen Sie sich bitte ruhig hin und legen Sie den Arm auf den Tisch.",
+    "npcEn": "First we will measure your blood pressure. Please sit down calmly and put your arm on the table.",
+    "playerDe": "Gern, mein Arzt hat gesagt, dass ich den Blutdruck regelmäßig in der Apotheke kontrollieren soll.",
+    "playerEn": "Gladly, my doctor said that I should have my blood pressure checked regularly at the pharmacy.",
+    "task": "Explain why you want the check."
+   },
+   {
+    "npcDe": "Haben Sie heute Kaffee getrunken?",
+    "npcEn": "Have you drunk coffee today?",
+    "playerDe": "Nein, heute noch keinen Kaffee.",
+    "playerEn": "No, no coffee yet today.",
+    "task": "Answer briefly."
+   },
+   {
+    "npcDe": "Ihr Blutdruck ist heute normal. Ihr Medikament gibt es auch als Generikum, es wirkt gleich, kostet aber weniger Geld.",
+    "npcEn": "Your blood pressure is normal today. Your medicine is also available as a generic, it works the same but costs less money.",
+    "playerDe": "Ist das Generikum wirklich gleich gut, weil ich keine Probleme mit meiner Gesundheit riskieren möchte?",
+    "playerEn": "Is the generic really just as good, because I do not want to risk problems with my health?",
+    "task": "Ask whether the generic is as good."
+   },
+   {
+    "npcDe": "Ja, der Wirkstoff ist identisch.",
+    "npcEn": "Yes, the active ingredient is identical.",
+    "playerDe": "Dann nehme ich das Generikum, weil ich als Student jeden Euro sparen muss.",
+    "playerEn": "Then I will take the generic, because as a student I have to save every euro.",
+    "task": "Choose the generic and say why."
+   },
+   {
+    "npcDe": "Sehr gut. Notieren Sie Ihre Blutdruckwerte in diesem Heft und zeigen Sie es beim nächsten Arzttermin vor.",
+    "npcEn": "Very good. Note your blood pressure values in this booklet and show it at your next doctor's appointment.",
+    "playerDe": "Ich notiere alle Werte sorgfältig.",
+    "playerEn": "I will note all the values carefully.",
+    "task": "Confirm briefly."
+   },
+   {
+    "npcDe": "Bis zum nächsten Mal!",
+    "npcEn": "See you next time!",
+    "playerDe": "Bis dann, auf Wiedersehen!",
+    "playerEn": "See you then, goodbye!",
+    "task": "Say goodbye briefly."
+   }
+  ],
+  "id": "P-pharmacy-c3",
+  "intro": "",
+  "npc": "Pharmacist",
+  "outro": "",
+  "price": "sieben Euro",
+  "thing": "das Generikum",
+  "time": "um zwölf Uhr"
+ },
+ {
+  "avatar": "🧑‍⚕️",
+  "core": [
+   {
+    "npcDe": "Es tut mir leid, aber Ihr Rezept ist abgelaufen. Es war nur einen Monat gültig, deshalb darf ich das Medikament nicht geben.",
+    "npcEn": "I am sorry, but your prescription has expired. It was only valid for one month, so I am not allowed to give you the medicine.",
+    "playerDe": "Oh, das wusste ich nicht, weil ich wegen der Prüfungen keine Zeit für die Apotheke hatte.",
+    "playerEn": "Oh, I did not know that, because I had no time for the pharmacy due to the exams.",
+    "task": "Explain why you came late."
+   },
+   {
+    "npcDe": "Brauchen Sie es dringend?",
+    "npcEn": "Do you need it urgently?",
+    "playerDe": "Ja, meine Tabletten sind fast leer.",
+    "playerEn": "Yes, my tablets are almost finished.",
+    "task": "Answer briefly."
+   },
+   {
+    "npcDe": "Rufen Sie bitte Ihren Arzt an und bitten Sie um ein neues Rezept. Oft geht das am selben Tag per Telefon.",
+    "npcEn": "Please call your doctor and ask for a new prescription. Often that works on the same day by phone.",
+    "playerDe": "Ich rufe sofort an, damit ich morgen wieder Tabletten habe und keine Pause machen muss.",
+    "playerEn": "I will call immediately so that I have tablets again tomorrow and do not have to take a break.",
+    "task": "Say you will call immediately."
+   },
+   {
+    "npcDe": "Haben Sie die Nummer?",
+    "npcEn": "Do you have the number?",
+    "playerDe": "Ja, sie ist in meinem Handy gespeichert, weil ich oft Termine bei der Praxis mache.",
+    "playerEn": "Yes, it is saved in my phone, because I often make appointments at the practice.",
+    "task": "Answer about the number."
+   },
+   {
+    "npcDe": "Wenn das neue Rezept da ist, legen wir das Medikament für Sie zurück. Sie können es dann ohne Wartezeit abholen.",
+    "npcEn": "When the new prescription arrives, we will put the medicine aside for you. You can then collect it without waiting.",
+    "playerDe": "Das ist sehr nett, danke.",
+    "playerEn": "That is very kind, thank you.",
+    "task": "Thank them briefly."
+   },
+   {
+    "npcDe": "Bis morgen dann!",
+    "npcEn": "See you tomorrow then!",
+    "playerDe": "Bis morgen, auf Wiedersehen!",
+    "playerEn": "See you tomorrow, goodbye!",
+    "task": "Say goodbye briefly."
+   }
+  ],
+  "id": "P-pharmacy-c4",
+  "intro": "",
+  "npc": "Pharmacist",
+  "outro": "",
+  "price": "fünf Euro",
+  "thing": "ein neues Rezept",
+  "time": "um dreizehn Uhr"
+ },
+ {
+  "avatar": "🧑‍⚕️",
+  "core": [
+   {
+    "npcDe": "Guten Abend, wir haben Notdienst. Sie sehen krank aus, erzählen Sie mir bitte, was Ihnen fehlt und seit wann.",
+    "npcEn": "Good evening, we are on emergency duty. You look ill, please tell me what is wrong with you and since when.",
+    "playerDe": "Ich habe seit dem Abend hohes Fieber und Kopfschmerzen, und alle anderen Apotheken sind schon geschlossen.",
+    "playerEn": "I have had a high fever and headache since the evening, and all the other pharmacies are already closed.",
+    "task": "Explain your night-time problem."
+   },
+   {
+    "npcDe": "Wie hoch ist das Fieber?",
+    "npcEn": "How high is the fever?",
+    "playerDe": "Neununddreißig Grad, gerade gemessen.",
+    "playerEn": "Thirty-nine degrees, just measured.",
+    "task": "Answer briefly."
+   },
+   {
+    "npcDe": "Hier ist ein Fiebermedikament. Nehmen Sie eine Tablette jetzt und trinken Sie viel Wasser, aber nicht mehr als drei am Tag.",
+    "npcEn": "Here is a fever medicine. Take one tablet now and drink lots of water, but no more than three a day.",
+    "playerDe": "Soll ich morgen zum Arzt gehen, wenn das Fieber nicht sinkt oder sogar noch steigt?",
+    "playerEn": "Should I go to the doctor tomorrow if the fever does not go down or even rises further?",
+    "task": "Ask about seeing a doctor."
+   },
+   {
+    "npcDe": "Ja, unbedingt morgen früh.",
+    "npcEn": "Yes, definitely tomorrow morning.",
+    "playerDe": "Gut, ich rufe morgen früh in der Praxis an und mache einen Termin für denselben Tag.",
+    "playerEn": "Good, I will call the practice tomorrow morning and make an appointment for the same day.",
+    "task": "Say what you will do tomorrow."
+   },
+   {
+    "npcDe": "Die Notdienstgebühr beträgt drei Euro extra. Wenn Sie Atemnot bekommen, rufen Sie bitte sofort den Notruf an.",
+    "npcEn": "The emergency duty fee is three euros extra. If you get shortness of breath, please call the emergency number immediately.",
+    "playerDe": "Verstanden, vielen Dank für alles.",
+    "playerEn": "Understood, thank you very much for everything.",
+    "task": "Confirm briefly."
+   },
+   {
+    "npcDe": "Gute Besserung!",
+    "npcEn": "Get well soon!",
+    "playerDe": "Danke, gute Nacht!",
+    "playerEn": "Thank you, good night!",
+    "task": "Thank them briefly."
+   }
+  ],
+  "id": "P-pharmacy-c5",
+  "intro": "",
+  "npc": "Pharmacist",
+  "outro": "",
+  "price": "neun Euro",
+  "thing": "das Fiebermedikament",
+  "time": "um dreiundzwanzig Uhr"
+ },
+ {
+  "avatar": "🧑‍⚕️",
+  "core": [
+   {
+    "npcDe": "Sie nehmen schon zwei Medikamente. Zeigen Sie mir bitte beide Packungen, dann prüfe ich, ob sie zusammenpassen.",
+    "npcEn": "You already take two medicines. Please show me both packages, then I will check whether they go together.",
+    "playerDe": "Ja, ich habe Angst vor Wechselwirkungen, weil mir nach der neuen Tablette oft schwindelig wird.",
+    "playerEn": "Yes, I am afraid of interactions, because I often feel dizzy after the new tablet.",
+    "task": "Explain your concern."
+   },
+   {
+    "npcDe": "Seit wann ist das so?",
+    "npcEn": "Since when has that been the case?",
+    "playerDe": "Seit einer Woche, jeden Morgen.",
+    "playerEn": "For a week, every morning.",
+    "task": "Answer briefly."
+   },
+   {
+    "npcDe": "Diese beiden Medikamente verstärken sich gegenseitig. Nehmen Sie sie mit zwei Stunden Abstand, dann sollte der Schwindel verschwinden.",
+    "npcEn": "These two medicines reinforce each other. Take them two hours apart, then the dizziness should disappear.",
+    "playerDe": "Das ist gut zu wissen, weil ich die Tabletten bisher immer zusammen zum Frühstück genommen habe.",
+    "playerEn": "That is good to know, because until now I always took the tablets together with breakfast.",
+    "task": "Explain your previous routine."
+   },
+   {
+    "npcDe": "Fahren Sie Fahrrad zur Uni?",
+    "npcEn": "Do you ride a bike to university?",
+    "playerDe": "Ja, und als Fahrer arbeite ich auch, deshalb muss mein Kopf klar und wach sein.",
+    "playerEn": "Yes, and I also work as a rider, so my head must be clear and awake.",
+    "task": "Explain why dizziness is dangerous for you."
+   },
+   {
+    "npcDe": "Wenn der Schwindel bleibt, sprechen Sie mit Ihrem Arzt. Fahren Sie nicht Fahrrad, solange Ihnen schwindelig ist.",
+    "npcEn": "If the dizziness remains, talk to your doctor. Do not ride a bike as long as you feel dizzy.",
+    "playerDe": "Verstanden, Sicherheit geht vor.",
+    "playerEn": "Understood, safety comes first.",
+    "task": "Agree briefly."
+   },
+   {
+    "npcDe": "Passen Sie auf sich auf!",
+    "npcEn": "Take care of yourself!",
+    "playerDe": "Vielen Dank für die Prüfung!",
+    "playerEn": "Thank you very much for checking!",
+    "task": "Thank them briefly."
+   }
+  ],
+  "id": "P-pharmacy-n1",
+  "intro": "",
+  "npc": "Pharmacist",
+  "outro": "",
+  "price": "sechs Euro",
+  "thing": "die Wechselwirkung",
+  "time": "um vierzehn Uhr"
+ },
+ {
+  "avatar": "🧑‍⚕️",
+  "core": [
+   {
+    "npcDe": "Ein digitales Thermometer ist am einfachsten. Es misst im Ohr oder unter der Zunge und piept, wenn es fertig ist.",
+    "npcEn": "A digital thermometer is the easiest. It measures in the ear or under the tongue and beeps when it is finished.",
+    "playerDe": "Ich brauche eins für zu Hause, weil ich mein Fieber bisher nur schätzen konnte und unsicher war.",
+    "playerEn": "I need one for home, because until now I could only guess my fever and was unsure.",
+    "task": "Explain why you need a thermometer."
+   },
+   {
+    "npcDe": "Für Sie oder für Kinder?",
+    "npcEn": "For you or for children?",
+    "playerDe": "Nur für mich, ich wohne allein.",
+    "playerEn": "Only for me, I live alone.",
+    "task": "Answer briefly."
+   },
+   {
+    "npcDe": "Ab achtunddreißig Grad spricht man von Fieber. Bei über neununddreißig Grad oder Atemnot gehen Sie bitte zum Arzt.",
+    "npcEn": "From thirty-eight degrees it is called a fever. Above thirty-nine degrees or with shortness of breath, please go to the doctor.",
+    "playerDe": "Gut zu wissen, weil ich früher nicht wusste, ab wann Fieber gefährlich wird für mich.",
+    "playerEn": "Good to know, because before I did not know from when fever becomes dangerous for me.",
+    "task": "React to the advice."
+   },
+   {
+    "npcDe": "Haben Sie Fiebermittel zu Hause?",
+    "npcEn": "Do you have fever medicine at home?",
+    "playerDe": "Nein, bitte geben Sie mir auch Tabletten, damit ich nachts nicht ohne Hilfe dastehe.",
+    "playerEn": "No, please give me tablets too so that I am not without help at night.",
+    "task": "Ask for tablets as well."
+   },
+   {
+    "npcDe": "Hier sind Thermometer und Tabletten. Schreiben Sie Ihre Temperatur morgens und abends auf, das hilft dem Arzt sehr.",
+    "npcEn": "Here are the thermometer and tablets. Write down your temperature in the morning and evening, that helps the doctor a lot.",
+    "playerDe": "Ich schreibe die Werte auf.",
+    "playerEn": "I will write the values down.",
+    "task": "Confirm briefly."
+   },
+   {
+    "npcDe": "Bleiben Sie gesund!",
+    "npcEn": "Stay healthy!",
+    "playerDe": "Sie auch, auf Wiedersehen!",
+    "playerEn": "You too, goodbye!",
+    "task": "Say goodbye briefly."
+   }
+  ],
+  "id": "P-pharmacy-n2",
+  "intro": "",
+  "npc": "Pharmacist",
+  "outro": "",
+  "price": "acht Euro",
+  "thing": "das Fieberthermometer",
+  "time": "um fünfzehn Uhr"
+ },
+ {
+  "avatar": "🧑‍⚕️",
+  "core": [
+   {
+    "npcDe": "Für Ihre Reise machen wir eine Erste-Hilfe-Liste: Pflaster, Verband, Schmerzmittel, Fiebermittel und etwas gegen Durchfall gehören immer dazu.",
+    "npcEn": "For your trip we will make a first-aid list: plasters, bandages, painkillers, fever medicine and something for diarrhoea always belong on it.",
+    "playerDe": "Ja, ich reise mit dem Zug durch Deutschland und möchte für kleine Notfälle gut vorbereitet sein.",
+    "playerEn": "Yes, I am travelling by train through Germany and want to be well prepared for small emergencies.",
+    "task": "Explain your travel plan."
+   },
+   {
+    "npcDe": "Reisen Sie allein?",
+    "npcEn": "Are you travelling alone?",
+    "playerDe": "Nein, mit zwei Freunden zusammen.",
+    "playerEn": "No, together with two friends.",
+    "task": "Answer briefly."
+   },
+   {
+    "npcDe": "Dann nehmen Sie genug für drei Personen mit. Wichtig ist auch Ihr Notfallmedikament wegen Ihrer Nussallergie, das darf nie fehlen.",
+    "npcEn": "Then take enough for three people. Your emergency medicine because of your nut allergy is also important, that must never be missing.",
+    "playerDe": "Stimmt, das trage ich immer bei mir, weil eine allergische Reaktion schnell gefährlich werden kann.",
+    "playerEn": "True, I always carry it with me, because an allergic reaction can quickly become dangerous.",
+    "task": "Talk about your emergency medicine."
+   },
+   {
+    "npcDe": "Brauchen Sie auch Blasenpflaster?",
+    "npcEn": "Do you also need blister plasters?",
+    "playerDe": "Ja, bitte, weil wir viel laufen werden und neue Schuhe oft Blasen an den Füßen machen.",
+    "playerEn": "Yes, please, because we will walk a lot and new shoes often cause blisters on the feet.",
+    "task": "Ask for blister plasters."
+   },
+   {
+    "npcDe": "Hier ist Ihre Liste zum Abhaken. Packen Sie die Apotheke ins Handgepäck, damit Sie unterwegs alles griffbereit haben.",
+    "npcEn": "Here is your list to tick off. Pack the first-aid kit in your hand luggage so that you have everything within reach on the way.",
+    "playerDe": "Perfekt, so vergesse ich nichts.",
+    "playerEn": "Perfect, that way I will not forget anything.",
+    "task": "React briefly."
+   },
+   {
+    "npcDe": "Schöne Reise!",
+    "npcEn": "Have a nice trip!",
+    "playerDe": "Danke schön, bis zum nächsten Mal!",
+    "playerEn": "Thank you, see you next time!",
+    "task": "Thank them briefly."
+   }
+  ],
+  "id": "P-pharmacy-n3",
+  "intro": "",
+  "npc": "Pharmacist",
+  "outro": "",
+  "price": "zwanzig Euro",
+  "thing": "die Erste-Hilfe-Liste",
+  "time": "um sechzehn Uhr"
+ }
+]

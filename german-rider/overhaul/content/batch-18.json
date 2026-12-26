@@ -1,0 +1,1082 @@
+[
+ {
+  "id": "P-cinema-theatre-w1",
+  "npc": "Box office clerk",
+  "avatar": "🎟️",
+  "thing": "zwei Karten",
+  "time": "um zwanzig Uhr",
+  "price": "achtzehn Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Abend, leider ist die Premiere heute komplett ausverkauft und es gibt keine Karten mehr an der Abendkasse.",
+    "npcEn": "Good evening, unfortunately tonight's premiere is completely sold out and there are no tickets left at the box office.",
+    "playerDe": "Oh nein, ich habe mich so auf diesen Film gefreut und bin extra aus Potsdam gekommen.",
+    "playerEn": "Oh no, I was so looking forward to this film and came specially from Potsdam.",
+    "task": "Say you were looking forward to it and came specially."
+   },
+   {
+    "npcDe": "Möchten Sie auf die Warteliste?",
+    "npcEn": "Would you like to be on the waiting list?",
+    "playerDe": "Ja, sehr gern, bitte.",
+    "playerEn": "Yes, very gladly, please.",
+    "task": "Accept the waiting list."
+   },
+   {
+    "npcDe": "Wenn jemand nicht kommt, rufen wir die Namen auf der Warteliste zehn Minuten vor Beginn auf.",
+    "npcEn": "If someone doesn't come, we call the names on the waiting list ten minutes before it starts.",
+    "playerDe": "Gut, dann bleibe ich hier in der Nähe und warte, bis Sie meinen Namen rufen.",
+    "playerEn": "Good, then I'll stay nearby and wait until you call my name.",
+    "task": "Say you'll stay nearby and wait."
+   },
+   {
+    "npcDe": "Wie ist Ihr Name?",
+    "npcEn": "What is your name?",
+    "playerDe": "Ich heiße Kuldeep Bhardwaj und meine Nummer endet mit vier sieben.",
+    "playerEn": "My name is Kuldeep Bhardwaj and my number ends with four seven.",
+    "task": "Give your name and phone ending."
+   },
+   {
+    "npcDe": "Sie stehen an dritter Stelle, und oft werden noch zwei oder drei Plätze frei, also haben Sie eine gute Chance.",
+    "npcEn": "You're in third place, and often two or three seats still become free, so you have a good chance.",
+    "playerDe": "Das klingt gut, danke!",
+    "playerEn": "That sounds good, thanks!",
+    "task": "React positively."
+   },
+   {
+    "npcDe": "Bitte warten Sie dort drüben.",
+    "npcEn": "Please wait over there.",
+    "playerDe": "Alles klar, ich warte hier.",
+    "playerEn": "All right, I'll wait here.",
+    "task": "Confirm you'll wait."
+   }
+  ]
+ },
+ {
+  "id": "P-cinema-theatre-w2",
+  "npc": "Usher",
+  "avatar": "🎭",
+  "thing": "mein Handy",
+  "time": "um einundzwanzig Uhr",
+  "price": "fünfzehn Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Entschuldigung, während der Vorstellung muss Ihr Handy komplett ausgeschaltet bleiben, sonst stört es die anderen Zuschauer sehr.",
+    "npcEn": "Excuse me, during the performance your phone must stay completely switched off, otherwise it disturbs the other audience members a lot.",
+    "playerDe": "Es tut mir sehr leid, ich dachte wirklich, dass ich es vorhin ausgeschaltet habe.",
+    "playerEn": "I'm very sorry, I really thought I had switched it off earlier.",
+    "task": "Apologise and explain you thought it was off."
+   },
+   {
+    "npcDe": "Es hat gerade laut geklingelt.",
+    "npcEn": "It just rang loudly.",
+    "playerDe": "Oh nein, wie peinlich!",
+    "playerEn": "Oh no, how embarrassing!",
+    "task": "React with embarrassment."
+   },
+   {
+    "npcDe": "Bitte schalten Sie es jetzt aus und legen Sie es in Ihre Tasche, damit es nicht wieder passiert.",
+    "npcEn": "Please switch it off now and put it in your bag so it doesn't happen again.",
+    "playerDe": "Natürlich, ich schalte es sofort aus und entschuldige mich noch einmal bei allen.",
+    "playerEn": "Of course, I'll switch it off immediately and apologise once more to everyone.",
+    "task": "Promise to switch it off and apologise again."
+   },
+   {
+    "npcDe": "Die Leute waren ziemlich genervt.",
+    "npcEn": "People were quite annoyed.",
+    "playerDe": "Ich verstehe das gut, weil ich mich im Theater auch konzentrieren möchte.",
+    "playerEn": "I understand that well, because I also want to concentrate in the theatre.",
+    "task": "Say you understand because you want to concentrate too."
+   },
+   {
+    "npcDe": "Danke für Ihr Verständnis, die Pause ist in zwanzig Minuten und dann können Sie telefonieren.",
+    "npcEn": "Thanks for your understanding, the interval is in twenty minutes and then you can make calls.",
+    "playerDe": "Verstanden, vielen Dank.",
+    "playerEn": "Understood, thank you very much.",
+    "task": "Confirm briefly."
+   },
+   {
+    "npcDe": "Genießen Sie den Rest!",
+    "npcEn": "Enjoy the rest!",
+    "playerDe": "Danke, das werde ich.",
+    "playerEn": "Thanks, I will.",
+    "task": "Thank them."
+   }
+  ]
+ },
+ {
+  "id": "P-airport-c1",
+  "npc": "Check-in agent",
+  "avatar": "✈️",
+  "thing": "meinen Koffer",
+  "time": "um neun Uhr",
+  "price": "dreißig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Morgen und willkommen am Flughafen, bitte zeigen Sie mir Ihren Reisepass und Ihre Buchungsnummer für den Flug.",
+    "npcEn": "Good morning and welcome to the airport, please show me your passport and your booking number for the flight.",
+    "playerDe": "Guten Morgen, hier sind mein Reisepass und meine Buchung, ich fliege heute nach Delhi.",
+    "playerEn": "Good morning, here are my passport and my booking, I'm flying to Delhi today.",
+    "task": "Hand over passport and booking, say you're flying to Delhi."
+   },
+   {
+    "npcDe": "Haben Sie Gepäck zum Aufgeben?",
+    "npcEn": "Do you have baggage to check in?",
+    "playerDe": "Ja, einen großen Koffer.",
+    "playerEn": "Yes, one large suitcase.",
+    "task": "Say yes, one large suitcase."
+   },
+   {
+    "npcDe": "Ihr Koffer wiegt zweiundzwanzig Kilo, das ist in Ordnung, und ich klebe jetzt den Gepäckaufkleber darauf.",
+    "npcEn": "Your suitcase weighs twenty-two kilos, that's fine, and I'll stick the baggage label on it now.",
+    "playerDe": "Perfekt, können Sie mir bitte einen Sitzplatz am Fenster geben, wenn noch einer frei ist?",
+    "playerEn": "Perfect, can you please give me a window seat if one is still free?",
+    "task": "Ask for a window seat if available."
+   },
+   {
+    "npcDe": "Fensterplatz ist noch möglich.",
+    "npcEn": "A window seat is still possible.",
+    "playerDe": "Wunderbar, dann kann ich beim Start Fotos von Berlin machen.",
+    "playerEn": "Wonderful, then I can take photos of Berlin during take-off.",
+    "task": "Say you can take photos at take-off."
+   },
+   {
+    "npcDe": "Hier ist Ihre Bordkarte, das Gate ist B zwölf und das Boarding beginnt in einer Stunde.",
+    "npcEn": "Here is your boarding pass, the gate is B twelve and boarding begins in one hour.",
+    "playerDe": "Vielen Dank für Ihre Hilfe!",
+    "playerEn": "Thank you very much for your help!",
+    "task": "Thank them."
+   },
+   {
+    "npcDe": "Guten Flug nach Delhi!",
+    "npcEn": "Have a good flight to Delhi!",
+    "playerDe": "Danke schön, auf Wiedersehen!",
+    "playerEn": "Thank you, goodbye!",
+    "task": "Say goodbye."
+   }
+  ]
+ },
+ {
+  "id": "P-airport-c2",
+  "npc": "Security officer",
+  "avatar": "🛂",
+  "thing": "meinen Laptop",
+  "time": "um zehn Uhr",
+  "price": "zehn Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Bitte legen Sie Ihren Laptop und alle Flüssigkeiten in eine separate Schale und gehen Sie dann durch den Scanner.",
+    "npcEn": "Please put your laptop and all liquids in a separate tray and then walk through the scanner.",
+    "playerDe": "Natürlich, hier ist mein Laptop, aber meine Wasserflasche habe ich leider noch im Rucksack.",
+    "playerEn": "Of course, here is my laptop, but unfortunately my water bottle is still in my backpack.",
+    "task": "Say laptop is out but bottle still in backpack."
+   },
+   {
+    "npcDe": "Die Flasche muss leider weg.",
+    "npcEn": "The bottle unfortunately has to go.",
+    "playerDe": "Oh, das habe ich vergessen.",
+    "playerEn": "Oh, I forgot that.",
+    "task": "Admit you forgot."
+   },
+   {
+    "npcDe": "Kein Problem, Sie können nach der Kontrolle am Wasserspender kostenlos eine neue Flasche auffüllen.",
+    "npcEn": "No problem, after the check you can refill a new bottle for free at the water dispenser.",
+    "playerDe": "Das ist gut zu wissen, weil ich vor dem langen Flug viel Wasser trinken möchte.",
+    "playerEn": "That's good to know, because I want to drink lots of water before the long flight.",
+    "task": "Say it's good to know before the long flight."
+   },
+   {
+    "npcDe": "Haben Sie noch andere Flüssigkeiten?",
+    "npcEn": "Do you have any other liquids?",
+    "playerDe": "Nur ein kleines Parfüm, das ist weniger als hundert Milliliter.",
+    "playerEn": "Only a small perfume, that's less than one hundred millilitres.",
+    "task": "Mention the small perfume under 100ml."
+   },
+   {
+    "npcDe": "Das ist erlaubt, Sie können jetzt Ihre Sachen nehmen und weiter zum Gate gehen.",
+    "npcEn": "That's allowed, you can now take your things and continue to the gate.",
+    "playerDe": "Alles klar, vielen Dank.",
+    "playerEn": "All right, thank you very much.",
+    "task": "Confirm and thank."
+   },
+   {
+    "npcDe": "Einen guten Flug!",
+    "npcEn": "Have a good flight!",
+    "playerDe": "Danke, Ihnen einen schönen Tag!",
+    "playerEn": "Thanks, have a nice day!",
+    "task": "Wish them a nice day."
+   }
+  ]
+ },
+ {
+  "id": "P-airport-c3",
+  "npc": "Gate agent",
+  "avatar": "✈️",
+  "thing": "meine Bordkarte",
+  "time": "um elf Uhr",
+  "price": "zwanzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Achtung, Ihr Flug nach Delhi startet heute nicht von Gate B zwölf, sondern von Gate A fünf in einem anderen Terminalbereich.",
+    "npcEn": "Attention, your flight to Delhi today departs not from gate B twelve but from gate A five in another terminal area.",
+    "playerDe": "Oh, danke für die Information, wie komme ich am schnellsten zu Gate A fünf?",
+    "playerEn": "Oh, thanks for the information, how do I get to gate A five fastest?",
+    "task": "Ask the fastest way to the new gate."
+   },
+   {
+    "npcDe": "Folgen Sie den gelben Schildern.",
+    "npcEn": "Follow the yellow signs.",
+    "playerDe": "Gelb, verstanden, danke.",
+    "playerEn": "Yellow, understood, thanks.",
+    "task": "Confirm briefly."
+   },
+   {
+    "npcDe": "Sie haben noch vierzig Minuten Zeit, also müssen Sie nicht rennen, aber gehen Sie bitte direkt dorthin.",
+    "npcEn": "You still have forty minutes, so you don't need to run, but please go straight there.",
+    "playerDe": "Gut, dann gehe ich jetzt los und kaufe unterwegs noch schnell einen Kaffee.",
+    "playerEn": "Good, then I'll set off now and quickly buy a coffee on the way.",
+    "task": "Say you'll go now and get coffee on the way."
+   },
+   {
+    "npcDe": "Die Boardingzeit bleibt gleich.",
+    "npcEn": "The boarding time stays the same.",
+    "playerDe": "Perfekt, dann bin ich pünktlich da und muss mir keine Sorgen machen.",
+    "playerEn": "Perfect, then I'll be there on time and don't need to worry.",
+    "task": "Say you'll be on time."
+   },
+   {
+    "npcDe": "Am neuen Gate prüfen wir Ihre Bordkarte noch einmal, also halten Sie sie bitte bereit.",
+    "npcEn": "At the new gate we'll check your boarding pass again, so please keep it ready.",
+    "playerDe": "Das mache ich gern, danke.",
+    "playerEn": "I'll gladly do that, thanks.",
+    "task": "Confirm you'll keep it ready."
+   },
+   {
+    "npcDe": "Bis gleich am Gate!",
+    "npcEn": "See you at the gate!",
+    "playerDe": "Bis gleich, danke!",
+    "playerEn": "See you soon, thanks!",
+    "task": "Say see you soon."
+   }
+  ]
+ },
+ {
+  "id": "P-airport-c4",
+  "npc": "Baggage service agent",
+  "avatar": "🧳",
+  "thing": "meinen verlorenen Koffer",
+  "time": "um achtzehn Uhr",
+  "price": "fünfzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Es tut mir leid, dass Ihr Koffer nicht angekommen ist, bitte beschreiben Sie ihn mir so genau wie möglich.",
+    "npcEn": "I'm sorry your suitcase hasn't arrived, please describe it to me as precisely as possible.",
+    "playerDe": "Er ist groß, dunkelblau und hat ein rotes Band am Griff, damit ich ihn schnell erkenne.",
+    "playerEn": "It's large, dark blue and has a red ribbon on the handle so I recognise it quickly.",
+    "task": "Describe the suitcase: large, dark blue, red ribbon."
+   },
+   {
+    "npcDe": "Haben Sie den Gepäckabschnitt?",
+    "npcEn": "Do you have the baggage receipt?",
+    "playerDe": "Ja, hier ist er.",
+    "playerEn": "Yes, here it is.",
+    "task": "Hand over the receipt."
+   },
+   {
+    "npcDe": "Ich habe Ihren Koffer im System gefunden, er ist noch in Frankfurt und kommt morgen mit dem ersten Flug hierher.",
+    "npcEn": "I've found your suitcase in the system, it's still in Frankfurt and arrives here tomorrow on the first flight.",
+    "playerDe": "Das ist eine Erleichterung, aber ich brauche heute Abend meine Medikamente aus dem Koffer.",
+    "playerEn": "That's a relief, but I need my medication from the suitcase tonight.",
+    "task": "Say relief, but you need medication tonight."
+   },
+   {
+    "npcDe": "Brauchen Sie ein Notfallset?",
+    "npcEn": "Do you need an emergency kit?",
+    "playerDe": "Ja bitte, und können Sie den Koffer morgen direkt in meine Wohnung liefern?",
+    "playerEn": "Yes please, and can you deliver the suitcase directly to my flat tomorrow?",
+    "task": "Accept kit and ask for home delivery."
+   },
+   {
+    "npcDe": "Natürlich, wir liefern ihn kostenlos zu Ihnen nach Hause und rufen Sie vorher an.",
+    "npcEn": "Of course, we'll deliver it to your home free of charge and call you beforehand.",
+    "playerDe": "Wunderbar, vielen Dank.",
+    "playerEn": "Wonderful, thank you very much.",
+    "task": "Thank them."
+   },
+   {
+    "npcDe": "Wir melden uns morgen früh.",
+    "npcEn": "We'll be in touch tomorrow morning.",
+    "playerDe": "Gut, ich warte auf Ihren Anruf.",
+    "playerEn": "Good, I'll wait for your call.",
+    "task": "Say you'll wait for the call."
+   }
+  ]
+ },
+ {
+  "id": "P-airport-c5",
+  "npc": "Check-in agent",
+  "avatar": "✈️",
+  "thing": "mein Ticket nach Indien",
+  "time": "um zwanzig Uhr",
+  "price": "sechshundert Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Abend, Ihr Flug nach Delhi hat heute eine Zwischenlandung in Frankfurt und landet morgen früh um sieben Uhr.",
+    "npcEn": "Good evening, your flight to Delhi today has a stopover in Frankfurt and lands tomorrow morning at seven o'clock.",
+    "playerDe": "Danke, ich besuche meine Familie in Indien und freue mich schon sehr auf das Wiedersehen.",
+    "playerEn": "Thanks, I'm visiting my family in India and I'm really looking forward to seeing them again.",
+    "task": "Say you're visiting family in India."
+   },
+   {
+    "npcDe": "Wie lange bleiben Sie dort?",
+    "npcEn": "How long are you staying there?",
+    "playerDe": "Drei Wochen, in den Semesterferien.",
+    "playerEn": "Three weeks, during the semester break.",
+    "task": "Say three weeks in semester break."
+   },
+   {
+    "npcDe": "Ihr Rückflug ist am zwanzigsten Januar, und Ihr Gepäck wird direkt bis Delhi durchgecheckt, Sie müssen es nicht abholen.",
+    "npcEn": "Your return flight is on 20 January, and your baggage is checked through to Delhi, you don't need to collect it.",
+    "playerDe": "Sehr gut, dann habe ich in Frankfurt genug Zeit und muss mich nicht um den Koffer kümmern.",
+    "playerEn": "Very good, then I have enough time in Frankfurt and don't need to worry about the suitcase.",
+    "task": "Say you have time and no suitcase worry."
+   },
+   {
+    "npcDe": "Brauchen Sie ein spezielles Essen?",
+    "npcEn": "Do you need a special meal?",
+    "playerDe": "Ja, bitte vegetarisch und ohne Nüsse, weil ich eine Nussallergie habe.",
+    "playerEn": "Yes, vegetarian please and without nuts, because I have a nut allergy.",
+    "task": "Request vegetarian, no nuts, allergy."
+   },
+   {
+    "npcDe": "Ich habe das vegetarische Essen ohne Nüsse für beide Flüge in Ihrer Buchung notiert.",
+    "npcEn": "I've noted the vegetarian meal without nuts for both flights in your booking.",
+    "playerDe": "Perfekt, vielen Dank dafür.",
+    "playerEn": "Perfect, thank you very much for that.",
+    "task": "Thank them."
+   },
+   {
+    "npcDe": "Guten Flug und schöne Ferien!",
+    "npcEn": "Have a good flight and nice holidays!",
+    "playerDe": "Vielen Dank, auf Wiedersehen!",
+    "playerEn": "Thank you very much, goodbye!",
+    "task": "Say goodbye."
+   }
+  ]
+ },
+ {
+  "id": "P-airport-n1",
+  "npc": "Check-in agent",
+  "avatar": "⚖️",
+  "thing": "mein Übergepäck",
+  "time": "um neun Uhr",
+  "price": "siebzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Ihr Koffer ist leider acht Kilo zu schwer, und für jedes zusätzliche Kilo müssen Sie zehn Euro bezahlen.",
+    "npcEn": "Your suitcase is unfortunately eight kilos too heavy, and for each additional kilo you have to pay ten euros.",
+    "playerDe": "Oh, das ist teuer, ich habe viele Geschenke für meine Familie in Indien eingepackt.",
+    "playerEn": "Oh, that's expensive, I've packed lots of gifts for my family in India.",
+    "task": "Say it's expensive, gifts for family."
+   },
+   {
+    "npcDe": "Das wären achtzig Euro extra.",
+    "npcEn": "That would be eighty euros extra.",
+    "playerDe": "Kann ich etwas umpacken?",
+    "playerEn": "Can I repack some things?",
+    "task": "Ask if you can repack."
+   },
+   {
+    "npcDe": "Ja, wenn Ihr Handgepäck dann nicht schwerer als acht Kilo ist, können Sie hier an der Seite umpacken.",
+    "npcEn": "Yes, if your hand luggage then isn't heavier than eight kilos, you can repack here at the side.",
+    "playerDe": "Gut, ich nehme die Bücher heraus, weil sie am schwersten sind und in den Rucksack passen.",
+    "playerEn": "Good, I'll take the books out because they're heaviest and fit in the backpack.",
+    "task": "Say you'll move the books."
+   },
+   {
+    "npcDe": "Jetzt sind es noch drei Kilo.",
+    "npcEn": "Now it's three kilos over.",
+    "playerDe": "Dreißig Euro kann ich bezahlen, das ist viel besser als achtzig.",
+    "playerEn": "I can pay thirty euros, that's much better than eighty.",
+    "task": "Accept paying thirty euros."
+   },
+   {
+    "npcDe": "Sehr gut, hier ist die Quittung für das Übergepäck, und Ihre Bordkarte bekommen Sie gleich.",
+    "npcEn": "Very good, here is the receipt for the excess baggage, and you'll get your boarding pass in a moment.",
+    "playerDe": "Danke für Ihre Geduld.",
+    "playerEn": "Thanks for your patience.",
+    "task": "Thank them for patience."
+   },
+   {
+    "npcDe": "Kein Problem, guten Flug!",
+    "npcEn": "No problem, have a good flight!",
+    "playerDe": "Vielen Dank und tschüss!",
+    "playerEn": "Thank you very much and bye!",
+    "task": "Say goodbye."
+   }
+  ]
+ },
+ {
+  "id": "P-airport-n2",
+  "npc": "Border officer",
+  "avatar": "🛂",
+  "thing": "meine Aufenthaltserlaubnis",
+  "time": "um sieben Uhr",
+  "price": "zwanzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Morgen, bitte zeigen Sie mir Ihren Reisepass und Ihre Aufenthaltserlaubnis für Deutschland, damit ich alles prüfen kann.",
+    "npcEn": "Good morning, please show me your passport and your residence permit for Germany so I can check everything.",
+    "playerDe": "Guten Morgen, hier sind mein indischer Reisepass und meine Aufenthaltserlaubnis als Student.",
+    "playerEn": "Good morning, here are my Indian passport and my residence permit as a student.",
+    "task": "Hand over passport and student permit."
+   },
+   {
+    "npcDe": "Wo studieren Sie genau?",
+    "npcEn": "Where exactly do you study?",
+    "playerDe": "An der Universität Potsdam, MBA.",
+    "playerEn": "At the University of Potsdam, MBA.",
+    "task": "Say University of Potsdam, MBA."
+   },
+   {
+    "npcDe": "Ihre Erlaubnis ist noch bis nächstes Jahr gültig, aber bitte denken Sie rechtzeitig an die Verlängerung in Potsdam.",
+    "npcEn": "Your permit is valid until next year, but please remember the extension in Potsdam in good time.",
+    "playerDe": "Ja, ich habe den Termin bei der Ausländerbehörde schon im Kalender eingetragen.",
+    "playerEn": "Yes, I've already put the appointment at the foreigners' office in my calendar.",
+    "task": "Say appointment is in your calendar."
+   },
+   {
+    "npcDe": "Wie lange waren Sie weg?",
+    "npcEn": "How long were you away?",
+    "playerDe": "Nur drei Wochen bei meiner Familie, weil gerade Semesterferien waren.",
+    "playerEn": "Only three weeks with my family, because it was the semester break.",
+    "task": "Say three weeks, semester break."
+   },
+   {
+    "npcDe": "Alles in Ordnung, willkommen zurück in Deutschland, Sie können jetzt zur Gepäckausgabe weitergehen.",
+    "npcEn": "Everything is in order, welcome back to Germany, you can now continue to baggage claim.",
+    "playerDe": "Vielen Dank, einen schönen Tag.",
+    "playerEn": "Thank you very much, have a nice day.",
+    "task": "Thank and wish nice day."
+   },
+   {
+    "npcDe": "Ihnen auch, auf Wiedersehen!",
+    "npcEn": "You too, goodbye!",
+    "playerDe": "Auf Wiedersehen!",
+    "playerEn": "Goodbye!",
+    "task": "Say goodbye."
+   }
+  ]
+ },
+ {
+  "id": "P-airport-n3",
+  "npc": "Airline service agent",
+  "avatar": "🔄",
+  "thing": "meinen Anschlussflug",
+  "time": "um sechzehn Uhr",
+  "price": "vierzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Es tut mir leid, Ihr Anschlussflug nach Delhi ist schon weg, weil Ihr erster Flug zwei Stunden Verspätung hatte.",
+    "npcEn": "I'm sorry, your connecting flight to Delhi has already left because your first flight was two hours late.",
+    "playerDe": "Oh nein, und jetzt? Ich muss morgen unbedingt bei einer Familienfeier in Delhi sein.",
+    "playerEn": "Oh no, and now? I absolutely have to be at a family celebration in Delhi tomorrow.",
+    "task": "Say you must be in Delhi tomorrow."
+   },
+   {
+    "npcDe": "Wir buchen Sie kostenlos um.",
+    "npcEn": "We'll rebook you free of charge.",
+    "playerDe": "Auf welchen Flug denn?",
+    "playerEn": "Onto which flight then?",
+    "task": "Ask which flight."
+   },
+   {
+    "npcDe": "Der nächste Flug geht heute Abend um zweiundzwanzig Uhr über München und landet morgen früh um neun Uhr in Delhi.",
+    "npcEn": "The next flight leaves tonight at ten via Munich and lands tomorrow morning at nine in Delhi.",
+    "playerDe": "Das passt noch, dann komme ich rechtzeitig zur Feier und meine Familie kann mich abholen.",
+    "playerEn": "That still works, then I'll arrive in time for the celebration and my family can pick me up.",
+    "task": "Say it works, family can pick you up."
+   },
+   {
+    "npcDe": "Möchten Sie einen Essensgutschein?",
+    "npcEn": "Would you like a meal voucher?",
+    "playerDe": "Ja bitte, ich habe seit dem Morgen nichts Richtiges gegessen und habe großen Hunger.",
+    "playerEn": "Yes please, I haven't eaten anything proper since morning and I'm very hungry.",
+    "task": "Accept voucher, you're hungry."
+   },
+   {
+    "npcDe": "Hier sind Ihre neue Bordkarte und ein Gutschein über fünfzehn Euro für die Restaurants hier im Terminal.",
+    "npcEn": "Here are your new boarding pass and a fifteen-euro voucher for the restaurants here in the terminal.",
+    "playerDe": "Vielen Dank für die schnelle Hilfe.",
+    "playerEn": "Thank you very much for the quick help.",
+    "task": "Thank for quick help."
+   },
+   {
+    "npcDe": "Gute Weiterreise!",
+    "npcEn": "Have a good onward journey!",
+    "playerDe": "Danke, bis zum nächsten Mal!",
+    "playerEn": "Thanks, until next time!",
+    "task": "Say goodbye."
+   }
+  ]
+ },
+ {
+  "id": "P-airport-w1",
+  "npc": "Airline service agent",
+  "avatar": "🚨",
+  "thing": "meinen verlorenen Reisepass",
+  "time": "um acht Uhr",
+  "price": "sechzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Oh je, ohne Reisepass dürfen Sie heute leider nicht fliegen, aber wir finden zusammen eine Lösung für Sie.",
+    "npcEn": "Oh dear, without a passport you unfortunately can't fly today, but we'll find a solution together for you.",
+    "playerDe": "Ich habe ihn gestern Abend noch gehabt, er muss irgendwo zwischen Wohnung und Flughafen verloren gegangen sein.",
+    "playerEn": "I still had it last night, it must have got lost somewhere between my flat and the airport.",
+    "task": "Explain you had it last night."
+   },
+   {
+    "npcDe": "Haben Sie eine Kopie dabei?",
+    "npcEn": "Do you have a copy with you?",
+    "playerDe": "Ja, ein Foto auf dem Handy.",
+    "playerEn": "Yes, a photo on my phone.",
+    "task": "Say you have a photo copy."
+   },
+   {
+    "npcDe": "Gehen Sie bitte sofort zur Bundespolizei dort drüben und melden Sie den Verlust, das ist der erste wichtige Schritt.",
+    "npcEn": "Please go immediately to the federal police over there and report the loss, that's the first important step.",
+    "playerDe": "Mache ich, und danach muss ich zur indischen Botschaft, um ein Ersatzdokument zu beantragen, richtig?",
+    "playerEn": "I will, and after that I have to go to the Indian embassy to apply for a replacement document, right?",
+    "task": "Confirm police then embassy."
+   },
+   {
+    "npcDe": "Ihr Flug ist morgen auch möglich.",
+    "npcEn": "Your flight is also possible tomorrow.",
+    "playerDe": "Können Sie mich bitte kostenlos auf morgen umbuchen, weil das ein Notfall ist?",
+    "playerEn": "Can you please rebook me to tomorrow free of charge because this is an emergency?",
+    "task": "Ask free rebooking, emergency."
+   },
+   {
+    "npcDe": "Ja, ich buche Sie um und gebe Ihnen eine Bestätigung für die Polizei und die Botschaft mit.",
+    "npcEn": "Yes, I'll rebook you and give you a confirmation for the police and the embassy.",
+    "playerDe": "Das hilft mir sehr, danke.",
+    "playerEn": "That helps me a lot, thanks.",
+    "task": "Thank them."
+   },
+   {
+    "npcDe": "Viel Glück, Sie schaffen das!",
+    "npcEn": "Good luck, you'll manage it!",
+    "playerDe": "Danke, ich hoffe es.",
+    "playerEn": "Thanks, I hope so.",
+    "task": "Thank them."
+   }
+  ]
+ },
+ {
+  "id": "P-airport-w2",
+  "npc": "Customs officer",
+  "avatar": "🛃",
+  "thing": "meinen Koffer mit Gewürzen",
+  "time": "um neunzehn Uhr",
+  "price": "fünfundzwanzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Bitte öffnen Sie Ihren Koffer, wir müssen die Lebensmittel kontrollieren, die Sie aus Indien mitgebracht haben.",
+    "npcEn": "Please open your suitcase, we need to check the food items you've brought from India.",
+    "playerDe": "Natürlich, das sind nur Gewürze und Tee für mich und meine Freunde in Potsdam.",
+    "playerEn": "Of course, these are only spices and tea for me and my friends in Potsdam.",
+    "task": "Explain spices and tea for friends."
+   },
+   {
+    "npcDe": "Was ist in dieser Tüte?",
+    "npcEn": "What is in this bag?",
+    "playerDe": "Getrocknete Chilis und Kurkuma.",
+    "playerEn": "Dried chillies and turmeric.",
+    "task": "Name chillies and turmeric."
+   },
+   {
+    "npcDe": "Getrocknete Gewürze sind erlaubt, aber frische Lebensmittel und Fleisch dürfen Sie nicht nach Deutschland einführen.",
+    "npcEn": "Dried spices are allowed, but you may not bring fresh food and meat into Germany.",
+    "playerDe": "Verstanden, frische Sachen habe ich nicht dabei, nur diese trockenen Gewürze und Süßigkeiten.",
+    "playerEn": "Understood, I don't have fresh things with me, only these dried spices and sweets.",
+    "task": "Confirm no fresh food."
+   },
+   {
+    "npcDe": "Und diese Süßigkeiten hier?",
+    "npcEn": "And these sweets here?",
+    "playerDe": "Das sind verpackte Süßigkeiten aus dem Geschäft, die Quittung habe ich auch dabei.",
+    "playerEn": "Those are packaged sweets from a shop, I have the receipt with me too.",
+    "task": "Explain packaged sweets with receipt."
+   },
+   {
+    "npcDe": "Alles in Ordnung, Sie können Ihren Koffer wieder schließen und zur Ausgangstür weitergehen.",
+    "npcEn": "Everything is in order, you can close your suitcase again and continue to the exit door.",
+    "playerDe": "Vielen Dank, einen schönen Abend.",
+    "playerEn": "Thank you very much, have a nice evening.",
+    "task": "Thank and wish nice evening."
+   },
+   {
+    "npcDe": "Willkommen zurück in Deutschland!",
+    "npcEn": "Welcome back to Germany!",
+    "playerDe": "Danke schön!",
+    "playerEn": "Thank you!",
+    "task": "Thank them."
+   }
+  ]
+ },
+ {
+  "id": "P-electronics-repair-c1",
+  "npc": "Repair technician",
+  "avatar": "🔧",
+  "thing": "mein kaputtes Handy",
+  "time": "um zwölf Uhr",
+  "price": "neunzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, zeigen Sie mir bitte Ihr Handy, damit ich mir den Schaden am Display genau ansehen kann.",
+    "npcEn": "Hello, please show me your phone so I can look at the display damage closely.",
+    "playerDe": "Guten Tag, das Display ist gestern auf den Boden gefallen und jetzt ist ein großer Riss darin.",
+    "playerEn": "Hello, the display fell on the floor yesterday and now there's a big crack in it.",
+    "task": "Explain it fell, big crack."
+   },
+   {
+    "npcDe": "Funktioniert der Touchscreen noch?",
+    "npcEn": "Does the touchscreen still work?",
+    "playerDe": "Ja, aber nur auf der linken Seite.",
+    "playerEn": "Yes, but only on the left side.",
+    "task": "Say only left side works."
+   },
+   {
+    "npcDe": "Wir können das Display heute noch austauschen, das dauert ungefähr eine Stunde und kostet neunzig Euro.",
+    "npcEn": "We can replace the display today, it takes about an hour and costs ninety euros.",
+    "playerDe": "Das ist gut, ich brauche mein Handy für meine Arbeit als Fahrer und für die Universität.",
+    "playerEn": "That's good, I need my phone for my work as a rider and for university.",
+    "task": "Say you need it for work and university."
+   },
+   {
+    "npcDe": "Sind Ihre Daten gesichert?",
+    "npcEn": "Is your data backed up?",
+    "playerDe": "Ja, alles ist in der Cloud, aber bitte löschen Sie trotzdem nichts.",
+    "playerEn": "Yes, everything is in the cloud, but please don't delete anything anyway.",
+    "task": "Confirm backup, ask not to delete."
+   },
+   {
+    "npcDe": "Keine Sorge, beim Displaytausch bleiben alle Ihre Daten und Apps genau so wie vorher.",
+    "npcEn": "Don't worry, with a display replacement all your data and apps stay exactly as before.",
+    "playerDe": "Perfekt, dann machen wir das.",
+    "playerEn": "Perfect, then let's do it.",
+    "task": "Agree to repair."
+   },
+   {
+    "npcDe": "In einer Stunde ist es fertig.",
+    "npcEn": "It'll be ready in an hour.",
+    "playerDe": "Gut, ich komme dann wieder.",
+    "playerEn": "Good, I'll come back then.",
+    "task": "Say you'll return."
+   }
+  ]
+ },
+ {
+  "id": "P-electronics-repair-c2",
+  "npc": "Repair technician",
+  "avatar": "💻",
+  "thing": "meinen Laptop",
+  "time": "um zehn Uhr",
+  "price": "fünfzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Morgen, beschreiben Sie mir bitte genau, was passiert, wenn Sie Ihren Laptop einschalten möchten.",
+    "npcEn": "Good morning, please describe exactly what happens when you try to switch on your laptop.",
+    "playerDe": "Der Bildschirm bleibt schwarz und ich höre nur ein leises Geräusch, aber nichts startet.",
+    "playerEn": "The screen stays black and I only hear a quiet noise, but nothing starts.",
+    "task": "Describe black screen, quiet noise."
+   },
+   {
+    "npcDe": "Seit wann ist das so?",
+    "npcEn": "Since when has it been like this?",
+    "playerDe": "Seit gestern Abend, plötzlich.",
+    "playerEn": "Since yesterday evening, suddenly.",
+    "task": "Say since yesterday evening."
+   },
+   {
+    "npcDe": "Ich prüfe zuerst Akku und Netzteil, danach die Festplatte, und rufe Sie heute Nachmittag mit dem Ergebnis an.",
+    "npcEn": "I'll first check the battery and power supply, then the hard drive, and call you this afternoon with the result.",
+    "playerDe": "Bitte, meine Hausarbeit für die Universität ist auf dem Laptop und ich brauche sie diese Woche.",
+    "playerEn": "Please, my university coursework is on the laptop and I need it this week.",
+    "task": "Stress coursework needed this week."
+   },
+   {
+    "npcDe": "Haben Sie ein Backup gemacht?",
+    "npcEn": "Have you made a backup?",
+    "playerDe": "Leider nicht von der neuesten Version, deshalb sind die Daten sehr wichtig für mich.",
+    "playerEn": "Unfortunately not of the newest version, so the data is very important to me.",
+    "task": "Admit no recent backup."
+   },
+   {
+    "npcDe": "Wir versuchen zuerst, Ihre Daten zu retten, und reparieren erst danach, wenn Sie einverstanden sind.",
+    "npcEn": "We'll first try to save your data, and only repair afterwards if you agree.",
+    "playerDe": "Ja, bitte machen Sie das so.",
+    "playerEn": "Yes, please do it that way.",
+    "task": "Agree to data-first plan."
+   },
+   {
+    "npcDe": "Ich rufe Sie später an.",
+    "npcEn": "I'll call you later.",
+    "playerDe": "Vielen Dank, bis später.",
+    "playerEn": "Thank you very much, see you later.",
+    "task": "Thank them."
+   }
+  ]
+ },
+ {
+  "id": "P-electronics-repair-c3",
+  "npc": "Repair technician",
+  "avatar": "🔋",
+  "thing": "einen neuen Akku",
+  "time": "um elf Uhr",
+  "price": "sechzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Ihr Akku ist nach drei Jahren leider schwach, deshalb hält Ihr Handy nur noch wenige Stunden durch.",
+    "npcEn": "Your battery is unfortunately weak after three years, so your phone only lasts a few hours now.",
+    "playerDe": "Genau, mittags ist der Akku schon leer und ich muss überall ein Ladekabel mitnehmen.",
+    "playerEn": "Exactly, by midday the battery is already empty and I have to take a charging cable everywhere.",
+    "task": "Confirm battery dies by midday."
+   },
+   {
+    "npcDe": "Möchten Sie einen neuen Akku?",
+    "npcEn": "Would you like a new battery?",
+    "playerDe": "Ja, wenn es sich noch lohnt.",
+    "playerEn": "Yes, if it's still worth it.",
+    "task": "Say yes if worth it."
+   },
+   {
+    "npcDe": "Ein neuer Akku kostet sechzig Euro mit Einbau und Ihr Handy läuft danach wieder fast wie neu.",
+    "npcEn": "A new battery costs sixty euros including fitting and your phone will run almost like new afterwards.",
+    "playerDe": "Das lohnt sich, ein neues Handy wäre viel teurer und ich bin mit diesem zufrieden.",
+    "playerEn": "That's worth it, a new phone would be much more expensive and I'm happy with this one.",
+    "task": "Say worth it versus new phone."
+   },
+   {
+    "npcDe": "Der Einbau dauert dreißig Minuten.",
+    "npcEn": "Fitting takes thirty minutes.",
+    "playerDe": "Nur dreißig Minuten? Dann kann ich es heute noch für meine Schicht benutzen.",
+    "playerEn": "Only thirty minutes? Then I can still use it today for my shift.",
+    "task": "React: only 30 minutes, usable for shift."
+   },
+   {
+    "npcDe": "Genau, in dreißig Minuten ist alles fertig und Sie bekommen ein Jahr Garantie auf den Akku.",
+    "npcEn": "Exactly, in thirty minutes everything is done and you get a one-year warranty on the battery.",
+    "playerDe": "Sehr gut, vielen Dank.",
+    "playerEn": "Very good, thank you very much.",
+    "task": "Thank them."
+   },
+   {
+    "npcDe": "Bis gleich dann!",
+    "npcEn": "See you in a bit then!",
+    "playerDe": "Bis gleich!",
+    "playerEn": "See you in a bit!",
+    "task": "Say see you soon."
+   }
+  ]
+ },
+ {
+  "id": "P-electronics-repair-c4",
+  "npc": "Repair technician",
+  "avatar": "🧾",
+  "thing": "einen Kostenvoranschlag",
+  "time": "um vierzehn Uhr",
+  "price": "vierzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Bevor wir reparieren, bekommen Sie von mir einen genauen Kostenvoranschlag, damit es später keine Überraschungen gibt.",
+    "npcEn": "Before we repair, you'll get an exact estimate from me so there are no surprises later.",
+    "playerDe": "Das ist mir wichtig, weil ich als Student nur ein kleines Budget für Reparaturen habe.",
+    "playerEn": "That's important to me because as a student I only have a small budget for repairs.",
+    "task": "Explain small student budget."
+   },
+   {
+    "npcDe": "Die Prüfung kostet zwanzig Euro.",
+    "npcEn": "The inspection costs twenty euros.",
+    "playerDe": "Und wenn ich reparieren lasse?",
+    "playerEn": "And if I have it repaired?",
+    "task": "Ask if repair follows."
+   },
+   {
+    "npcDe": "Dann rechnen wir die zwanzig Euro auf die Reparatur an, Sie zahlen also nur den Restbetrag dazu.",
+    "npcEn": "Then we deduct the twenty euros from the repair, so you only pay the remaining amount.",
+    "playerDe": "Gut, und wie lange dauert die Reparatur, wenn das Ersatzteil schon hier ist?",
+    "playerEn": "Good, and how long does the repair take if the spare part is already here?",
+    "task": "Ask duration if part available."
+   },
+   {
+    "npcDe": "Meistens einen Tag.",
+    "npcEn": "Usually one day.",
+    "playerDe": "Einen Tag ohne Handy ist okay, aber länger wäre für meine Arbeit schwierig.",
+    "playerEn": "One day without a phone is okay, but longer would be difficult for my work.",
+    "task": "Say one day okay, longer difficult."
+   },
+   {
+    "npcDe": "Wir rufen Sie an, sobald es fertig ist, und Sie zahlen erst bei der Abholung hier im Geschäft.",
+    "npcEn": "We'll call you as soon as it's ready, and you only pay on collection here in the shop.",
+    "playerDe": "Perfekt, so machen wir es.",
+    "playerEn": "Perfect, let's do it that way.",
+    "task": "Agree."
+   },
+   {
+    "npcDe": "Dann bis morgen!",
+    "npcEn": "See you tomorrow then!",
+    "playerDe": "Bis morgen, danke!",
+    "playerEn": "See you tomorrow, thanks!",
+    "task": "Say goodbye."
+   }
+  ]
+ },
+ {
+  "id": "P-electronics-repair-c5",
+  "npc": "Repair technician",
+  "avatar": "🛡️",
+  "thing": "meinen Garantiefall",
+  "time": "um dreizehn Uhr",
+  "price": "null Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, wenn Ihr Gerät noch Garantie hat, müssen Sie für diese Reparatur normalerweise nichts bezahlen.",
+    "npcEn": "Hello, if your device is still under warranty, you normally don't have to pay anything for this repair.",
+    "playerDe": "Ich habe das Handy vor acht Monaten gekauft und die Rechnung habe ich hier auf dem Handy.",
+    "playerEn": "I bought the phone eight months ago and I have the receipt here on my phone.",
+    "task": "Say bought 8 months ago, receipt ready."
+   },
+   {
+    "npcDe": "Zeigen Sie mir bitte die Rechnung.",
+    "npcEn": "Please show me the receipt.",
+    "playerDe": "Hier, bitte schön.",
+    "playerEn": "Here you are.",
+    "task": "Hand it over."
+   },
+   {
+    "npcDe": "Ja, die Garantie gilt noch, aber Wasserschäden sind leider nicht von der Garantie abgedeckt, das muss ich prüfen.",
+    "npcEn": "Yes, the warranty is still valid, but water damage is unfortunately not covered by the warranty, I need to check that.",
+    "playerDe": "Wasser war nie ein Problem, der Fehler kam plötzlich beim normalen Benutzen zu Hause.",
+    "playerEn": "Water was never a problem, the fault appeared suddenly during normal use at home.",
+    "task": "Say no water, fault appeared suddenly."
+   },
+   {
+    "npcDe": "Dann ist es ein Garantiefall.",
+    "npcEn": "Then it's a warranty case.",
+    "playerDe": "Wie lange dauert es, bis ich mein Handy zurückbekomme?",
+    "playerEn": "How long will it take until I get my phone back?",
+    "task": "Ask how long until return."
+   },
+   {
+    "npcDe": "Wir schicken es zum Hersteller, das dauert ungefähr eine Woche, und Sie bekommen ein Leihgerät von uns.",
+    "npcEn": "We send it to the manufacturer, that takes about a week, and you'll get a loan device from us.",
+    "playerDe": "Ein Leihgerät hilft mir sehr.",
+    "playerEn": "A loan device helps me a lot.",
+    "task": "Say loan device helps."
+   },
+   {
+    "npcDe": "Hier ist Ihr Leihgerät.",
+    "npcEn": "Here is your loan device.",
+    "playerDe": "Danke, das rettet meine Woche!",
+    "playerEn": "Thanks, that saves my week!",
+    "task": "Thank them."
+   }
+  ]
+ },
+ {
+  "id": "P-electronics-repair-n1",
+  "npc": "Repair technician",
+  "avatar": "💧",
+  "thing": "mein nasses Handy",
+  "time": "um fünfzehn Uhr",
+  "price": "achtzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Oh, Ihr Handy ist nass geworden, bitte schalten Sie es sofort aus und laden Sie es auf keinen Fall.",
+    "npcEn": "Oh, your phone has got wet, please switch it off immediately and definitely don't charge it.",
+    "playerDe": "Es ist mir in eine Pfütze gefallen und jetzt flackert der Bildschirm ganz komisch.",
+    "playerEn": "It fell into a puddle and now the screen is flickering really strangely.",
+    "task": "Explain puddle, flickering screen."
+   },
+   {
+    "npcDe": "Haben Sie es in Reis gelegt?",
+    "npcEn": "Did you put it in rice?",
+    "playerDe": "Ja, über Nacht, aber es hilft nicht.",
+    "playerEn": "Yes, overnight, but it doesn't help.",
+    "task": "Say rice overnight didn't help."
+   },
+   {
+    "npcDe": "Reis hilft leider selten, wir öffnen das Gerät, trocknen alles professionell und prüfen die Platine auf Schäden.",
+    "npcEn": "Rice rarely helps unfortunately, we'll open the device, dry everything professionally and check the board for damage.",
+    "playerDe": "Bitte versuchen Sie es, meine Fotos und Kontakte sind mir wichtiger als das Handy selbst.",
+    "playerEn": "Please try, my photos and contacts are more important to me than the phone itself.",
+    "task": "Stress photos/contacts matter most."
+   },
+   {
+    "npcDe": "Die Rettung kostet achtzig Euro.",
+    "npcEn": "The rescue costs eighty euros.",
+    "playerDe": "Wenn die Daten gerettet werden, bezahle ich das gern, weil sie unersetzbar sind.",
+    "playerEn": "If the data is saved, I'll gladly pay that because it's irreplaceable.",
+    "task": "Accept cost if data saved."
+   },
+   {
+    "npcDe": "Ich rufe Sie morgen an und sage Ihnen ehrlich, ob sich die Reparatur noch lohnt oder nicht.",
+    "npcEn": "I'll call you tomorrow and tell you honestly whether the repair is still worth it or not.",
+    "playerDe": "Danke für Ihre Ehrlichkeit.",
+    "playerEn": "Thanks for your honesty.",
+    "task": "Thank for honesty."
+   },
+   {
+    "npcDe": "Drücken wir die Daumen!",
+    "npcEn": "Fingers crossed!",
+    "playerDe": "Ja, hoffentlich klappt es.",
+    "playerEn": "Yes, hopefully it works.",
+    "task": "Hope it works."
+   }
+  ]
+ },
+ {
+  "id": "P-electronics-repair-n2",
+  "npc": "Data recovery specialist",
+  "avatar": "💾",
+  "thing": "meine verlorenen Daten",
+  "time": "um zehn Uhr",
+  "price": "einhundertfünfzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Eine Datenrettung ist oft möglich, aber ich muss die Festplatte zuerst im Labor genau untersuchen.",
+    "npcEn": "Data recovery is often possible, but I first need to examine the hard drive closely in the lab.",
+    "playerDe": "Meine Abschlussarbeit und alle Familienfotos sind darauf, ich habe leider kein aktuelles Backup.",
+    "playerEn": "My thesis and all family photos are on it, unfortunately I don't have a current backup.",
+    "task": "Explain thesis and photos, no backup."
+   },
+   {
+    "npcDe": "Was ist am wichtigsten für Sie?",
+    "npcEn": "What is most important to you?",
+    "playerDe": "Die Abschlussarbeit, unbedingt.",
+    "playerEn": "The thesis, absolutely.",
+    "task": "Say thesis absolutely."
+   },
+   {
+    "npcDe": "Wir kopieren zuerst die wichtigsten Ordner und danach alles andere, damit Sie schnell weiterarbeiten können.",
+    "npcEn": "We'll first copy the most important folders and then everything else so you can continue working quickly.",
+    "playerDe": "Das wäre wunderbar, die Abgabe ist nächste Woche und ich bin schon sehr nervös.",
+    "playerEn": "That would be wonderful, the deadline is next week and I'm already very nervous.",
+    "task": "Mention deadline next week."
+   },
+   {
+    "npcDe": "Die Analyse ist kostenlos.",
+    "npcEn": "The analysis is free.",
+    "playerDe": "Und die Rettung selbst, was kostet sie ungefähr, damit ich planen kann?",
+    "playerEn": "And the recovery itself, roughly what does it cost so I can plan?",
+    "task": "Ask approximate recovery cost."
+   },
+   {
+    "npcDe": "Je nach Schaden zwischen einhundert und zweihundert Euro, aber Sie zahlen nur bei Erfolg.",
+    "npcEn": "Depending on the damage between one hundred and two hundred euros, but you only pay if successful.",
+    "playerDe": "Nur bei Erfolg, das ist fair.",
+    "playerEn": "Only if successful, that's fair.",
+    "task": "Say that's fair."
+   },
+   {
+    "npcDe": "Ich melde mich morgen.",
+    "npcEn": "I'll be in touch tomorrow.",
+    "playerDe": "Vielen Dank, ich warte darauf.",
+    "playerEn": "Thank you very much, I'll wait for it.",
+    "task": "Thank them."
+   }
+  ]
+ },
+ {
+  "id": "P-electronics-repair-n3",
+  "npc": "Repair technician",
+  "avatar": "🧩",
+  "thing": "das Ersatzteil",
+  "time": "um sechzehn Uhr",
+  "price": "fünfundvierzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Für Ihr Modell brauchen wir ein spezielles Ersatzteil, das wir leider erst beim Hersteller bestellen müssen.",
+    "npcEn": "For your model we need a special spare part that we unfortunately first have to order from the manufacturer.",
+    "playerDe": "Wie lange dauert die Bestellung, weil ich das Gerät für meine Arbeit jeden Tag brauche?",
+    "playerEn": "How long does the order take, because I need the device for my work every day?",
+    "task": "Ask delivery time, need it daily."
+   },
+   {
+    "npcDe": "Zwei bis drei Werktage.",
+    "npcEn": "Two to three working days.",
+    "playerDe": "Das geht, wenn es sicher ist.",
+    "playerEn": "That's okay if it's certain.",
+    "task": "Accept if certain."
+   },
+   {
+    "npcDe": "Ich bestelle es jetzt sofort und schreibe Ihnen eine Nachricht, sobald das Teil hier im Geschäft angekommen ist.",
+    "npcEn": "I'll order it right now and message you as soon as the part has arrived here in the shop.",
+    "playerDe": "Perfekt, muss ich für die Bestellung eine Anzahlung bezahlen oder erst später alles zusammen?",
+    "playerEn": "Perfect, do I have to pay a deposit for the order or everything together later?",
+    "task": "Ask about deposit."
+   },
+   {
+    "npcDe": "Eine kleine Anzahlung, bitte.",
+    "npcEn": "A small deposit, please.",
+    "playerDe": "Kein Problem, ich zahle zwanzig Euro an und den Rest bei der Abholung nächste Woche.",
+    "playerEn": "No problem, I'll pay twenty euros now and the rest on collection next week.",
+    "task": "Offer deposit and rest later."
+   },
+   {
+    "npcDe": "Sehr gut, hier ist Ihre Bestellbestätigung mit der Nummer, bringen Sie sie bitte zur Abholung mit.",
+    "npcEn": "Very good, here is your order confirmation with the number, please bring it for collection.",
+    "playerDe": "Ja, die bringe ich mit.",
+    "playerEn": "Yes, I'll bring it with me.",
+    "task": "Confirm you'll bring it."
+   },
+   {
+    "npcDe": "Bis nächste Woche!",
+    "npcEn": "See you next week!",
+    "playerDe": "Bis dann, auf Wiedersehen!",
+    "playerEn": "See you then, goodbye!",
+    "task": "Say goodbye."
+   }
+  ]
+ }
+]

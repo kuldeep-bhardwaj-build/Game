@@ -1,0 +1,1082 @@
+[
+ {
+  "id": "P-swimming-pool-w1",
+  "npc": "Lifeguard",
+  "avatar": "🛟",
+  "thing": "einen Rettungsring",
+  "time": "um sechzehn Uhr",
+  "price": "fünf Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Halten Sie sich bitte am Rand fest, ich komme sofort zu Ihnen und helfe Ihnen aus dem Wasser.",
+    "npcEn": "Hold on to the edge please, I am coming to you at once and will help you out of the water.",
+    "playerDe": "Ich habe einen Krampf im Bein und kann nicht mehr richtig schwimmen, bitte helfen Sie mir schnell.",
+    "playerEn": "I have a cramp in my leg and cannot swim properly anymore, please help me quickly.",
+    "task": "Say you have a leg cramp and need help fast."
+   },
+   {
+    "npcDe": "Wo tut es weh?",
+    "npcEn": "Where does it hurt?",
+    "playerDe": "Im rechten Bein.",
+    "playerEn": "In my right leg.",
+    "task": "Say in your right leg."
+   },
+   {
+    "npcDe": "Setzen Sie sich hier hin und strecken Sie das Bein langsam, während ich Ihre Wade vorsichtig dehne und massiere.",
+    "npcEn": "Sit down here and stretch your leg slowly while I carefully stretch and massage your calf.",
+    "playerDe": "Der Schmerz wird langsam besser, aber mein Bein zittert noch und ich fühle mich ein bisschen schwindelig.",
+    "playerEn": "The pain is slowly getting better, but my leg is still shaking and I feel a bit dizzy.",
+    "task": "Say the pain is easing but your leg shakes and you feel dizzy."
+   },
+   {
+    "npcDe": "Haben Sie genug getrunken?",
+    "npcEn": "Have you drunk enough?",
+    "playerDe": "Nein, heute habe ich leider zu wenig Wasser getrunken, weil ich direkt nach der Vorlesung hierher gekommen bin.",
+    "playerEn": "No, unfortunately I drank too little water today because I came here directly after the lecture.",
+    "task": "Say no, you drank too little because you came straight from the lecture."
+   },
+   {
+    "npcDe": "Ruhen Sie sich zwanzig Minuten aus und gehen Sie heute bitte nicht mehr ins tiefe Wasser, damit nichts passiert.",
+    "npcEn": "Rest for twenty minutes and please do not go into the deep water again today so that nothing happens.",
+    "playerDe": "Verstanden, ich bleibe hier sitzen.",
+    "playerEn": "Understood, I will stay sitting here.",
+    "task": "Confirm you will stay sitting here."
+   },
+   {
+    "npcDe": "Geht es wieder besser?",
+    "npcEn": "Are you feeling better again?",
+    "playerDe": "Ja, vielen Dank für Ihre schnelle Hilfe.",
+    "playerEn": "Yes, thank you very much for your quick help.",
+    "task": "Thank them for the quick help."
+   }
+  ]
+ },
+ {
+  "id": "P-swimming-pool-w2",
+  "npc": "Pool attendant",
+  "avatar": "🏊",
+  "thing": "einen Ersatzschlüssel",
+  "time": "um achtzehn Uhr",
+  "price": "zehn Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Bleiben Sie ruhig, wir öffnen Ihren Spind mit dem Generalschlüssel, wenn Sie mir Ihre Nummer und Ihren Namen sagen.",
+    "npcEn": "Stay calm, we will open your locker with the master key if you tell me your number and your name.",
+    "playerDe": "Ich habe meinen Spindschlüssel verloren und meine Kleidung und mein Handy sind noch im Spind eingeschlossen.",
+    "playerEn": "I have lost my locker key and my clothes and my phone are still locked in the locker.",
+    "task": "Say you lost the key and your clothes and phone are locked inside."
+   },
+   {
+    "npcDe": "Welche Spindnummer haben Sie?",
+    "npcEn": "What is your locker number?",
+    "playerDe": "Nummer zweiundvierzig, glaube ich.",
+    "playerEn": "Number forty-two, I think.",
+    "task": "Say number forty-two, you think."
+   },
+   {
+    "npcDe": "Ich muss zuerst prüfen, ob die Sachen im Spind wirklich Ihnen gehören, deshalb beschreiben Sie bitte Ihre Tasche genau.",
+    "npcEn": "I first have to check whether the things in the locker really belong to you, so please describe your bag exactly.",
+    "playerDe": "Meine Tasche ist schwarz und darin sind ein blaues Handtuch, meine Brille und mein Studentenausweis.",
+    "playerEn": "My bag is black and inside are a blue towel, my glasses and my student ID.",
+    "task": "Describe your black bag and its contents."
+   },
+   {
+    "npcDe": "Haben Sie einen Ausweis dabei?",
+    "npcEn": "Do you have ID with you?",
+    "playerDe": "Mein Ausweis ist leider auch im Spind, aber ich kann Ihnen meinen Namen und meine Adresse sagen.",
+    "playerEn": "My ID is unfortunately also in the locker, but I can tell you my name and my address.",
+    "task": "Say your ID is also inside but you can give name and address."
+   },
+   {
+    "npcDe": "Alles stimmt überein, deshalb öffne ich den Spind jetzt und Sie zahlen nur eine kleine Gebühr für den Schlüssel.",
+    "npcEn": "Everything matches, so I will open the locker now and you only pay a small fee for the key.",
+    "playerDe": "Vielen Dank, das erleichtert mich sehr.",
+    "playerEn": "Thank you very much, that is a great relief.",
+    "task": "Thank them and say you are relieved."
+   },
+   {
+    "npcDe": "Bitte prüfen Sie alles.",
+    "npcEn": "Please check everything.",
+    "playerDe": "Alles ist da, vielen Dank!",
+    "playerEn": "Everything is here, thank you very much!",
+    "task": "Confirm everything is there."
+   }
+  ]
+ },
+ {
+  "id": "P-bookshop-c1",
+  "npc": "Bookseller",
+  "avatar": "📚",
+  "thing": "ein Lehrbuch",
+  "time": "um elf Uhr",
+  "price": "fünfundvierzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, wir können das Buch für Sie bestellen, wenn Sie mir den genauen Titel und den Autor sagen.",
+    "npcEn": "Hello, we can order the book for you if you tell me the exact title and the author.",
+    "playerDe": "Ich brauche ein Lehrbuch für mein MBA-Studium und möchte es gern hier in der Buchhandlung bestellen.",
+    "playerEn": "I need a textbook for my MBA studies and would like to order it here in the bookshop.",
+    "task": "Say you need a textbook for your MBA and want to order it here."
+   },
+   {
+    "npcDe": "Wie heißt das Buch genau?",
+    "npcEn": "What exactly is the book called?",
+    "playerDe": "Es heißt Marketing Management.",
+    "playerEn": "It is called Marketing Management.",
+    "task": "Give the title."
+   },
+   {
+    "npcDe": "Das Buch ist morgen Nachmittag hier, und wir schicken Ihnen eine Nachricht, sobald Sie es abholen können.",
+    "npcEn": "The book will be here tomorrow afternoon, and we will send you a message as soon as you can collect it.",
+    "playerDe": "Das passt gut, weil ich das Buch erst nächste Woche für ein Seminar an der Universität brauche.",
+    "playerEn": "That suits me well because I only need the book next week for a seminar at the university.",
+    "task": "Say that suits you because you need it next week."
+   },
+   {
+    "npcDe": "Möchten Sie eine Tasche dazu?",
+    "npcEn": "Would you like a bag with it?",
+    "playerDe": "Nein, danke, ich habe meinen Rucksack dabei und kann das Buch darin gut nach Hause tragen.",
+    "playerEn": "No thank you, I have my backpack with me and can carry the book home in it easily.",
+    "task": "Decline the bag; you have your backpack."
+   },
+   {
+    "npcDe": "Sie zahlen bitte bei der Abholung an der Kasse und bringen am besten diese Bestellkarte mit Ihrem Namen mit.",
+    "npcEn": "Please pay at the till when you collect it and ideally bring this order card with your name.",
+    "playerDe": "Alles klar, ich bringe die Karte mit.",
+    "playerEn": "All right, I will bring the card.",
+    "task": "Confirm you will bring the card."
+   },
+   {
+    "npcDe": "Dann bis morgen Nachmittag!",
+    "npcEn": "See you tomorrow afternoon then!",
+    "playerDe": "Bis morgen und vielen Dank!",
+    "playerEn": "See you tomorrow and thank you very much!",
+    "task": "Say goodbye and thanks."
+   }
+  ]
+ },
+ {
+  "id": "P-bookshop-c2",
+  "npc": "Bookseller",
+  "avatar": "📚",
+  "thing": "ein Deutschbuch",
+  "time": "um zehn Uhr",
+  "price": "zwanzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Für Ihr Niveau empfehle ich dieses Buch mit vielen Übungen, kurzen Texten und Lösungen am Ende jedes Kapitels.",
+    "npcEn": "For your level I recommend this book with many exercises, short texts and answers at the end of each chapter.",
+    "playerDe": "Ich lerne seit einigen Monaten Deutsch und suche ein Buch, mit dem ich jeden Tag allein üben kann.",
+    "playerEn": "I have been learning German for a few months and am looking for a book to practise alone every day.",
+    "task": "Say you have learned German for months and want daily practice."
+   },
+   {
+    "npcDe": "Welches Niveau haben Sie?",
+    "npcEn": "What level are you?",
+    "playerDe": "Ungefähr A2, glaube ich.",
+    "playerEn": "About A2, I think.",
+    "task": "Say about A2."
+   },
+   {
+    "npcDe": "Dann passt dieses Buch gut, weil es Grammatik einfach erklärt und viele Beispiele aus dem Alltag in Deutschland zeigt.",
+    "npcEn": "Then this book fits well because it explains grammar simply and shows many examples from everyday life in Germany.",
+    "playerDe": "Genau so etwas brauche ich, weil ich Deutsch vor allem für Gespräche im Alltag und bei der Arbeit brauche.",
+    "playerEn": "That is exactly what I need because I need German mainly for everyday conversations and at work.",
+    "task": "Say that is exactly what you need for everyday life and work."
+   },
+   {
+    "npcDe": "Möchten Sie auch ein Wörterbuch?",
+    "npcEn": "Would you like a dictionary too?",
+    "playerDe": "Ein kleines Wörterbuch wäre hilfreich, damit ich neue Wörter im Bus oder in der Pause schnell nachschlagen kann.",
+    "playerEn": "A small dictionary would be helpful so I can quickly look up new words on the bus or during breaks.",
+    "task": "Say a small dictionary would help you look up words quickly."
+   },
+   {
+    "npcDe": "Dieses Wörterbuch ist leicht und passt gut in Ihre Tasche, deshalb nehmen viele Studenten es jeden Tag mit.",
+    "npcEn": "This dictionary is light and fits well in your bag, so many students take it with them every day.",
+    "playerDe": "Dann nehme ich beide Bücher, bitte.",
+    "playerEn": "Then I will take both books, please.",
+    "task": "Say you will take both books."
+   },
+   {
+    "npcDe": "Viel Erfolg beim Lernen!",
+    "npcEn": "Good luck with learning!",
+    "playerDe": "Vielen Dank, ich übe jeden Tag.",
+    "playerEn": "Thank you, I practise every day.",
+    "task": "Thank them; you practise daily."
+   }
+  ]
+ },
+ {
+  "id": "P-bookshop-c3",
+  "npc": "Bookseller",
+  "avatar": "📚",
+  "thing": "ein Geschenkbuch",
+  "time": "um siebzehn Uhr",
+  "price": "achtzehn Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Wenn Ihre Freundin gern kocht, ist dieses Buch mit einfachen Rezepten und schönen Fotos eine sehr gute Idee.",
+    "npcEn": "If your friend likes cooking, this book with simple recipes and beautiful photos is a very good idea.",
+    "playerDe": "Ich suche ein Geburtstagsgeschenk für eine Freundin, die gern kocht und sich für andere Länder interessiert.",
+    "playerEn": "I am looking for a birthday present for a friend who likes cooking and is interested in other countries.",
+    "task": "Say you need a birthday gift for a friend who loves cooking."
+   },
+   {
+    "npcDe": "Mag sie auch Reisen?",
+    "npcEn": "Does she also like travelling?",
+    "playerDe": "Ja, sie reist sehr gern.",
+    "playerEn": "Yes, she loves travelling.",
+    "task": "Confirm she loves travelling."
+   },
+   {
+    "npcDe": "Dieses Buch verbindet Reisen und Kochen, weil jedes Kapitel ein Land und ein typisches Gericht von dort vorstellt.",
+    "npcEn": "This book combines travelling and cooking because each chapter presents a country and a typical dish from there.",
+    "playerDe": "Das klingt perfekt, weil sie nächstes Jahr nach Indien reisen möchte und sich schon sehr darauf freut.",
+    "playerEn": "That sounds perfect because she wants to travel to India next year and is already looking forward to it.",
+    "task": "Say it is perfect because she travels to India next year."
+   },
+   {
+    "npcDe": "Soll ich es als Geschenk verpacken?",
+    "npcEn": "Shall I wrap it as a gift?",
+    "playerDe": "Ja, bitte, und könnten Sie eine kleine Karte dazu legen, damit ich ein paar Worte schreiben kann?",
+    "playerEn": "Yes please, and could you add a small card so I can write a few words?",
+    "task": "Ask for gift wrap and a small card."
+   },
+   {
+    "npcDe": "Natürlich, ich verpacke es in blaues Papier und lege die Karte oben auf das Buch in die Tüte.",
+    "npcEn": "Of course, I will wrap it in blue paper and put the card on top of the book in the bag.",
+    "playerDe": "Das sieht bestimmt sehr schön aus.",
+    "playerEn": "That will surely look very nice.",
+    "task": "Say it will look very nice."
+   },
+   {
+    "npcDe": "Ihre Freundin wird sich freuen.",
+    "npcEn": "Your friend will be pleased.",
+    "playerDe": "Das hoffe ich auch, danke!",
+    "playerEn": "I hope so too, thanks!",
+    "task": "Say you hope so too."
+   }
+  ]
+ },
+ {
+  "id": "P-bookshop-c4",
+  "npc": "Bookseller",
+  "avatar": "📚",
+  "thing": "ein E-Book",
+  "time": "um zwölf Uhr",
+  "price": "fünfzehn Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Das E-Book ist etwas günstiger und Sie können es sofort auf Ihr Handy oder Ihren Laptop herunterladen und lesen.",
+    "npcEn": "The e-book is a bit cheaper and you can download and read it immediately on your phone or laptop.",
+    "playerDe": "Ich weiß nicht, ob ich das Buch als E-Book oder als gedrucktes Buch kaufen soll, weil ich oft unterwegs lese.",
+    "playerEn": "I do not know whether to buy the book as an e-book or printed book because I often read while travelling.",
+    "task": "Say you are unsure between e-book and print."
+   },
+   {
+    "npcDe": "Lesen Sie lieber auf Papier?",
+    "npcEn": "Do you prefer reading on paper?",
+    "playerDe": "Zu Hause ja, unterwegs nein.",
+    "playerEn": "At home yes, travelling no.",
+    "task": "Say at home yes, travelling no."
+   },
+   {
+    "npcDe": "Viele Studenten nehmen das E-Book für unterwegs und leihen das gedruckte Buch zusätzlich in der Bibliothek der Universität aus.",
+    "npcEn": "Many students take the e-book for travelling and also borrow the printed book from the university library.",
+    "playerDe": "Das ist eine gute Idee, weil ich Notizen lieber auf Papier mache, aber im Zug gern am Handy lese.",
+    "playerEn": "That is a good idea because I prefer notes on paper but like reading on my phone on the train.",
+    "task": "Agree; notes on paper, reading on phone."
+   },
+   {
+    "npcDe": "Brauchen Sie Hilfe beim Download?",
+    "npcEn": "Do you need help with the download?",
+    "playerDe": "Vielleicht ein bisschen, weil ich noch nie ein E-Book in einem deutschen Shop gekauft oder heruntergeladen habe.",
+    "playerEn": "Maybe a little, because I have never bought or downloaded an e-book in a German shop before.",
+    "task": "Say maybe, you have never bought an e-book here."
+   },
+   {
+    "npcDe": "Ich zeige Ihnen die Schritte kurz an der Kasse, und danach können Sie das Buch sofort auf Ihrem Handy öffnen.",
+    "npcEn": "I will briefly show you the steps at the till, and afterwards you can open the book on your phone at once.",
+    "playerDe": "Das wäre sehr nett von Ihnen.",
+    "playerEn": "That would be very kind of you.",
+    "task": "Say that would be kind."
+   },
+   {
+    "npcDe": "Dann gehen wir zur Kasse.",
+    "npcEn": "Then let us go to the till.",
+    "playerDe": "Gern, ich folge Ihnen.",
+    "playerEn": "Gladly, I will follow you.",
+    "task": "Agree to follow."
+   }
+  ]
+ },
+ {
+  "id": "P-bookshop-c5",
+  "npc": "Bookseller",
+  "avatar": "📚",
+  "thing": "einen Umtausch",
+  "time": "um vierzehn Uhr",
+  "price": "dreißig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Sie können das Buch innerhalb von vierzehn Tagen zurückgeben, wenn Sie den Kassenzettel haben und das Buch unbeschädigt ist.",
+    "npcEn": "You can return the book within fourteen days if you have the receipt and the book is undamaged.",
+    "playerDe": "Ich habe dieses Buch gestern gekauft, aber ich brauche doch eine andere Ausgabe für meinen Kurs an der Universität.",
+    "playerEn": "I bought this book yesterday, but I actually need a different edition for my course at the university.",
+    "task": "Explain you bought it yesterday but need another edition."
+   },
+   {
+    "npcDe": "Haben Sie den Kassenzettel dabei?",
+    "npcEn": "Do you have the receipt with you?",
+    "playerDe": "Ja, er ist in meiner Tasche.",
+    "playerEn": "Yes, it is in my bag.",
+    "task": "Confirm it is in your bag."
+   },
+   {
+    "npcDe": "Dann ist der Umtausch kein Problem, und die Differenz zahlen Sie einfach an der Kasse oder bekommen sie zurück.",
+    "npcEn": "Then the exchange is no problem, and you simply pay the difference at the till or get it back.",
+    "playerDe": "Die neue Ausgabe kostet etwas mehr, aber das ist in Ordnung, weil ich sie für die Prüfung wirklich brauche.",
+    "playerEn": "The new edition costs a bit more, but that is fine because I really need it for the exam.",
+    "task": "Say the higher price is fine; you need it for the exam."
+   },
+   {
+    "npcDe": "Soll ich die neue Ausgabe bestellen?",
+    "npcEn": "Shall I order the new edition?",
+    "playerDe": "Ja, bitte, und sagen Sie mir gern Bescheid, wenn das Buch hier in der Buchhandlung angekommen ist.",
+    "playerEn": "Yes please, and please let me know when the book has arrived here in the bookshop.",
+    "task": "Ask her to order it and notify you."
+   },
+   {
+    "npcDe": "Ich bestelle sie sofort und schreibe Ihnen eine kurze Nachricht, sobald das Buch morgen oder übermorgen hier ist.",
+    "npcEn": "I will order it immediately and write you a short message as soon as the book is here tomorrow or the day after.",
+    "playerDe": "Perfekt, dann komme ich wieder vorbei.",
+    "playerEn": "Perfect, then I will come by again.",
+    "task": "Say you will come by again."
+   },
+   {
+    "npcDe": "Bis bald und viel Erfolg!",
+    "npcEn": "See you soon and good luck!",
+    "playerDe": "Vielen Dank für Ihre Hilfe!",
+    "playerEn": "Thank you very much for your help!",
+    "task": "Thank her for her help."
+   }
+  ]
+ },
+ {
+  "id": "P-bookshop-n1",
+  "npc": "Bookseller",
+  "avatar": "📚",
+  "thing": "ein signiertes Buch",
+  "time": "um neunzehn Uhr",
+  "price": "fünfundzwanzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Die Autorin liest heute Abend aus ihrem neuen Buch und signiert danach Bücher für alle Gäste hier im Laden.",
+    "npcEn": "The author is reading from her new book this evening and afterwards signing books for all guests here in the shop.",
+    "playerDe": "Ich habe von der Lesung gehört und möchte gern ein signiertes Buch für meine Schwester in Indien kaufen.",
+    "playerEn": "I heard about the reading and would like to buy a signed book for my sister in India.",
+    "task": "Say you want a signed book for your sister in India."
+   },
+   {
+    "npcDe": "Kennen Sie die Autorin schon?",
+    "npcEn": "Do you already know the author?",
+    "playerDe": "Nein, das ist mein erstes Buch.",
+    "playerEn": "No, this is my first book.",
+    "task": "Say it is your first book by her."
+   },
+   {
+    "npcDe": "Nach der Lesung können Sie kurz mit ihr sprechen, und sie schreibt auf Wunsch auch einen persönlichen Satz ins Buch.",
+    "npcEn": "After the reading you can speak briefly with her, and on request she also writes a personal sentence in the book.",
+    "playerDe": "Das wäre wunderbar, weil meine Schwester Deutsch lernt und sich über einen persönlichen Satz sehr freuen würde.",
+    "playerEn": "That would be wonderful because my sister is learning German and would be very happy about a personal sentence.",
+    "task": "Say your sister learns German and would love a personal line."
+   },
+   {
+    "npcDe": "Wie heißt Ihre Schwester?",
+    "npcEn": "What is your sister called?",
+    "playerDe": "Sie heißt Priya und wohnt in Nagpur, aber ich schicke ihr das Buch nächsten Monat mit einem Paket.",
+    "playerEn": "She is called Priya and lives in Nagpur, but I will send her the book next month in a parcel.",
+    "task": "Give her name and say you will post the book."
+   },
+   {
+    "npcDe": "Ich lege ein Lesezeichen dazu und verpacke das Buch gut, damit es auf der langen Reise nach Indien nicht kaputtgeht.",
+    "npcEn": "I will add a bookmark and wrap the book well so it does not get damaged on the long journey to India.",
+    "playerDe": "Das ist sehr aufmerksam, vielen Dank.",
+    "playerEn": "That is very thoughtful, thank you very much.",
+    "task": "Thank her for being thoughtful."
+   },
+   {
+    "npcDe": "Viel Freude bei der Lesung!",
+    "npcEn": "Enjoy the reading!",
+    "playerDe": "Danke, ich freue mich schon.",
+    "playerEn": "Thanks, I am already looking forward to it.",
+    "task": "Say you look forward to it."
+   }
+  ]
+ },
+ {
+  "id": "P-bookshop-n2",
+  "npc": "Bookseller",
+  "avatar": "📚",
+  "thing": "ein Buch aus Indien",
+  "time": "um elf Uhr",
+  "price": "sechzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Wir können Bücher aus Indien bestellen, aber die Lieferung dauert oft drei bis vier Wochen und kostet etwas mehr.",
+    "npcEn": "We can order books from India, but delivery often takes three to four weeks and costs a bit more.",
+    "playerDe": "Ich suche ein bestimmtes Buch über indische Geschichte, das ich hier in Deutschland bisher nirgends gefunden habe.",
+    "playerEn": "I am looking for a specific book about Indian history that I have not found anywhere here in Germany.",
+    "task": "Say you seek a book on Indian history not found here."
+   },
+   {
+    "npcDe": "Auf Hindi oder Englisch?",
+    "npcEn": "In Hindi or English?",
+    "playerDe": "Auf Englisch, bitte.",
+    "playerEn": "In English, please.",
+    "task": "Say in English."
+   },
+   {
+    "npcDe": "Ich finde den Titel im System und prüfe sofort, ob unser Großhändler das Buch aus Indien liefern kann.",
+    "npcEn": "I will find the title in the system and check immediately whether our wholesaler can deliver the book from India.",
+    "playerDe": "Die lange Wartezeit ist kein Problem, weil ich das Buch nicht für die Universität, sondern für mich selbst möchte.",
+    "playerEn": "The long wait is no problem because I want the book for myself, not for university.",
+    "task": "Say the wait is fine; it is for yourself."
+   },
+   {
+    "npcDe": "Möchten Sie eine Anzahlung machen?",
+    "npcEn": "Would you like to make a deposit?",
+    "playerDe": "Ja, ich kann heute einen Teil bezahlen und den Rest, wenn das Buch hier in Potsdam angekommen ist.",
+    "playerEn": "Yes, I can pay part today and the rest when the book has arrived here in Potsdam.",
+    "task": "Offer part payment now, rest on arrival."
+   },
+   {
+    "npcDe": "Dann bestelle ich es jetzt und melde mich bei Ihnen, sobald wir ein genaues Lieferdatum aus Indien bekommen haben.",
+    "npcEn": "Then I will order it now and contact you as soon as we have an exact delivery date from India.",
+    "playerDe": "Wunderbar, ich warte auf Ihre Nachricht.",
+    "playerEn": "Wonderful, I will wait for your message.",
+    "task": "Say you will wait for her message."
+   },
+   {
+    "npcDe": "Ich melde mich bald bei Ihnen.",
+    "npcEn": "I will contact you soon.",
+    "playerDe": "Vielen Dank für Ihre Mühe!",
+    "playerEn": "Thank you very much for your effort!",
+    "task": "Thank her for her effort."
+   }
+  ]
+ },
+ {
+  "id": "P-bookshop-n3",
+  "npc": "Bookseller",
+  "avatar": "📚",
+  "thing": "einen Kaffee",
+  "time": "um fünfzehn Uhr",
+  "price": "vier Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Unsere Leseecke ist hinten im Laden, und dort können Sie in Ruhe lesen und auch einen Kaffee oder Tee trinken.",
+    "npcEn": "Our reading corner is at the back of the shop, and there you can read in peace and also drink coffee or tea.",
+    "playerDe": "Ich möchte gern eine Stunde hier lesen, weil es zu Hause laut ist und ich mich auf mein Buch konzentrieren möchte.",
+    "playerEn": "I would like to read here for an hour because it is loud at home and I want to concentrate on my book.",
+    "task": "Say you want to read here an hour; home is loud."
+   },
+   {
+    "npcDe": "Möchten Sie einen Kaffee dazu?",
+    "npcEn": "Would you like a coffee with it?",
+    "playerDe": "Ja, einen Cappuccino, bitte.",
+    "playerEn": "Yes, a cappuccino, please.",
+    "task": "Order a cappuccino."
+   },
+   {
+    "npcDe": "Sie können auch Bücher aus dem Regal anlesen, aber bitte stellen Sie sie danach wieder an den richtigen Platz zurück.",
+    "npcEn": "You can also start reading books from the shelf, but please put them back in the right place afterwards.",
+    "playerDe": "Natürlich, ich passe gut auf die Bücher auf und stelle alles wieder ordentlich zurück ins Regal.",
+    "playerEn": "Of course, I will take good care of the books and put everything back neatly on the shelf.",
+    "task": "Promise to put books back neatly."
+   },
+   {
+    "npcDe": "Brauchen Sie auch WLAN?",
+    "npcEn": "Do you also need Wi-Fi?",
+    "playerDe": "Ja, bitte, weil ich für mein Seminar noch einen kurzen Text auf meinem Laptop lesen muss.",
+    "playerEn": "Yes please, because I still need to read a short text on my laptop for my seminar.",
+    "task": "Ask for Wi-Fi for seminar reading."
+   },
+   {
+    "npcDe": "Das Passwort steht auf der kleinen Karte auf Ihrem Tisch, und die Steckdose ist direkt neben dem Sessel an der Wand.",
+    "npcEn": "The password is on the small card on your table, and the socket is right next to the armchair on the wall.",
+    "playerDe": "Perfekt, hier kann ich gut arbeiten.",
+    "playerEn": "Perfect, I can work well here.",
+    "task": "Say you can work well here."
+   },
+   {
+    "npcDe": "Genießen Sie Ihre Lesezeit!",
+    "npcEn": "Enjoy your reading time!",
+    "playerDe": "Vielen Dank, das mache ich.",
+    "playerEn": "Thank you, I will.",
+    "task": "Thank her."
+   }
+  ]
+ },
+ {
+  "id": "P-bookshop-w1",
+  "npc": "Bookseller",
+  "avatar": "📚",
+  "thing": "das letzte Exemplar",
+  "time": "um neun Uhr",
+  "price": "vierzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Das Buch ist leider ausverkauft, aber unsere Filiale in Berlin hat noch ein Exemplar, das wir heute herholen können.",
+    "npcEn": "The book is unfortunately sold out, but our branch in Berlin still has one copy that we can fetch today.",
+    "playerDe": "Ich brauche dieses Buch unbedingt morgen für meine Prüfung und habe gerade erfahren, dass es hier ausverkauft ist.",
+    "playerEn": "I absolutely need this book tomorrow for my exam and have just learned it is sold out here.",
+    "task": "Say you urgently need it tomorrow for your exam."
+   },
+   {
+    "npcDe": "Wann ist Ihre Prüfung?",
+    "npcEn": "When is your exam?",
+    "playerDe": "Morgen um neun Uhr.",
+    "playerEn": "Tomorrow at nine o'clock.",
+    "task": "Say tomorrow at nine."
+   },
+   {
+    "npcDe": "Der Kurier kommt heute Abend um achtzehn Uhr, deshalb können Sie das Buch noch vor Ladenschluss hier abholen.",
+    "npcEn": "The courier arrives this evening at six, so you can still collect the book here before closing time.",
+    "playerDe": "Das rettet mich wirklich, weil ich heute Abend noch die wichtigsten Kapitel für die Prüfung wiederholen muss.",
+    "playerEn": "That really saves me because this evening I still need to revise the most important chapters for the exam.",
+    "task": "Say that saves you; you must revise tonight."
+   },
+   {
+    "npcDe": "Soll ich es fest reservieren?",
+    "npcEn": "Shall I reserve it firmly?",
+    "playerDe": "Ja, bitte reservieren Sie es auf meinen Namen, damit es heute Abend nicht an jemand anderen verkauft wird.",
+    "playerEn": "Yes, please reserve it in my name so it is not sold to someone else this evening.",
+    "task": "Ask to reserve it in your name."
+   },
+   {
+    "npcDe": "Es ist jetzt auf Ihren Namen reserviert, und ich rufe Sie an, sobald der Kurier mit dem Buch hier angekommen ist.",
+    "npcEn": "It is now reserved in your name, and I will call you as soon as the courier has arrived here with the book.",
+    "playerDe": "Ich komme um achtzehn Uhr wieder vorbei.",
+    "playerEn": "I will come by again at six o'clock.",
+    "task": "Say you will return at six."
+   },
+   {
+    "npcDe": "Viel Erfolg bei der Prüfung!",
+    "npcEn": "Good luck in the exam!",
+    "playerDe": "Danke, das kann ich brauchen!",
+    "playerEn": "Thanks, I can use that!",
+    "task": "Thank her; you can use luck."
+   }
+  ]
+ },
+ {
+  "id": "P-bookshop-w2",
+  "npc": "Bookseller",
+  "avatar": "📚",
+  "thing": "die richtige Ausgabe",
+  "time": "um dreizehn Uhr",
+  "price": "achtundvierzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Oh, das ist die alte Ausgabe, aber Ihr Kurs braucht die neue Ausgabe mit den zusätzlichen Kapiteln am Ende.",
+    "npcEn": "Oh, that is the old edition, but your course needs the new edition with the additional chapters at the end.",
+    "playerDe": "Ich habe gerade gemerkt, dass ich die falsche Ausgabe gekauft habe, und mein Seminar beginnt schon nächste Woche.",
+    "playerEn": "I have just realised I bought the wrong edition, and my seminar already starts next week.",
+    "task": "Say you bought the wrong edition; seminar starts next week."
+   },
+   {
+    "npcDe": "Haben Sie schon hineingeschrieben?",
+    "npcEn": "Have you written in it yet?",
+    "playerDe": "Nein, das Buch ist noch neu.",
+    "playerEn": "No, the book is still new.",
+    "task": "Say the book is still new."
+   },
+   {
+    "npcDe": "Dann tauschen wir es einfach um, und die richtige Ausgabe ist morgen hier, wenn ich sie jetzt sofort bestelle.",
+    "npcEn": "Then we will simply exchange it, and the correct edition will be here tomorrow if I order it right now.",
+    "playerDe": "Das wäre großartig, weil mein Professor nur mit der neuen Ausgabe arbeitet und die Seitenzahlen anders sind.",
+    "playerEn": "That would be great because my professor only works with the new edition and the page numbers differ.",
+    "task": "Say your professor only uses the new edition."
+   },
+   {
+    "npcDe": "Möchten Sie die Differenz zahlen?",
+    "npcEn": "Would you like to pay the difference?",
+    "playerDe": "Ja, ich zahle die Differenz jetzt mit Karte, damit morgen bei der Abholung alles schneller geht.",
+    "playerEn": "Yes, I will pay the difference now by card so everything is faster at collection tomorrow.",
+    "task": "Offer to pay difference now by card."
+   },
+   {
+    "npcDe": "Alles erledigt, die neue Ausgabe liegt morgen ab Mittag für Sie an der Kasse bereit und wartet auf Sie.",
+    "npcEn": "All done, the new edition will be ready for you at the till from midday tomorrow and waiting for you.",
+    "playerDe": "Dann komme ich morgen Mittag vorbei.",
+    "playerEn": "Then I will come by tomorrow at midday.",
+    "task": "Say you will come tomorrow midday."
+   },
+   {
+    "npcDe": "Gut, dass Sie es bemerkt haben!",
+    "npcEn": "Good that you noticed!",
+    "playerDe": "Ja, gerade noch rechtzeitig!",
+    "playerEn": "Yes, just in time!",
+    "task": "Agree, just in time."
+   }
+  ]
+ },
+ {
+  "id": "P-internet-utilities-provider-c1",
+  "npc": "Service adviser",
+  "avatar": "🌐",
+  "thing": "einen Internetvertrag",
+  "time": "um zehn Uhr",
+  "price": "dreißig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Für Ihre Wohnung bieten wir schnelles Internet mit Router an, und die Installation ist für Studenten im ersten Monat kostenlos.",
+    "npcEn": "For your flat we offer fast internet with a router, and installation is free for students in the first month.",
+    "playerDe": "Ich bin gerade nach Potsdam gezogen und brauche einen Internetvertrag für meine Wohnung und mein Studium an der Universität.",
+    "playerEn": "I have just moved to Potsdam and need an internet contract for my flat and my studies at the university.",
+    "task": "Say you just moved and need internet for flat and studies."
+   },
+   {
+    "npcDe": "Wie schnell soll es sein?",
+    "npcEn": "How fast should it be?",
+    "playerDe": "Schnell genug für Vorlesungen.",
+    "playerEn": "Fast enough for lectures.",
+    "task": "Say fast enough for lectures."
+   },
+   {
+    "npcDe": "Dieser Tarif reicht für Online-Vorlesungen und Filme, und Sie können ihn nach zwölf Monaten monatlich kündigen, wenn Sie möchten.",
+    "npcEn": "This tariff is enough for online lectures and films, and you can cancel it monthly after twelve months if you wish.",
+    "playerDe": "Die kurze Laufzeit ist wichtig für mich, weil ich noch nicht weiß, wie lange ich in dieser Wohnung bleibe.",
+    "playerEn": "The short term is important to me because I do not yet know how long I will stay in this flat.",
+    "task": "Say short term matters; your stay is uncertain."
+   },
+   {
+    "npcDe": "Brauchen Sie auch einen Router?",
+    "npcEn": "Do you also need a router?",
+    "playerDe": "Ja, bitte, weil ich keinen eigenen Router habe und das Internet schon nächste Woche für ein Seminar brauche.",
+    "playerEn": "Yes please, because I do not have my own router and need the internet next week for a seminar.",
+    "task": "Say yes, you have no router and need it next week."
+   },
+   {
+    "npcDe": "Der Techniker kommt am Donnerstag und richtet alles ein, danach bekommen Sie Ihr Passwort und eine kurze Anleitung per E-Mail.",
+    "npcEn": "The technician comes on Thursday and sets everything up, afterwards you get your password and short instructions by email.",
+    "playerDe": "Donnerstag passt mir sehr gut.",
+    "playerEn": "Thursday suits me very well.",
+    "task": "Say Thursday suits you."
+   },
+   {
+    "npcDe": "Dann unterschreiben Sie bitte hier.",
+    "npcEn": "Then please sign here.",
+    "playerDe": "Gern, wo genau muss ich unterschreiben?",
+    "playerEn": "Gladly, where exactly must I sign?",
+    "task": "Ask where to sign."
+   }
+  ]
+ },
+ {
+  "id": "P-internet-utilities-provider-c2",
+  "npc": "Service adviser",
+  "avatar": "🌐",
+  "thing": "eine Störungsmeldung",
+  "time": "um zwanzig Uhr",
+  "price": "null Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Ich prüfe Ihre Leitung von hier aus und sehe, dass die Geschwindigkeit seit gestern Abend deutlich langsamer als normal ist.",
+    "npcEn": "I am checking your line from here and see the speed has been clearly slower than normal since yesterday evening.",
+    "playerDe": "Mein Internet ist seit gestern sehr langsam, und meine Online-Vorlesung ist heute zweimal komplett abgebrochen.",
+    "playerEn": "My internet has been very slow since yesterday, and my online lecture cut out completely twice today.",
+    "task": "Complain internet is slow and lectures cut out."
+   },
+   {
+    "npcDe": "Haben Sie den Router neu gestartet?",
+    "npcEn": "Have you restarted the router?",
+    "playerDe": "Ja, schon zweimal heute.",
+    "playerEn": "Yes, already twice today.",
+    "task": "Say yes, twice today."
+   },
+   {
+    "npcDe": "Dann liegt das Problem wahrscheinlich an der Leitung im Haus, deshalb schicke ich morgen einen Techniker zu Ihnen.",
+    "npcEn": "Then the problem is probably with the line in the building, so I will send a technician to you tomorrow.",
+    "playerDe": "Das wäre gut, weil ich diese Woche eine wichtige Prüfung online schreiben muss und stabiles Internet brauche.",
+    "playerEn": "That would be good because I must write an important exam online this week and need stable internet.",
+    "task": "Say you need stable internet for an online exam."
+   },
+   {
+    "npcDe": "Wann sind Sie morgen zu Hause?",
+    "npcEn": "When are you home tomorrow?",
+    "playerDe": "Morgen Nachmittag bin ich zu Hause und kann dem Techniker die Tür öffnen und alles zeigen.",
+    "playerEn": "Tomorrow afternoon I am at home and can open the door for the technician and show everything.",
+    "task": "Say tomorrow afternoon you are home."
+   },
+   {
+    "npcDe": "Der Techniker kommt zwischen vierzehn und siebzehn Uhr und ruft Sie vorher kurz an, damit Sie bereit sind.",
+    "npcEn": "The technician comes between two and five and will call you briefly beforehand so you are ready.",
+    "playerDe": "Ich halte mein Handy bereit.",
+    "playerEn": "I will keep my phone ready.",
+    "task": "Say you will keep your phone ready."
+   },
+   {
+    "npcDe": "Wir melden uns morgen bei Ihnen.",
+    "npcEn": "We will contact you tomorrow.",
+    "playerDe": "Danke, ich warte auf Ihren Anruf.",
+    "playerEn": "Thanks, I will wait for your call.",
+    "task": "Say you will wait for their call."
+   }
+  ]
+ },
+ {
+  "id": "P-internet-utilities-provider-c3",
+  "npc": "Service adviser",
+  "avatar": "🌐",
+  "thing": "einen Stromtarif",
+  "time": "um elf Uhr",
+  "price": "fünfunddreißig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Für einen Einpersonenhaushalt empfehle ich diesen Tarif mit festem Preis für zwölf Monate und monatlicher Abrechnung ohne Überraschungen.",
+    "npcEn": "For a one-person household I recommend this tariff with a fixed price for twelve months and monthly billing without surprises.",
+    "playerDe": "Ich suche einen günstigen Stromtarif für meine kleine Wohnung, weil ich als Student auf meine Kosten achten muss.",
+    "playerEn": "I am looking for a cheap electricity tariff for my small flat because as a student I must watch my costs.",
+    "task": "Say you seek a cheap tariff as a student."
+   },
+   {
+    "npcDe": "Wie groß ist Ihre Wohnung?",
+    "npcEn": "How big is your flat?",
+    "playerDe": "Ungefähr vierzig Quadratmeter.",
+    "playerEn": "About forty square metres.",
+    "task": "Say about forty square metres."
+   },
+   {
+    "npcDe": "Dann zahlen Sie ungefähr fünfunddreißig Euro im Monat, und am Jahresende bekommen Sie eine genaue Abrechnung über Ihren Verbrauch.",
+    "npcEn": "Then you pay about thirty-five euros a month, and at year end you get an exact bill for your consumption.",
+    "playerDe": "Ein fester Preis gibt mir Sicherheit, weil ich mein Budget für das Semester genau planen möchte.",
+    "playerEn": "A fixed price gives me security because I want to plan my semester budget exactly.",
+    "task": "Say fixed price helps budget planning."
+   },
+   {
+    "npcDe": "Möchten Sie Ökostrom oder normalen Strom?",
+    "npcEn": "Would you like green electricity or normal electricity?",
+    "playerDe": "Ökostrom wäre mir lieber, wenn der Preis für Studenten nicht viel höher ist als der normale Tarif.",
+    "playerEn": "Green electricity would be preferable if the price for students is not much higher than the normal tariff.",
+    "task": "Prefer green electricity if not much dearer."
+   },
+   {
+    "npcDe": "Der Ökostrom kostet nur zwei Euro mehr im Monat und kommt komplett aus erneuerbaren Energien hier aus der Region Brandenburg.",
+    "npcEn": "Green electricity costs only two euros more per month and comes completely from renewable energies here in Brandenburg.",
+    "playerDe": "Dann nehme ich gern den Ökostrom.",
+    "playerEn": "Then I will gladly take green electricity.",
+    "task": "Choose green electricity."
+   },
+   {
+    "npcDe": "Eine gute Entscheidung, danke!",
+    "npcEn": "A good decision, thank you!",
+    "playerDe": "Ich freue mich auch darüber.",
+    "playerEn": "I am pleased about it too.",
+    "task": "Say you are pleased too."
+   }
+  ]
+ },
+ {
+  "id": "P-internet-utilities-provider-c4",
+  "npc": "Service adviser",
+  "avatar": "🌐",
+  "thing": "den Zählerstand",
+  "time": "um acht Uhr",
+  "price": "null Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Den Zählerstand finden Sie auf dem Stromzähler im Keller, und Sie können ihn uns einfach online oder per Telefon melden.",
+    "npcEn": "You can find the meter reading on the electricity meter in the basement, and simply report it to us online or by phone.",
+    "playerDe": "Ich habe einen Brief bekommen und muss meinen Zählerstand melden, aber ich weiß nicht genau, wie das funktioniert.",
+    "playerEn": "I received a letter and must report my meter reading, but I do not know exactly how that works.",
+    "task": "Say you must report meter reading but do not know how."
+   },
+   {
+    "npcDe": "Haben Sie die Zählernummer dabei?",
+    "npcEn": "Do you have the meter number with you?",
+    "playerDe": "Ja, sie steht auf dem Brief.",
+    "playerEn": "Yes, it is on the letter.",
+    "task": "Confirm it is on the letter."
+   },
+   {
+    "npcDe": "Lesen Sie bitte nur die Zahlen vor dem Komma ab und machen Sie am besten ein Foto vom Zähler für Ihre Unterlagen.",
+    "npcEn": "Please read only the numbers before the decimal point and ideally take a photo of the meter for your records.",
+    "playerDe": "Ich gehe heute Abend in den Keller und fotografiere den Zähler, damit ich keine Zahl falsch ablese.",
+    "playerEn": "I will go to the basement this evening and photograph the meter so I do not read any number wrongly.",
+    "task": "Say you will photograph the meter tonight."
+   },
+   {
+    "npcDe": "Bis wann melden Sie ihn?",
+    "npcEn": "By when will you report it?",
+    "playerDe": "Ich melde den Zählerstand noch heute Abend online, sobald ich wieder in meiner Wohnung bin.",
+    "playerEn": "I will report the meter reading online this evening as soon as I am back in my flat.",
+    "task": "Promise to report it online tonight."
+   },
+   {
+    "npcDe": "Dann bekommen Sie in wenigen Wochen Ihre Abrechnung und sehen genau, wie viel Strom Sie verbraucht haben.",
+    "npcEn": "Then in a few weeks you will get your bill and see exactly how much electricity you have used.",
+    "playerDe": "Hoffentlich ist die Rechnung nicht zu hoch.",
+    "playerEn": "Hopefully the bill is not too high.",
+    "task": "Hope the bill is not too high."
+   },
+   {
+    "npcDe": "Bei Fragen rufen Sie uns an.",
+    "npcEn": "Call us if you have questions.",
+    "playerDe": "Das mache ich, vielen Dank!",
+    "playerEn": "I will, thank you very much!",
+    "task": "Thank them."
+   }
+  ]
+ },
+ {
+  "id": "P-internet-utilities-provider-c5",
+  "npc": "Service adviser",
+  "avatar": "🌐",
+  "thing": "einen Umzugsservice",
+  "time": "um sechzehn Uhr",
+  "price": "zwanzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Wir nehmen Ihren Vertrag einfach mit in die neue Wohnung, wenn Sie uns die neue Adresse und das Umzugsdatum rechtzeitig geben.",
+    "npcEn": "We simply take your contract to the new flat if you give us the new address and moving date in good time.",
+    "playerDe": "Ich ziehe nächsten Monat in eine andere Wohnung in Potsdam und möchte meinen Internetvertrag gern mitnehmen.",
+    "playerEn": "I am moving to another flat in Potsdam next month and would like to take my internet contract with me.",
+    "task": "Say you are moving within Potsdam and want to keep contract."
+   },
+   {
+    "npcDe": "Wann ziehen Sie genau um?",
+    "npcEn": "When exactly are you moving?",
+    "playerDe": "Am ersten Oktober.",
+    "playerEn": "On the first of October.",
+    "task": "Say on 1 October."
+   },
+   {
+    "npcDe": "Am Umzugstag schalten wir das Internet in der alten Wohnung ab und in der neuen Wohnung wieder an, ganz ohne Pause.",
+    "npcEn": "On moving day we switch off internet in the old flat and on again in the new flat, without any break.",
+    "playerDe": "Das ist wichtig für mich, weil ich in der Umzugswoche noch Online-Seminare an der Universität habe.",
+    "playerEn": "That is important because in moving week I still have online seminars at the university.",
+    "task": "Say you have online seminars in moving week."
+   },
+   {
+    "npcDe": "Bleibt Ihr Router derselbe?",
+    "npcEn": "Does your router stay the same?",
+    "playerDe": "Ja, ich nehme meinen Router mit und stelle ihn in der neuen Wohnung einfach wieder auf den Schreibtisch.",
+    "playerEn": "Yes, I will take my router and simply put it back on the desk in the new flat.",
+    "task": "Say you take the router with you."
+   },
+   {
+    "npcDe": "Dann brauchen Sie keinen Techniker, und wir schicken Ihnen nur eine kurze Anleitung für den Anschluss in der neuen Wohnung.",
+    "npcEn": "Then you need no technician, and we only send you short instructions for the connection in the new flat.",
+    "playerDe": "Das klingt einfach und stressfrei.",
+    "playerEn": "That sounds simple and stress-free.",
+    "task": "Say it sounds simple."
+   },
+   {
+    "npcDe": "Wir wünschen einen guten Umzug!",
+    "npcEn": "We wish you a good move!",
+    "playerDe": "Vielen Dank, das hoffe ich auch!",
+    "playerEn": "Thank you, I hope so too!",
+    "task": "Thank them."
+   }
+  ]
+ },
+ {
+  "id": "P-internet-utilities-provider-n1",
+  "npc": "Service adviser",
+  "avatar": "🌐",
+  "thing": "einen neuen Router",
+  "time": "um neun Uhr",
+  "price": "fünfzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Ihr alter Router ist defekt, aber wir schicken Ihnen kostenlos einen neuen, weil das Gerät noch in der Garantiezeit ist.",
+    "npcEn": "Your old router is defective, but we will send you a new one free because the device is still under warranty.",
+    "playerDe": "Mein Router funktioniert seit gestern nicht mehr, und ohne Internet kann ich weder lernen noch arbeiten.",
+    "playerEn": "My router has not worked since yesterday, and without internet I can neither study nor work.",
+    "task": "Say router broken; you cannot study or work."
+   },
+   {
+    "npcDe": "Leuchtet noch eine Lampe?",
+    "npcEn": "Is any light still on?",
+    "playerDe": "Nein, alles ist dunkel.",
+    "playerEn": "No, everything is dark.",
+    "task": "Say everything is dark."
+   },
+   {
+    "npcDe": "Der neue Router kommt morgen mit der Post, und Sie schicken den alten einfach mit dem beigelegten Etikett an uns zurück.",
+    "npcEn": "The new router arrives tomorrow by post, and you simply send the old one back to us with the enclosed label.",
+    "playerDe": "Morgen wäre perfekt, weil ich übermorgen eine wichtige Online-Prüfung an der Universität schreiben muss.",
+    "playerEn": "Tomorrow would be perfect because the day after I must write an important online exam at university.",
+    "task": "Say tomorrow is perfect before your exam."
+   },
+   {
+    "npcDe": "Brauchen Sie Hilfe beim Einrichten?",
+    "npcEn": "Do you need help setting it up?",
+    "playerDe": "Ein bisschen Hilfe wäre gut, weil ich mich mit Technik nicht so gut auskenne wie mein Mitbewohner.",
+    "playerEn": "A little help would be good because I do not know technology as well as my flatmate.",
+    "task": "Ask for a little setup help."
+   },
+   {
+    "npcDe": "Wir rufen Sie morgen Nachmittag an und richten den Router Schritt für Schritt gemeinsam am Telefon mit Ihnen ein.",
+    "npcEn": "We will call you tomorrow afternoon and set up the router step by step together with you on the phone.",
+    "playerDe": "Das beruhigt mich sehr, danke.",
+    "playerEn": "That reassures me a lot, thanks.",
+    "task": "Say that reassures you."
+   },
+   {
+    "npcDe": "Bis morgen am Telefon!",
+    "npcEn": "Until tomorrow on the phone!",
+    "playerDe": "Bis morgen, vielen Dank!",
+    "playerEn": "Until tomorrow, thank you very much!",
+    "task": "Say goodbye and thanks."
+   }
+  ]
+ },
+ {
+  "id": "P-internet-utilities-provider-n2",
+  "npc": "Service adviser",
+  "avatar": "🌐",
+  "thing": "eine hohe Rechnung",
+  "time": "um dreizehn Uhr",
+  "price": "neunzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Ihre Rechnung ist höher, weil Sie im Winter deutlich mehr Strom für die Heizung und warmes Wasser verbraucht haben.",
+    "npcEn": "Your bill is higher because in winter you used clearly more electricity for heating and hot water.",
+    "playerDe": "Meine Rechnung ist diesen Monat viel höher als sonst, und ich verstehe nicht, warum ich so viel zahlen soll.",
+    "playerEn": "My bill is much higher this month than usual, and I do not understand why I should pay so much.",
+    "task": "Question why bill is much higher."
+   },
+   {
+    "npcDe": "Haben Sie oft geheizt?",
+    "npcEn": "Did you heat often?",
+    "playerDe": "Ja, im Januar war es kalt.",
+    "playerEn": "Yes, in January it was cold.",
+    "task": "Say yes, January was cold."
+   },
+   {
+    "npcDe": "Zusätzlich lief Ihr alter Kühlschrank ständig, und alte Geräte verbrauchen oft doppelt so viel Strom wie neue Geräte.",
+    "npcEn": "Additionally your old fridge ran constantly, and old appliances often use twice as much electricity as new ones.",
+    "playerDe": "Das erklärt einiges, weil mein Kühlschrank wirklich alt ist und die Tür manchmal nicht richtig schließt.",
+    "playerEn": "That explains a lot because my fridge is really old and the door sometimes does not close properly.",
+    "task": "Agree; old fridge door does not close well."
+   },
+   {
+    "npcDe": "Möchten Sie in Raten zahlen?",
+    "npcEn": "Would you like to pay in instalments?",
+    "playerDe": "Ja, bitte, weil ich als Student nicht die ganze Rechnung auf einmal von meinem Konto zahlen kann.",
+    "playerEn": "Yes please, because as a student I cannot pay the whole bill at once from my account.",
+    "task": "Ask to pay in instalments as a student."
+   },
+   {
+    "npcDe": "Wir teilen die Rechnung in drei Raten ohne zusätzliche Kosten, und die erste Rate zahlen Sie erst nächsten Monat.",
+    "npcEn": "We split the bill into three instalments without extra costs, and you pay the first instalment only next month.",
+    "playerDe": "Das hilft mir sehr in diesem Monat.",
+    "playerEn": "That helps me a lot this month.",
+    "task": "Say that helps a lot."
+   },
+   {
+    "npcDe": "Dann ist alles geklärt.",
+    "npcEn": "Then everything is sorted.",
+    "playerDe": "Vielen Dank für Ihr Verständnis!",
+    "playerEn": "Thank you very much for your understanding!",
+    "task": "Thank them for understanding."
+   }
+  ]
+ },
+ {
+  "id": "P-internet-utilities-provider-n3",
+  "npc": "Service adviser",
+  "avatar": "🌐",
+  "thing": "eine Kündigung",
+  "time": "um siebzehn Uhr",
+  "price": "null Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Sie können Ihren Vertrag zum Ende der Laufzeit kündigen, und wir schicken Ihnen danach eine schriftliche Bestätigung per E-Mail zu.",
+    "npcEn": "You can cancel your contract at the end of the term, and afterwards we send you written confirmation by email.",
+    "playerDe": "Ich möchte meinen Vertrag kündigen, weil ich für ein Semester ins Ausland gehe und die Wohnung aufgebe.",
+    "playerEn": "I would like to cancel my contract because I am going abroad for a semester and giving up the flat.",
+    "task": "Say you cancel because you go abroad for a semester."
+   },
+   {
+    "npcDe": "Wann endet Ihre Laufzeit?",
+    "npcEn": "When does your term end?",
+    "playerDe": "Ende September, glaube ich.",
+    "playerEn": "End of September, I think.",
+    "task": "Say end of September."
+   },
+   {
+    "npcDe": "Dann ist die Kündigung rechtzeitig, wenn Sie uns heute unterschreiben oder uns eine kurze E-Mail mit Ihrer Kundennummer schicken.",
+    "npcEn": "Then the cancellation is in time if you sign today or send us a short email with your customer number.",
+    "playerDe": "Ich unterschreibe lieber hier, damit ich sicher bin, dass die Kündigung wirklich bei Ihnen angekommen ist.",
+    "playerEn": "I prefer to sign here so I am sure the cancellation really arrived with you.",
+    "task": "Prefer signing here for certainty."
+   },
+   {
+    "npcDe": "Brauchen Sie eine Bestätigung?",
+    "npcEn": "Do you need confirmation?",
+    "playerDe": "Ja, bitte, eine schriftliche Bestätigung für meine Unterlagen und für meinen Vermieter in Potsdam.",
+    "playerEn": "Yes please, written confirmation for my records and for my landlord in Potsdam.",
+    "task": "Ask for written confirmation."
+   },
+   {
+    "npcDe": "Die Bestätigung kommt heute noch per E-Mail, und den Router geben Sie bitte bis Ende September in unserem Shop zurück.",
+    "npcEn": "Confirmation comes today by email, and please return the router to our shop by end of September.",
+    "playerDe": "Ich bringe den Router nächste Woche vorbei.",
+    "playerEn": "I will bring the router by next week.",
+    "task": "Promise to return router next week."
+   },
+   {
+    "npcDe": "Alles Gute im Ausland!",
+    "npcEn": "All the best abroad!",
+    "playerDe": "Vielen Dank für alles!",
+    "playerEn": "Thank you very much for everything!",
+    "task": "Thank them for everything."
+   }
+  ]
+ }
+]

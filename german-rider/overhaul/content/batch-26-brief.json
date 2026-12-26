@@ -1,0 +1,202 @@
+[
+ {
+  "id": "P-swimming-pool-w1",
+  "mode": "place",
+  "place": "Swimming Pool",
+  "icon": "🏊",
+  "placeIdx": 42,
+  "kind": "wild",
+  "idx": 0,
+  "topic": "cramp in deep water"
+ },
+ {
+  "id": "P-swimming-pool-w2",
+  "mode": "place",
+  "place": "Swimming Pool",
+  "icon": "🏊",
+  "placeIdx": 42,
+  "kind": "wild",
+  "idx": 1,
+  "topic": "locker key lost, clothes inside"
+ },
+ {
+  "id": "P-bookshop-c1",
+  "mode": "place",
+  "place": "Bookshop",
+  "icon": "📖",
+  "placeIdx": 43,
+  "kind": "core",
+  "idx": 0,
+  "topic": "ordering a textbook"
+ },
+ {
+  "id": "P-bookshop-c2",
+  "mode": "place",
+  "place": "Bookshop",
+  "icon": "📖",
+  "placeIdx": 43,
+  "kind": "core",
+  "idx": 1,
+  "topic": "German learning books"
+ },
+ {
+  "id": "P-bookshop-c3",
+  "mode": "place",
+  "place": "Bookshop",
+  "icon": "📖",
+  "placeIdx": 43,
+  "kind": "core",
+  "idx": 2,
+  "topic": "gift recommendation"
+ },
+ {
+  "id": "P-bookshop-c4",
+  "mode": "place",
+  "place": "Bookshop",
+  "icon": "📖",
+  "placeIdx": 43,
+  "kind": "core",
+  "idx": 3,
+  "topic": "e-book vs print"
+ },
+ {
+  "id": "P-bookshop-c5",
+  "mode": "place",
+  "place": "Bookshop",
+  "icon": "📖",
+  "placeIdx": 43,
+  "kind": "core",
+  "idx": 4,
+  "topic": "return policy"
+ },
+ {
+  "id": "P-bookshop-n1",
+  "mode": "place",
+  "place": "Bookshop",
+  "icon": "📖",
+  "placeIdx": 43,
+  "kind": "niche",
+  "idx": 0,
+  "topic": "signed copy event"
+ },
+ {
+  "id": "P-bookshop-n2",
+  "mode": "place",
+  "place": "Bookshop",
+  "icon": "📖",
+  "placeIdx": 43,
+  "kind": "niche",
+  "idx": 1,
+  "topic": "ordering from India"
+ },
+ {
+  "id": "P-bookshop-n3",
+  "mode": "place",
+  "place": "Bookshop",
+  "icon": "📖",
+  "placeIdx": 43,
+  "kind": "niche",
+  "idx": 2,
+  "topic": "reading corner & café"
+ },
+ {
+  "id": "P-bookshop-w1",
+  "mode": "place",
+  "place": "Bookshop",
+  "icon": "📖",
+  "placeIdx": 43,
+  "kind": "wild",
+  "idx": 0,
+  "topic": "book needed tomorrow, out of stock"
+ },
+ {
+  "id": "P-bookshop-w2",
+  "mode": "place",
+  "place": "Bookshop",
+  "icon": "📖",
+  "placeIdx": 43,
+  "kind": "wild",
+  "idx": 1,
+  "topic": "wrong edition for the course"
+ },
+ {
+  "id": "P-internet-utilities-provider-c1",
+  "mode": "place",
+  "place": "Internet / Utilities Provider",
+  "icon": "🌐",
+  "placeIdx": 44,
+  "kind": "core",
+  "idx": 0,
+  "topic": "new internet contract"
+ },
+ {
+  "id": "P-internet-utilities-provider-c2",
+  "mode": "place",
+  "place": "Internet / Utilities Provider",
+  "icon": "🌐",
+  "placeIdx": 44,
+  "kind": "core",
+  "idx": 1,
+  "topic": "slow connection complaint"
+ },
+ {
+  "id": "P-internet-utilities-provider-c3",
+  "mode": "place",
+  "place": "Internet / Utilities Provider",
+  "icon": "🌐",
+  "placeIdx": 44,
+  "kind": "core",
+  "idx": 2,
+  "topic": "electricity tariff"
+ },
+ {
+  "id": "P-internet-utilities-provider-c4",
+  "mode": "place",
+  "place": "Internet / Utilities Provider",
+  "icon": "🌐",
+  "placeIdx": 44,
+  "kind": "core",
+  "idx": 3,
+  "topic": "meter reading (Zählerstand)"
+ },
+ {
+  "id": "P-internet-utilities-provider-c5",
+  "mode": "place",
+  "place": "Internet / Utilities Provider",
+  "icon": "🌐",
+  "placeIdx": 44,
+  "kind": "core",
+  "idx": 4,
+  "topic": "moving house transfer"
+ },
+ {
+  "id": "P-internet-utilities-provider-n1",
+  "mode": "place",
+  "place": "Internet / Utilities Provider",
+  "icon": "🌐",
+  "placeIdx": 44,
+  "kind": "niche",
+  "idx": 0,
+  "topic": "router replacement"
+ },
+ {
+  "id": "P-internet-utilities-provider-n2",
+  "mode": "place",
+  "place": "Internet / Utilities Provider",
+  "icon": "🌐",
+  "placeIdx": 44,
+  "kind": "niche",
+  "idx": 1,
+  "topic": "bill too high, explaining usage"
+ },
+ {
+  "id": "P-internet-utilities-provider-n3",
+  "mode": "place",
+  "place": "Internet / Utilities Provider",
+  "icon": "🌐",
+  "placeIdx": 44,
+  "kind": "niche",
+  "idx": 2,
+  "topic": "cancelling contract (Kündigung)"
+ }
+]

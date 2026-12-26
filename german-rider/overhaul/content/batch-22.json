@@ -1,0 +1,1082 @@
+[
+ {
+  "id": "P-furniture-store-w1",
+  "npc": "Delivery driver",
+  "avatar": "🚚",
+  "thing": "den Kleiderschrank",
+  "time": "um zehn Uhr",
+  "price": "vierzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, wir bringen Ihren neuen Kleiderschrank, aber die Tür zum Schlafzimmer sieht ziemlich schmal aus.",
+    "npcEn": "Hello, we're bringing your new wardrobe, but the bedroom door looks quite narrow.",
+    "playerDe": "Oh nein, ich habe die Tür leider nicht gemessen, weil der Schrank im Geschäft kleiner wirkte.",
+    "playerEn": "Oh no, unfortunately I didn't measure the door because the wardrobe looked smaller in the shop.",
+    "task": "Explain you didn't measure the door."
+   },
+   {
+    "npcDe": "Haben Sie ein Maßband?",
+    "npcEn": "Do you have a tape measure?",
+    "playerDe": "Ja, einen Moment bitte.",
+    "playerEn": "Yes, one moment please.",
+    "task": "Say yes, one moment."
+   },
+   {
+    "npcDe": "Die Tür ist nur siebzig Zentimeter breit, aber der Schrank ist neunzig Zentimeter tief und passt so nicht durch.",
+    "npcEn": "The door is only seventy centimetres wide, but the wardrobe is ninety centimetres deep and won't fit through like this.",
+    "playerDe": "Können wir den Schrank im Flur auseinanderbauen und die Teile einzeln ins Zimmer tragen?",
+    "playerEn": "Can we take the wardrobe apart in the hallway and carry the pieces into the room one by one?",
+    "task": "Suggest dismantling it in the hallway."
+   },
+   {
+    "npcDe": "Das geht leider nicht.",
+    "npcEn": "That unfortunately isn't possible.",
+    "playerDe": "Dann muss ich ihn zurückgeben, obwohl ich ihn wirklich brauche und schon alles ausgeräumt habe.",
+    "playerEn": "Then I have to return it, although I really need it and have already cleared everything out.",
+    "task": "Say you must return it despite needing it."
+   },
+   {
+    "npcDe": "Wir können den Schrank heute kostenlos zurücknehmen und Ihnen morgen ein schmaleres Modell liefern, das durch die Tür passt.",
+    "npcEn": "We can take the wardrobe back free of charge today and deliver a narrower model tomorrow that fits through the door.",
+    "playerDe": "Das wäre eine große Hilfe.",
+    "playerEn": "That would be a great help.",
+    "task": "Say that would be a great help."
+   },
+   {
+    "npcDe": "Morgen um zehn Uhr?",
+    "npcEn": "Tomorrow at ten o'clock?",
+    "playerDe": "Ja, um zehn Uhr bin ich zu Hause, vielen Dank für Ihre Hilfe!",
+    "playerEn": "Yes, I'll be home at ten, thank you very much for your help!",
+    "task": "Confirm tomorrow at ten and thank them."
+   }
+  ]
+ },
+ {
+  "id": "P-furniture-store-w2",
+  "npc": "Delivery driver",
+  "avatar": "🚚",
+  "thing": "mein Sofa",
+  "time": "um elf Uhr",
+  "price": "sechzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, ich stehe mit Ihrem Sofa vor dem Haus, aber auf dem Klingelschild finde ich Ihren Namen leider nicht.",
+    "npcEn": "Hello, I'm outside the building with your sofa, but unfortunately I can't find your name on the doorbell sign.",
+    "playerDe": "Das ist seltsam, weil ich hier wohne und meine Adresse in der Bestellung richtig angegeben habe.",
+    "playerEn": "That's strange because I live here and gave my address correctly in the order.",
+    "task": "Say your address in the order was correct."
+   },
+   {
+    "npcDe": "Welche Hausnummer haben Sie?",
+    "npcEn": "What house number do you have?",
+    "playerDe": "Hausnummer zwölf, hier in Potsdam.",
+    "playerEn": "Number twelve, here in Potsdam.",
+    "task": "Give your house number."
+   },
+   {
+    "npcDe": "Auf meinem Lieferschein steht Hausnummer einundzwanzig, deshalb bin ich zuerst zur falschen Adresse gefahren und habe Zeit verloren.",
+    "npcEn": "My delivery note says number twenty-one, so I first drove to the wrong address and lost time.",
+    "playerDe": "Dann war es ein Zahlendreher im System, aber zum Glück sind wir jetzt beide am richtigen Haus.",
+    "playerEn": "Then it was a transposed number in the system, but luckily we're both at the right building now.",
+    "task": "Explain it was a transposed number."
+   },
+   {
+    "npcDe": "Ist der Aufzug groß genug?",
+    "npcEn": "Is the lift big enough?",
+    "playerDe": "Ja, der Aufzug ist groß genug, weil meine Nachbarn letzte Woche auch ein Sofa bekommen haben.",
+    "playerEn": "Yes, the lift is big enough because my neighbours also got a sofa last week.",
+    "task": "Say the lift is big enough."
+   },
+   {
+    "npcDe": "Gut, dann tragen wir das Sofa jetzt gemeinsam nach oben und stellen es direkt an die gewünschte Stelle im Wohnzimmer.",
+    "npcEn": "Good, then we'll carry the sofa upstairs together now and put it right in the desired spot in the living room.",
+    "playerDe": "Perfekt, ich halte die Tür auf.",
+    "playerEn": "Perfect, I'll hold the door open.",
+    "task": "Say you'll hold the door."
+   },
+   {
+    "npcDe": "Bitte hier unterschreiben.",
+    "npcEn": "Please sign here.",
+    "playerDe": "Gern, und danke, dass Sie trotz der falschen Adresse noch gekommen sind.",
+    "playerEn": "Gladly, and thanks for coming despite the wrong address.",
+    "task": "Sign and thank them."
+   }
+  ]
+ },
+ {
+  "id": "P-second-hand-shop-c1",
+  "npc": "Shop assistant",
+  "avatar": "🧑‍💼",
+  "thing": "eine Winterjacke",
+  "time": "um zehn Uhr",
+  "price": "fünfundzwanzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag und willkommen bei uns, die Winterjacken hängen hinten links, und heute haben wir viele neue Stücke bekommen.",
+    "npcEn": "Hello and welcome, the winter jackets hang at the back left, and today we've received many new pieces.",
+    "playerDe": "Vielen Dank, ich suche eine warme Jacke, weil es in Potsdam im Winter viel kälter ist als in Indien.",
+    "playerEn": "Thank you, I'm looking for a warm jacket because winter in Potsdam is much colder than in India.",
+    "task": "Explain why you need a warm jacket."
+   },
+   {
+    "npcDe": "Welche Größe tragen Sie?",
+    "npcEn": "What size do you wear?",
+    "playerDe": "Größe M, glaube ich.",
+    "playerEn": "Size M, I think.",
+    "task": "Give your size."
+   },
+   {
+    "npcDe": "Diese blaue Jacke ist sehr warm und fast neu, aber der Reißverschluss ist ein bisschen schwer zu öffnen.",
+    "npcEn": "This blue jacket is very warm and almost new, but the zip is a bit hard to open.",
+    "playerDe": "Ich probiere sie trotzdem an, weil mir die Farbe gefällt und der Preis für mein Budget gut ist.",
+    "playerEn": "I'll try it on anyway because I like the colour and the price is good for my budget.",
+    "task": "Say you'll try it on anyway."
+   },
+   {
+    "npcDe": "Passt die Jacke gut?",
+    "npcEn": "Does the jacket fit well?",
+    "playerDe": "Ja, sie passt sehr gut und ist warm, obwohl die Ärmel ein bisschen lang für mich sind.",
+    "playerEn": "Yes, it fits very well and is warm, although the sleeves are a bit long for me.",
+    "task": "Say it fits but sleeves are long."
+   },
+   {
+    "npcDe": "Die Ärmel können Sie einfach umschlagen, und an der Kasse bekommen Sie als Student noch zehn Prozent Rabatt.",
+    "npcEn": "You can simply fold up the sleeves, and at the till you get another ten percent discount as a student.",
+    "playerDe": "Das ist ein guter Preis.",
+    "playerEn": "That's a good price.",
+    "task": "Say it's a good price."
+   },
+   {
+    "npcDe": "Nehmen Sie die Jacke?",
+    "npcEn": "Will you take the jacket?",
+    "playerDe": "Ja, ich nehme sie und zahle mit Karte, bitte.",
+    "playerEn": "Yes, I'll take it and pay by card, please.",
+    "task": "Say you'll take it and pay by card."
+   }
+  ]
+ },
+ {
+  "id": "P-second-hand-shop-c2",
+  "npc": "Shop assistant",
+  "avatar": "🧑‍💼",
+  "thing": "ein Fahrradschloss",
+  "time": "um elf Uhr",
+  "price": "acht Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, Fahrradhelme, Schlösser und Lampen finden Sie in diesem Regal, und alles wurde von uns geprüft.",
+    "npcEn": "Hello, you'll find bike helmets, locks and lights on this shelf, and everything has been checked by us.",
+    "playerDe": "Ich brauche ein starkes Schloss, weil ich mein Fahrrad jeden Tag am Bahnhof und an der Uni abstelle.",
+    "playerEn": "I need a strong lock because I park my bike every day at the station and university.",
+    "task": "Explain why you need a strong lock."
+   },
+   {
+    "npcDe": "Fahren Sie jeden Tag Rad?",
+    "npcEn": "Do you cycle every day?",
+    "playerDe": "Ja, fast jeden Tag.",
+    "playerEn": "Yes, almost every day.",
+    "task": "Say almost every day."
+   },
+   {
+    "npcDe": "Dieses Schloss ist sehr stabil, aber es ist auch schwer, und der Schlüssel muss immer dabei sein.",
+    "npcEn": "This lock is very sturdy, but it's also heavy, and you must always have the key with you.",
+    "playerDe": "Das Gewicht ist okay, weil mir Sicherheit wichtiger ist als ein leichtes Schloss für mein Fahrrad.",
+    "playerEn": "The weight is okay because safety is more important to me than a light lock for my bike.",
+    "task": "Say safety matters more than weight."
+   },
+   {
+    "npcDe": "Brauchen Sie auch eine Lampe?",
+    "npcEn": "Do you also need a light?",
+    "playerDe": "Ja, eine helle Lampe wäre gut, weil ich im Winter oft abends nach meiner Schicht nach Hause fahre.",
+    "playerEn": "Yes, a bright light would be good because in winter I often ride home in the evening after my shift.",
+    "task": "Say you need a light for evening rides."
+   },
+   {
+    "npcDe": "Diese Lampe ist wiederaufladbar und hält viele Stunden, und zusammen mit dem Schloss kostet alles nur acht Euro.",
+    "npcEn": "This light is rechargeable and lasts many hours, and together with the lock everything costs only eight euros.",
+    "playerDe": "Das nehme ich beides.",
+    "playerEn": "I'll take both.",
+    "task": "Say you'll take both."
+   },
+   {
+    "npcDe": "Bar oder mit Karte?",
+    "npcEn": "Cash or card?",
+    "playerDe": "Mit Karte, bitte, und vielen Dank für die Beratung.",
+    "playerEn": "By card, please, and thank you for the advice.",
+    "task": "Pay by card and thank them."
+   }
+  ]
+ },
+ {
+  "id": "P-second-hand-shop-c3",
+  "npc": "Shop assistant",
+  "avatar": "🧑‍💼",
+  "thing": "einen Topf",
+  "time": "um zwölf Uhr",
+  "price": "sechs Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, Töpfe, Pfannen und Teller stehen in der Küchecke, und heute gibt es auf alles einen kleinen Rabatt.",
+    "npcEn": "Hello, pots, pans and plates are in the kitchen corner, and today there's a small discount on everything.",
+    "playerDe": "Ich suche einen großen Topf, weil ich am Wochenende für meine Mitbewohner und Freunde kochen möchte.",
+    "playerEn": "I'm looking for a large pot because I want to cook for my flatmates and friends at the weekend.",
+    "task": "Explain why you need a large pot."
+   },
+   {
+    "npcDe": "Kochen Sie oft zu Hause?",
+    "npcEn": "Do you cook at home often?",
+    "playerDe": "Ja, fast jeden Abend.",
+    "playerEn": "Yes, almost every evening.",
+    "task": "Say almost every evening."
+   },
+   {
+    "npcDe": "Dieser Topf ist groß und hat einen guten Deckel, aber am Rand ist eine kleine Stelle etwas dunkel.",
+    "npcEn": "This pot is large and has a good lid, but there's a small dark spot on the rim.",
+    "playerDe": "Das stört mich nicht, solange der Topf dicht ist und ich darin Reis und Curry kochen kann.",
+    "playerEn": "That doesn't bother me as long as the pot is sealed and I can cook rice and curry in it.",
+    "task": "Say the spot doesn't bother you."
+   },
+   {
+    "npcDe": "Brauchen Sie auch Teller?",
+    "npcEn": "Do you also need plates?",
+    "playerDe": "Ja, vier Teller wären praktisch, weil wir in der WG oft zusammen essen und Gäste einladen.",
+    "playerEn": "Yes, four plates would be practical because in our shared flat we often eat together and invite guests.",
+    "task": "Say four plates would be practical."
+   },
+   {
+    "npcDe": "Diese vier Teller passen gut zum Topf, und zusammen zahlen Sie heute nur sechs Euro an der Kasse.",
+    "npcEn": "These four plates go well with the pot, and together you'll pay only six euros at the till today.",
+    "playerDe": "Perfekt für unsere WG.",
+    "playerEn": "Perfect for our shared flat.",
+    "task": "Say it's perfect for the flat."
+   },
+   {
+    "npcDe": "Soll ich alles einpacken?",
+    "npcEn": "Shall I pack everything up?",
+    "playerDe": "Ja, bitte vorsichtig einpacken, damit die Teller auf dem Fahrrad nicht kaputtgehen.",
+    "playerEn": "Yes, please pack carefully so the plates don't break on the bike.",
+    "task": "Ask for careful packing."
+   }
+  ]
+ },
+ {
+  "id": "P-second-hand-shop-c4",
+  "npc": "Shop assistant",
+  "avatar": "🧑‍💼",
+  "thing": "meine alten Kleider",
+  "time": "um zehn Uhr",
+  "price": "fünf Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, Spenden nehmen wir hier am Eingang an, und wir sortieren die Kleidung später in unserem Lager.",
+    "npcEn": "Hello, we accept donations here at the entrance, and we sort the clothes later in our warehouse.",
+    "playerDe": "Ich habe einen Sack mit Kleidern, die mir nicht mehr passen, und ich möchte sie gern spenden.",
+    "playerEn": "I have a bag of clothes that no longer fit me, and I'd like to donate them.",
+    "task": "Explain you want to donate clothes."
+   },
+   {
+    "npcDe": "Sind die Sachen gewaschen?",
+    "npcEn": "Are the items washed?",
+    "playerDe": "Ja, alles ist sauber.",
+    "playerEn": "Yes, everything is clean.",
+    "task": "Confirm everything is clean."
+   },
+   {
+    "npcDe": "Sehr gut, saubere Kleidung können wir direkt in den Laden hängen, und andere Menschen freuen sich darüber.",
+    "npcEn": "Very good, we can hang clean clothes directly in the shop, and other people will be happy about them.",
+    "playerDe": "Das freut mich, weil die Sachen noch gut sind und ich sie nicht einfach wegwerfen wollte.",
+    "playerEn": "That makes me happy because the things are still good and I didn't want to just throw them away.",
+    "task": "Say you're glad they won't be wasted."
+   },
+   {
+    "npcDe": "Haben Sie auch Schuhe dabei?",
+    "npcEn": "Do you also have shoes with you?",
+    "playerDe": "Nein, heute nur Kleidung, aber nächste Woche bringe ich vielleicht noch Bücher und eine alte Lampe vorbei.",
+    "playerEn": "No, only clothes today, but next week I might bring books and an old lamp too.",
+    "task": "Say only clothes today, more next week."
+   },
+   {
+    "npcDe": "Bücher und Lampen nehmen wir auch gern, solange sie vollständig und nicht kaputt sind, und Sie bekommen eine Spendenquittung.",
+    "npcEn": "We gladly accept books and lamps too, as long as they're complete and not broken, and you get a donation receipt.",
+    "playerDe": "Eine Quittung brauche ich nicht.",
+    "playerEn": "I don't need a receipt.",
+    "task": "Say you don't need a receipt."
+   },
+   {
+    "npcDe": "Vielen Dank für Ihre Spende!",
+    "npcEn": "Thank you very much for your donation!",
+    "playerDe": "Gern geschehen, und ich schaue mich noch kurz im Laden um.",
+    "playerEn": "You're welcome, and I'll look around the shop briefly.",
+    "task": "Reply and say you'll browse."
+   }
+  ]
+ },
+ {
+  "id": "P-second-hand-shop-c5",
+  "npc": "Shop assistant",
+  "avatar": "🧑‍💼",
+  "thing": "diesen Mantel",
+  "time": "um elf Uhr",
+  "price": "zwanzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, dieser Mantel ist aus Wolle und in einem sehr guten Zustand, deshalb kostet er dreißig Euro.",
+    "npcEn": "Hello, this coat is made of wool and in very good condition, so it costs thirty euros.",
+    "playerDe": "Der Mantel gefällt mir gut, aber dreißig Euro sind für mein Studentenbudget leider ein bisschen zu viel.",
+    "playerEn": "I like the coat, but thirty euros is unfortunately a bit too much for my student budget.",
+    "task": "Say thirty euros is too much."
+   },
+   {
+    "npcDe": "Was können Sie zahlen?",
+    "npcEn": "What can you pay?",
+    "playerDe": "Zwanzig Euro wären möglich.",
+    "playerEn": "Twenty euros would be possible.",
+    "task": "Offer twenty euros."
+   },
+   {
+    "npcDe": "Zwanzig Euro ist ziemlich wenig für diesen Mantel, aber ich frage kurz meine Kollegin, ob wir etwas machen können.",
+    "npcEn": "Twenty euros is quite little for this coat, but I'll quickly ask my colleague whether we can do something.",
+    "playerDe": "Vielen Dank, ich würde den Mantel wirklich gern nehmen, weil er warm ist und gut passt.",
+    "playerEn": "Thank you, I'd really like to take the coat because it's warm and fits well.",
+    "task": "Say you'd really like the coat."
+   },
+   {
+    "npcDe": "Geht es etwas höher?",
+    "npcEn": "Can you go a bit higher?",
+    "playerDe": "Fünfundzwanzig Euro kann ich zahlen, aber mehr geht diesen Monat leider wirklich nicht für Kleidung.",
+    "playerEn": "I can pay twenty-five euros, but more really isn't possible for clothes this month.",
+    "task": "Offer twenty-five as your maximum."
+   },
+   {
+    "npcDe": "Meine Kollegin sagt, fünfundzwanzig Euro sind in Ordnung, und Sie bekommen den Mantel heute zu diesem Preis.",
+    "npcEn": "My colleague says twenty-five euros is fine, and you get the coat today at this price.",
+    "playerDe": "Abgemacht, vielen Dank!",
+    "playerEn": "Agreed, thank you very much!",
+    "task": "Accept the deal."
+   },
+   {
+    "npcDe": "Bar oder mit Karte?",
+    "npcEn": "Cash or card?",
+    "playerDe": "Bar, bitte, ich habe das Geld passend dabei.",
+    "playerEn": "Cash, please, I have the exact money with me.",
+    "task": "Say cash, exact money."
+   }
+  ]
+ },
+ {
+  "id": "P-second-hand-shop-n1",
+  "npc": "Shop assistant",
+  "avatar": "📷",
+  "thing": "diese Kamera",
+  "time": "um zwölf Uhr",
+  "price": "fünfundvierzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, diese alte Kamera ist aus den Siebzigerjahren und funktioniert noch, aber sie braucht einen speziellen Film.",
+    "npcEn": "Hello, this old camera is from the seventies and still works, but it needs a special film.",
+    "playerDe": "Ich fotografiere gern Porträts und suche eine analoge Kamera, weil ich langsamer und bewusster fotografieren möchte.",
+    "playerEn": "I enjoy portrait photography and I'm looking for an analogue camera because I want to photograph more slowly and consciously.",
+    "task": "Explain why you want an analogue camera."
+   },
+   {
+    "npcDe": "Fotografieren Sie schon lange?",
+    "npcEn": "Have you been photographing for long?",
+    "playerDe": "Ja, seit einigen Jahren.",
+    "playerEn": "Yes, for a few years.",
+    "task": "Say for a few years."
+   },
+   {
+    "npcDe": "Das Objektiv ist sauber und der Verschluss klingt gut, aber die Lichtmessung ist bei dieser Kamera leider kaputt.",
+    "npcEn": "The lens is clean and the shutter sounds good, but the light meter on this camera is unfortunately broken.",
+    "playerDe": "Das ist okay, weil ich die Belichtung mit einer App auf meinem Handy messen kann.",
+    "playerEn": "That's okay because I can measure the exposure with an app on my phone.",
+    "task": "Say you can use a phone app."
+   },
+   {
+    "npcDe": "Möchten Sie sie testen?",
+    "npcEn": "Would you like to test it?",
+    "playerDe": "Ja, gern, darf ich ein Foto von Ihnen machen, damit ich sehe, ob der Sucher klar ist?",
+    "playerEn": "Yes, gladly, may I take a photo of you so I can see whether the viewfinder is clear?",
+    "task": "Ask to take a test photo."
+   },
+   {
+    "npcDe": "Natürlich, und wenn der Film entwickelt ist, können Sie uns das Foto gern zeigen, wir freuen uns immer darüber.",
+    "npcEn": "Of course, and when the film is developed, you're welcome to show us the photo, we're always happy about that.",
+    "playerDe": "Das mache ich gern.",
+    "playerEn": "I'll gladly do that.",
+    "task": "Say you'll gladly show it."
+   },
+   {
+    "npcDe": "Nehmen Sie die Kamera?",
+    "npcEn": "Will you take the camera?",
+    "playerDe": "Ja, ich nehme sie und kaufe den Film im Fotoladen.",
+    "playerEn": "Yes, I'll take it and buy the film at the photo shop.",
+    "task": "Say you'll take it."
+   }
+  ]
+ },
+ {
+  "id": "P-second-hand-shop-n2",
+  "npc": "Shop assistant",
+  "avatar": "🛋️",
+  "thing": "das Regal",
+  "time": "um zehn Uhr",
+  "price": "fünfzehn Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, das Regal haben wir für Sie reserviert, aber es ist ziemlich schwer und passt nicht in ein kleines Auto.",
+    "npcEn": "Hello, we've reserved the shelf for you, but it's quite heavy and won't fit in a small car.",
+    "playerDe": "Ich habe einen Freund mit einem großen Auto gefragt, weil ich das Regal allein nicht transportieren kann.",
+    "playerEn": "I asked a friend with a big car because I can't transport the shelf alone.",
+    "task": "Explain your friend will help."
+   },
+   {
+    "npcDe": "Wann kommt Ihr Freund?",
+    "npcEn": "When is your friend coming?",
+    "playerDe": "Er kommt um zehn Uhr.",
+    "playerEn": "He's coming at ten o'clock.",
+    "task": "Say at ten."
+   },
+   {
+    "npcDe": "Gut, bis zehn Uhr steht das Regal hier hinten, und wir helfen Ihnen dann beim Tragen zum Auto.",
+    "npcEn": "Good, until ten the shelf will stand back here, and then we'll help you carry it to the car.",
+    "playerDe": "Vielen Dank, ich bringe noch Decken mit, damit das Regal und das Auto nicht beschädigt werden.",
+    "playerEn": "Thank you, I'll bring blankets so the shelf and car don't get damaged.",
+    "task": "Say you'll bring blankets."
+   },
+   {
+    "npcDe": "Haben Sie schon bezahlt?",
+    "npcEn": "Have you already paid?",
+    "playerDe": "Ja, ich habe gestern bezahlt und die Quittung ist hier in meiner Tasche, falls Sie sie sehen möchten.",
+    "playerEn": "Yes, I paid yesterday and the receipt is here in my bag if you'd like to see it.",
+    "task": "Say you paid yesterday."
+   },
+   {
+    "npcDe": "Die Quittung brauche ich nicht, Ihr Name steht auf unserer Liste, und alles ist schon erledigt.",
+    "npcEn": "I don't need the receipt, your name is on our list, and everything is already sorted.",
+    "playerDe": "Perfekt, dann warte ich draußen.",
+    "playerEn": "Perfect, then I'll wait outside.",
+    "task": "Say you'll wait outside."
+   },
+   {
+    "npcDe": "Bis gleich dann!",
+    "npcEn": "See you in a moment then!",
+    "playerDe": "Bis gleich, und danke fürs Reservieren des Regals.",
+    "playerEn": "See you soon, and thanks for reserving the shelf.",
+    "task": "Say see you soon and thanks."
+   }
+  ]
+ },
+ {
+  "id": "P-second-hand-shop-n3",
+  "npc": "Shop assistant",
+  "avatar": "🧑‍💼",
+  "thing": "meine alten Sachen",
+  "time": "um elf Uhr",
+  "price": "dreißig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, wir kaufen gebrauchte Sachen an, aber wir müssen zuerst prüfen, ob wir sie weiterverkaufen können.",
+    "npcEn": "Hello, we buy used items, but we first have to check whether we can resell them.",
+    "playerDe": "Ich habe Bücher, eine Lampe und Kleidung dabei, weil ich mein Zimmer aufräumen und etwas Geld verdienen möchte.",
+    "playerEn": "I have books, a lamp and clothes with me because I want to tidy my room and earn some money.",
+    "task": "Explain what you brought and why."
+   },
+   {
+    "npcDe": "Funktioniert die Lampe noch?",
+    "npcEn": "Does the lamp still work?",
+    "playerDe": "Ja, sie funktioniert einwandfrei.",
+    "playerEn": "Yes, it works perfectly.",
+    "task": "Confirm the lamp works."
+   },
+   {
+    "npcDe": "Die Lampe und die Bücher nehmen wir gern, aber die Kleidung ist leider zu stark getragen für unseren Laden.",
+    "npcEn": "We'll gladly take the lamp and books, but the clothes are unfortunately too worn for our shop.",
+    "playerDe": "Das verstehe ich, dann spende ich die Kleidung woanders und verkaufe hier nur die anderen Sachen.",
+    "playerEn": "I understand, then I'll donate the clothes elsewhere and sell only the other things here.",
+    "task": "Say you'll donate the clothes elsewhere."
+   },
+   {
+    "npcDe": "Ist der Preis okay?",
+    "npcEn": "Is the price okay?",
+    "playerDe": "Dreißig Euro für alles klingt fair, weil die Bücher fast neu sind und die Lampe gut funktioniert.",
+    "playerEn": "Thirty euros for everything sounds fair because the books are almost new and the lamp works well.",
+    "task": "Accept thirty euros as fair."
+   },
+   {
+    "npcDe": "Gut, dann bekommen Sie das Geld bar an der Kasse und eine Liste mit allen verkauften Sachen für Ihre Unterlagen.",
+    "npcEn": "Good, then you'll get the money in cash at the till and a list of all sold items for your records.",
+    "playerDe": "Vielen Dank, das ist praktisch.",
+    "playerEn": "Thank you, that's practical.",
+    "task": "Thank them."
+   },
+   {
+    "npcDe": "Kommen Sie gern wieder!",
+    "npcEn": "Do come again!",
+    "playerDe": "Gern, beim nächsten Aufräumen bringe ich wieder etwas vorbei.",
+    "playerEn": "Gladly, next time I tidy up I'll bring something again.",
+    "task": "Say you'll come again."
+   }
+  ]
+ },
+ {
+  "id": "P-second-hand-shop-w1",
+  "npc": "Shop assistant",
+  "avatar": "🧑‍💼",
+  "thing": "die Geldbörse",
+  "time": "um zwölf Uhr",
+  "price": "zehn Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Entschuldigung, Sie sehen überrascht aus, ist etwas mit dem Mantel nicht in Ordnung oder haben Sie etwas gefunden?",
+    "npcEn": "Excuse me, you look surprised, is something wrong with the coat or have you found something?",
+    "playerDe": "Ja, in der Tasche ist eine Geldbörse mit Geld und Karten, und sie gehört sicher dem früheren Besitzer.",
+    "playerEn": "Yes, there's a wallet with money and cards in the pocket, and it surely belongs to the previous owner.",
+    "task": "Explain you found a wallet."
+   },
+   {
+    "npcDe": "Oh, zeigen Sie mal bitte.",
+    "npcEn": "Oh, please show me.",
+    "playerDe": "Hier ist sie, ich habe nichts herausgenommen.",
+    "playerEn": "Here it is, I haven't taken anything out.",
+    "task": "Hand it over, untouched."
+   },
+   {
+    "npcDe": "Vielen Dank für Ihre Ehrlichkeit, wir schauen nach einem Namen und rufen die Person dann sofort an.",
+    "npcEn": "Thank you for your honesty, we'll look for a name and then call the person immediately.",
+    "playerDe": "Das ist gut, weil die Person ihre Karten und ihr Geld sicher schon überall gesucht hat.",
+    "playerEn": "That's good because the person has surely already searched everywhere for their cards and money.",
+    "task": "Say the owner must be searching."
+   },
+   {
+    "npcDe": "Möchten Sie Ihre Nummer lassen?",
+    "npcEn": "Would you like to leave your number?",
+    "playerDe": "Ja, gern, falls die Person sich bedanken möchte oder noch Fragen zu dem Mantel und der Tasche hat.",
+    "playerEn": "Yes, gladly, in case the person wants to say thanks or has questions about the coat and pocket.",
+    "task": "Leave your number."
+   },
+   {
+    "npcDe": "Das ist sehr nett von Ihnen, und als Dank bekommen Sie heute zehn Prozent Rabatt auf Ihren Einkauf bei uns.",
+    "npcEn": "That's very kind of you, and as a thank-you you get ten percent off your purchase with us today.",
+    "playerDe": "Das ist nicht nötig, danke.",
+    "playerEn": "That's not necessary, thank you.",
+    "task": "Politely decline the discount."
+   },
+   {
+    "npcDe": "Nehmen Sie den Mantel trotzdem?",
+    "npcEn": "Will you still take the coat?",
+    "playerDe": "Ja, aber bitte prüfen Sie vorher alle Taschen, damit wir keine weitere Überraschung finden.",
+    "playerEn": "Yes, but please check all the pockets first so we don't find another surprise.",
+    "task": "Ask them to check all pockets."
+   }
+  ]
+ },
+ {
+  "id": "P-second-hand-shop-w2",
+  "npc": "Shop assistant",
+  "avatar": "🤧",
+  "thing": "ein Taschentuch",
+  "time": "um zehn Uhr",
+  "price": "fünf Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Oh je, Sie niesen ja sehr stark, geht es Ihnen gut oder brauchen Sie ein Taschentuch und ein Glas Wasser?",
+    "npcEn": "Oh dear, you're sneezing a lot, are you okay or do you need a tissue and a glass of water?",
+    "playerDe": "Entschuldigung, ich bin allergisch gegen Staub, und hier zwischen den alten Kleidern ist es für mich schwierig.",
+    "playerEn": "Sorry, I'm allergic to dust, and here among the old clothes it's difficult for me.",
+    "task": "Explain your dust allergy."
+   },
+   {
+    "npcDe": "Brauchen Sie frische Luft?",
+    "npcEn": "Do you need fresh air?",
+    "playerDe": "Ja, bitte, einen Moment.",
+    "playerEn": "Yes, please, a moment.",
+    "task": "Say yes, a moment."
+   },
+   {
+    "npcDe": "Kommen Sie mit vor die Tür, dort können Sie in Ruhe atmen, und ich bringe Ihnen ein Glas Wasser.",
+    "npcEn": "Come outside with me, you can breathe in peace there, and I'll bring you a glass of water.",
+    "playerDe": "Vielen Dank, das hilft schon, aber ich sollte heute lieber nicht weiter zwischen den Sachen suchen.",
+    "playerEn": "Thank you, that already helps, but today I'd better not keep searching among the things.",
+    "task": "Say you shouldn't keep searching today."
+   },
+   {
+    "npcDe": "Haben Sie ein Medikament dabei?",
+    "npcEn": "Do you have medicine with you?",
+    "playerDe": "Ja, mein Allergiemedikament ist in meiner Tasche, und ich nehme es jetzt, damit es schnell besser wird.",
+    "playerEn": "Yes, my allergy medicine is in my bag, and I'll take it now so it gets better quickly.",
+    "task": "Say you'll take your medicine."
+   },
+   {
+    "npcDe": "Gut, ruhen Sie sich hier kurz aus, und wenn es nicht besser wird, rufen wir einen Arzt für Sie.",
+    "npcEn": "Good, rest here briefly, and if it doesn't get better, we'll call a doctor for you.",
+    "playerDe": "Es wird schon besser, danke.",
+    "playerEn": "It's already getting better, thank you.",
+    "task": "Say it's getting better."
+   },
+   {
+    "npcDe": "Soll ich die Jacke zurücklegen?",
+    "npcEn": "Shall I put the jacket aside?",
+    "playerDe": "Ja, bitte bis morgen, dann komme ich mit meiner Maske wieder und probiere sie in Ruhe an.",
+    "playerEn": "Yes, please until tomorrow, then I'll come back with my mask and try it on in peace.",
+    "task": "Ask to reserve it until tomorrow."
+   }
+  ]
+ },
+ {
+  "id": "P-customs-zoll-c1",
+  "npc": "Customs officer",
+  "avatar": "🛃",
+  "thing": "mein Paket",
+  "time": "um zehn Uhr",
+  "price": "zwanzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, Ihr Paket aus Indien wurde vom Zoll gestoppt, weil auf dem Formular Angaben zum Inhalt fehlen.",
+    "npcEn": "Hello, your parcel from India was stopped by customs because information about the contents is missing on the form.",
+    "playerDe": "Das Paket ist von meiner Familie, und ich weiß leider nicht genau, was meine Mutter alles hineingelegt hat.",
+    "playerEn": "The parcel is from my family, and unfortunately I don't know exactly what my mother put in it.",
+    "task": "Explain the parcel is from family."
+   },
+   {
+    "npcDe": "Haben Sie den Brief bekommen?",
+    "npcEn": "Did you receive the letter?",
+    "playerDe": "Ja, der Brief kam gestern an.",
+    "playerEn": "Yes, the letter arrived yesterday.",
+    "task": "Confirm the letter arrived."
+   },
+   {
+    "npcDe": "In dem Brief steht eine Nummer, und mit dieser Nummer können wir Ihr Paket in unserem Lager schnell finden.",
+    "npcEn": "The letter contains a number, and with this number we can quickly find your parcel in our warehouse.",
+    "playerDe": "Hier ist der Brief, und mein Ausweis ist auch dabei, falls Sie meine Adresse prüfen müssen.",
+    "playerEn": "Here is the letter, and my ID is also here in case you need to check my address.",
+    "task": "Hand over letter and ID."
+   },
+   {
+    "npcDe": "Wissen Sie den ungefähren Wert?",
+    "npcEn": "Do you know the approximate value?",
+    "playerDe": "Meine Mutter sagt, die Sachen sind nicht teuer, weil es Kleidung, Gewürze und ein paar Süßigkeiten sind.",
+    "playerEn": "My mother says the things aren't expensive because they're clothes, spices and some sweets.",
+    "task": "Describe the contents and low value."
+   },
+   {
+    "npcDe": "Dann öffnen wir das Paket jetzt gemeinsam und prüfen den Inhalt, damit wir die Abgaben richtig berechnen können.",
+    "npcEn": "Then we'll open the parcel together now and check the contents so we can calculate the charges correctly.",
+    "playerDe": "Einverstanden, öffnen wir es.",
+    "playerEn": "Agreed, let's open it.",
+    "task": "Agree to open it."
+   },
+   {
+    "npcDe": "Bitte hier unterschreiben.",
+    "npcEn": "Please sign here.",
+    "playerDe": "Gern, und wie lange dauert die Prüfung ungefähr?",
+    "playerEn": "Gladly, and roughly how long does the check take?",
+    "task": "Sign and ask how long it takes."
+   }
+  ]
+ },
+ {
+  "id": "P-customs-zoll-c2",
+  "npc": "Customs officer",
+  "avatar": "🛃",
+  "thing": "die Zollerklärung",
+  "time": "um elf Uhr",
+  "price": "fünfzehn Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, für Ihr Paket brauchen wir eine vollständige Zollerklärung mit allen Waren, Mengen und Preisen in Euro.",
+    "npcEn": "Hello, for your parcel we need a complete customs declaration with all goods, quantities and prices in euros.",
+    "playerDe": "Ich fülle das Formular gern aus, aber ich brauche Hilfe, weil ich manche Wörter auf Deutsch nicht kenne.",
+    "playerEn": "I'll gladly fill in the form, but I need help because I don't know some words in German.",
+    "task": "Ask for help with the form."
+   },
+   {
+    "npcDe": "Was ist im Paket?",
+    "npcEn": "What's in the parcel?",
+    "playerDe": "Kleidung, Gewürze und Bücher.",
+    "playerEn": "Clothes, spices and books.",
+    "task": "List the contents."
+   },
+   {
+    "npcDe": "Schreiben Sie bitte jede Ware einzeln auf, zum Beispiel zwei Hemden, ein Buch und fünfhundert Gramm Gewürze.",
+    "npcEn": "Please write down each item separately, for example two shirts, one book and five hundred grams of spices.",
+    "playerDe": "Verstanden, ich schreibe alles einzeln auf und schätze die Preise so genau wie möglich in Euro.",
+    "playerEn": "Understood, I'll write everything separately and estimate the prices as accurately as possible in euros.",
+    "task": "Confirm you'll list everything."
+   },
+   {
+    "npcDe": "Ist es ein Geschenk?",
+    "npcEn": "Is it a gift?",
+    "playerDe": "Ja, es ist ein Geschenk von meiner Familie, und ich habe für die Sachen nichts bezahlt.",
+    "playerEn": "Yes, it's a gift from my family, and I didn't pay anything for the items.",
+    "task": "Say it's a family gift."
+   },
+   {
+    "npcDe": "Auch bei Geschenken brauchen wir den Wert der Waren, weil ab einer bestimmten Grenze Abgaben fällig werden können.",
+    "npcEn": "Even for gifts we need the value of the goods because above a certain limit charges may apply.",
+    "playerDe": "Okay, ich trage den Wert ein.",
+    "playerEn": "Okay, I'll enter the value.",
+    "task": "Say you'll enter the value."
+   },
+   {
+    "npcDe": "Bitte unterschreiben Sie unten.",
+    "npcEn": "Please sign at the bottom.",
+    "playerDe": "Hier ist meine Unterschrift, ist das Formular jetzt vollständig?",
+    "playerEn": "Here is my signature, is the form complete now?",
+    "task": "Sign and ask if it's complete."
+   }
+  ]
+ },
+ {
+  "id": "P-customs-zoll-c3",
+  "npc": "Customs officer",
+  "avatar": "🛃",
+  "thing": "die Abgaben",
+  "time": "um zwölf Uhr",
+  "price": "achtzehn Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, für Ihr Paket fallen Abgaben von achtzehn Euro an, weil der Wert über der Freigrenze für Geschenke liegt.",
+    "npcEn": "Hello, charges of eighteen euros apply to your parcel because the value is above the allowance for gifts.",
+    "playerDe": "Achtzehn Euro kann ich zahlen, aber können Sie mir bitte erklären, wie sich der Betrag genau zusammensetzt?",
+    "playerEn": "I can pay eighteen euros, but can you please explain exactly how the amount is made up?",
+    "task": "Ask how the amount is calculated."
+   },
+   {
+    "npcDe": "Möchten Sie die Rechnung sehen?",
+    "npcEn": "Would you like to see the invoice?",
+    "playerDe": "Ja, bitte, das hilft mir.",
+    "playerEn": "Yes, please, that helps me.",
+    "task": "Say yes, please."
+   },
+   {
+    "npcDe": "Hier sehen Sie die Einfuhrumsatzsteuer und den Zoll, und beide Beträge zusammen ergeben genau achtzehn Euro.",
+    "npcEn": "Here you see the import VAT and the duty, and both amounts together make exactly eighteen euros.",
+    "playerDe": "Jetzt verstehe ich es, und ich zahle den Betrag gern mit Karte, wenn das hier möglich ist.",
+    "playerEn": "Now I understand, and I'll gladly pay the amount by card if that's possible here.",
+    "task": "Say you'll pay by card."
+   },
+   {
+    "npcDe": "Bar oder mit Karte?",
+    "npcEn": "Cash or card?",
+    "playerDe": "Mit Karte, bitte, weil ich selten Bargeld bei mir habe und alles gern dokumentiert haben möchte.",
+    "playerEn": "By card, please, because I rarely carry cash and like to have everything documented.",
+    "task": "Choose card and explain why."
+   },
+   {
+    "npcDe": "Die Zahlung ist erfolgreich, und Sie bekommen eine Quittung, die Sie bitte gut aufbewahren sollten.",
+    "npcEn": "The payment was successful, and you'll get a receipt which you should please keep safe.",
+    "playerDe": "Vielen Dank für die Quittung.",
+    "playerEn": "Thank you for the receipt.",
+    "task": "Thank them for the receipt."
+   },
+   {
+    "npcDe": "Ihr Paket ist jetzt frei.",
+    "npcEn": "Your parcel is now released.",
+    "playerDe": "Perfekt, dann nehme ich es gleich mit nach Hause.",
+    "playerEn": "Perfect, then I'll take it home right away.",
+    "task": "Say you'll take it home."
+   }
+  ]
+ },
+ {
+  "id": "P-customs-zoll-c4",
+  "npc": "Customs officer",
+  "avatar": "🛃",
+  "thing": "meine Unterlagen",
+  "time": "um zehn Uhr",
+  "price": "zehn Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, für die Abholung brauchen Sie Ihren Ausweis, den Brief vom Zoll und einen Nachweis über den Wert der Waren.",
+    "npcEn": "Hello, for collection you need your ID, the letter from customs and proof of the value of the goods.",
+    "playerDe": "Meinen Ausweis und den Brief habe ich dabei, aber einen Wertnachweis habe ich leider nicht mitgebracht.",
+    "playerEn": "I have my ID and the letter with me, but unfortunately I didn't bring proof of value.",
+    "task": "Say you lack proof of value."
+   },
+   {
+    "npcDe": "Haben Sie eine Rechnung?",
+    "npcEn": "Do you have an invoice?",
+    "playerDe": "Nein, es war ein Geschenk.",
+    "playerEn": "No, it was a gift.",
+    "task": "Say it was a gift."
+   },
+   {
+    "npcDe": "Bei Geschenken reicht eine Liste mit den Waren und geschätzten Preisen, die Sie hier bei uns ausfüllen können.",
+    "npcEn": "For gifts, a list of the goods with estimated prices is enough, which you can fill in here with us.",
+    "playerDe": "Das ist gut, dann fülle ich die Liste jetzt aus und rufe meine Mutter an, wenn ich unsicher bin.",
+    "playerEn": "That's good, then I'll fill in the list now and call my mother if I'm unsure.",
+    "task": "Say you'll fill in the list."
+   },
+   {
+    "npcDe": "Ist Ihre Adresse aktuell?",
+    "npcEn": "Is your address current?",
+    "playerDe": "Ja, ich wohne in Potsdam und meine Adresse steht auch auf meiner Anmeldung und meinem Studentenausweis.",
+    "playerEn": "Yes, I live in Potsdam and my address is also on my registration and student ID.",
+    "task": "Confirm your address."
+   },
+   {
+    "npcDe": "Sehr gut, mit diesen Unterlagen können wir Ihr Paket heute noch freigeben, wenn die Liste vollständig ist.",
+    "npcEn": "Very good, with these documents we can release your parcel today if the list is complete.",
+    "playerDe": "Ich beeile mich mit der Liste.",
+    "playerEn": "I'll hurry with the list.",
+    "task": "Say you'll hurry."
+   },
+   {
+    "npcDe": "Brauchen Sie einen Stift?",
+    "npcEn": "Do you need a pen?",
+    "playerDe": "Ja, bitte, mein Stift ist leider leer.",
+    "playerEn": "Yes, please, my pen is unfortunately empty.",
+    "task": "Ask for a pen."
+   }
+  ]
+ },
+ {
+  "id": "P-customs-zoll-c5",
+  "npc": "Customs officer",
+  "avatar": "🛃",
+  "thing": "mein Paket",
+  "time": "um elf Uhr",
+  "price": "zwölf Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag und willkommen im Zollamt, Ihr Paket liegt bereit, aber wir müssen zuerst Ihre Unterlagen prüfen.",
+    "npcEn": "Hello and welcome to the customs office, your parcel is ready, but we first need to check your documents.",
+    "playerDe": "Hier sind mein Ausweis und der Brief, und ich hoffe, dass heute alles vollständig und richtig ist.",
+    "playerEn": "Here are my ID and the letter, and I hope everything is complete and correct today.",
+    "task": "Hand over documents."
+   },
+   {
+    "npcDe": "Haben Sie die Nummer dabei?",
+    "npcEn": "Do you have the number with you?",
+    "playerDe": "Ja, sie steht im Brief.",
+    "playerEn": "Yes, it's in the letter.",
+    "task": "Say it's in the letter."
+   },
+   {
+    "npcDe": "Ich hole Ihr Paket aus dem Lager, und dann prüfen wir gemeinsam, ob außen alles unbeschädigt angekommen ist.",
+    "npcEn": "I'll fetch your parcel from the warehouse, and then we'll check together whether everything arrived undamaged on the outside.",
+    "playerDe": "Vielen Dank, der Karton sieht gut aus, aber eine Ecke ist ein bisschen eingedrückt vom Transport.",
+    "playerEn": "Thank you, the box looks good, but one corner is a bit dented from transport.",
+    "task": "Note the dented corner."
+   },
+   {
+    "npcDe": "Möchten Sie es hier öffnen?",
+    "npcEn": "Would you like to open it here?",
+    "playerDe": "Nein, ich öffne es zu Hause, weil ich mit dem Fahrrad hier bin und alles sicher transportieren möchte.",
+    "playerEn": "No, I'll open it at home because I'm here by bike and want to transport everything safely.",
+    "task": "Say you'll open it at home."
+   },
+   {
+    "npcDe": "Alles klar, dann unterschreiben Sie bitte hier und bewahren Sie die Quittung für mögliche Fragen gut auf.",
+    "npcEn": "All right, then please sign here and keep the receipt safe for possible questions.",
+    "playerDe": "Mache ich, vielen Dank.",
+    "playerEn": "I will, thank you very much.",
+    "task": "Agree and thank them."
+   },
+   {
+    "npcDe": "Einen schönen Tag noch!",
+    "npcEn": "Have a nice day!",
+    "playerDe": "Ihnen auch, und danke für die freundliche Hilfe.",
+    "playerEn": "You too, and thanks for the friendly help.",
+    "task": "Wish them a nice day too."
+   }
+  ]
+ },
+ {
+  "id": "P-customs-zoll-n1",
+  "npc": "Customs officer",
+  "avatar": "🌶️",
+  "thing": "die Gewürze",
+  "time": "um zwölf Uhr",
+  "price": "fünf Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, Gewürze dürfen Sie grundsätzlich einführen, aber bei frischen Lebensmitteln und Fleisch gibt es strenge Regeln.",
+    "npcEn": "Hello, you may generally import spices, but there are strict rules for fresh food and meat.",
+    "playerDe": "Meine Mutter schickt getrocknete Gewürze und Süßigkeiten, und ich möchte wissen, was davon erlaubt ist.",
+    "playerEn": "My mother sends dried spices and sweets, and I want to know what's allowed.",
+    "task": "Ask what's allowed."
+   },
+   {
+    "npcDe": "Sind die Gewürze verpackt?",
+    "npcEn": "Are the spices packaged?",
+    "playerDe": "Ja, in geschlossenen Tüten.",
+    "playerEn": "Yes, in sealed bags.",
+    "task": "Say sealed bags."
+   },
+   {
+    "npcDe": "Geschlossene und beschriftete Gewürze sind meist kein Problem, aber offene Ware müssen wir genauer prüfen und eventuell entsorgen.",
+    "npcEn": "Sealed and labelled spices are usually no problem, but we must check open goods more closely and possibly dispose of them.",
+    "playerDe": "Dann sage ich meiner Mutter, dass sie alles gut verpacken und auf Englisch und Deutsch beschriften soll.",
+    "playerEn": "Then I'll tell my mother to pack everything well and label it in English and German.",
+    "task": "Say you'll tell your mother."
+   },
+   {
+    "npcDe": "Und die Süßigkeiten?",
+    "npcEn": "And the sweets?",
+    "playerDe": "Die Süßigkeiten sind aus Milch und Zucker, aber ich weiß nicht, ob Milchprodukte aus Indien erlaubt sind.",
+    "playerEn": "The sweets are made of milk and sugar, but I don't know whether dairy products from India are allowed.",
+    "task": "Ask about dairy sweets."
+   },
+   {
+    "npcDe": "Milchprodukte aus Drittländern sind oft verboten, deshalb prüfen wir die Süßigkeiten und erklären Ihnen dann alles genau.",
+    "npcEn": "Dairy products from third countries are often prohibited, so we'll check the sweets and then explain everything to you exactly.",
+    "playerDe": "Verstanden, Sicherheit geht vor.",
+    "playerEn": "Understood, safety comes first.",
+    "task": "Say safety comes first."
+   },
+   {
+    "npcDe": "Haben Sie noch Fragen?",
+    "npcEn": "Do you have any more questions?",
+    "playerDe": "Nein, jetzt weiß ich, was meine Familie schicken darf und was besser zu Hause bleibt.",
+    "playerEn": "No, now I know what my family may send and what had better stay at home.",
+    "task": "Say you now know the rules."
+   }
+  ]
+ },
+ {
+  "id": "P-customs-zoll-n2",
+  "npc": "Customs officer",
+  "avatar": "🛃",
+  "thing": "das Geschenk",
+  "time": "um zehn Uhr",
+  "price": "fünfundvierzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, Sie sagen, das Paket ist ein Geschenk, aber auf dem Formular steht ein Wert von zweihundert Euro.",
+    "npcEn": "Hello, you say the parcel is a gift, but the form states a value of two hundred euros.",
+    "playerDe": "Meine Familie hat den Wert falsch geschätzt, weil sie dachte, ein hoher Wert sei sicherer für den Transport.",
+    "playerEn": "My family estimated the value wrongly because they thought a high value would be safer for transport.",
+    "task": "Explain the value was overestimated."
+   },
+   {
+    "npcDe": "Haben Sie dafür bezahlt?",
+    "npcEn": "Did you pay for it?",
+    "playerDe": "Nein, gar nichts.",
+    "playerEn": "No, nothing at all.",
+    "task": "Say you paid nothing."
+   },
+   {
+    "npcDe": "Wenn es ein privates Geschenk ist, gilt eine niedrigere Freigrenze, und darüber müssen Sie Abgaben für den ganzen Wert zahlen.",
+    "npcEn": "If it's a private gift, a lower allowance applies, and above it you must pay charges on the full value.",
+    "playerDe": "Das ist ärgerlich, aber ich verstehe die Regel und zahle die Abgaben, damit ich das Paket bekomme.",
+    "playerEn": "That's annoying, but I understand the rule and will pay the charges so I get the parcel.",
+    "task": "Accept and pay the charges."
+   },
+   {
+    "npcDe": "Ist etwas zum Verkaufen dabei?",
+    "npcEn": "Is anything for selling included?",
+    "playerDe": "Nein, alles ist nur für mich persönlich, und ich verkaufe nichts davon an andere Menschen weiter.",
+    "playerEn": "No, everything is only for me personally, and I'm not selling any of it on to other people.",
+    "task": "Confirm nothing is for sale."
+   },
+   {
+    "npcDe": "Gut, dann behandeln wir es als Geschenk und berechnen die Abgaben nach dem angegebenen Wert auf dem Formular.",
+    "npcEn": "Good, then we'll treat it as a gift and calculate the charges based on the stated value on the form.",
+    "playerDe": "Einverstanden, bitte die Rechnung.",
+    "playerEn": "Agreed, the invoice please.",
+    "task": "Agree and ask for invoice."
+   },
+   {
+    "npcDe": "Bar oder mit Karte?",
+    "npcEn": "Cash or card?",
+    "playerDe": "Mit Karte, und nächstes Mal schreibt meine Familie den echten Wert auf das Formular.",
+    "playerEn": "By card, and next time my family will write the real value on the form.",
+    "task": "Pay by card, lesson learned."
+   }
+  ]
+ },
+ {
+  "id": "P-customs-zoll-n3",
+  "npc": "Customs officer",
+  "avatar": "💻",
+  "thing": "den Laptop",
+  "time": "um elf Uhr",
+  "price": "neunzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, für den importierten Laptop brauchen wir die Rechnung, weil bei Elektronik der genaue Preis sehr wichtig ist.",
+    "npcEn": "Hello, for the imported laptop we need the invoice because with electronics the exact price is very important.",
+    "playerDe": "Die Rechnung habe ich als E-Mail auf meinem Handy, und ich kann sie Ihnen gern sofort zeigen.",
+    "playerEn": "I have the invoice as an email on my phone, and I can gladly show it to you right away.",
+    "task": "Offer to show the invoice."
+   },
+   {
+    "npcDe": "Ist der Laptop neu?",
+    "npcEn": "Is the laptop new?",
+    "playerDe": "Ja, er ist ganz neu.",
+    "playerEn": "Yes, it's brand new.",
+    "task": "Confirm it's new."
+   },
+   {
+    "npcDe": "Bei neuen Geräten zahlen Sie Einfuhrumsatzsteuer auf den vollen Preis, und manchmal kommt noch Zoll dazu.",
+    "npcEn": "For new devices you pay import VAT on the full price, and sometimes duty is added as well.",
+    "playerDe": "Das habe ich vorher nicht gewusst, aber ich brauche den Laptop für mein Studium und meine Arbeit.",
+    "playerEn": "I didn't know that before, but I need the laptop for my studies and my work.",
+    "task": "Say you need it for study and work."
+   },
+   {
+    "npcDe": "Haben Sie Garantie in Deutschland?",
+    "npcEn": "Do you have a warranty in Germany?",
+    "playerDe": "Leider nicht, die Garantie gilt nur in Indien, und das ist ein Problem, wenn etwas kaputtgeht.",
+    "playerEn": "Unfortunately not, the warranty is only valid in India, and that's a problem if something breaks.",
+    "task": "Explain warranty only in India."
+   },
+   {
+    "npcDe": "Dann überlegen Sie gut, ob sich der Import lohnt, weil Reparaturen hier ohne Garantie ziemlich teuer werden können.",
+    "npcEn": "Then think carefully whether the import is worth it, because repairs here without a warranty can become quite expensive.",
+    "playerDe": "Ich nehme ihn trotzdem mit.",
+    "playerEn": "I'll take it anyway.",
+    "task": "Say you'll take it anyway."
+   },
+   {
+    "npcDe": "Bitte hier unterschreiben.",
+    "npcEn": "Please sign here.",
+    "playerDe": "Gern, und danke für die ehrliche Beratung zu Garantie und Kosten.",
+    "playerEn": "Gladly, and thanks for the honest advice about warranty and costs.",
+    "task": "Sign and thank them."
+   }
+  ]
+ }
+]

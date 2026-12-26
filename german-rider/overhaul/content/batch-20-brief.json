@@ -1,0 +1,202 @@
+[
+ {
+  "id": "P-dentist-w1",
+  "mode": "place",
+  "place": "Dentist",
+  "icon": "🦷",
+  "placeIdx": 30,
+  "kind": "wild",
+  "idx": 0,
+  "topic": "broken tooth on Sunday"
+ },
+ {
+  "id": "P-dentist-w2",
+  "mode": "place",
+  "place": "Dentist",
+  "icon": "🦷",
+  "placeIdx": 30,
+  "kind": "wild",
+  "idx": 1,
+  "topic": "swelling at midnight, emergency service"
+ },
+ {
+  "id": "P-optician-c1",
+  "mode": "place",
+  "place": "Optician",
+  "icon": "👓",
+  "placeIdx": 31,
+  "kind": "core",
+  "idx": 0,
+  "topic": "eye test"
+ },
+ {
+  "id": "P-optician-c2",
+  "mode": "place",
+  "place": "Optician",
+  "icon": "👓",
+  "placeIdx": 31,
+  "kind": "core",
+  "idx": 1,
+  "topic": "choosing frames"
+ },
+ {
+  "id": "P-optician-c3",
+  "mode": "place",
+  "place": "Optician",
+  "icon": "👓",
+  "placeIdx": 31,
+  "kind": "core",
+  "idx": 2,
+  "topic": "lens options & price"
+ },
+ {
+  "id": "P-optician-c4",
+  "mode": "place",
+  "place": "Optician",
+  "icon": "👓",
+  "placeIdx": 31,
+  "kind": "core",
+  "idx": 3,
+  "topic": "contact lenses"
+ },
+ {
+  "id": "P-optician-c5",
+  "mode": "place",
+  "place": "Optician",
+  "icon": "👓",
+  "placeIdx": 31,
+  "kind": "core",
+  "idx": 4,
+  "topic": "repair of glasses"
+ },
+ {
+  "id": "P-optician-n1",
+  "mode": "place",
+  "place": "Optician",
+  "icon": "👓",
+  "placeIdx": 31,
+  "kind": "niche",
+  "idx": 0,
+  "topic": "prescription from India"
+ },
+ {
+  "id": "P-optician-n2",
+  "mode": "place",
+  "place": "Optician",
+  "icon": "👓",
+  "placeIdx": 31,
+  "kind": "niche",
+  "idx": 1,
+  "topic": "sunglasses with strength"
+ },
+ {
+  "id": "P-optician-n3",
+  "mode": "place",
+  "place": "Optician",
+  "icon": "👓",
+  "placeIdx": 31,
+  "kind": "niche",
+  "idx": 2,
+  "topic": "student discount"
+ },
+ {
+  "id": "P-optician-w1",
+  "mode": "place",
+  "place": "Optician",
+  "icon": "👓",
+  "placeIdx": 31,
+  "kind": "wild",
+  "idx": 0,
+  "topic": "glasses broken before an exam"
+ },
+ {
+  "id": "P-optician-w2",
+  "mode": "place",
+  "place": "Optician",
+  "icon": "👓",
+  "placeIdx": 31,
+  "kind": "wild",
+  "idx": 1,
+  "topic": "lost glasses on a train"
+ },
+ {
+  "id": "P-locksmith-schluesseldienst-c1",
+  "mode": "place",
+  "place": "Locksmith (Schlüsseldienst)",
+  "icon": "🔑",
+  "placeIdx": 32,
+  "kind": "core",
+  "idx": 0,
+  "topic": "locked out, calling for help"
+ },
+ {
+  "id": "P-locksmith-schluesseldienst-c2",
+  "mode": "place",
+  "place": "Locksmith (Schlüsseldienst)",
+  "icon": "🔑",
+  "placeIdx": 32,
+  "kind": "core",
+  "idx": 1,
+  "topic": "price before opening"
+ },
+ {
+  "id": "P-locksmith-schluesseldienst-c3",
+  "mode": "place",
+  "place": "Locksmith (Schlüsseldienst)",
+  "icon": "🔑",
+  "placeIdx": 32,
+  "kind": "core",
+  "idx": 2,
+  "topic": "spare key copy"
+ },
+ {
+  "id": "P-locksmith-schluesseldienst-c4",
+  "mode": "place",
+  "place": "Locksmith (Schlüsseldienst)",
+  "icon": "🔑",
+  "placeIdx": 32,
+  "kind": "core",
+  "idx": 3,
+  "topic": "new lock cylinder"
+ },
+ {
+  "id": "P-locksmith-schluesseldienst-c5",
+  "mode": "place",
+  "place": "Locksmith (Schlüsseldienst)",
+  "icon": "🔑",
+  "placeIdx": 32,
+  "kind": "core",
+  "idx": 4,
+  "topic": "landlord permission"
+ },
+ {
+  "id": "P-locksmith-schluesseldienst-n1",
+  "mode": "place",
+  "place": "Locksmith (Schlüsseldienst)",
+  "icon": "🔑",
+  "placeIdx": 32,
+  "kind": "niche",
+  "idx": 0,
+  "topic": "key broken in the lock"
+ },
+ {
+  "id": "P-locksmith-schluesseldienst-n2",
+  "mode": "place",
+  "place": "Locksmith (Schlüsseldienst)",
+  "icon": "🔑",
+  "placeIdx": 32,
+  "kind": "niche",
+  "idx": 1,
+  "topic": "mailbox key lost"
+ },
+ {
+  "id": "P-locksmith-schluesseldienst-n3",
+  "mode": "place",
+  "place": "Locksmith (Schlüsseldienst)",
+  "icon": "🔑",
+  "placeIdx": 32,
+  "kind": "niche",
+  "idx": 2,
+  "topic": "smart lock question"
+ }
+]

@@ -1,0 +1,1082 @@
+[
+ {
+  "id": "P-dentist-w1",
+  "npc": "Emergency dentist",
+  "avatar": "🧑‍⚕️",
+  "thing": "einen Notfalltermin",
+  "time": "um elf Uhr",
+  "price": "achtzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, Sie haben den zahnärztlichen Notdienst erreicht, wie kann ich Ihnen heute helfen?",
+    "npcEn": "Hello, you have reached the dental emergency service, how can I help you today?",
+    "playerDe": "Guten Tag, mir ist heute ein Stück Zahn abgebrochen, und ich habe starke Schmerzen.",
+    "playerEn": "Hello, a piece of my tooth broke off today, and I have severe pain.",
+    "task": "Say a piece of tooth broke off and you have severe pain."
+   },
+   {
+    "npcDe": "Seit wann haben Sie Schmerzen?",
+    "npcEn": "Since when have you had pain?",
+    "playerDe": "Seit heute Morgen, nach dem Frühstück.",
+    "playerEn": "Since this morning, after breakfast.",
+    "task": "Say since this morning, after breakfast."
+   },
+   {
+    "npcDe": "Am Sonntag haben nur wenige Praxen geöffnet, aber ich finde einen Notfalltermin für Sie.",
+    "npcEn": "On Sunday only a few practices are open, but I'll find an emergency appointment for you.",
+    "playerDe": "Das wäre sehr gut, weil ich morgen eine wichtige Prüfung an der Universität habe.",
+    "playerEn": "That would be very good, because I have an important exam at university tomorrow.",
+    "task": "Say that would be good because of tomorrow's exam."
+   },
+   {
+    "npcDe": "Haben Sie das Zahnstück noch?",
+    "npcEn": "Do you still have the piece of tooth?",
+    "playerDe": "Ja, ich habe es in einem kleinen Glas, weil ich nicht wusste, ob Sie es brauchen.",
+    "playerEn": "Yes, I have it in a small glass, because I didn't know whether you need it.",
+    "task": "Say you kept it in a small glass in case it's needed."
+   },
+   {
+    "npcDe": "Bringen Sie bitte Ihre Versicherungskarte und das Zahnstück mit, und kommen Sie um elf Uhr.",
+    "npcEn": "Please bring your insurance card and the piece of tooth, and come at eleven o'clock.",
+    "playerDe": "Verstanden, ich bin um elf Uhr da.",
+    "playerEn": "Understood, I'll be there at eleven.",
+    "task": "Confirm you'll be there at eleven."
+   },
+   {
+    "npcDe": "Bis gleich und gute Besserung!",
+    "npcEn": "See you soon and get well!",
+    "playerDe": "Vielen Dank für Ihre schnelle Hilfe!",
+    "playerEn": "Thank you very much for your quick help!",
+    "task": "Thank them for the quick help."
+   }
+  ]
+ },
+ {
+  "id": "P-dentist-w2",
+  "npc": "Emergency dentist",
+  "avatar": "🧑‍⚕️",
+  "thing": "eine Notfallbehandlung",
+  "time": "um ein Uhr nachts",
+  "price": "hundert Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Abend, hier ist der zahnärztliche Notdienst, was ist bei Ihnen passiert?",
+    "npcEn": "Good evening, this is the dental emergency service, what happened to you?",
+    "playerDe": "Meine Wange ist seit Mitternacht stark geschwollen, und ich kann kaum schlafen.",
+    "playerEn": "My cheek has been badly swollen since midnight, and I can hardly sleep.",
+    "task": "Say your cheek is badly swollen since midnight and you can hardly sleep."
+   },
+   {
+    "npcDe": "Haben Sie auch Fieber?",
+    "npcEn": "Do you also have a fever?",
+    "playerDe": "Ja, ein bisschen, ungefähr achtunddreißig Grad.",
+    "playerEn": "Yes, a little, about thirty-eight degrees.",
+    "task": "Say yes, about thirty-eight degrees."
+   },
+   {
+    "npcDe": "Mit Fieber und Schwellung müssen Sie sofort kommen, weil sich die Entzündung ausbreiten kann.",
+    "npcEn": "With fever and swelling you must come immediately, because the inflammation can spread.",
+    "playerDe": "Ich komme sofort mit dem Taxi, weil ich nicht selbst Fahrrad fahren kann.",
+    "playerEn": "I'll come immediately by taxi, because I can't ride my bike myself.",
+    "task": "Say you'll come by taxi because you can't cycle."
+   },
+   {
+    "npcDe": "Können Sie den Mund öffnen?",
+    "npcEn": "Can you open your mouth?",
+    "playerDe": "Nur ein bisschen, weil die Schwellung sehr groß ist und alles weh tut.",
+    "playerEn": "Only a little, because the swelling is very big and everything hurts.",
+    "task": "Say only a little because of the swelling and pain."
+   },
+   {
+    "npcDe": "Nehmen Sie bitte Ihre Versicherungskarte mit und klingeln Sie an der Notfallpraxis in der Innenstadt.",
+    "npcEn": "Please take your insurance card and ring at the emergency practice in the city centre.",
+    "playerDe": "Gut, ich fahre jetzt los.",
+    "playerEn": "Good, I'm leaving now.",
+    "task": "Say you're leaving now."
+   },
+   {
+    "npcDe": "Fahren Sie vorsichtig!",
+    "npcEn": "Travel carefully!",
+    "playerDe": "Danke, bis gleich in der Praxis!",
+    "playerEn": "Thanks, see you soon at the practice!",
+    "task": "Thank them and say see you soon."
+   }
+  ]
+ },
+ {
+  "id": "P-optician-c1",
+  "npc": "Optician",
+  "avatar": "🧑‍💼",
+  "thing": "einen Sehtest",
+  "time": "um zehn Uhr",
+  "price": "zwanzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag und willkommen bei uns, was kann ich heute für Ihre Augen tun?",
+    "npcEn": "Hello and welcome, what can I do for your eyes today?",
+    "playerDe": "Ich brauche einen Sehtest, weil ich an der Tafel in der Universität nicht alles lesen kann.",
+    "playerEn": "I need an eye test, because I can't read everything on the board at university.",
+    "task": "Say you need an eye test because you can't read the board."
+   },
+   {
+    "npcDe": "Tragen Sie schon eine Brille?",
+    "npcEn": "Do you already wear glasses?",
+    "playerDe": "Ja, aber sie ist drei Jahre alt.",
+    "playerEn": "Yes, but it's already three years old.",
+    "task": "Say yes, but it's three years old."
+   },
+   {
+    "npcDe": "Dann machen wir einen genauen Test mit beiden Augen, damit wir Ihre neue Stärke finden.",
+    "npcEn": "Then we'll do an exact test with both eyes so that we find your new prescription.",
+    "playerDe": "Gern, ich habe heute genug Zeit und möchte alles richtig machen.",
+    "playerEn": "Gladly, I have enough time today and want to do everything properly.",
+    "task": "Say gladly, you have time and want it done properly."
+   },
+   {
+    "npcDe": "Sehen Sie die Buchstaben gut?",
+    "npcEn": "Can you see the letters well?",
+    "playerDe": "Die kleinen Buchstaben sehe ich schlecht, besonders mit dem linken Auge, wenn ich müde bin.",
+    "playerEn": "I see the small letters badly, especially with my left eye when I'm tired.",
+    "task": "Say small letters are hard, especially with your left eye."
+   },
+   {
+    "npcDe": "Ihre Stärke hat sich etwas verändert, deshalb brauchen Sie neue Gläser für Ihre Brille.",
+    "npcEn": "Your prescription has changed a little, so you need new lenses for your glasses.",
+    "playerDe": "Gut zu wissen, danke für den Test.",
+    "playerEn": "Good to know, thanks for the test.",
+    "task": "Say good to know, thanks for the test."
+   },
+   {
+    "npcDe": "Möchten Sie gleich Gestelle ansehen?",
+    "npcEn": "Would you like to look at frames right away?",
+    "playerDe": "Ja, gern, ich habe noch Zeit.",
+    "playerEn": "Yes, gladly, I still have time.",
+    "task": "Say yes, you still have time."
+   }
+  ]
+ },
+ {
+  "id": "P-optician-c2",
+  "npc": "Optician",
+  "avatar": "🧑‍💼",
+  "thing": "ein neues Gestell",
+  "time": "um zwölf Uhr",
+  "price": "neunzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Hier sind unsere neuen Gestelle, von schmal und leicht bis groß und modern.",
+    "npcEn": "Here are our new frames, from narrow and light to large and modern.",
+    "playerDe": "Ich suche ein leichtes Gestell, weil ich meine Brille den ganzen Tag trage.",
+    "playerEn": "I'm looking for a light frame, because I wear my glasses all day.",
+    "task": "Say you want a light frame because you wear glasses all day."
+   },
+   {
+    "npcDe": "Welche Farbe gefällt Ihnen?",
+    "npcEn": "Which colour do you like?",
+    "playerDe": "Schwarz oder Dunkelblau, bitte.",
+    "playerEn": "Black or dark blue, please.",
+    "task": "Say black or dark blue."
+   },
+   {
+    "npcDe": "Dieses Modell ist sehr leicht und passt gut zu Ihrem Gesicht, probieren Sie es an.",
+    "npcEn": "This model is very light and suits your face well, try it on.",
+    "playerDe": "Es sitzt gut und drückt nicht auf der Nase, das ist mir wichtig.",
+    "playerEn": "It fits well and doesn't press on my nose, that's important to me.",
+    "task": "Say it fits well and doesn't press on your nose."
+   },
+   {
+    "npcDe": "Und wie ist das zweite Modell?",
+    "npcEn": "And how is the second model?",
+    "playerDe": "Das zweite ist zu groß, weil es ständig von meiner Nase rutscht.",
+    "playerEn": "The second one is too big, because it constantly slips off my nose.",
+    "task": "Say the second is too big and slips off."
+   },
+   {
+    "npcDe": "Dann nehmen wir das erste Gestell und bestellen die Gläser in Ihrer neuen Stärke.",
+    "npcEn": "Then we'll take the first frame and order the lenses in your new prescription.",
+    "playerDe": "Perfekt, so machen wir es.",
+    "playerEn": "Perfect, let's do it that way.",
+    "task": "Agree briefly."
+   },
+   {
+    "npcDe": "In einer Woche ist sie fertig.",
+    "npcEn": "It will be ready in a week.",
+    "playerDe": "Super, ich freue mich darauf!",
+    "playerEn": "Great, I'm looking forward to it!",
+    "task": "Say you're looking forward to it."
+   }
+  ]
+ },
+ {
+  "id": "P-optician-c3",
+  "npc": "Optician",
+  "avatar": "🧑‍💼",
+  "thing": "die neuen Gläser",
+  "time": "um vierzehn Uhr",
+  "price": "hundertzwanzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Bei den Gläsern können Sie zwischen normal, dünn und mit Blaulichtfilter wählen.",
+    "npcEn": "For the lenses you can choose between normal, thin, and with a blue-light filter.",
+    "playerDe": "Ich sitze viel am Computer, deshalb interessiert mich der Blaulichtfilter für meine Augen.",
+    "playerEn": "I sit at the computer a lot, so I'm interested in the blue-light filter for my eyes.",
+    "task": "Say you use a computer a lot, so the filter interests you."
+   },
+   {
+    "npcDe": "Arbeiten Sie auch abends lange?",
+    "npcEn": "Do you also work long in the evenings?",
+    "playerDe": "Ja, oft bis spät in die Nacht.",
+    "playerEn": "Yes, often until late at night.",
+    "task": "Say yes, often until late."
+   },
+   {
+    "npcDe": "Dünne Gläser sind leichter und sehen besser aus, kosten aber etwas mehr als normale.",
+    "npcEn": "Thin lenses are lighter and look better, but cost a bit more than normal ones.",
+    "playerDe": "Wie viel kosten dünne Gläser mit Filter insgesamt, damit ich mein Budget planen kann?",
+    "playerEn": "How much do thin lenses with filter cost in total, so I can plan my budget?",
+    "task": "Ask the total price so you can plan your budget."
+   },
+   {
+    "npcDe": "Zusammen sind es hundertzwanzig Euro.",
+    "npcEn": "Together it's one hundred twenty euros.",
+    "playerDe": "Das ist okay, weil ich die Brille jeden Tag viele Stunden brauche.",
+    "playerEn": "That's okay, because I need the glasses many hours every day.",
+    "task": "Say that's okay because you use them daily."
+   },
+   {
+    "npcDe": "Sie können in zwei Teilen zahlen, wenn das für Sie als Student einfacher ist.",
+    "npcEn": "You can pay in two parts if that's easier for you as a student.",
+    "playerDe": "Gern, das hilft mir sehr.",
+    "playerEn": "Gladly, that helps me a lot.",
+    "task": "Say gladly, that helps a lot."
+   },
+   {
+    "npcDe": "Dann bestelle ich die Gläser jetzt.",
+    "npcEn": "Then I'll order the lenses now.",
+    "playerDe": "Vielen Dank für die Beratung!",
+    "playerEn": "Thank you very much for the advice!",
+    "task": "Thank them for the advice."
+   }
+  ]
+ },
+ {
+  "id": "P-optician-c4",
+  "npc": "Optician",
+  "avatar": "🧑‍💼",
+  "thing": "Kontaktlinsen",
+  "time": "um fünfzehn Uhr",
+  "price": "vierzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Kontaktlinsen sind praktisch für Sport, aber Sie müssen sie jeden Tag gut pflegen.",
+    "npcEn": "Contact lenses are practical for sport, but you must care for them well every day.",
+    "playerDe": "Ich mache oft Sport und fahre Fahrrad, deshalb möchte ich Kontaktlinsen ausprobieren.",
+    "playerEn": "I often do sport and ride a bike, so I'd like to try contact lenses.",
+    "task": "Say you do sport and cycle, so you want to try lenses."
+   },
+   {
+    "npcDe": "Haben Sie schon Linsen getragen?",
+    "npcEn": "Have you worn lenses before?",
+    "playerDe": "Nein, das ist mein erstes Mal.",
+    "playerEn": "No, this is my first time.",
+    "task": "Say it's your first time."
+   },
+   {
+    "npcDe": "Dann zeige ich Ihnen zuerst, wie Sie die Linsen sicher einsetzen und wieder herausnehmen.",
+    "npcEn": "Then I'll first show you how to put the lenses in safely and take them out again.",
+    "playerDe": "Das ist gut, weil ich ein bisschen Angst habe, mein Auge zu verletzen.",
+    "playerEn": "That's good, because I'm a bit afraid of injuring my eye.",
+    "task": "Say that's good because you fear injuring your eye."
+   },
+   {
+    "npcDe": "Spüren Sie die Linse noch?",
+    "npcEn": "Can you still feel the lens?",
+    "playerDe": "Am Anfang ja, aber jetzt fühlt es sich normal an und ich sehe klar.",
+    "playerEn": "At first yes, but now it feels normal and I see clearly.",
+    "task": "Say at first yes, now it feels normal and clear."
+   },
+   {
+    "npcDe": "Nehmen Sie die Linsen abends immer heraus und benutzen Sie nur diese Pflegeflüssigkeit.",
+    "npcEn": "Always take the lenses out in the evening and use only this care solution.",
+    "playerDe": "Verstanden, ich passe gut auf.",
+    "playerEn": "Understood, I'll take good care.",
+    "task": "Say understood, you'll take care."
+   },
+   {
+    "npcDe": "Dann viel Erfolg mit den Linsen!",
+    "npcEn": "Then good luck with the lenses!",
+    "playerDe": "Danke, ich übe zu Hause weiter.",
+    "playerEn": "Thanks, I'll keep practising at home.",
+    "task": "Thank them and say you'll practise at home."
+   }
+  ]
+ },
+ {
+  "id": "P-optician-c5",
+  "npc": "Optician",
+  "avatar": "🧑‍💼",
+  "thing": "die Reparatur",
+  "time": "um neun Uhr",
+  "price": "fünfzehn Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, was ist mit Ihrer Brille passiert, zeigen Sie sie mir bitte einmal.",
+    "npcEn": "Hello, what happened to your glasses, please show them to me.",
+    "playerDe": "Ein Bügel ist locker, und die Brille sitzt schief, seit sie gestern gefallen ist.",
+    "playerEn": "One arm is loose, and the glasses sit crooked since they fell yesterday.",
+    "task": "Say an arm is loose and they sit crooked since falling."
+   },
+   {
+    "npcDe": "Ist ein Glas auch kaputt?",
+    "npcEn": "Is a lens also broken?",
+    "playerDe": "Nein, die Gläser sind zum Glück okay.",
+    "playerEn": "No, the lenses are luckily okay.",
+    "task": "Say no, lenses are okay."
+   },
+   {
+    "npcDe": "Das ist nur eine kleine Schraube, die kann ich sofort hier im Geschäft reparieren.",
+    "npcEn": "That's just a small screw, I can repair it right away here in the shop.",
+    "playerDe": "Wie lange dauert das, weil ich danach direkt zur Universität muss?",
+    "playerEn": "How long does that take, because afterwards I have to go straight to university?",
+    "task": "Ask how long because you must go to university."
+   },
+   {
+    "npcDe": "Nur zehn Minuten, warten Sie bitte.",
+    "npcEn": "Only ten minutes, please wait.",
+    "playerDe": "Gut, dann warte ich hier und lese ein bisschen in meinem Buch.",
+    "playerEn": "Good, then I'll wait here and read a bit in my book.",
+    "task": "Say you'll wait and read your book."
+   },
+   {
+    "npcDe": "So, die Brille sitzt wieder gerade und die Schraube ist jetzt fest angezogen.",
+    "npcEn": "There, the glasses sit straight again and the screw is now tightened firmly.",
+    "playerDe": "Perfekt, sie sitzt wieder wie neu.",
+    "playerEn": "Perfect, they fit like new again.",
+    "task": "Say they fit like new."
+   },
+   {
+    "npcDe": "Das macht fünfzehn Euro, bitte.",
+    "npcEn": "That's fifteen euros, please.",
+    "playerDe": "Hier ist meine Karte, danke schön.",
+    "playerEn": "Here is my card, thank you.",
+    "task": "Offer your card and thank them."
+   }
+  ]
+ },
+ {
+  "id": "P-optician-n1",
+  "npc": "Optician",
+  "avatar": "🧑‍💼",
+  "thing": "mein Rezept aus Indien",
+  "time": "um zehn Uhr",
+  "price": "sechzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Sie haben ein Rezept aus Indien mitgebracht, das schaue ich mir gern genau an.",
+    "npcEn": "You brought a prescription from India, I'll gladly look at it closely.",
+    "playerDe": "Ja, das Rezept ist ein Jahr alt, aber ich weiß nicht, ob es hier gültig ist.",
+    "playerEn": "Yes, the prescription is a year old, but I don't know if it's valid here.",
+    "task": "Say it's a year old and you don't know if it's valid here."
+   },
+   {
+    "npcDe": "Sind die Werte in Dioptrien?",
+    "npcEn": "Are the values in dioptres?",
+    "playerDe": "Ja, hier stehen die Zahlen.",
+    "playerEn": "Yes, the numbers are here on the paper.",
+    "task": "Say the numbers are on the paper."
+   },
+   {
+    "npcDe": "Die Werte kann ich lesen, aber wir machen trotzdem einen kurzen Test zur Kontrolle.",
+    "npcEn": "I can read the values, but we'll still do a short test to check.",
+    "playerDe": "Das ist sinnvoll, weil sich meine Augen vielleicht verändert haben.",
+    "playerEn": "That makes sense, because my eyes may have changed.",
+    "task": "Say that makes sense because your eyes may have changed."
+   },
+   {
+    "npcDe": "Sehen Sie mit diesen Werten klar?",
+    "npcEn": "Do you see clearly with these values?",
+    "playerDe": "Fast, aber links ist es ein bisschen unscharf, wenn ich weit schaue.",
+    "playerEn": "Almost, but on the left it's a bit blurry when I look far.",
+    "task": "Say almost, but left is blurry at distance."
+   },
+   {
+    "npcDe": "Links brauchen Sie etwas mehr Stärke, rechts bleibt alles wie auf Ihrem Rezept.",
+    "npcEn": "On the left you need a bit more strength, on the right everything stays as on your prescription.",
+    "playerDe": "Gut, dann bestellen wir so.",
+    "playerEn": "Good, then we'll order like that.",
+    "task": "Agree to order that way."
+   },
+   {
+    "npcDe": "Ihre Brille ist in einer Woche fertig.",
+    "npcEn": "Your glasses will be ready in a week.",
+    "playerDe": "Vielen Dank für Ihre Geduld!",
+    "playerEn": "Thank you very much for your patience!",
+    "task": "Thank them for their patience."
+   }
+  ]
+ },
+ {
+  "id": "P-optician-n2",
+  "npc": "Optician",
+  "avatar": "🧑‍💼",
+  "thing": "eine Sonnenbrille mit Stärke",
+  "time": "um dreizehn Uhr",
+  "price": "hundert Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Eine Sonnenbrille mit Ihrer Stärke können wir in vielen Farben für Sie machen.",
+    "npcEn": "We can make sunglasses with your prescription in many colours for you.",
+    "playerDe": "Ich fahre viel Fahrrad in der Sonne, deshalb brauche ich eine gute Sonnenbrille mit Stärke.",
+    "playerEn": "I cycle a lot in the sun, so I need good sunglasses with prescription.",
+    "task": "Say you cycle in sun and need prescription sunglasses."
+   },
+   {
+    "npcDe": "Möchten Sie dunkle oder helle Gläser?",
+    "npcEn": "Would you like dark or light lenses?",
+    "playerDe": "Dunkle Gläser, bitte, für den Sommer.",
+    "playerEn": "Dark lenses, please, for the summer.",
+    "task": "Say dark lenses for summer."
+   },
+   {
+    "npcDe": "Dieses Modell schützt gut vor Wind und passt auch unter einen Fahrradhelm.",
+    "npcEn": "This model protects well from wind and also fits under a bike helmet.",
+    "playerDe": "Das ist praktisch, weil ich als Fahrer jeden Tag viele Stunden unterwegs bin.",
+    "playerEn": "That's practical, because as a rider I'm out many hours every day.",
+    "task": "Say practical because you're a rider out daily."
+   },
+   {
+    "npcDe": "Und wie gefällt Ihnen die Form?",
+    "npcEn": "And how do you like the shape?",
+    "playerDe": "Die Form gefällt mir, sie ist sportlich, aber nicht zu groß für mein Gesicht.",
+    "playerEn": "I like the shape, it's sporty but not too big for my face.",
+    "task": "Say you like the sporty shape, not too big."
+   },
+   {
+    "npcDe": "Mit Ihrer Stärke kosten die Gläser zusammen mit dem Gestell hundert Euro.",
+    "npcEn": "With your prescription, the lenses together with the frame cost one hundred euros.",
+    "playerDe": "Okay, ich nehme sie für den Sommer.",
+    "playerEn": "Okay, I'll take them for the summer.",
+    "task": "Say you'll take them for summer."
+   },
+   {
+    "npcDe": "In zehn Tagen können Sie sie abholen.",
+    "npcEn": "You can pick them up in ten days.",
+    "playerDe": "Super, danke für die Hilfe!",
+    "playerEn": "Great, thanks for the help!",
+    "task": "Thank them for the help."
+   }
+  ]
+ },
+ {
+  "id": "P-optician-n3",
+  "npc": "Optician",
+  "avatar": "🧑‍💼",
+  "thing": "den Studentenrabatt",
+  "time": "um sechzehn Uhr",
+  "price": "siebzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Als Student bekommen Sie bei uns zehn Prozent Rabatt auf Gestelle und Gläser.",
+    "npcEn": "As a student you get ten percent discount with us on frames and lenses.",
+    "playerDe": "Das ist gut zu hören, weil meine neue Brille sonst ziemlich teuer für mich wäre.",
+    "playerEn": "That's good to hear, because my new glasses would otherwise be quite expensive for me.",
+    "task": "Say good, because glasses would otherwise be expensive."
+   },
+   {
+    "npcDe": "Haben Sie Ihren Studentenausweis dabei?",
+    "npcEn": "Do you have your student ID with you?",
+    "playerDe": "Ja, hier ist mein Studentenausweis.",
+    "playerEn": "Yes, here is my student ID.",
+    "task": "Show your university ID."
+   },
+   {
+    "npcDe": "Perfekt, dann ziehe ich den Rabatt direkt ab und Sie zahlen nur siebzig Euro.",
+    "npcEn": "Perfect, then I'll deduct the discount directly and you pay only seventy euros.",
+    "playerDe": "Vielen Dank, das hilft meinem Budget in diesem Monat wirklich sehr.",
+    "playerEn": "Thank you very much, that really helps my budget this month.",
+    "task": "Thank them, it helps your budget."
+   },
+   {
+    "npcDe": "Gilt der Rabatt auch später?",
+    "npcEn": "Does the discount also apply later?",
+    "playerDe": "Ja, solange Sie Student sind und Ihren Ausweis zeigen, gilt er immer bei uns.",
+    "playerEn": "Yes, as long as you're a student and show your ID, it always applies with us.",
+    "task": "Repeat the condition: student plus ID."
+   },
+   {
+    "npcDe": "Auch Kontaktlinsen und Sonnenbrillen sind für Studenten bei uns günstiger als normal.",
+    "npcEn": "Contact lenses and sunglasses are also cheaper than normal for students with us.",
+    "playerDe": "Gut zu wissen für den Sommer.",
+    "playerEn": "Good to know for the summer.",
+    "task": "Say good to know for summer."
+   },
+   {
+    "npcDe": "Dann bis zur Abholung nächste Woche!",
+    "npcEn": "Then see you at pickup next week!",
+    "playerDe": "Bis nächste Woche, auf Wiedersehen!",
+    "playerEn": "See you next week, goodbye!",
+    "task": "Say see you next week."
+   }
+  ]
+ },
+ {
+  "id": "P-optician-w1",
+  "npc": "Optician",
+  "avatar": "🧑‍💼",
+  "thing": "eine schnelle Reparatur",
+  "time": "um acht Uhr",
+  "price": "dreißig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Morgen, Sie sehen sehr eilig aus, was ist mit Ihrer Brille passiert?",
+    "npcEn": "Good morning, you look in a hurry, what happened to your glasses?",
+    "playerDe": "Meine Brille ist heute Morgen gebrochen, und ich habe in zwei Stunden eine Prüfung.",
+    "playerEn": "My glasses broke this morning, and I have an exam in two hours.",
+    "task": "Say glasses broke and exam is in two hours."
+   },
+   {
+    "npcDe": "Können Sie ohne Brille lesen?",
+    "npcEn": "Can you read without glasses?",
+    "playerDe": "Nur sehr schlecht, alles ist unscharf.",
+    "playerEn": "Only very badly, everything is blurry.",
+    "task": "Say only badly, everything blurry."
+   },
+   {
+    "npcDe": "Das Gestell ist am Bügel gebrochen, aber ich kann es provisorisch und schnell kleben.",
+    "npcEn": "The frame broke at the arm, but I can glue it provisionally and quickly.",
+    "playerDe": "Bitte machen Sie das, weil ich ohne Brille die Prüfung nicht schreiben kann.",
+    "playerEn": "Please do that, because without glasses I can't write the exam.",
+    "task": "Ask them to, because you can't write exam without glasses."
+   },
+   {
+    "npcDe": "Haben Sie eine Ersatzbrille zu Hause?",
+    "npcEn": "Do you have spare glasses at home?",
+    "playerDe": "Nein, leider nicht, deshalb bin ich so nervös und brauche Ihre Hilfe sofort.",
+    "playerEn": "No, unfortunately not, that's why I'm so nervous and need your help immediately.",
+    "task": "Say no spare, you're nervous, need help now."
+   },
+   {
+    "npcDe": "In zwanzig Minuten ist die Reparatur fertig, sie hält aber nur für kurze Zeit.",
+    "npcEn": "In twenty minutes the repair will be done, but it will only hold for a short time.",
+    "playerDe": "Hauptsache, sie hält heute.",
+    "playerEn": "The main thing is it holds today.",
+    "task": "Say main thing is it holds today."
+   },
+   {
+    "npcDe": "Viel Erfolg bei der Prüfung!",
+    "npcEn": "Good luck with the exam!",
+    "playerDe": "Danke, Sie haben meinen Tag gerettet!",
+    "playerEn": "Thanks, you saved my day!",
+    "task": "Thank them for saving your day."
+   }
+  ]
+ },
+ {
+  "id": "P-optician-w2",
+  "npc": "Optician",
+  "avatar": "🧑‍💼",
+  "thing": "eine neue Brille",
+  "time": "um neunzehn Uhr",
+  "price": "hundertzehn Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Abend, Sie brauchen dringend eine neue Brille, erzählen Sie mir bitte mehr.",
+    "npcEn": "Good evening, you urgently need new glasses, please tell me more.",
+    "playerDe": "Ich habe meine Brille heute im Zug nach Berlin verloren und sehe fast nichts.",
+    "playerEn": "I lost my glasses today on the train to Berlin and can see almost nothing.",
+    "task": "Say you lost glasses on train to Berlin, see almost nothing."
+   },
+   {
+    "npcDe": "Haben Sie Ihre Stärke noch?",
+    "npcEn": "Do you still have your prescription?",
+    "playerDe": "Ja, in einer App auf dem Handy.",
+    "playerEn": "Yes, the values are saved in an app on my phone.",
+    "task": "Say values are in an app on your phone."
+   },
+   {
+    "npcDe": "Dann bestellen wir sofort eine neue Brille, und bis dahin bekommen Sie Tageslinsen.",
+    "npcEn": "Then we'll order new glasses immediately, and until then you'll get daily lenses.",
+    "playerDe": "Das ist eine gute Lösung, weil ich morgen wieder arbeiten und Fahrrad fahren muss.",
+    "playerEn": "That's a good solution, because tomorrow I have to work and cycle again.",
+    "task": "Say good solution because you must work and cycle tomorrow."
+   },
+   {
+    "npcDe": "Haben Sie im Zug gefragt?",
+    "npcEn": "Did you ask on the train?",
+    "playerDe": "Ja, ich habe das Fundbüro angerufen, aber bis jetzt hat niemand etwas gefunden.",
+    "playerEn": "Yes, I called the lost property office, but so far nobody has found anything.",
+    "task": "Say you called lost property, nothing found yet."
+   },
+   {
+    "npcDe": "Die neue Brille ist in fünf Tagen fertig, die Tageslinsen nehmen Sie heute mit.",
+    "npcEn": "The new glasses will be ready in five days, take the daily lenses with you today.",
+    "playerDe": "Gut, damit komme ich zurecht.",
+    "playerEn": "Good, I can manage with that.",
+    "task": "Say you can manage with that."
+   },
+   {
+    "npcDe": "Kommen Sie gut nach Hause!",
+    "npcEn": "Get home safely!",
+    "playerDe": "Danke, ich fahre vorsichtig mit dem Bus.",
+    "playerEn": "Thanks, I'll travel carefully by bus.",
+    "task": "Thank them, you'll take bus carefully."
+   }
+  ]
+ },
+ {
+  "id": "P-locksmith-schluesseldienst-c1",
+  "npc": "Locksmith",
+  "avatar": "🧑‍🔧",
+  "thing": "einen Schlüsseldienst",
+  "time": "um zwanzig Uhr",
+  "price": "neunzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Abend, hier ist der Schlüsseldienst Potsdam, wo genau sind Sie gerade?",
+    "npcEn": "Good evening, this is the Potsdam locksmith service, where exactly are you right now?",
+    "playerDe": "Ich stehe vor meiner Wohnungstür, weil ich meinen Schlüssel drinnen vergessen habe.",
+    "playerEn": "I'm standing in front of my flat door, because I forgot my key inside.",
+    "task": "Say you're locked out, key forgotten inside."
+   },
+   {
+    "npcDe": "Wie ist Ihre genaue Adresse?",
+    "npcEn": "What is your exact address?",
+    "playerDe": "Die Adresse steht hier auf meinem Ausweis.",
+    "playerEn": "The address is here on my ID.",
+    "task": "Say address is on your ID."
+   },
+   {
+    "npcDe": "Unser Techniker ist in dreißig Minuten bei Ihnen und öffnet die Tür ohne Schaden.",
+    "npcEn": "Our technician will be with you in thirty minutes and will open the door without damage.",
+    "playerDe": "Das ist gut, weil die Tür meinem Vermieter gehört und nicht kaputtgehen darf.",
+    "playerEn": "That's good, because the door belongs to my landlord and must not break.",
+    "task": "Say good because door is landlord's, mustn't break."
+   },
+   {
+    "npcDe": "Haben Sie einen Ausweis dabei?",
+    "npcEn": "Do you have ID with you?",
+    "playerDe": "Ja, meinen Studentenausweis und meinen Pass habe ich in meiner Tasche dabei.",
+    "playerEn": "Yes, I have my student ID and my passport in my bag.",
+    "task": "Say you have student ID and passport."
+   },
+   {
+    "npcDe": "Der Techniker prüft zuerst Ihren Ausweis und öffnet dann die Tür für Sie.",
+    "npcEn": "The technician first checks your ID and then opens the door for you.",
+    "playerDe": "Verstanden, ich warte hier im Treppenhaus.",
+    "playerEn": "Understood, I'll wait here in the stairwell.",
+    "task": "Say you'll wait in stairwell."
+   },
+   {
+    "npcDe": "Er ist schon unterwegs zu Ihnen.",
+    "npcEn": "He's already on his way to you.",
+    "playerDe": "Vielen Dank, bis gleich dann!",
+    "playerEn": "Thank you very much, see you soon then!",
+    "task": "Thank them, see you soon."
+   }
+  ]
+ },
+ {
+  "id": "P-locksmith-schluesseldienst-c2",
+  "npc": "Locksmith",
+  "avatar": "🧑‍🔧",
+  "thing": "den genauen Preis",
+  "time": "um einundzwanzig Uhr",
+  "price": "fünfundsiebzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Bevor ich anfange, erkläre ich Ihnen genau, was die Öffnung heute Abend kostet.",
+    "npcEn": "Before I start, I'll explain exactly what opening the door costs this evening.",
+    "playerDe": "Bitte sagen Sie mir den genauen Preis, weil ich als Student nicht viel Geld habe.",
+    "playerEn": "Please tell me the exact price, because as a student I don't have much money.",
+    "task": "Ask exact price because you're a student."
+   },
+   {
+    "npcDe": "Ist die Tür nur zugezogen?",
+    "npcEn": "Is the door only pulled shut?",
+    "playerDe": "Ja, sie ist nicht abgeschlossen, nur zu.",
+    "playerEn": "Yes, it's not locked, just shut.",
+    "task": "Say not locked, just shut."
+   },
+   {
+    "npcDe": "Dann kostet es fünfundsiebzig Euro inklusive Anfahrt, und es gibt keine versteckten Kosten.",
+    "npcEn": "Then it costs seventy-five euros including travel, and there are no hidden costs.",
+    "playerDe": "Gilt der Preis auch, wenn es länger dauert als geplant oder schwieriger wird?",
+    "playerEn": "Does the price also apply if it takes longer than planned or gets harder?",
+    "task": "Ask if price holds if it takes longer."
+   },
+   {
+    "npcDe": "Ja, der Preis bleibt gleich.",
+    "npcEn": "Yes, the price stays the same.",
+    "playerDe": "Gut, dann können Sie anfangen, aber bitte ohne Schaden an der Tür.",
+    "playerEn": "Good, then you can start, but please without damage to the door.",
+    "task": "Say start, but without damage."
+   },
+   {
+    "npcDe": "Sie bekommen danach eine Rechnung, die Sie auch an Ihre Versicherung schicken können.",
+    "npcEn": "Afterwards you'll get an invoice that you can also send to your insurance.",
+    "playerDe": "Eine Rechnung brauche ich auf jeden Fall.",
+    "playerEn": "I definitely need an invoice.",
+    "task": "Say you definitely need an invoice."
+   },
+   {
+    "npcDe": "Fertig, die Tür ist offen!",
+    "npcEn": "Done, the door is open!",
+    "playerDe": "Endlich, vielen Dank für alles!",
+    "playerEn": "Finally, thank you very much for everything!",
+    "task": "Say finally, thank them."
+   }
+  ]
+ },
+ {
+  "id": "P-locksmith-schluesseldienst-c3",
+  "npc": "Locksmith",
+  "avatar": "🧑‍🔧",
+  "thing": "einen Ersatzschlüssel",
+  "time": "um elf Uhr",
+  "price": "zwölf Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Tag, wir kopieren fast alle Schlüssel hier direkt im Geschäft für Sie.",
+    "npcEn": "Hello, we copy almost all keys right here in the shop for you.",
+    "playerDe": "Ich brauche einen Ersatzschlüssel für meine Wohnung, damit mir das nicht wieder passiert.",
+    "playerEn": "I need a spare key for my flat so that this doesn't happen to me again.",
+    "task": "Say you need spare key so it won't happen again."
+   },
+   {
+    "npcDe": "Haben Sie den Originalschlüssel dabei?",
+    "npcEn": "Do you have the original key with you?",
+    "playerDe": "Ja, hier ist mein Wohnungsschlüssel.",
+    "playerEn": "Yes, here is my flat key.",
+    "task": "Show your flat key."
+   },
+   {
+    "npcDe": "Das ist ein normaler Schlüssel, die Kopie dauert nur fünf Minuten und kostet zwölf Euro.",
+    "npcEn": "That's a normal key, the copy takes only five minutes and costs twelve euros.",
+    "playerDe": "Kann ich auch zwei Kopien machen lassen, eine für meine Mitbewohnerin und eine für mich?",
+    "playerEn": "Can I also have two copies made, one for my flatmate and one for me?",
+    "task": "Ask for two copies, flatmate and you."
+   },
+   {
+    "npcDe": "Natürlich, das ist kein Problem.",
+    "npcEn": "Of course, that's no problem.",
+    "playerDe": "Perfekt, dann habe ich immer einen Ersatz bei meiner Mitbewohnerin in der Nähe.",
+    "playerEn": "Perfect, then I always have a spare nearby with my flatmate.",
+    "task": "Say spare will be with flatmate nearby."
+   },
+   {
+    "npcDe": "Prüfen Sie die Kopien bitte zu Hause und kommen Sie wieder, falls etwas klemmt.",
+    "npcEn": "Please test the copies at home and come back if something sticks.",
+    "playerDe": "Mache ich, vielen Dank dafür.",
+    "playerEn": "I will, thank you very much for that.",
+    "task": "Say you will, thank them."
+   },
+   {
+    "npcDe": "Einen schönen Tag noch!",
+    "npcEn": "Have a nice day!",
+    "playerDe": "Ihnen auch, auf Wiedersehen!",
+    "playerEn": "You too, goodbye!",
+    "task": "Wish them a nice day too."
+   }
+  ]
+ },
+ {
+  "id": "P-locksmith-schluesseldienst-c4",
+  "npc": "Locksmith",
+  "avatar": "🧑‍🔧",
+  "thing": "einen neuen Schließzylinder",
+  "time": "um zehn Uhr",
+  "price": "fünfundsechzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Ein neuer Schließzylinder macht Ihre Tür sicherer, besonders nach einem verlorenen Schlüssel bei Ihnen zu Hause.",
+    "npcEn": "A new lock cylinder makes your door safer, especially after losing a key.",
+    "playerDe": "Ich habe einen Schlüssel verloren und möchte deshalb den Zylinder meiner Tür wechseln.",
+    "playerEn": "I lost a key and therefore want to change the cylinder of my door.",
+    "task": "Say you lost a key and want cylinder changed."
+   },
+   {
+    "npcDe": "Wie viele Schlüssel brauchen Sie?",
+    "npcEn": "How many keys do you need?",
+    "playerDe": "Drei Schlüssel wären gut für uns.",
+    "playerEn": "Three keys would be good for us.",
+    "task": "Say three keys."
+   },
+   {
+    "npcDe": "Dieses Modell ist sicher und kostet mit drei Schlüsseln zusammen fünfundsechzig Euro.",
+    "npcEn": "This model is secure and costs sixty-five euros together with three keys.",
+    "playerDe": "Können Sie den Zylinder auch gleich einbauen, weil ich das selbst nicht kann?",
+    "playerEn": "Can you also install the cylinder right away, because I can't do it myself?",
+    "task": "Ask them to install it, you can't yourself."
+   },
+   {
+    "npcDe": "Ja, der Einbau dauert zehn Minuten.",
+    "npcEn": "Yes, installation takes ten minutes.",
+    "playerDe": "Gut, dann machen wir einen Termin für morgen Vormittag bei mir zu Hause aus.",
+    "playerEn": "Good, then let's make an appointment for tomorrow morning at my home.",
+    "task": "Make appointment tomorrow morning at home."
+   },
+   {
+    "npcDe": "Ich bringe alles mit und nehme den alten Zylinder danach wieder mit.",
+    "npcEn": "I'll bring everything and take the old cylinder away afterwards.",
+    "playerDe": "Perfekt, bis morgen Vormittag dann.",
+    "playerEn": "Perfect, see you tomorrow morning then.",
+    "task": "Say see you tomorrow morning."
+   },
+   {
+    "npcDe": "Bis morgen, Herr Bhardwaj!",
+    "npcEn": "See you tomorrow, Mr Bhardwaj!",
+    "playerDe": "Bis morgen und vielen Dank!",
+    "playerEn": "See you tomorrow and thank you very much!",
+    "task": "Say see you tomorrow, thanks."
+   }
+  ]
+ },
+ {
+  "id": "P-locksmith-schluesseldienst-c5",
+  "npc": "Locksmith",
+  "avatar": "🧑‍🔧",
+  "thing": "die Erlaubnis vom Vermieter",
+  "time": "um zwölf Uhr",
+  "price": "fünfzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Für ein neues Schloss brauchen Sie als Mieter oft die Erlaubnis von Ihrem Vermieter.",
+    "npcEn": "For a new lock, as a tenant you often need permission from your landlord.",
+    "playerDe": "Mein Vermieter weiß Bescheid, aber ich habe seine Erlaubnis nur am Telefon bekommen.",
+    "playerEn": "My landlord knows, but I only got his permission on the phone.",
+    "task": "Say landlord knows but permission was by phone."
+   },
+   {
+    "npcDe": "Haben Sie etwas Schriftliches?",
+    "npcEn": "Do you have anything in writing?",
+    "playerDe": "Nein, nur am Telefon gesprochen.",
+    "playerEn": "No, only spoken on the phone.",
+    "task": "Say no, only spoken on the phone."
+   },
+   {
+    "npcDe": "Das ist besser, weil es später keinen Streit über die Tür und die Kosten gibt.",
+    "npcEn": "That's better, because later there will be no dispute about the door and costs.",
+    "playerDe": "Verstehe, ich schreibe ihm sofort und zeige Ihnen dann seine Antwort auf dem Handy.",
+    "playerEn": "I understand, I'll write to him immediately and then show you his answer on my phone.",
+    "task": "Say you'll write and show the answer."
+   },
+   {
+    "npcDe": "Und wer bezahlt das Schloss?",
+    "npcEn": "And who pays for the lock?",
+    "playerDe": "Mein Vermieter bezahlt die Hälfte, weil das Schloss schon sehr alt und kaputt ist.",
+    "playerEn": "My landlord pays half, because the lock is already very old and broken.",
+    "task": "Say landlord pays half because lock is old."
+   },
+   {
+    "npcDe": "Dann brauche ich die Rechnung auf beide Namen, damit jeder seinen Teil bekommt.",
+    "npcEn": "Then I need the invoice in both names so that each gets their part.",
+    "playerDe": "Genau, so haben wir es besprochen.",
+    "playerEn": "Exactly, that's how we discussed it.",
+    "task": "Confirm that's what was agreed."
+   },
+   {
+    "npcDe": "Gut, dann warten wir kurz.",
+    "npcEn": "Good, then we'll wait briefly.",
+    "playerDe": "Danke für Ihr Verständnis!",
+    "playerEn": "Thank you for your understanding!",
+    "task": "Thank them for understanding."
+   }
+  ]
+ },
+ {
+  "id": "P-locksmith-schluesseldienst-n1",
+  "npc": "Locksmith",
+  "avatar": "🧑‍🔧",
+  "thing": "den abgebrochenen Schlüssel",
+  "time": "um achtzehn Uhr",
+  "price": "fünfundachtzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Guten Abend, ein abgebrochener Schlüssel im Schloss ist ärgerlich, aber wir helfen Ihnen.",
+    "npcEn": "Good evening, a broken key in the lock is annoying, but we'll help you.",
+    "playerDe": "Der Schlüssel ist im Schloss abgebrochen, und jetzt komme ich nicht in meine Wohnung.",
+    "playerEn": "The key broke in the lock, and now I can't get into my flat.",
+    "task": "Say key broke in lock, you can't get in."
+   },
+   {
+    "npcDe": "Steckt ein Teil noch drin?",
+    "npcEn": "Is a part still stuck inside?",
+    "playerDe": "Ja, die Hälfte steckt noch im Schloss.",
+    "playerEn": "Yes, half is still stuck in the lock.",
+    "task": "Say half is still in lock."
+   },
+   {
+    "npcDe": "Bitte versuchen Sie nichts selbst, weil das Schloss sonst noch mehr kaputtgehen kann.",
+    "npcEn": "Please don't try anything yourself, because the lock could break even more.",
+    "playerDe": "Ich fasse nichts mehr an und warte hier vor der Tür auf Ihren Techniker.",
+    "playerEn": "I won't touch anything and will wait here in front of the door for your technician.",
+    "task": "Say you won't touch it, waiting for technician."
+   },
+   {
+    "npcDe": "Kommen Sie von der Arbeit?",
+    "npcEn": "Are you coming from work?",
+    "playerDe": "Ja, ich bin Fahrer und habe gerade meine Schicht beendet, ich bin sehr müde.",
+    "playerEn": "Yes, I'm a rider and just finished my shift, I'm very tired.",
+    "task": "Say you're a rider, just finished shift, tired."
+   },
+   {
+    "npcDe": "Der Techniker entfernt das Stück vorsichtig und prüft danach das ganze Schloss.",
+    "npcEn": "The technician removes the piece carefully and then checks the whole lock.",
+    "playerDe": "Hoffentlich geht das ohne neues Schloss.",
+    "playerEn": "Hopefully that works without a new lock.",
+    "task": "Say hopefully without new lock."
+   },
+   {
+    "npcDe": "Er ist in zwanzig Minuten da.",
+    "npcEn": "He'll be there in twenty minutes.",
+    "playerDe": "Gut, ich warte hier draußen.",
+    "playerEn": "Good, I'll wait out here.",
+    "task": "Say you'll wait outside."
+   }
+  ]
+ },
+ {
+  "id": "P-locksmith-schluesseldienst-n2",
+  "npc": "Locksmith",
+  "avatar": "🧑‍🔧",
+  "thing": "einen neuen Briefkastenschlüssel",
+  "time": "um neun Uhr",
+  "price": "fünfzehn Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Einen Briefkastenschlüssel können wir neu machen, auch wenn der alte verloren ist.",
+    "npcEn": "We can make a new mailbox key, even if the old one is lost.",
+    "playerDe": "Ich habe meinen Briefkastenschlüssel verloren und komme seit Tagen nicht an meine Post.",
+    "playerEn": "I lost my mailbox key and haven't been able to get my mail for days.",
+    "task": "Say you lost mailbox key, no mail for days."
+   },
+   {
+    "npcDe": "Steht eine Nummer auf dem Schloss?",
+    "npcEn": "Is there a number on the lock?",
+    "playerDe": "Ja, eine kleine Nummer steht unten.",
+    "playerEn": "Yes, a small number is at the bottom.",
+    "task": "Say a small number is at bottom."
+   },
+   {
+    "npcDe": "Mit dieser Nummer bestelle ich den passenden Schlüssel, das dauert zwei Tage.",
+    "npcEn": "With this number I'll order the matching key, that takes two days.",
+    "playerDe": "In meinem Briefkasten liegt ein wichtiger Brief von der Universität, deshalb eilt es.",
+    "playerEn": "There's an important letter from the university in my mailbox, so it's urgent.",
+    "task": "Say important university letter inside, urgent."
+   },
+   {
+    "npcDe": "Soll ich das Schloss öffnen?",
+    "npcEn": "Shall I open the lock?",
+    "playerDe": "Ja, bitte öffnen Sie es heute, und den neuen Schlüssel nehme ich dann später mit.",
+    "playerEn": "Yes, please open it today, and I'll take the new key later.",
+    "task": "Ask them to open today, new key later."
+   },
+   {
+    "npcDe": "Ich öffne den Briefkasten ohne Schaden und baue danach ein neues Schloss ein.",
+    "npcEn": "I'll open the mailbox without damage and then install a new lock.",
+    "playerDe": "Das klingt gut, so machen wir es.",
+    "playerEn": "That sounds good, let's do it that way.",
+    "task": "Agree to that plan."
+   },
+   {
+    "npcDe": "Dann bis heute Nachmittag!",
+    "npcEn": "Then see you this afternoon!",
+    "playerDe": "Bis später und danke schön!",
+    "playerEn": "See you later and thank you!",
+    "task": "Say see you later, thanks."
+   }
+  ]
+ },
+ {
+  "id": "P-locksmith-schluesseldienst-n3",
+  "npc": "Locksmith",
+  "avatar": "🧑‍🔧",
+  "thing": "ein smartes Schloss",
+  "time": "um vierzehn Uhr",
+  "price": "hundertachtzig Euro",
+  "intro": "",
+  "outro": "",
+  "core": [
+   {
+    "npcDe": "Ein smartes Schloss öffnen Sie mit Code oder Handy, ganz ohne normalen Schlüssel.",
+    "npcEn": "You open a smart lock with a code or phone, completely without a normal key.",
+    "playerDe": "Das interessiert mich, weil ich meinen Schlüssel schon zweimal zu Hause vergessen habe.",
+    "playerEn": "That interests me, because I've already forgotten my key at home twice.",
+    "task": "Say interested because you forgot key twice."
+   },
+   {
+    "npcDe": "Ist die Wohnung gemietet?",
+    "npcEn": "Is the flat rented?",
+    "playerDe": "Ja, eine gemietete WG.",
+    "playerEn": "Yes, I live in a shared flat, rented.",
+    "task": "Say you live in rented shared flat."
+   },
+   {
+    "npcDe": "Dann brauchen Sie zuerst die Erlaubnis vom Vermieter, bevor wir etwas an der Tür ändern.",
+    "npcEn": "Then you first need the landlord's permission before we change anything on the door.",
+    "playerDe": "Verstehe, ich frage ihn zuerst, bevor ich ein smartes Schloss kaufe.",
+    "playerEn": "I understand, I'll ask him first before I buy a smart lock.",
+    "task": "Say you'll ask landlord before buying."
+   },
+   {
+    "npcDe": "Was passiert bei leerem Akku?",
+    "npcEn": "What happens with an empty battery?",
+    "playerDe": "Genau das wollte ich fragen, weil mein Handy oft leer ist nach der Arbeit.",
+    "playerEn": "That's exactly what I wanted to ask, because my phone is often empty after work.",
+    "task": "Say that's your question, phone often empty."
+   },
+   {
+    "npcDe": "Es gibt einen Notfallschlüssel und einen persönlichen Code, damit Sie immer sicher hineinkommen.",
+    "npcEn": "There's an emergency key and a code so that you can always get in.",
+    "playerDe": "Gut, dann ist es sicher genug.",
+    "playerEn": "Good, then it's safe enough.",
+    "task": "Say then it's safe enough."
+   },
+   {
+    "npcDe": "Nehmen Sie den Prospekt mit.",
+    "npcEn": "Take the brochure with you.",
+    "playerDe": "Danke, ich lese ihn zu Hause.",
+    "playerEn": "Thanks, I'll read it at home.",
+    "task": "Thank them, you'll read at home."
+   }
+  ]
+ }
+]

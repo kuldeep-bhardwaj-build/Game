@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>Trophy Dave — Level 1</title>
+<style>
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;user-select:none}
+  html,body{margin:0;height:100%;background:#0b1026;color:#fff;
+    font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;overflow:hidden}
+  #wrap{height:100dvh;display:flex;flex-direction:column}
+  #hud{display:flex;justify-content:space-between;align-items:center;gap:8px;
+    padding:8px 14px;background:#141b3d;font-weight:800;font-size:15px;flex:0 0 auto}
+  #hud .mid{opacity:.85;font-weight:600;font-size:13px;text-align:center}
+  #stage{flex:1;position:relative;min-height:0}
+  canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+  #touch{display:none;justify-content:space-between;align-items:center;
+    padding:10px 16px calc(12px + env(safe-area-inset-bottom));background:#141b3d;flex:0 0 auto}
+  body.touch #touch{display:flex}
+  .pad{display:flex;gap:12px}
+  .btn{width:64px;height:64px;border-radius:50%;border:2px solid rgba(255,255,255,.5);
+    background:rgba(255,255,255,.14);color:#fff;font-size:26px;font-weight:800;
+    display:flex;align-items:center;justify-content:center;touch-action:none}
+  .btn:active{background:rgba(255,183,3,.55)}
+  .btn.jump{width:76px;height:76px;background:rgba(255,183,3,.3);border-color:#ffb703}
+  #overlay{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;
+    justify-content:center;text-align:center;background:rgba(8,10,28,.72);padding:20px;z-index:5}
+  #overlay h1{margin:0 0 8px;font-size:clamp(28px,6vw,52px)}
+  #overlay p{max-width:520px;line-height:1.55;opacity:.92;margin:6px 0}
+  #overlay button{margin-top:16px;padding:14px 34px;border:none;border-radius:14px;
+    background:#ffb703;color:#3a2a00;font-size:18px;font-weight:800;cursor:pointer;font-family:inherit}
+  .hidden{display:none!important}
+</style>
+</head>
+<body>
+<div id="wrap">
+  <div id="hud">
+    <div id="score">💎 0</div>
+    <div class="mid" id="objective">Find the 🏆 trophy, then reach the door</div>
+    <div id="lives">❤️❤️❤️</div>
+  </div>
+  <div id="stage">
+    <canvas id="game"></canvas>
+    <div id="overlay">
+      <h1>🏆 Trophy Dave</h1>
+      <p>Level 1 — The Pirate's Hideout. Run, jump, stomp monsters, grab gems,
+         find the <b>gold trophy</b>, then escape through the door.
+         Watch out for fire and water. A jetpack is hidden somewhere…</p>
+      <p id="controls-hint">⌨️ Arrow keys / WASD to move, Space to jump</p>
+      <button id="start">▶ Play</button>
+    </div>
+  </div>
+  <div id="touch">
+    <div class="pad">
+      <div class="btn" id="btn-left">◀</div>
+      <div class="btn" id="btn-right">▶</div>
+    </div>
+    <div class="btn jump" id="btn-jump">⬆</div>
+  </div>
+</div>
+<script>
+"use strict";
+// ---------- Level map ----------
+// # solid  = platform  ^ spikes  F fire  W water  G gem  T trophy
+// D door   J jetpack   M monster  P player start  . empty
+const MAP = [
+"################################################################",
+"#..............................................................#",
+"#....G.G.G...................G.G.G..........G.G.G..............#",
+"#...=====..........=====....=======........=======.....T.......#",
+"#.................M........................M..........###......#",
+"#......G................G..........G..................#...#....#",
+"#....=====.....=====..=====.....=====.....=====......#...#..D..#",
+"#...........M................M..................M....#####.....#",
+"#..P....................J..............................G.......#",
+"##########...##############...##########....##########...#######",
+"#........#...#............#...#........#....#........#...#.....#",
+"#..G.G...#...#.G.G.G......#...#..G.G...#....#.G.G....#...#.G...#",
+"#..=====.#...#=====.......#...#..=====.#....#=====...#...#===..#",
+"#........#...#......M.....#...#........#....#....M...#...#.....#",
+"#....M...#...#............#...#....M...#....#........#...#..M..#",
+"##########...####FFFF######...##########WWWW##########...#######",
+"#..............................................................#",
+"#....G.G.G.G........G.G.G.G........G.G.G.G........G.G.G.G......#",
+"#...==========.....==========.....==========.....==========....#",
+"#..............................................................#",
+"################################################################",
+];
+const ROWS = MAP.length, COLS = MAP[0].length;
+const TILE = 40; // world units per tile
+const WORLD_W = COLS * TILE, WORLD_H = ROWS * TILE;
+
+// ---------- State ----------
+const canvas = document.getElementById("game");
+const ctx = canvas.getContext("2d");
+let viewW = 0, viewH = 0, scale = 1;
+let state = "menu"; // menu | play | win | over
+let score = 0, lives = 3, hasTrophy = false, jetpackFuel = 0, time = 0;
+let gems = [], monsters = [], trophy = null, door = null, jetpack = null, spawn = {x:80,y:80};
+const player = {x:0,y:0,w:26,h:34,vx:0,vy:0,face:1,onGround:false,coyote:0,invuln:0,dead:0};
+const keys = {left:false,right:false,jump:false};
+let camX = 0, camY = 0;
+
+function tileAt(tx,ty){
+  if(tx<0||tx>=COLS||ty<0||ty>=ROWS) return "#";
+  return MAP[ty][tx];
+}
+function solidAt(tx,ty){ const t=tileAt(tx,ty); return t==="#"||t==="="; }
+
+function reset(full){
+  gems=[]; monsters=[]; hasTrophy=false; jetpackFuel=0;
+  if(full){ score=0; lives=3; }
+  for(let y=0;y<ROWS;y++) for(let x=0;x<COLS;x++){
+    const t=MAP[y][x], px=x*TILE, py=y*TILE;
+    if(t==="P") spawn={x:px+7,y:py+6};
+    else if(t==="G") gems.push({x:px+20,y:py+20,taken:false});
+    else if(t==="T") trophy={x:px+4,y:py+2,w:32,h:36,taken:false};
+    else if(t==="D") door={x:px+3,y:py-14,w:34,h:54};
+    else if(t==="J") jetpack={x:px+6,y:py+4,w:28,h:32,taken:false};
+    else if(t==="M") monsters.push({x:px+5,y:py+10,w:30,h:26,vx:55,dir:1,alive:true,squash:0});
+  }
+  player.x=spawn.x; player.y=spawn.y; player.vx=0; player.vy=0;
+  player.invuln=0; player.dead=0;
+  updateHud();
+}
+function updateHud(){
+  document.getElementById("score").textContent =
+    "💎 "+score+(hasTrophy?"  🏆":"")+(jetpackFuel>0?"  🚀 "+Math.ceil(jetpackFuel):"");
+  document.getElementById("lives").textContent = "❤️".repeat(Math.max(0,lives))||"💀";
+  document.getElementById("objective").textContent = hasTrophy
+    ? "🏆 Got it! Escape through the door →"
+    : "Find the 🏆 trophy, then reach the door";
+}
+
+// ---------- Physics ----------
+function moveEntity(e, dt, isPlayer){
+  // horizontal
+  e.x += e.vx*dt;
+  let x0=Math.floor(e.x/TILE), x1=Math.floor((e.x+e.w-1)/TILE);
+  let y0=Math.floor(e.y/TILE), y1=Math.floor((e.y+e.h-1)/TILE);
+  for(let ty=y0;ty<=y1;ty++) for(let tx=x0;tx<=x1;tx++) if(solidAt(tx,ty)){
+    if(e.vx>0) e.x=tx*TILE-e.w-0.01; else if(e.vx<0) e.x=(tx+1)*TILE+0.01;
+    if(!isPlayer) e.dir*=-1;
+    e.vx = isPlayer?0:e.dir*55;
+    x0=Math.floor(e.x/TILE); x1=Math.floor((e.x+e.w-1)/TILE);
+  }
+  // vertical
+  e.y += e.vy*dt;
+  if(isPlayer) e.onGround=false;
+  x0=Math.floor(e.x/TILE); x1=Math.floor((e.x+e.w-1)/TILE);
+  y0=Math.floor(e.y/TILE); y1=Math.floor((e.y+e.h-1)/TILE);
+  for(let ty=y0;ty<=y1;ty++) for(let tx=x0;tx<=x1;tx++) if(solidAt(tx,ty)){
+    if(e.vy>0){ e.y=ty*TILE-e.h-0.01; if(isPlayer)e.onGround=true; }
+    else if(e.vy<0){ e.y=(ty+1)*TILE+0.01; }
+    e.vy=0;
+    y0=Math.floor(e.y/TILE); y1=Math.floor((e.y+e.h-1)/TILE);
+  }
+}
+function overlap(a,b){ return a.x<b.x+b.w&&a.x+a.w>b.x&&a.y<b.y+b.h&&a.y+a.h>b.y; }
+
+function hurt(){
+  if(player.invuln>0||player.dead>0) return;
+  lives--; updateHud();
+  if(lives<=0){ state="over"; showOverlay("💀 Game Over","Dave ran out of lives. Score: "+score+" 💎","↻ Try again"); }
+  else { player.dead=0.9; }
+}
+
+function update(dt){
+  time+=dt;
+  if(state!=="play") return;
+  if(player.dead>0){
+    player.dead-=dt;
+    if(player.dead<=0){ const s=score; reset(false); score=s; updateHud(); }
+    return;
+  }
+  if(player.invuln>0) player.invuln-=dt;
+  const SPEED=235, GRAV=1500, JUMP=620;
+  if(keys.left){ player.vx=-SPEED; player.face=-1; }
+  else if(keys.right){ player.vx=SPEED; player.face=1; }
+  else player.vx=0;
+  if(player.onGround) player.coyote=0.1; else player.coyote-=dt;
+  if(keys.jump && jetpackFuel>0){
+    player.vy=Math.max(player.vy-2600*dt,-300);
+    jetpackFuel-=dt; if(jetpackFuel<0)jetpackFuel=0;
+    updateHud();
+  } else if(keys.jump && player.coyote>0){
+    player.vy=-JUMP; player.coyote=0;
+  }
+  if(!keys.jump && player.vy<-260 && jetpackFuel<=0) player.vy=-260; // variable jump
+  player.vy=Math.min(player.vy+GRAV*dt,900);
+  moveEntity(player,dt,true);
+
+  // hazards under/around player
+  const cx=Math.floor((player.x+player.w/2)/TILE), cy=Math.floor((player.y+player.h-4)/TILE);
+  const t=tileAt(cx,cy);
+  if(t==="F"||t==="W"||t==="^") hurt();
+  if(player.y>WORLD_H) hurt();
+
+  // pickups
+  for(const g of gems) if(!g.taken &&
+      Math.abs(g.x-(player.x+13))<26 && Math.abs(g.y-(player.y+17))<30){
+    g.taken=true; score+=10; updateHud();
+  }
+  if(trophy && !trophy.taken && overlap(player,trophy)){
+    trophy.taken=true; hasTrophy=true; score+=100; updateHud();
+  }
+  if(jetpack && !jetpack.taken && overlap(player,jetpack)){
+    jetpack.taken=true; jetpackFuel=4; score+=25; updateHud();
+  }
+  if(door && hasTrophy && overlap(player,door)){
+    state="win";
+    showOverlay("🏆 Level Complete!","Dave escaped with the trophy! Score: "+score+" 💎 · Lives left: "+lives,"↻ Play again");
+  }
+  // monsters
+  for(const m of monsters){
+    if(!m.alive){ if(m.squash>0)m.squash-=dt; continue; }
+    m.vy=Math.min((m.vy||0)+GRAV*dt,900);
+    m.vx=m.dir*55;
+    // turn at ledges
+    const aheadX=Math.floor((m.dir>0?m.x+m.w+2:m.x-2)/TILE);
+    const belowY=Math.floor((m.y+m.h+6)/TILE);
+    if(!solidAt(aheadX,belowY)) m.dir*=-1;
+    moveEntity(m,dt,false);
+    if(overlap(player,m)){
+      if(player.vy>120 && player.y+player.h-m.y<22){
+        m.alive=false; m.squash=0.5; player.vy=-430; score+=50; updateHud();
+      } else hurt();
+    }
+  }
+  // camera: follow, clamped; whole level visible if it fits
+  camX=clamp(player.x+player.w/2-viewW/2,0,Math.max(0,WORLD_W-viewW));
+  camY=clamp(player.y+player.h/2-viewH/2,0,Math.max(0,WORLD_H-viewH));
+  if(WORLD_W<=viewW) camX=(WORLD_W-viewW)/2;
+  if(WORLD_H<=viewH) camY=(WORLD_H-viewH)/2;
+}
+function clamp(v,a,b){ return Math.max(a,Math.min(b,v)); }
+
+// ---------- Drawing ----------
+function draw(){
+  ctx.setTransform(scale,0,0,scale,0,0);
+  const grad=ctx.createLinearGradient(0,0,0,viewH);
+  grad.addColorStop(0,"#1b2a5e"); grad.addColorStop(1,"#0b1026");
+  ctx.fillStyle=grad; ctx.fillRect(0,0,viewW,viewH);
+  // parallax stars/windows
+  ctx.fillStyle="rgba(255,255,255,.5)";
+  for(let i=0;i<70;i++){
+    const sx=((i*173)%Math.max(1,viewW+200))-camX*0.3%200, sy=(i*97)%Math.max(1,viewH);
+    ctx.fillRect(((sx% (viewW+200))+viewW+200)%(viewW+200)-100,sy,2,2);
+  }
+  ctx.save();
+  ctx.translate(-Math.round(camX),-Math.round(camY));
+  const tx0=Math.max(0,Math.floor(camX/TILE)-1), tx1=Math.min(COLS-1,Math.ceil((camX+viewW)/TILE)+1);
+  const ty0=Math.max(0,Math.floor(camY/TILE)-1), ty1=Math.min(ROWS-1,Math.ceil((camY+viewH)/TILE)+1);
+  for(let ty=ty0;ty<=ty1;ty++) for(let tx=tx0;tx<=tx1;tx++){
+    const t=MAP[ty][tx], x=tx*TILE, y=ty*TILE;
+    if(t==="#"){
+      ctx.fillStyle="#5b3a8c"; ctx.fillRect(x,y,TILE,TILE);
+      ctx.fillStyle="#7a52b5"; ctx.fillRect(x,y,TILE,8);
+      ctx.fillStyle="rgba(0,0,0,.25)"; ctx.fillRect(x,y+TILE-6,TILE,6);
+      ctx.strokeStyle="rgba(0,0,0,.3)"; ctx.strokeRect(x+.5,y+.5,TILE-1,TILE-1);
+    } else if(t==="="){
+      ctx.fillStyle="#c98a3d"; ctx.fillRect(x,y+6,TILE,12);
+      ctx.fillStyle="#e8aa55"; ctx.fillRect(x,y+6,TILE,4);
+    } else if(t==="F"){
+      ctx.fillStyle="#3d1a00"; ctx.fillRect(x,y+22,TILE,18);
+      for(let i=0;i<4;i++){
+        const fh=16+Math.sin(time*9+tx*2+i*1.7)*6;
+        ctx.fillStyle=i%2?"#ff7b00":"#ffb703";
+        ctx.beginPath(); ctx.moveTo(x+4+i*10,y+34);
+        ctx.lineTo(x+9+i*10,y+34-fh); ctx.lineTo(x+14+i*10,y+34); ctx.fill();
+      }
+    } else if(t==="W"){
+      ctx.fillStyle="#1565c0"; ctx.fillRect(x,y+14,TILE,26);
+      ctx.fillStyle="#42a5f5";
+      ctx.fillRect(x,y+14+Math.sin(time*4+tx)*2,TILE,5);
+    }
+  }
+  // door
+  if(door){
+    ctx.fillStyle=hasTrophy?"#2e9e5b":"#6d4c2f";
+    ctx.fillRect(door.x,door.y,door.w,door.h);
+    ctx.strokeStyle="#ffd60a"; ctx.lineWidth=3; ctx.strokeRect(door.x,door.y,door.w,door.h);
+    ctx.font="20px sans-serif"; ctx.fillText(hasTrophy?"🚪":"🔒",door.x+6,door.y+30);
+  }
+  for(const g of gems) if(!g.taken){
+    const bob=Math.sin(time*4+g.x*0.05)*3;
+    ctx.font="20px sans-serif"; ctx.fillText("💎",g.x-10,g.y+7+bob);
+  }
+  if(trophy&&!trophy.taken){
+    const bob=Math.sin(time*3)*4;
+    ctx.font="34px sans-serif"; ctx.fillText("🏆",trophy.x,trophy.y+34+bob);
+  }
+  if(jetpack&&!jetpack.taken){
+    ctx.font="28px sans-serif"; ctx.fillText("🚀",jetpack.x,jetpack.y+30);
+  }
+  for(const m of monsters){
+    if(!m.alive&&m.squash<=0) continue;
+    ctx.save();
+    ctx.translate(m.x+m.w/2,m.y+m.h);
+    if(!m.alive) ctx.scale(1.3,0.3);
+    ctx.font="30px sans-serif"; ctx.textAlign="center";
+    ctx.fillText("👾",0,0);
+    ctx.restore(); ctx.textAlign="left";
+  }
+  // player (drawn, original)
+  if(!(player.invuln>0&&Math.floor(time*12)%2===0)){
+    const p=player, run=p.onGround&&p.vx!==0, leg=run?Math.sin(time*16)*6:0;
+    ctx.save(); ctx.translate(p.x+p.w/2,p.y); ctx.scale(p.face,1);
+    if(jetpackFuel>0&&keys.jump){
+      ctx.font="18px sans-serif"; ctx.fillText("🔥",-22,38);
+    }
+    ctx.fillStyle="#28418c"; // legs
+    ctx.fillRect(-9+leg,24,7,10); ctx.fillRect(2-leg,24,7,10);
+    ctx.fillStyle="#e63946"; ctx.fillRect(-10,12,20,14); // shirt
+    ctx.fillStyle="#f2c29b"; ctx.beginPath(); ctx.arc(0,6,9,0,7); ctx.fill(); // head
+    ctx.fillStyle="#ffb703"; ctx.fillRect(-10,-4,20,6); ctx.fillRect(4,-2,10,3); // cap
+    ctx.fillStyle="#111"; ctx.fillRect(4,5,3,3); // eye
+    ctx.restore();
+  }
+  ctx.restore();
+}
+
+// ---------- Sizing: fit any screen ----------
+function resize(){
+  const stage=document.getElementById("stage");
+  const w=stage.clientWidth, h=stage.clientHeight;
+  const dpr=Math.min(window.devicePixelRatio||1,2);
+  canvas.width=Math.round(w*dpr); canvas.height=Math.round(h*dpr);
+  // view shows ~15 tiles across on phones, more on PC; scale to fit height too
+  const targetTilesX = w<600 ? 13 : w<1000 ? 18 : 24;
+  viewW = targetTilesX*TILE;
+  viewH = viewW*h/w;
+  if(viewH>ROWS*TILE){ viewH=ROWS*TILE; viewW=viewH*w/h; }
+  scale = canvas.width/viewW;
+}
+window.addEventListener("resize",resize);
+window.addEventListener("orientationchange",()=>setTimeout(resize,60));
+
+// ---------- Input ----------
+const KEYMAP={ArrowLeft:"left",KeyA:"left",ArrowRight:"right",KeyD:"right",
+              ArrowUp:"jump",KeyW:"jump",Space:"jump"};
+window.addEventListener("keydown",e=>{
+  const k=KEYMAP[e.code]; if(k){ keys[k]=true; e.preventDefault(); }
+  if(e.code==="Enter"&&state!=="play") startGame();
+});
+window.addEventListener("keyup",e=>{ const k=KEYMAP[e.code]; if(k)keys[k]=false; });
+if("ontouchstart" in window||navigator.maxTouchPoints>0){
+  document.body.classList.add("touch");
+  document.getElementById("controls-hint").textContent="👆 On-screen buttons: ◀ ▶ move, ⬆ jump (hold with jetpack to fly)";
+}
+function bindBtn(id,key){
+  const el=document.getElementById(id);
+  const on=e=>{e.preventDefault();keys[key]=true;};
+  const off=e=>{e.preventDefault();keys[key]=false;};
+  el.addEventListener("touchstart",on,{passive:false});
+  el.addEventListener("touchend",off,{passive:false});
+  el.addEventListener("touchcancel",off,{passive:false});
+  el.addEventListener("mousedown",on); el.addEventListener("mouseup",off);
+  el.addEventListener("mouseleave",off);
+}
+bindBtn("btn-left","left"); bindBtn("btn-right","right"); bindBtn("btn-jump","jump");
+
+// ---------- Flow ----------
+const overlay=document.getElementById("overlay");
+function showOverlay(title,text,btn){
+  overlay.querySelector("h1").textContent=title;
+  overlay.querySelector("p").textContent=text;
+  document.getElementById("controls-hint").textContent="";
+  document.getElementById("start").textContent=btn;
+  overlay.classList.remove("hidden");
+}
+function startGame(){
+  reset(true); state="play"; overlay.classList.add("hidden");
+}
+document.getElementById("start").addEventListener("click",startGame);
+
+reset(true); resize();
+let last=performance.now();
+function frame(now){
+  const dt=Math.min(0.033,(now-last)/1000); last=now;
+  update(dt); draw();
+  requestAnimationFrame(frame);
+}
+requestAnimationFrame(frame);
+</script>
+</body>
+</html>

@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>Frontline: D-Day Landing — Mission 1</title>
+<style>
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;user-select:none}
+  html,body{margin:0;height:100%;background:#10131c;color:#fff;overflow:hidden;
+    font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+  #wrap{height:100dvh;display:flex;flex-direction:column}
+  #hud{display:flex;justify-content:space-between;align-items:center;gap:8px;
+    padding:8px 14px;background:#1a1f2e;font-weight:800;font-size:15px;flex:0 0 auto}
+  #healthbar{flex:1;max-width:220px;height:14px;background:#333a4d;border-radius:8px;overflow:hidden}
+  #healthfill{height:100%;width:100%;background:linear-gradient(90deg,#e63946,#ff7b54);transition:width .2s}
+  #stage{flex:1;position:relative;min-height:0}
+  canvas{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none}
+  #controls{display:flex;justify-content:space-between;align-items:center;gap:10px;
+    padding:10px 14px calc(12px + env(safe-area-inset-bottom));background:#1a1f2e;flex:0 0 auto}
+  .btn{border:2px solid rgba(255,255,255,.45);background:rgba(255,255,255,.12);color:#fff;
+    border-radius:16px;font-weight:800;font-family:inherit;touch-action:none;cursor:pointer}
+  .btn:active{background:rgba(255,183,3,.5)}
+  #btn-cover{padding:16px 20px;font-size:16px}
+  #btn-cover.exposed{background:rgba(230,57,70,.55);border-color:#e63946}
+  #btn-grenade{padding:16px 16px;font-size:16px}
+  #btn-fire{width:92px;height:92px;border-radius:50%;font-size:17px;
+    background:rgba(230,57,70,.4);border-color:#e63946}
+  #btn-fire:active{background:rgba(230,57,70,.85)}
+  #overlay{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;
+    justify-content:center;text-align:center;background:rgba(8,10,18,.74);padding:20px;z-index:5}
+  #overlay h1{margin:0 0 8px;font-size:clamp(26px,6vw,48px)}
+  #overlay p{max-width:540px;line-height:1.55;opacity:.94;margin:6px 0}
+  #overlay button{margin-top:16px;padding:14px 34px;border:none;border-radius:14px;
+    background:#ffb703;color:#3a2a00;font-size:18px;font-weight:800;cursor:pointer;font-family:inherit}
+  .hidden{display:none!important}
+</style>
+</head>
+<body>
+<div id="wrap">
+  <div id="hud">
+    <div id="score">🎯 0</div>
+    <div id="healthbar"><div id="healthfill"></div></div>
+    <div id="wave">Wave 1/3</div>
+    <div id="ammo">🔫 8/8</div>
+  </div>
+  <div id="stage">
+    <canvas id="game"></canvas>
+    <div id="overlay">
+      <h1>🪖 Frontline: D-Day Landing</h1>
+      <p><b>Mission 1 — Utah Beach, 06:30.</b> You're behind the sandbags.
+         <b>Pop out</b> to shoot, <b>duck</b> to reload and dodge fire.
+         Drag on the screen to aim the crosshair — headshots score double.
+         Clear 3 waves to take the beach.</p>
+      <p>📱 Drag = aim · red button = fire · COVER = pop out / duck<br>
+         ⌨️ Mouse = aim · click / Space = fire · C = cover · G = grenade</p>
+      <button id="start">▶ Start mission</button>
+    </div>
+  </div>
+  <div id="controls">
+    <button class="btn" id="btn-cover">⬆ POP OUT</button>
+    <button class="btn" id="btn-grenade">💣 ×2</button>
+    <button class="btn" id="btn-fire">🔥<br>FIRE</button>
+  </div>
+</div>
+<script>
+"use strict";
+// World is a fixed 960x540 scene, scaled to fit any screen.
+const W=960,H=540;
+const canvas=document.getElementById("game"), ctx=canvas.getContext("2d");
+let scale=1,offX=0,offY=0,viewW=0,viewH=0;
+let state="menu", time=0, shake=0, flash=0, hitmark=0;
+let score=0, kills=0, headshots=0, health=100, ammo=8, grenades=2, wave=0;
+let exposed=false, reloading=0, muzzle=0;
+const cross={x:W/2,y:H/2-60};
+let enemies=[], tracers=[], particles=[], floaters=[];
+
+// Enemy cover spots across the beach (x, groundY, scale)
+const SPOTS=[
+  {x:120,y:330,s:.8},{x:300,y:300,s:.65},{x:480,y:320,s:.75},
+  {x:660,y:295,s:.6},{x:840,y:330,s:.8},{x:210,y:395,s:1},
+  {x:750,y:395,s:1},{x:480,y:250,s:.5},{x:60,y:400,s:1.05},{x:900,y:400,s:1.05}
+];
+const WAVES=[4,6,8];
+
+function spawnWave(n){
+  wave=n; enemies=[];
+  const spots=[...SPOTS].sort(()=>Math.random()-.5).slice(0,WAVES[n]);
+  for(const sp of spots){
+    enemies.push({x:sp.x,y:sp.y,s:sp.s,hp:2,alive:true,
+      up:Math.random()<.7, timer:1+Math.random()*2.5,
+      shootAt:2+Math.random()*3, fall:0, hitFlash:0});
+  }
+  document.getElementById("wave").textContent="Wave "+(n+1)+"/3";
+}
+function reset(){
+  score=0;kills=0;headshots=0;health=100;ammo=8;grenades=2;
+  exposed=false;reloading=0;enemies=[];tracers=[];particles=[];floaters=[];
+  spawnWave(0); updateHud(); updateCoverBtn();
+}
+function updateHud(){
+  document.getElementById("score").textContent="🎯 "+score;
+  document.getElementById("healthfill").style.width=Math.max(0,health)+"%";
+  document.getElementById("ammo").textContent=reloading>0?"🔄 reloading":"🔫 "+ammo+"/8";
+  document.getElementById("btn-grenade").textContent="💣 ×"+grenades;
+}
+function updateCoverBtn(){
+  const b=document.getElementById("btn-cover");
+  b.textContent=exposed?"⬇ DUCK":"⬆ POP OUT";
+  b.classList.toggle("exposed",exposed);
+}
+function toggleCover(){
+  if(state!=="play")return;
+  exposed=!exposed; updateCoverBtn();
+  if(!exposed&&ammo<8&&reloading<=0){ reloading=1.1; updateHud(); }
+}
+function enemyBox(e){
+  const w=44*e.s,h=78*e.s;
+  const rise=e.up?h:h*0.28;
+  return {x:e.x-w/2,y:e.y-rise,w:w,h:rise,headY:e.y-rise,headH:20*e.s};
+}
+function fire(){
+  if(state!=="play")return;
+  if(!exposed){ floater(W/2,H-150,"Pop out first! ⬆","#ffb703"); return; }
+  if(reloading>0)return;
+  if(ammo<=0){ reloading=1.1; updateHud(); return; }
+  ammo--; muzzle=.07; shake=Math.max(shake,3);
+  tracers.push({x1:W/2+40,y1:H-120,x2:cross.x,y2:cross.y,t:.09});
+  // hit test: front-most (largest scale) enemy first
+  let hit=null;
+  for(const e of enemies){
+    if(!e.alive)continue;
+    const b=enemyBox(e);
+    if(cross.x>=b.x&&cross.x<=b.x+b.w&&cross.y>=b.y&&cross.y<=b.y+b.h){
+      if(!hit||e.s>hit.e.s)hit={e,b};
+    }
+  }
+  if(hit){
+    const head=cross.y<=hit.b.headY+hit.b.headH;
+    hit.e.hp-=head?2:1; hit.e.hitFlash=.15; hitmark=.18;
+    burst(cross.x,cross.y,"#e63946",head?14:8);
+    if(hit.e.hp<=0){
+      hit.e.alive=false; hit.e.fall=1; kills++;
+      const pts=head?200:100; if(head)headshots++;
+      score+=pts; floater(hit.e.x,hit.b.y-14,(head?"HEADSHOT +":"+")+pts,head?"#ffd60a":"#fff");
+    } else floater(cross.x,cross.y-16,"Hit!","#ffb703");
+  }
+  if(ammo===0){ reloading=1.1; }
+  updateHud();
+}
+function throwGrenade(){
+  if(state!=="play"||grenades<=0)return;
+  grenades--; shake=9; flash=.25;
+  burst(cross.x,cross.y,"#ffb703",36); burst(cross.x,cross.y,"#ff7b00",24);
+  for(const e of enemies){
+    if(!e.alive)continue;
+    const b=enemyBox(e);
+    if(Math.hypot(e.x-cross.x,(b.y+b.h/2)-cross.y)<130){
+      e.alive=false;e.fall=1;kills++;score+=100;
+      floater(e.x,b.y-14,"💥 +100","#ffb703");
+    }
+  }
+  updateHud();
+}
+function burst(x,y,color,n){
+  for(let i=0;i<n;i++){
+    const a=Math.random()*Math.PI*2,v=60+Math.random()*220;
+    particles.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v-60,t:.5+Math.random()*.4,color});
+  }
+}
+function floater(x,y,text,color){ floaters.push({x,y,text,color,t:1.1}); }
+
+function update(dt){
+  time+=dt;
+  if(shake>0)shake=Math.max(0,shake-dt*26);
+  if(flash>0)flash-=dt; if(muzzle>0)muzzle-=dt; if(hitmark>0)hitmark-=dt;
+  tracers=tracers.filter(t=>(t.t-=dt)>0);
+  particles=particles.filter(p=>{p.t-=dt;p.x+=p.vx*dt;p.y+=p.vy*dt;p.vy+=420*dt;return p.t>0;});
+  floaters=floaters.filter(f=>{f.t-=dt;f.y-=34*dt;return f.t>0;});
+  if(state!=="play")return;
+  if(reloading>0){ reloading-=dt; if(reloading<=0){ammo=8;updateHud();} }
+  let alive=0;
+  for(const e of enemies){
+    if(!e.alive){ if(e.fall>0)e.fall-=dt*1.6; continue; }
+    alive++;
+    if(e.hitFlash>0)e.hitFlash-=dt;
+    e.timer-=dt;
+    if(e.timer<=0){ e.up=!e.up; e.timer=e.up?1.4+Math.random()*2:0.9+Math.random()*1.6; }
+    if(e.up){
+      e.shootAt-=dt;
+      if(e.shootAt<=0){
+        e.shootAt=2.2+Math.random()*2.6;
+        tracers.push({x1:e.x,y1:e.y-58*e.s,x2:W/2+(Math.random()*160-80),y2:H-110,t:.11,enemy:true});
+        if(exposed&&Math.random()<0.55){
+          health-=7+Math.random()*7; shake=Math.max(shake,5); flash=Math.max(flash,.12);
+          floater(W/2,H-170,"Hit! Duck! ⬇","#e63946"); updateHud();
+          if(health<=0){ health=0; state="over";
+            showOverlay("💀 Mission Failed","The beach holds… this time. Score: "+score+" · Kills: "+kills,"↻ Try again"); }
+        }
+      }
+    }
+  }
+  if(alive===0&&state==="play"){
+    if(wave<2){ score+=150; floater(W/2,180,"Wave cleared! +150","#2e9e5b");
+      health=Math.min(100,health+25); spawnWave(wave+1); updateHud(); }
+    else{
+      state="win";
+      const stars=health>65?"⭐⭐⭐":health>35?"⭐⭐":"⭐";
+      showOverlay("🏖️ Beach Taken! "+stars,
+        "Mission complete! Score: "+score+" · Kills: "+kills+" · Headshots: "+headshots+" · Health left: "+Math.round(health)+"%",
+        "↻ Play again");
+    }
+  }
+}
+
+// ---------- Drawing ----------
+function soldier(x,y,s,uniform,helmet,fall,flashHit){
+  ctx.save(); ctx.translate(x,y); ctx.scale(s,s);
+  if(fall>0){ ctx.rotate((1-fall)*1.4); ctx.globalAlpha=Math.max(0,fall); }
+  ctx.fillStyle=uniform; ctx.fillRect(-16,-46,32,46);           // torso
+  ctx.fillStyle=flashHit>0?"#ff8fa3":"#e8b08a";
+  ctx.beginPath(); ctx.arc(0,-56,11,0,7); ctx.fill();            // head
+  ctx.fillStyle=helmet; ctx.beginPath(); ctx.arc(0,-59,13,Math.PI,0); ctx.fill();
+  ctx.fillRect(-15,-60,30,4);                                    // helmet brim
+  ctx.fillStyle="#222"; ctx.fillRect(6,-44,30,5);                // rifle
+  ctx.restore();
+}
+function obstacle(x,y,s){
+  ctx.save(); ctx.translate(x,y); ctx.scale(s,s);
+  ctx.fillStyle="#8a7a52";
+  for(let r=0;r<3;r++)for(let c=0;c<4;c++){
+    ctx.beginPath();
+    ctx.ellipse(-33+c*22+(r%2)*8,-8-r*13,13,8,0,0,7); ctx.fill();
+  }
+  ctx.fillStyle="rgba(0,0,0,.18)"; ctx.fillRect(-46,-4,92,5);
+  ctx.restore();
+}
+function draw(){
+  ctx.setTransform(1,0,0,1,0,0);
+  ctx.fillStyle="#10131c"; ctx.fillRect(0,0,viewW,viewH);
+  ctx.setTransform(scale,0,0,scale,offX,offY);
+  if(shake>0)ctx.translate(Math.random()*shake-shake/2,Math.random()*shake-shake/2);
+  // sky / sea / beach
+  let g=ctx.createLinearGradient(0,0,0,300);
+  g.addColorStop(0,"#7fb2d9"); g.addColorStop(1,"#cfd8dc");
+  ctx.fillStyle=g; ctx.fillRect(0,0,W,240);
+  ctx.fillStyle="#3d7ea6"; ctx.fillRect(0,240,W,70);
+  ctx.fillStyle="rgba(255,255,255,.75)";
+  for(let i=0;i<12;i++)ctx.fillRect((i*97+time*22)%W,246+(i%3)*18,42,3);
+  g=ctx.createLinearGradient(0,310,0,H);
+  g.addColorStop(0,"#d9c08a"); g.addColorStop(1,"#b3925a");
+  ctx.fillStyle=g; ctx.fillRect(0,310,W,H-310);
+  // landing craft + hedgehogs (silhouettes)
+  ctx.fillStyle="#4a5568"; ctx.fillRect(60,262,120,26); ctx.fillRect(780,262,120,26);
+  ctx.strokeStyle="#3a3f4a"; ctx.lineWidth=5;
+  for(const hx of [180,430,700]){
+    ctx.beginPath();
+    ctx.moveTo(hx-22,352);ctx.lineTo(hx+22,318);
+    ctx.moveTo(hx+22,352);ctx.lineTo(hx-22,318);
+    ctx.moveTo(hx,356);ctx.lineTo(hx,314);ctx.stroke();
+  }
+  // enemies back-to-front
+  const sorted=[...enemies].sort((a,b)=>a.s-b.s);
+  for(const e of sorted){
+    if(!e.alive&&e.fall<=0)continue;
+    const rise=e.up?0:52*e.s;
+    soldier(e.x,e.y+rise,e.s,"#5a6148","#454b38",e.alive?0:e.fall,e.hitFlash);
+    obstacle(e.x,e.y+4,e.s);
+  }
+  // tracers
+  for(const t of tracers){
+    ctx.strokeStyle=t.enemy?"rgba(255,90,90,.9)":"rgba(255,214,10,.95)";
+    ctx.lineWidth=2.5; ctx.beginPath(); ctx.moveTo(t.x1,t.y1); ctx.lineTo(t.x2,t.y2); ctx.stroke();
+  }
+  for(const p of particles){
+    ctx.globalAlpha=Math.min(1,p.t*2); ctx.fillStyle=p.color;
+    ctx.fillRect(p.x-3,p.y-3,6,6);
+  }
+  ctx.globalAlpha=1;
+  // player + sandbags foreground
+  const py=exposed?H-58:H-6;
+  soldier(W/2,py,1.9,"#4c6444","#3d5138",0,0);
+  if(muzzle>0){ ctx.font="34px sans-serif"; ctx.fillText("💥",W/2+52,py-88); }
+  for(let r=0;r<3;r++)for(let c=0;c<14;c++){
+    ctx.fillStyle=r%2?"#97855c":"#8a7a52";
+    ctx.beginPath();
+    ctx.ellipse(36+c*68+(r%2)*30,H-16-r*26,40,17,0,0,7); ctx.fill();
+  }
+  // crosshair
+  if(state==="play"){
+    ctx.strokeStyle=hitmark>0?"#e63946":"#ffd60a"; ctx.lineWidth=2.5;
+    ctx.beginPath(); ctx.arc(cross.x,cross.y,17,0,7); ctx.stroke();
+    ctx.beginPath();
+    ctx.moveTo(cross.x-26,cross.y);ctx.lineTo(cross.x-8,cross.y);
+    ctx.moveTo(cross.x+8,cross.y);ctx.lineTo(cross.x+26,cross.y);
+    ctx.moveTo(cross.x,cross.y-26);ctx.lineTo(cross.x,cross.y-8);
+    ctx.moveTo(cross.x,cross.y+8);ctx.lineTo(cross.x,cross.y+26);ctx.stroke();
+    ctx.fillStyle="#ffd60a"; ctx.fillRect(cross.x-1.5,cross.y-1.5,3,3);
+  }
+  ctx.font="bold 24px sans-serif"; ctx.textAlign="center";
+  for(const f of floaters){
+    ctx.globalAlpha=Math.min(1,f.t); ctx.fillStyle=f.color;
+    ctx.fillText(f.text,f.x,f.y);
+  }
+  ctx.globalAlpha=1; ctx.textAlign="left";
+  if(flash>0){ ctx.fillStyle="rgba(230,57,70,"+(flash*0.9)+")"; ctx.fillRect(0,0,W,H); }
+  if(state==="play"&&!exposed){
+    ctx.font="bold 21px sans-serif"; ctx.textAlign="center"; ctx.fillStyle="#fff";
+    ctx.fillText("⬆ POP OUT to shoot",W/2,H-108); ctx.textAlign="left";
+  }
+}
+
+// ---------- Sizing: fit any screen ----------
+function resize(){
+  const stage=document.getElementById("stage");
+  viewW=stage.clientWidth; viewH=stage.clientHeight;
+  const dpr=Math.min(window.devicePixelRatio||1,2);
+  canvas.width=Math.round(viewW*dpr); canvas.height=Math.round(viewH*dpr);
+  scale=Math.min(canvas.width/W,canvas.height/H);
+  offX=(canvas.width-W*scale)/2; offY=(canvas.height-H*scale)/2;
+}
+window.addEventListener("resize",resize);
+window.addEventListener("orientationchange",()=>setTimeout(resize,60));
+
+// ---------- Input ----------
+function toWorld(clientX,clientY){
+  const r=canvas.getBoundingClientRect();
+  const dpr=canvas.width/r.width;
+  return {x:((clientX-r.left)*dpr-offX)/scale, y:((clientY-r.top)*dpr-offY)/scale};
+}
+let aiming=false;
+canvas.addEventListener("pointerdown",e=>{ aiming=true; const p=toWorld(e.clientX,e.clientY);
+  cross.x=Math.max(0,Math.min(W,p.x)); cross.y=Math.max(0,Math.min(H,p.y)); });
+canvas.addEventListener("pointermove",e=>{ if(e.pointerType==="mouse"||aiming){
+  const p=toWorld(e.clientX,e.clientY);
+  cross.x=Math.max(0,Math.min(W,p.x)); cross.y=Math.max(0,Math.min(H,p.y)); }});
+window.addEventListener("pointerup",()=>aiming=false);
+canvas.addEventListener("dblclick",fire);
+function bindBtn(id,fn){
+  const el=document.getElementById(id);
+  el.addEventListener("touchstart",e=>{e.preventDefault();fn();},{passive:false});
+  el.addEventListener("mousedown",e=>{e.preventDefault();fn();});
+}
+bindBtn("btn-fire",fire);
+bindBtn("btn-cover",toggleCover);
+bindBtn("btn-grenade",throwGrenade);
+window.addEventListener("keydown",e=>{
+  if(e.code==="Space"){ fire(); e.preventDefault(); }
+  else if(e.code==="KeyC")toggleCover();
+  else if(e.code==="KeyG")throwGrenade();
+  else if(e.code==="Enter"&&state!=="play")startGame();
+});
+
+// ---------- Flow ----------
+const overlay=document.getElementById("overlay");
+function showOverlay(title,text,btn){
+  overlay.querySelector("h1").textContent=title;
+  overlay.querySelectorAll("p")[0].textContent=text;
+  overlay.querySelectorAll("p")[1].textContent="";
+  document.getElementById("start").textContent=btn;
+  overlay.classList.remove("hidden");
+}
+function startGame(){ reset(); state="play"; overlay.classList.add("hidden"); }
+document.getElementById("start").addEventListener("click",startGame);
+
+reset(); resize();
+let last=performance.now();
+function frame(now){
+  const dt=Math.min(0.033,(now-last)/1000); last=now;
+  update(dt); draw();
+  requestAnimationFrame(frame);
+}
+requestAnimationFrame(frame);
+</script>
+</body>
+</html>
